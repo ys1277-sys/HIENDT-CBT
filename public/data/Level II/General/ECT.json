@@ -46,7 +46,7 @@
     "level": "Level II",
     "method": "ECT",
     "category": "General",
-    "question": "The fill factor when a 13mm diameter bar is inserted in a 25mm diameter coil is:\n\n직경 13mm 봉이 직경 25mm 코일 내부에 위치할 때 충진율은?",
+    "question": "The fill factor when a 13mm(0.5 in.) diameter bar is inserted in a 25mm(1 in.) diameter coil is:\n\n직경 13mm 봉이 직경 25mm 코일 내부에 위치할 때 충진율은?",
     "options": [
       "50%",
       "75%",
