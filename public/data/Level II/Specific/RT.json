@@ -344,7 +344,7 @@
     "options": [
       "Accept\n합격",
       "Reject\n불합격",
-      "It shall be evaluated as a linear indication regardless of its shape\n모양과 상관없이 선형지시로 평가한다",
+      "It shall be evaluated as a linear indication regardless of its shape\n모양과 상관없이 선형 지시로 평가한다",
       "This criterion applies to castings only, so it cannot be judged\n이 기준은 주조품에만 적용되므로 판정할 수 없다"
     ],
     "answer": 1,

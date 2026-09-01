@@ -211,7 +211,7 @@
     "method": "MT",
     "category": "Specific",
     "source": "MTS-II(2020)(A)",
-    "question": "A length 1/4in.(6mm) rounded indication is; This indication acceptable?\n길이 1/4(6mm)인치의 원형지시는? 이 지시는 합격인가?",
+    "question": "A length 1/4in.(6mm) rounded indication is; This indication acceptable?\n길이 1/4(6mm)인치의 원형 지시는? 이 지시는 합격인가?",
     "options": [
       "Accept\n합격",
       "Reject\n불합격",
@@ -306,7 +306,7 @@
     "method": "MT",
     "category": "Specific",
     "source": "MTS-II(2020)(A)",
-    "question": "1/8 in. round indications in a line separated by 1/16\" edge found on welds by MT Yoke method Is it acceptable? (Ref. : ASME B 31.1)\n1/8 in. 크기의 원형지시가 자분탐상법 (요크)에 의해 용접물에서 발견되었다. 이것은 합격이냐?",
+    "question": "1/8 in. round indications in a line separated by 1/16\" edge found on welds by MT Yoke method Is it acceptable? (Ref. : ASME B 31.1)\n1/8 in. 크기의 원형 지시가 자분탐상법 (요크)에 의해 용접물에서 발견되었다. 이것은 합격이냐?",
     "options": [
       "Acceptable\n합격",
       "Unacceptable\n불합격",
@@ -370,10 +370,10 @@
     "source": "보류분 객관식화",
     "question": "What are a linear indication and a rounded indication?\n선형 지시와 원형 지시를 설명하시오.",
     "options": [
-      "Linear : length is 3 times the width or more / Rounded : length is less than 3 times the width\n선형지시 : 길이가 폭의 3배 이상 / 원형지시 : 길이가 폭의 3배 미만",
-      "Linear : length is 2 times the width or more / Rounded : length is less than 2 times the width\n선형지시 : 길이가 폭의 2배 이상 / 원형지시 : 길이가 폭의 2배 미만",
-      "Linear : length is less than 3 times the width / Rounded : length is 3 times the width or more\n선형지시 : 길이가 폭의 3배 미만 / 원형지시 : 길이가 폭의 3배 이상",
-      "Linear : length is 5 times the width or more / Rounded : length is less than 5 times the width\n선형지시 : 길이가 폭의 5배 이상 / 원형지시 : 길이가 폭의 5배 미만"
+      "Linear : length is 3 times the width or more / Rounded : length is less than 3 times the width\n선형 지시 : 길이가 폭의 3배 이상 / 원형 지시 : 길이가 폭의 3배 미만",
+      "Linear : length is 2 times the width or more / Rounded : length is less than 2 times the width\n선형 지시 : 길이가 폭의 2배 이상 / 원형 지시 : 길이가 폭의 2배 미만",
+      "Linear : length is less than 3 times the width / Rounded : length is 3 times the width or more\n선형 지시 : 길이가 폭의 3배 미만 / 원형 지시 : 길이가 폭의 3배 이상",
+      "Linear : length is 5 times the width or more / Rounded : length is less than 5 times the width\n선형 지시 : 길이가 폭의 5배 이상 / 원형 지시 : 길이가 폭의 5배 미만"
     ],
     "answer": 0
   },

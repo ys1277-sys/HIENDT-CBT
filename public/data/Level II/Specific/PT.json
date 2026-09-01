@@ -85,7 +85,7 @@
     "method": "PT",
     "category": "Specific",
     "source": "PTS-II(2020)(A)",
-    "question": "The following rounded indications are in the weld ; (3ea) 1/16in. indications ; (3ea) 7/64in. indications and (4ea) 1/8in. indications. All are separated by 1/16in. from each other. Is the weld acceptable?\n용접부에 원형지시가 다음과 같이 나타났다. 1/16인치 3개, 7/64인치 3개, 1/8인치 4개의 지시가 서로 1/16인치 떨어져 있다. 이 용접부는 합격인가?",
+    "question": "The following rounded indications are in the weld ; (3ea) 1/16in. indications ; (3ea) 7/64in. indications and (4ea) 1/8in. indications. All are separated by 1/16in. from each other. Is the weld acceptable?\n용접부에 원형 지시가 다음과 같이 나타났다. 1/16인치 3개, 7/64인치 3개, 1/8인치 4개의 지시가 서로 1/16인치 떨어져 있다. 이 용접부는 합격인가?",
     "options": [
       "Accept\n합격",
       "Reject\n불합격",
@@ -102,7 +102,7 @@
     "method": "PT",
     "category": "Specific",
     "source": "PTS-II(2020)(A)",
-    "question": "A length 1/8in.(3mm) rounded indication is; This indication acceptable?\n길이 1/8인치(3mm)의 원형지시는? 이 지시는 합격인가?",
+    "question": "A length 1/8in.(3mm) rounded indication is; This indication acceptable?\n길이 1/8인치(3mm)의 원형 지시는? 이 지시는 합격인가?",
     "options": [
       "Accept\n합격",
       "Reject\n불합격",
@@ -166,7 +166,7 @@
     "method": "PT",
     "category": "Specific",
     "source": "PTS-II(2020)(A)",
-    "question": "A minimum period of time shall be established to ensure that the cleaning solution has evaporated prior to application of the penetrant. What is the minimum time for drying time of solvent cleaning?\n최소 건조시간은 세척제가 침투제의 적용 전 세척제가 증발되었다는 것을 확인 가능한 시간으로 정해야 하는다. 솔벤트 세척의 건조시간은 최소 얼마인가?",
+    "question": "A minimum period of time shall be established to ensure that the cleaning solution has evaporated prior to application of the penetrant. What is the minimum time for drying time of solvent cleaning?\n최소 건조시간은 세척제가 침투액의 적용 전 세척제가 증발되었다는 것을 확인 가능한 시간으로 정해야 하는다. 솔벤트 세척의 건조시간은 최소 얼마인가?",
     "options": [
       "Not required\n요구되지 않음",
       "10 sec\n10초",
@@ -219,7 +219,7 @@
     "options": [
       "Accept\n합격",
       "Reject\n불합격",
-      "It shall be evaluated as a linear indication regardless of its shape\n모양과 상관없이 선형지시로 평가한다",
+      "It shall be evaluated as a linear indication regardless of its shape\n모양과 상관없이 선형 지시로 평가한다",
       "A single indication is not evaluated\n지시가 하나뿐이면 평가하지 않는다"
     ],
     "answer": 1,
@@ -277,7 +277,7 @@
     "method": "PT",
     "category": "Specific",
     "source": "PTS-II(2020)(A)",
-    "question": "The surface of the quality grade PSL2 is inspected by PT. A round indication of 1/4in.(6mm) appeared. Is it acceptable?\n품질등급 PSL2 제품의 표면을 PT검사할 때 1/4in(6mm)의 원형지시가 나타났다 합격인가?",
+    "question": "The surface of the quality grade PSL2 is inspected by PT. A round indication of 1/4in.(6mm) appeared. Is it acceptable?\n품질등급 PSL2 제품의 표면을 PT검사할 때 1/4in(6mm)의 원형 지시가 나타났다 합격인가?",
     "options": [
       "Accept\n합격",
       "Reject\n불합격",
@@ -294,7 +294,7 @@
     "method": "PT",
     "category": "Specific",
     "source": "PTS-II(2020)(A)",
-    "question": "When inspecting quality grade PSL2 products with a weld depth of 3/4 in.(19 mm) by PT, a round indication of 1/4in.(6mm) appeared. Is it acceptable?\n용접부 깊이가 20mm인 품질등급 PSL2 제품을 PT검사할 때 1/4in(6mm)의 원형지시가 나타났다 합격인가?",
+    "question": "When inspecting quality grade PSL2 products with a weld depth of 3/4 in.(19 mm) by PT, a round indication of 1/4in.(6mm) appeared. Is it acceptable?\n용접부 깊이가 20mm인 품질등급 PSL2 제품을 PT검사할 때 1/4in(6mm)의 원형 지시가 나타났다 합격인가?",
     "options": [
       "Accept\n합격",
       "Reject\n불합격",
@@ -311,7 +311,7 @@
     "method": "PT",
     "category": "Specific",
     "source": "보류분 객관식화",
-    "question": "Only 5/32\" rounded indication was found on forgings of which thickness is 1\". Is it acceptable? (Ref. : Sec.Ⅲ subsec. NB)\n1인치 두께의 단조물에서 5/32인치의 원형지시가 발견되었다. 이것은 합격인가?",
+    "question": "Only 5/32\" rounded indication was found on forgings of which thickness is 1\". Is it acceptable? (Ref. : Sec.Ⅲ subsec. NB)\n1인치 두께의 단조물에서 5/32인치의 원형 지시가 발견되었다. 이것은 합격인가?",
     "options": [
       "Accept\n합격",
       "Reject\n불합격",

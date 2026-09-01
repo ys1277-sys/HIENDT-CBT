@@ -42,7 +42,7 @@
     "options": [
       "Accept\n합격",
       "Reject\n불합격",
-      "It shall be evaluated as a linear indication regardless of its shape\n모양과 상관없이 선형지시로 평가한다",
+      "It shall be evaluated as a linear indication regardless of its shape\n모양과 상관없이 선형 지시로 평가한다",
       "The referencing code gives no acceptance criterion for this\n적용 규격에는 이 경우에 대한 합격 기준이 없다"
     ],
     "answer": 0,
@@ -219,7 +219,7 @@
     "method": "RT",
     "category": "Method",
     "topic": "Radiographic Technique",
-    "question": "You have carried out a radiographic test with an X-ray tube at 250 kV. The used front screen of lead has been damaged by a thin scratch of 50 mm length and a depth that penetrates the lead down to the base material. How is this scratch shown on the radiograph?\n250kV X-ray 장비로 RT를 수행했다. 전면 납스크린에 납 두께만큼 손상된 50mm 길이의 스크래치가 있다. 이 스크래치는 방사선 사진상 어떻게 나타나는가?",
+    "question": "You have carried out a radiographic test with an X-ray tube at 250 kV. The used front screen of lead has been damaged by a thin scratch of 50 mm length and a depth that penetrates the lead down to the base material. How is this scratch shown on the radiograph?\n250kV X-ray 장비로 RT를 수행했다. 전면 납 증감지에 납 두께만큼 손상된 50mm 길이의 스크래치가 있다. 이 스크래치는 방사선 사진상 어떻게 나타나는가?",
     "options": [
       "Dark line\n검은 선",
       "Bright line\n밝은 선",
@@ -852,7 +852,7 @@
     "method": "RT",
     "category": "Method",
     "source": "RTM-III.HWP",
-    "question": "A step wedge consisting of 2 steps is exposed to gamma radiation. The first step is equal to 3 half-value layers and the second step is equal to 4 half-value layers. What is the ratio of the radiation intensity emerging from the two steps?\n2단으로 된 계단시험편에 감마선을 조사한다. 첫 단은 반가층 3개, 둘째 단은 반가층 4개에 해당한다. 두 단을 투과해 나오는 방사선 강도의 비는?",
+    "question": "A step wedge consisting of 2 steps is exposed to gamma radiation. The first step is equal to 3 half-value layers and the second step is equal to 4 half-value layers. What is the ratio of the radiation intensity emerging from the two steps?\n2단으로 된 스텝 웨지에 감마선을 조사한다. 첫 단은 반가층 3개, 둘째 단은 반가층 4개에 해당한다. 두 단을 투과해 나오는 방사선 강도의 비는?",
     "options": [
       "1 : 1",
       "2 : 1",
@@ -1448,7 +1448,7 @@
     "options": [
       "Acceptable\n합격",
       "Unacceptable\n불합격",
-      "It is a nonrelevant indication and need not be evaluated\n비관련지시이므로 평가하지 않는다",
+      "It is a nonrelevant indication and need not be evaluated\n비관련 지시이므로 평가하지 않는다",
       "Another examiner shall re-examine the same area before judging\n다른 검사자가 같은 부위를 다시 검사해야 판정할 수 있다"
     ],
     "answer": 0,
@@ -1532,7 +1532,7 @@
       "Acceptable\n합격",
       "Unacceptable\n불합격",
       "The indication shall be recorded but not evaluated\n지시를 기록만 하고 평가하지는 않는다",
-      "It shall be evaluated as a linear indication regardless of its shape\n모양과 상관없이 선형지시로 평가한다"
+      "It shall be evaluated as a linear indication regardless of its shape\n모양과 상관없이 선형 지시로 평가한다"
     ],
     "answer": 1,
     "note": "원본 시험지에 보기가 2개(합격·불합격)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2",
@@ -1582,8 +1582,8 @@
     "options": [
       "Acceptable\n합격",
       "Unacceptable\n불합격",
-      "It shall be evaluated as a linear indication regardless of its shape\n모양과 상관없이 선형지시로 평가한다",
-      "It is a nonrelevant indication and need not be evaluated\n비관련지시이므로 평가하지 않는다"
+      "It shall be evaluated as a linear indication regardless of its shape\n모양과 상관없이 선형 지시로 평가한다",
+      "It is a nonrelevant indication and need not be evaluated\n비관련 지시이므로 평가하지 않는다"
     ],
     "answer": 1,
     "note": "원본 시험지에 보기가 2개(합격·불합격)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2",

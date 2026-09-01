@@ -102,7 +102,12 @@ for (const b of 은행) {
   for (const q of b.문항) {
     for (const line of 줄들(q)) {
       if (!/[가-힣]/.test(line)) continue;
-      const ws = [...new Set([...line.matchAll(/[A-Za-z][A-Za-z-]{1,}/g)].map((m) => m[0]))]
+      /*
+       * 「심(seam)」·「자외선등(black light)」처럼 우리말 뒤 괄호에 영문을
+       * 단 것은 규격도 쓰는 옳은 꼴이다. 걷어 내고 본다.
+       */
+      const 본 = line.replace(/(?<=[가-힣])\s*\([^()]*\)/g, " ");
+      const ws = [...new Set([...본.matchAll(/[A-Za-z][A-Za-z-]{1,}/g)].map((m) => m[0]))]
         .filter((w) => !그대로.test(w));
       if (!ws.length) continue;
       표2.push({
@@ -122,7 +127,10 @@ const 고칠영어 = {
   Direct: "직접 육안검사", "fit-up": "이음 맞춤(fit-up)",
 };
 for (const r of 표2) {
-  const hit = r["박힌 영어"].split(", ").filter((w) => 고칠영어[w]);
+  /* 「EW seam 용접부」는 API 5L 이 그렇게 부르는 이름이다 — 옮기지 않는다 */
+  const hit = /EW\s+seam/i.test(r.문항)
+    ? []
+    : r["박힌 영어"].split(", ").filter((w) => 고칠영어[w]);
   r.권고 = hit.length ? "우리말로 — " + [...new Set(hit.map((w) => 고칠영어[w]))].join(" · ") : "그대로 둘 것";
 }
 표2.sort((a, b) => (a.권고 === "그대로 둘 것") - (b.권고 === "그대로 둘 것"));

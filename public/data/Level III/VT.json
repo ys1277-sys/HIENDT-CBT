@@ -839,7 +839,7 @@
     "level": "Level III",
     "method": "VT",
     "category": "Method",
-    "question": "Under ASME B31.1, a linear indication on the weld surface is unacceptable when its length exceeds :\nASME B31.1 에 따르면 용접부 표면의 선형지시는 길이가 얼마를 넘으면 불합격인가?",
+    "question": "Under ASME B31.1, a linear indication on the weld surface is unacceptable when its length exceeds :\nASME B31.1 에 따르면 용접부 표면의 선형 지시는 길이가 얼마를 넘으면 불합격인가?",
     "options": [
       "3/16 in. (5.0 mm)\n3/16 in.(5.0 mm)",
       "1/8 in. (3.0 mm)\n1/8 in.(3.0 mm)",

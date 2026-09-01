@@ -234,7 +234,7 @@
       "Accept\n합격",
       "Reject\n불합격",
       "The indication shall be counted, not measured\n지시를 재지 않고 개수만 센다",
-      "It is a nonrelevant indication and need not be evaluated\n비관련지시이므로 평가하지 않는다"
+      "It is a nonrelevant indication and need not be evaluated\n비관련 지시이므로 평가하지 않는다"
     ],
     "answer": 0,
     "groupNote": "* The following questions refer to API 6A\nAPI 6A를 참조하여 물음에 답하시오.",

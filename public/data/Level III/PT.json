@@ -5,7 +5,7 @@
     "method": "PT",
     "category": "Method",
     "topic": "ASME Sec.VIII",
-    "question": "How far is the aerosol can or sprayer held from the surface to be examined when applying the developer?\n현상액 적용시 시험체 표면으로부터 스프레이 또는 에어로솔은 어느 정도 떨어져야 하는가?",
+    "question": "How far is the aerosol can or sprayer held from the surface to be examined when applying the developer?\n현상제 적용시 시험체 표면으로부터 스프레이 또는 에어로솔은 어느 정도 떨어져야 하는가?",
     "options": [
       "5 inch",
       "10 inch",
@@ -39,7 +39,7 @@
     "method": "PT",
     "category": "Method",
     "topic": "ASME Sec.VIII",
-    "question": "Explain the meaning of linear and round indications.\n원형지시와 선형지시의 의미를 설명하시오.",
+    "question": "Explain the meaning of linear and round indications.\n원형 지시와 선형 지시의 의미를 설명하시오.",
     "options": [
       "Linear: L≤3d / Round: L>3d\n선형: L≤3d / 원형: L>3d",
       "Linear: L=d / Round: L>2d\n선형: L=d / 원형: L>2d",
@@ -56,7 +56,7 @@
     "method": "PT",
     "category": "Method",
     "topic": "ASME Sec.VIII",
-    "question": "Describe the excess penetrant removal methods.\n과잉침투제 제거방법을 기술하시오.",
+    "question": "Describe the excess penetrant removal methods.\n과잉침투액 제거방법을 기술하시오.",
     "options": [
       "Removed by wiping with cloth or absorbent paper\n헝겊이나 흡수지로 닦아 제거",
       "Removed by grinding\n연삭으로 제거",
@@ -73,7 +73,7 @@
     "method": "PT",
     "category": "Method",
     "topic": "ASME Sec.VIII",
-    "question": "Three rounded indications in a line separated by 1/16 inch was found on the surface of the part whose thickness is 10 inch. Is this acceptable?\n1/16인치로 분리된 선상의 3개 원형지시가 10인치 두께 표면에서 발견되었다. 합격인가?",
+    "question": "Three rounded indications in a line separated by 1/16 inch was found on the surface of the part whose thickness is 10 inch. Is this acceptable?\n1/16인치로 분리된 선상의 3개 원형 지시가 10인치 두께 표면에서 발견되었다. 합격인가?",
     "options": [
       "Yes\n합격",
       "No\n불합격",
@@ -124,7 +124,7 @@
     "method": "PT",
     "category": "Method",
     "topic": "ASME Sec.VIII",
-    "question": "4.5 mm round indication was found on surface which thickness is 51mm. Is this indication acceptable?\n51mm 두께에 4.5mm 원형지시를 찾았다. 이 경우 합격인가?",
+    "question": "4.5 mm round indication was found on surface which thickness is 51mm. Is this indication acceptable?\n51mm 두께에 4.5mm 원형 지시를 찾았다. 이 경우 합격인가?",
     "options": [
       "Yes\n합격",
       "No\n불합격",
@@ -161,7 +161,7 @@
     "options": [
       "Accept\n합격",
       "Reject\n불합격",
-      "It shall be evaluated as a linear indication regardless of its shape\n모양과 상관없이 선형지시로 평가한다",
+      "It shall be evaluated as a linear indication regardless of its shape\n모양과 상관없이 선형 지시로 평가한다",
       "This criterion applies to castings only, so it cannot be judged\n이 기준은 주조품에만 적용되므로 판정할 수 없다"
     ],
     "answer": 1,
@@ -191,7 +191,7 @@
     "level": "Level III",
     "method": "PT",
     "category": "Method",
-    "question": "The following rounded indications are in the weld ; (3ea) 1/16in. indications ; (3ea) 7/64in. indications and (4ea) 1/8in. indications. All are separated by 1/16in. from each other. Is the weld acceptable?\n용접부에 원형지시가 다음과 같이 나타났다. 1/16인치 3개, 7/64인치 3개, 1/8인치 4개의 지시가 서로 1/16인치 떨어져 있다. 이 용접부는 합격인가?",
+    "question": "The following rounded indications are in the weld ; (3ea) 1/16in. indications ; (3ea) 7/64in. indications and (4ea) 1/8in. indications. All are separated by 1/16in. from each other. Is the weld acceptable?\n용접부에 원형 지시가 다음과 같이 나타났다. 1/16인치 3개, 7/64인치 3개, 1/8인치 4개의 지시가 서로 1/16인치 떨어져 있다. 이 용접부는 합격인가?",
     "options": [
       "Accept\n합격",
       "Reject\n불합격",
@@ -268,7 +268,7 @@
     "level": "Level III",
     "method": "PT",
     "category": "Method",
-    "question": "The best technique for applying wet developer for the highest sensitivity is?\n고감도를 위한 습식 현상액 적용 방법은?",
+    "question": "The best technique for applying wet developer for the highest sensitivity is?\n고감도를 위한 습식 현상제 적용 방법은?",
     "options": [
       "Dipping and draining\n담근 뒤 흘려내리기",
       "Spraying\n분무",
@@ -343,7 +343,7 @@
     "level": "Level III",
     "method": "PT",
     "category": "Method",
-    "question": "When applying of penetrant, it shall be included a minimum (        ) inch beyond the area of interest?\n침투제를 적용할 관심부위 밖 최소 몇 inch가 포함되어야 하는가?",
+    "question": "When applying of penetrant, it shall be included a minimum (        ) inch beyond the area of interest?\n침투액을 적용할 관심부위 밖 최소 몇 inch가 포함되어야 하는가?",
     "options": [
       "1 inch",
       "1/2 inch",
@@ -373,7 +373,7 @@
     "level": "Level III",
     "method": "PT",
     "category": "Method",
-    "question": "1/8(3mm) rounded indication and 1/8(3mm) linear indication was found on forgings of which thickness is 2(50mm). Is this acceptable?\n50mm 두께 단조품에서 3mm 원형지시와 3mm 선형지시가 발견되었다. 합격인가?",
+    "question": "1/8(3mm) rounded indication and 1/8(3mm) linear indication was found on forgings of which thickness is 2(50mm). Is this acceptable?\n50mm 두께 단조품에서 3mm 원형 지시와 3mm 선형 지시가 발견되었다. 합격인가?",
     "options": [
       "Yes\n합격",
       "No\n불합격",
@@ -390,7 +390,7 @@
     "level": "Level III",
     "method": "PT",
     "category": "Method",
-    "question": "Only 1/8 rounded indication was found on castings of which thickness is 1/2. Is this acceptable?\n1/2 inch 두께 주조품에서 1/8 inch 원형지시가 발견되었다. 합격인가?",
+    "question": "Only 1/8 rounded indication was found on castings of which thickness is 1/2. Is this acceptable?\n1/2 inch 두께 주조품에서 1/8 inch 원형 지시가 발견되었다. 합격인가?",
     "options": [
       "Yes\n합격",
       "No\n불합격",
@@ -423,7 +423,7 @@
     "level": "Level III",
     "method": "PT",
     "category": "Method",
-    "question": "How long time until the developer applied after the removal of excess penetrant?\n과잉 침투제 제거 후 현상제 적용까지의 시간은?",
+    "question": "How long time until the developer applied after the removal of excess penetrant?\n과잉 침투액 제거 후 현상제 적용까지의 시간은?",
     "options": [
       "Within 20 min\n20분 이내",
       "As soon as possible after penetrant removal\n침투액 제거 후 가능한 한 빨리",
@@ -440,7 +440,7 @@
     "level": "Level III",
     "method": "PT",
     "category": "Method",
-    "question": "Which of the following statements is wrong about applying penetrant after the precleaning for testing surface?\n표면 전처리 후 침투제 적용에 대한 설명 중 틀린 것은?",
+    "question": "Which of the following statements is wrong about applying penetrant after the precleaning for testing surface?\n표면 전처리 후 침투액 적용에 대한 설명 중 틀린 것은?",
     "options": [
       "After cleaning, drying shall be accomplished only by hot air blowing\n세척 후 건조는 열풍 송풍으로만 해야 한다",
       "Minimum drying time shall be established before penetrant application\n침투액 적용 전에 최소 건조시간을 정해야 한다",
@@ -471,7 +471,7 @@
     "level": "Level III",
     "method": "PT",
     "category": "Method",
-    "question": "A length 1/8in.(3mm) rounded indication is; This indication acceptable?\n3mm 길이의 원형지시는 합격인가?",
+    "question": "A length 1/8in.(3mm) rounded indication is; This indication acceptable?\n3mm 길이의 원형 지시는 합격인가?",
     "options": [
       "Accept\n합격",
       "Reject\n불합격",
@@ -705,7 +705,7 @@
       "add fluorescent dye or pigment to the penetrant\n침투액에 형광염료나 안료를 더한다",
       "more rapidly drive the penetrant into deep, tight cracks\n깊고 좁은 균열 속으로 침투액을 더 빨리 밀어넣는다",
       "react with the surface penetrant to make the penetrant water washable\n표면의 침투액과 반응해 물로 씻기게 만든다",
-      "provide a coating to which dry powder developer can adhere\n건식 현상분말이 붙을 수 있는 막을 만든다"
+      "provide a coating to which dry powder developer can adhere\n건식 현상제가 붙을 수 있는 막을 만든다"
     ],
     "answer": 2,
     "part": "a"

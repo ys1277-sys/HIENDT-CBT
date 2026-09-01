@@ -709,7 +709,7 @@
     "question": "The signal from a support plate in heat exchanger tube testing is normally :\n열교환기 튜브 검사에서 지지판 신호는 보통 어떻게 다루는가?",
     "options": [
       "evaluated as a rejectable discontinuity\n불합격 결함으로 평가한다",
-      "treated as a nonrelevant indication used as a landmark\n무관련지시로 보고 위치를 가늠하는 표로 쓴다",
+      "treated as a nonrelevant indication used as a landmark\n무관련 지시로 보고 위치를 가늠하는 표로 쓴다",
       "removed by increasing the frequency\n주파수를 높여 없앤다",
       "ignored and not recorded\n무시하고 기록하지 않는다"
     ],

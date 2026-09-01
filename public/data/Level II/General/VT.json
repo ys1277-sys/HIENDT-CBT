@@ -144,7 +144,7 @@
     "method": "VT",
     "category": "General",
     "source": "VTG-llA(개정판)-2016.10.18",
-    "question": "Direct Visual Examination may usually be made when access is sufficient to place the eye within 24 inches of surface to be examined and at an angle not less than?\nDirect VT에서 검사부위와 표면과의 최소 시각차이는?",
+    "question": "Direct Visual Examination may usually be made when access is sufficient to place the eye within 24 inches of surface to be examined and at an angle not less than?\n직접 육안검사(Direct VT)에서 검사부위와 표면과의 최소 시각차이는?",
     "options": [
       "90°",
       "180°",
@@ -283,7 +283,7 @@
     "method": "VT",
     "category": "General",
     "source": "VTG-llA(개정판)-2016.10.18",
-    "question": "What joint fit-up should you insist on?\nfit-up 검사로 알 수 있는 것은?",
+    "question": "What joint fit-up should you insist on?\n이음 맞춤(fit-up) 검사로 알 수 있는 것은?",
     "options": [
       "Tolerances specified on drawings or specifications.\n도면이나 시방서에 규정된 공차",
       "Tight fit of butt joint, to preserve dimensions of weldment.\n용접물 치수를 유지하기 위한 맞대기 이음의 밀착",
@@ -429,10 +429,10 @@
     "source": "VTG-llA(개정판)-2016.10.18",
     "question": "Which group lists items that a written VT procedure shall contain?\nVT 절차서에 포함되어야 하는 항목끼리 묶은 것은?",
     "options": [
-      "How exam. is to be performed · Surface preparation · Step wedge comparison film · Sequence of performing exam. · Manufacturer’s specification\n검사를 어떻게 수행할 것인가 · 표면 전처리 · 계단쐐기 대비 필름 · 검사 수행 순서 · 제조자 시방서",
+      "How exam. is to be performed · Surface preparation · Step wedge comparison film · Sequence of performing exam. · Manufacturer’s specification\n검사를 어떻게 수행할 것인가 · 표면 전처리 · 스텝 웨지 대비 필름 · 검사 수행 순서 · 제조자 시방서",
       "How exam. is to be performed · Surface preparation · Sequence of performing exam. · Manufacturer’s specification · Data to be tabulated, if any\n검사를 어떻게 수행할 것인가 · 표면 전처리 · 검사 수행 순서 · 제조자 시방서 · 기록할 데이터가 있다면 그 내용",
-      "Surface preparation · Step wedge comparison film · Sequence of performing exam. · Manufacturer’s specification · Data to be tabulated, if any\n표면 전처리 · 계단쐐기 대비 필름 · 검사 수행 순서 · 제조자 시방서 · 기록할 데이터가 있다면 그 내용",
-      "How exam. is to be performed · Step wedge comparison film · Sequence of performing exam. · Manufacturer’s specification · Data to be tabulated, if any\n검사를 어떻게 수행할 것인가 · 계단쐐기 대비 필름 · 검사 수행 순서 · 제조자 시방서 · 기록할 데이터가 있다면 그 내용"
+      "Surface preparation · Step wedge comparison film · Sequence of performing exam. · Manufacturer’s specification · Data to be tabulated, if any\n표면 전처리 · 스텝 웨지 대비 필름 · 검사 수행 순서 · 제조자 시방서 · 기록할 데이터가 있다면 그 내용",
+      "How exam. is to be performed · Step wedge comparison film · Sequence of performing exam. · Manufacturer’s specification · Data to be tabulated, if any\n검사를 어떻게 수행할 것인가 · 스텝 웨지 대비 필름 · 검사 수행 순서 · 제조자 시방서 · 기록할 데이터가 있다면 그 내용"
     ],
     "answer": 1,
     "note": "원본은 보기 여러 개 가운데 복수정답을 고르는 문항이었다. 오답 보기를 지워 넷으로 줄이면 정답 비율이 올라가 문제가 쉬워지므로, 항목을 묶어 조합형 4지선다로 바꿨다. 정답 조합은 원본 정답 그대로이고 오답 조합은 새로 만든 것이다. 네 보기의 항목 수를 같게 맞춰 개수로 답이 드러나지 않게 했다. ★ 오답 조합은 해당 종목 NDE Level Ⅲ 의 확인이 필요하다 (HIE-QP-E02 6.1.2, 6.3.1)."

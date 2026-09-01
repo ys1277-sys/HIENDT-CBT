@@ -89,7 +89,7 @@
     "options": [
       "procedure used to perform examination\n절차서대로 시험을 수행한다",
       "equipment used during the examination\n장비는 시험하는 동안 사용된다",
-      "examiner's name and level of certification\n검사관의 이름과 인증서의 레벨",
+      "examiner's name and level of certification\n검사자의 이름과 인증서의 레벨",
       "all of the above would be noted on the report\n위의 모든 사항이 기록지에 포함된다"
     ],
     "answer": 3,
@@ -309,8 +309,8 @@
     "source": "VTS-II(2020)(A)",
     "question": "Which of the following is wrong acceptance standards of visual examination for fillet and groove welds in accordance with ASME Sec.III.NF-5000?\n다음 중 ASME Sec.III.NF-5000에 따른 필렛 및 홈 용접부의 육안검사 합격기준으로 틀린 것은?",
     "options": [
-      "Only surface porosity whose major surface dimension exceeds 1/16in. shall be considered relevant.\n주 표면치수가 1/16인치를 초과하는 표면 기공들만 관련지시로 간주한다.",
-      "Ten or more rounded indications in any 6sq.in. of surface with the major dimension of this area not to exceed 6in. are unacceptable.\n길이가 6인치를 초과하지 않는 6제곱인치 영역에 10개 이상의 원형지시는 불합격 이다.",
+      "Only surface porosity whose major surface dimension exceeds 1/16in. shall be considered relevant.\n주 표면치수가 1/16인치를 초과하는 표면 기공들만 관련 지시로 간주한다.",
+      "Ten or more rounded indications in any 6sq.in. of surface with the major dimension of this area not to exceed 6in. are unacceptable.\n길이가 6인치를 초과하지 않는 6제곱인치 영역에 10개 이상의 원형 지시는 불합격 이다.",
       "The sum of diameters of random porosity exceeds 3/8in. in any linear inch of weld or 3/4in. in any 12in. of weld are unacceptable.\n임의로 분포된 기공의 지름의 합이 용접부의 임의 선상에서 3/8인치를 초과하거나 용접부의 임의 선상 12인치에서 3/4인치를 초과하는 경우는 불합격이다.",
       "Four or more pores are aligned and the pores are separated by 1/16in. or less, edge to edge are unacceptable.\n4개 이상의 기포들이 정렬되어 있고 각각의 가장 자리사이의 간격이 1/16인치 이하로 분리 되어있는 경우는 불합격이다."
     ],
@@ -342,8 +342,8 @@
     "question": "Which one of the following would not be rejectable for B & PV Code Sec.Ⅲ. Subsection.NG welds?\nB & PV Code Sec.Ⅲ. Subsection.NG 용접부에 불합격이 아닌 경우는?",
     "options": [
       "a crack of 1/16\" long\n1/16\"긴 크랙",
-      "two 1/32\" diameter rounded indications separated by 1/16\"\n1/16“에 만큼 떨어진 직경이 1/32”인 두 개의 원형지시",
-      "a rounded indication of 1/4\" diameter\n직경 1/4“의 원형지시",
+      "two 1/32\" diameter rounded indications separated by 1/16\"\n1/16“에 만큼 떨어진 직경이 1/32”인 두 개의 원형 지시",
+      "a rounded indication of 1/4\" diameter\n직경 1/4“의 원형 지시",
       "weld undercut 1/8\" deep\n언더컷의 1/8“ 깊이"
     ],
     "answer": 1,

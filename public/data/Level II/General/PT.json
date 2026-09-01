@@ -37,10 +37,10 @@
     "source": "PTG-II(A)",
     "question": "A red against white background discontinuity image is most likely to be seen when:\n언제 백색 바탕에 적색의 불연속성 상은 언제 가장 쉽게 볼 수 있는가?",
     "options": [
-      "Dry developers are used\n건식 현상액이 사용될 때",
+      "Dry developers are used\n건식 현상제가 사용될 때",
       "Visible dye penetrants are used\n육안 염색침투액이 사용될 때",
       "fluorescent post-emulsification penetrants are used\n형광 후 유화성 침투액이 사용될 때",
-      "Wet developers are used\n습식 현상액이 사용될 때"
+      "Wet developers are used\n습식 현상제가 사용될 때"
     ],
     "answer": 1,
     "note": "원본 시험지의 철자 「penetrantes」을 「penetrants」로 바로잡음 (2026-08-27)"
@@ -51,12 +51,12 @@
     "method": "PT",
     "category": "General",
     "source": "PTG-II(A)",
-    "question": "Which of the developers listed below is rated highest in sensitivity?\n다음 현상액 중 감도가 가장 높은 것은?",
+    "question": "Which of the developers listed below is rated highest in sensitivity?\n다음 현상제 중 감도가 가장 높은 것은?",
     "options": [
       "Dry\n건식",
       "Non-aqueous\n유성",
       "Wet\n습식",
-      "All developers have approximately the same sensitivity\n모든 현상액이 거의 같은 감도를 가진다."
+      "All developers have approximately the same sensitivity\n모든 현상제가 거의 같은 감도를 가진다."
     ],
     "answer": 1
   },
@@ -261,7 +261,7 @@
     "method": "PT",
     "category": "General",
     "source": "PTG-II(A)",
-    "question": "When conducting a water washable liquid penetrant test, the developer is applied :\n수성 침투 시험시 현상액은 언제 도포하는가?",
+    "question": "When conducting a water washable liquid penetrant test, the developer is applied :\n수성 침투 시험시 현상제는 언제 도포하는가?",
     "options": [
       "Immediately after the penetrant has been applied\n침투액 도포후 즉시",
       "Immediately before the penetrant is applied\n침투액 도포 바로 직전",
@@ -292,7 +292,7 @@
     "method": "PT",
     "category": "General",
     "source": "PTG-II(A)",
-    "question": "A continuous linear indication can be caused by which of the following discontinuities?\n연속적인 선형표시는 다음 불연속중 어느 것에 의한 것인가?",
+    "question": "A continuous linear indication can be caused by which of the following discontinuities?\n연속적인 선형 지시는 다음 불연속중 어느 것에 의한 것인가?",
     "options": [
       "Porosity\n기공",
       "Slag inclusions\n슬래그",
@@ -324,9 +324,9 @@
     "source": "PTG-II(A)",
     "question": "If the surface temperature of the test part is excessively hot, the:\n시험부위의 표면온도가 과도하게 뜨거우면?",
     "options": [
-      "viscosity of the penetrant may be too high\n침투제의 점도가 너무 높아진다",
-      "penetrant may lose some of its more volatile materials\n침투제의 휘발성 재료 몇몇을 잃을 수 있다",
-      "surface tension of the penetrant increase\n침투제의 표면장력이 증가된다",
+      "viscosity of the penetrant may be too high\n침투액의 점도가 너무 높아진다",
+      "penetrant may lose some of its more volatile materials\n침투액의 휘발성 재료 몇몇을 잃을 수 있다",
+      "surface tension of the penetrant increase\n침투액의 표면장력이 증가된다",
       "contact angle increases\n접촉 각을 증가된다"
     ],
     "answer": 1
@@ -337,7 +337,7 @@
     "method": "PT",
     "category": "General",
     "source": "PTG-II(A)",
-    "question": "The contrast ratio of a red dry penetrant to a white developer is normally about:\n붉은 건식 침투제와 흰색 현상제의 색 대비 율은 보통 얼마인가?",
+    "question": "The contrast ratio of a red dry penetrant to a white developer is normally about:\n붉은 건식 침투액과 흰색 현상제의 색 대비 율은 보통 얼마인가?",
     "options": [
       "33 to 1",
       "6 to 1",
@@ -354,8 +354,8 @@
     "source": "PTG-II(A)",
     "question": "A deep crater crack will frequently appear as a:\n깊은 크레이터 균열은 어떻게 종종 나타나는가?",
     "options": [
-      "small tight crack\n작고 tight한 크랙",
-      "rounded indication\n둥근 지시",
+      "small tight crack\n작고 폭이 좁은 크랙",
+      "rounded indication\n원형 지시",
       "fine linear indication\n미세한 선형 지시",
       "faint intermittent line\n희미한 간헐적인 선"
     ],
@@ -369,7 +369,7 @@
     "source": "PTG-II(A)",
     "question": "Which of the following techniques has been found to be effective for aiding penetration in certain instances in commercial application?\n다음 목록중 효과적인 침투를 더해 주기 위해 상업적 적용의 실 예는?",
     "options": [
-      "heating the penetrant\n침투제 가열",
+      "heating the penetrant\n침투액 가열",
       "ultrasonic pumping\n초음파 펌프",
       "vacuum and pressure\n진공과 압력",
       "vibration\n진동"
@@ -412,7 +412,7 @@
     "method": "PT",
     "category": "General",
     "source": "PTG-II(A)",
-    "question": "When removing penetrant from the surface by spray water wash, penetrant in a crack would be harder to remove if it has:\n물 분사 세척으로 표면의 침투액을 제거할 때, crack에 있는 침투액이 제거되기 어려운 것은?",
+    "question": "When removing penetrant from the surface by spray water wash, penetrant in a crack would be harder to remove if it has:\n물 분사 세척으로 표면의 침투액을 제거할 때, 균열에 있는 침투액이 제거되기 어려운 것은?",
     "options": [
       "low viscosity\n낮은 점성",
       "high viscosity\n높은 점성",
@@ -427,7 +427,7 @@
     "method": "PT",
     "category": "General",
     "source": "PTG-II(A)",
-    "question": "Filters for black lights effectively remove:\nblack light 필터가 효과적으로 제거하는 것은?",
+    "question": "Filters for black lights effectively remove:\n자외선등(black light) 필터가 효과적으로 제거하는 것은?",
     "options": [
       "natural while light\n자연백색광",
       "radiation of a wavelength above 300nm(3000Å) units\n파장이 300nm이상의 복사열",
@@ -446,7 +446,7 @@
     "options": [
       "rinse before the penetrant is completely emulsified\n침투 전에 세척은 완전히 유화 된다.",
       "rinse after the penetrant is completely emulsified\n침투 후에 세척은 완전히 유화 된다.",
-      "discontinue the rinse as soon as the surface penetrant is removed from the part\n부품의 표면 침투 액이 제거 되자마자 그만둔다",
+      "discontinue the rinse as soon as the surface penetrant is removed from the part\n부품의 표면 침투액이 제거 되자마자 그만둔다",
       "rinse only with water hotter than 43℃(110℉)\n세척은 43℃이상 뜨거운 물로"
     ],
     "answer": 2
@@ -517,12 +517,12 @@
     "method": "PT",
     "category": "General",
     "source": "PTG-II(A)",
-    "question": "Which of the following is not a form in which penetrant developer is commonly available?\n다음 중에서 일반적으로 사용되는 현상액이 아닌 것은?",
+    "question": "Which of the following is not a form in which penetrant developer is commonly available?\n다음 중에서 일반적으로 사용되는 현상제가 아닌 것은?",
     "options": [
-      "Dry developer\n건식 현상액",
-      "Non-aqueous developer\n유성 현상액",
-      "Wet developer\n습식 현상액",
-      "High viscosity developer\n높은 점성의 현상액"
+      "Dry developer\n건식 현상제",
+      "Non-aqueous developer\n유성 현상제",
+      "Wet developer\n습식 현상제",
+      "High viscosity developer\n높은 점성의 현상제"
     ],
     "answer": 3
   },
@@ -535,7 +535,7 @@
     "question": "Which of the following is a possible cause for false penetrant indications?\n다음 중 그릇된 지시를 유발할 가능성이 있는 것은?",
     "options": [
       "Excessive washing\n과도한 세척",
-      "Inadequate application of developers\n현상액의 부적절한 도포",
+      "Inadequate application of developers\n현상제의 부적절한 도포",
       "Penetrant or part too cold during penetration time\n침투 시간동안 너무 차가운 침투액이나 부품",
       "Lint or dirt\n린트나 먼지"
     ],
@@ -550,7 +550,7 @@
     "question": "Which of the following is the best reason why excessive drying of a part is not described?\n다음 중 제품의 과도한 건조를 하지 말라는 것에 대한 가장 좋은 이유는?",
     "options": [
       "The extra time required is wasted\n쓸데없이 시간을 낭비하게 된다",
-      "The developer may lose its blotting ability\n현상액이 번지는 성질을 상실할지도 모른다.",
+      "The developer may lose its blotting ability\n현상제가 번지는 성질을 상실할지도 모른다.",
       "The penetrant may lose its sensitivity\n침투액이 감도를 상실할지도 모른다",
       "The excess penetrant may be difficult to remove\n과도한 침투액을 제거하기 어려울지도 모른다."
     ],
@@ -756,7 +756,7 @@
     "level": "Level II",
     "method": "PT",
     "category": "General",
-    "question": "A penetrant indication is evaluated as linear when its length is : (Ref. : ASME Sec.VIII)\n침투탐상 지시는 길이가 폭의 몇 배를 넘을 때 선형지시로 보는가? (ASME Sec.VIII 기준)",
+    "question": "A penetrant indication is evaluated as linear when its length is : (Ref. : ASME Sec.VIII)\n침투탐상 지시는 길이가 폭의 몇 배를 넘을 때 선형 지시로 보는가? (ASME Sec.VIII 기준)",
     "options": [
       "greater than twice its width\n폭의 2배를 넘을 때",
       "greater than five times its width\n폭의 5배를 넘을 때",
@@ -863,9 +863,9 @@
     "category": "General",
     "question": "A penetrant indication caused by the geometry of the part rather than by a discontinuity is called :\n결함이 아니라 부재의 생김새 때문에 나타나는 침투탐상 지시를 무엇이라 하는가?",
     "options": [
-      "a false indication\n의사지시",
-      "a nonrelevant indication\n무관련지시",
-      "a relevant indication\n관련지시",
+      "a false indication\n의사 지시",
+      "a nonrelevant indication\n무관련 지시",
+      "a relevant indication\n관련 지시",
       "a residual indication\n잔류지시"
     ],
     "answer": 1,

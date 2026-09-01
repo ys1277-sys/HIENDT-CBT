@@ -234,7 +234,7 @@
     "method": "MT",
     "category": "General",
     "source": "MTG-II(A)",
-    "question": "Seams in rolled bars are best detected in magnetic particle inspection with : (check one)\n봉재에서의 seam은 자분 탐상 시험법중 어느 방법이 가장 효과적인가?",
+    "question": "Seams in rolled bars are best detected in magnetic particle inspection with : (check one)\n봉재의 심(seam)은 자분 탐상 시험법중 어느 방법이 가장 효과적인가?",
     "options": [
       "longitudinal magnetization\n종축 자화",
       "circular magnetization\n원형 자화",
@@ -249,7 +249,7 @@
     "method": "MT",
     "category": "General",
     "source": "MTG-II(A)",
-    "question": "Fine surface defects such as fatigue cracks on smoothly machined parts which have been in service are best detected with magnetic particle inspection by use of:\n가동 중에 완만하게 기계 가동된 제품상의 피로크렉과 같은 미세한 표면 결함은 자분 탐상 시험법 중 다음의 어느 방법이 가장 효과적인가?",
+    "question": "Fine surface defects such as fatigue cracks on smoothly machined parts which have been in service are best detected with magnetic particle inspection by use of:\n가동 중에 완만하게 기계 가동된 제품상의 피로크랙과 같은 미세한 표면 결함은 자분 탐상 시험법 중 다음의 어느 방법이 가장 효과적인가?",
     "options": [
       "dry magnetic particles with direct current magnetization\n직류 자화에 건식 자분",
       "wet magnetic particles with alternating current magnetization\n교류 자화에 습식 자분",
@@ -766,7 +766,7 @@
     "level": "Level II",
     "method": "MT",
     "category": "General",
-    "question": "An indication is classified as linear when its length is : (Ref. : ASME Sec.VIII)\n지시는 길이가 폭의 몇 배를 넘을 때 선형지시로 분류하는가? (ASME Sec.VIII 기준)",
+    "question": "An indication is classified as linear when its length is : (Ref. : ASME Sec.VIII)\n지시는 길이가 폭의 몇 배를 넘을 때 선형 지시로 분류하는가? (ASME Sec.VIII 기준)",
     "options": [
       "greater than twice its width\n폭의 2배를 넘을 때",
       "greater than five times its width\n폭의 5배를 넘을 때",
@@ -813,9 +813,9 @@
     "category": "General",
     "question": "A magnetic particle indication that is caused by an abrupt change in section thickness and not by a discontinuity is called :\n결함이 아니라 단면 두께가 갑자기 바뀐 탓에 나타나는 자분 지시를 무엇이라 하는가?",
     "options": [
-      "a false indication\n의사지시",
-      "a nonrelevant indication\n무관련지시",
-      "a relevant indication\n관련지시",
+      "a false indication\n의사 지시",
+      "a nonrelevant indication\n무관련 지시",
+      "a relevant indication\n관련 지시",
       "a residual indication\n잔류지시"
     ],
     "answer": 1,

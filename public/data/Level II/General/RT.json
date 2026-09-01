@@ -310,7 +310,7 @@
       "to prevent movement of the specimen\n시험물의 흔들림 방지",
       "to increase the subject contrast\n시험물의 명암도를 증가",
       "to generate smaller wavelength X-radiation\n짧은 파장의 엑스선을 얻기 위해",
-      "to decrease the effect of scattered radiation undercutting the specimen\n산란 방사선에 의한 언더컷을 감쇄시키는 효과를 위해"
+      "to decrease the effect of scattered radiation undercutting the specimen\n산란 방사선에 의한 언더컷을 감쇠시키는 효과를 위해"
     ],
     "answer": 3
   },
@@ -395,7 +395,7 @@
     "method": "RT",
     "category": "General",
     "source": "RTG-II(A)",
-    "question": "The uneven distribution of developed grains within the emulsion of a processed X-ray film causes the subjective impression of:\n현상된 엑스선 필름의 감광유제 내에 현상제의 불 균일한 분포는 어떤 영향을 가져오는가?",
+    "question": "The uneven distribution of developed grains within the emulsion of a processed X-ray film causes the subjective impression of:\n현상된 엑스선 필름의 감광유제 내에 현상된 입자의 고르지 않은 분포는 어떤 영향을 가져오는가?",
     "options": [
       "graininess\n입도",
       "streaks\n줄무늬",
