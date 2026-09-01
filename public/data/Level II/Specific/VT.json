@@ -156,8 +156,9 @@
       "convexity\n볼록함",
       "fillet weld width\n필렛 용접부 폭"
     ],
-    "answer": 2,
-    "groupNote": "* Questions pertain to visual examination equipment.\n(다음 문제는 육안검사 장비에 관한 것이다.)"
+    "answer": 3,
+    "groupNote": "* Questions pertain to visual examination equipment.\n(다음 문제는 육안검사 장비에 관한 것이다.)",
+    "note": "2026-09-01 : 답을 3번(볼록함)에서 4번(필렛 용접부 폭)으로 바로잡았다. 상용 필렛 게이지는 각장·볼록함·오목함을 재지만 용접부 폭은 재지 않는다. LⅢ/VT 12번이 같은 문항인데 답이 4번이라 서로 엇갈려 있었다."
   },
   {
     "id": 11,
@@ -183,13 +184,14 @@
     "source": "VTS-II(2020)(A)",
     "question": "The control and administration of NDT personnel training, examination and certification.:\nNDT 개인훈련, 시험, 인증서의 관리와 체계는",
     "options": [
-      "shall reflect the guidelines set forth in SNT-TC-1A, para.1 scope.\nSNT-TC-1A 에서는 앞으로의 지침을 반영한다.",
-      "shall be prepared by quality control management\n자격 규제에 대해 준비가 되어 있다.",
-      "shall be reproduced verbatim from SNT-TC-1A.\nSNT-TC-1A 으로부터 재현된다.",
-      "shall be submitted to ASNT for approval.\n승인을 받기 위해서 ASNT에 제출되어야 한다."
+      "shall reflect the guidelines set forth in SNT-TC-1A, para.1 scope.\nSNT-TC-1A 제1항 적용범위의 지침을 반영해야 한다",
+      "shall be prepared by quality control management\n품질관리 부서가 작성해야 한다",
+      "shall be reproduced verbatim from SNT-TC-1A.\nSNT-TC-1A 를 그대로 옮겨 적어야 한다",
+      "shall be submitted to ASNT for approval.\n승인을 받기 위해 ASNT 에 제출해야 한다"
     ],
-    "answer": 3,
-    "groupNote": "* Questions pertain to HIE-QP-E01.\n(다음 문제는 HIE 비파괴시험요원 자격인정 절차서[HIE-QP-E01]에 관한 것이다.)"
+    "answer": 0,
+    "groupNote": "* Questions pertain to HIE-QP-E01.\n(다음 문제는 HIE 비파괴시험요원 자격인정 절차서[HIE-QP-E01]에 관한 것이다.)",
+    "note": "2026-09-01 : 답을 4번(ASME 아닌 ASNT 에 제출)에서 1번(SNT-TC-1A 지침 반영)으로 바로잡았다. SNT-TC-1A 는 권장지침이라 어디에 제출해 승인받는 것이 아니다. LⅢ/VT 15번이 같은 문항인데 답이 1번이라 서로 엇갈려 있었다."
   },
   {
     "id": 13,
