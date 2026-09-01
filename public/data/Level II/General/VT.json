@@ -21,7 +21,7 @@
     "method": "VT",
     "category": "General",
     "source": "VTG-llA(개정판)-2016.10.18",
-    "question": "The dimension indicated on the sketch of a micrometer is ;\n지시치는?",
+    "question": "The dimension indicated on the sketch of a micrometer is ;\n그림의 마이크로미터가 가리키는 치수는?",
     "options": [
       "10.11mm",
       "13.11 mm",
@@ -54,7 +54,7 @@
     "source": "VTG-llA(개정판)-2016.10.18",
     "question": "A ______ is a device by which it is possible to view objects that are moving rapidly with a periodic motion and to see them as if they were at rest?\n동일주기로 빠르게 움직이고 있는 물체와 그 물체를 마치 정지하고 있는 것처럼 관찰 할 수 있는 ______ 장치는?",
     "options": [
-      "stroboscope\n섬광 촬영장치",
+      "stroboscope\n스트로보스코프(섬광 관찰 장치)",
       "telescope\n망원경",
       "endoscope\n내시경",
       "microscope\n현미경"
@@ -85,10 +85,10 @@
     "source": "VTG-llA(개정판)-2016.10.18",
     "question": "Which is not correct to describe the borescope?\n다음중 내시경에 대해 설명한 것중 틀린 것은?",
     "options": [
-      "It is widely used for testing hollow tubes, deep holes.\n내시경은 빈 관, 깊은 홀에 넓게 사용된다.",
+      "It is widely used for testing hollow tubes, deep holes.\n내시경은 빈 관, 깊은 구멍을 검사하는 데 널리 쓴다.",
       "Relatively large industrial borescopes range from 1/2 in to 1-3/4 in, in diameter and from 20 in, to 72 ft, in length.\n상대적으로 큰 산업용 내시경은 직경 1/2~ 1 3/4 in. 길이는 20 in ~ 72 ft에 이른다",
       "Most borescopes are equipped with light sources to illuminate the area being inspected.\n대부분의 내시경은 검사부위를 밝히기 위한 광원을 가지고 있다.",
-      "None of the above.\n해답 없음"
+      "None of the above.\n해당 없음"
     ],
     "answer": 3,
     "note": "원본 시험지의 철자 「equiped」을 「equipped」로 바로잡음 (2026-08-27)"
@@ -114,7 +114,7 @@
     "method": "VT",
     "category": "General",
     "source": "VTG-llA(개정판)-2016.10.18",
-    "question": "Visual examination is generally used to determine such things as :\n(VT에서 확인되는 것은)?",
+    "question": "Visual examination is generally used to determine such things as :\n육안검사로 확인하는 것은?",
     "options": [
       "alignment of mating surfaces\n맞대는 면의 정렬 상태",
       "surface condition of part\n부품의 표면 상태",
@@ -129,7 +129,7 @@
     "method": "VT",
     "category": "General",
     "source": "VTG-llA(개정판)-2016.10.18",
-    "question": "Which of the following are important considerations in the performance of any visual examination?\nVT에서 중요 요인은?",
+    "question": "Which of the following are important considerations in the performance of any visual examination?\n육안검사를 할 때 중요하게 볼 것은?",
     "options": [
       "lighting\n조명",
       "angles of vision\n시야각",
@@ -144,7 +144,7 @@
     "method": "VT",
     "category": "General",
     "source": "VTG-llA(개정판)-2016.10.18",
-    "question": "Direct Visual Examination may usually be made when access is sufficient to place the eye within 24 inches of surface to be examined and at an angle not less than?\n직접 육안검사(Direct VT)에서 검사부위와 표면과의 최소 시각차이는?",
+    "question": "Direct Visual Examination may usually be made when access is sufficient to place the eye within 24 inches of surface to be examined and at an angle not less than?\n직접 육안검사(Direct VT)에서 눈은 검사면에서 24인치 이내여야 하고, 시선 각도는 최소 몇 도 이상이어야 하는가?",
     "options": [
       "90°",
       "180°",
@@ -159,12 +159,12 @@
     "method": "VT",
     "category": "General",
     "source": "VTG-llA(개정판)-2016.10.18",
-    "question": "Which of the following statements best differentiates between a defect and a discontinuity?\n결함과 불연속 사이에 차이점을 무엇이라 하는가?",
+    "question": "Which of the following statements best differentiates between a defect and a discontinuity?\n결함과 불연속의 차이를 가장 잘 설명한 것은?",
     "options": [
-      "Discontinuities can propagate and become defects\n불연속은 증식할 수 있으며 결함이 된다.",
+      "Discontinuities can propagate and become defects\n불연속은 자라나 결함이 될 수 있다",
       "All discontinuities are defects.\n모든 불연속은 결함이다.",
       "All defects will lead to failure if undetected discontinuities can be harmless\n감지되지 않은 불연속이 무해할 수 있다면 모든 결함은 잘못된 것일것이다.",
-      "Discontinuities are external natural boundaries only defects are internal flaws originating from error in processing.\n불연속은 자연적인 외부경계이며, 결함은 공정상의 오류로부터 발생된 내부 흠집이다."
+      "Discontinuities are external natural boundaries only defects are internal flaws originating from error in processing.\n불연속은 자연적인 외부경계이며, 결함은 공정상의 오류로부터 발생된 내부 흠이다"
     ],
     "answer": 0
   },
@@ -174,12 +174,12 @@
     "method": "VT",
     "category": "General",
     "source": "VTG-llA(개정판)-2016.10.18",
-    "question": "A vernier measurement permits:\n버니어 허용치수는?",
+    "question": "A vernier measurement permits:\n버니어 눈금으로 할 수 있는 것은?",
     "options": [
-      "Accurate interpolation between major divisions on a measuring device.\n측정장비의 많은 눈금 사이에 정밀한 보간법",
+      "Accurate interpolation between major divisions on a measuring device.\n측정기의 주눈금 사이를 정밀하게 읽어 내는 것",
       "Measurements to be accurate within 0.001 inch.\n0.001인치 이내로 정확하게 측정",
-      "Extending the length of a measurement scale by the times.\n시간에 의해서 측정길이가 팽창한다.",
-      "Measurements to be traced to the National Bureau of Standard.\n측정기는 국제표준기구까지 거슬러 올라간다."
+      "Extending the length of a measurement scale by the times.\n눈금자의 길이를 몇 배로 늘린다",
+      "Measurements to be traced to the National Bureau of Standard.\n미국 국립표준국(NBS)까지 소급되는 측정"
     ],
     "answer": 0
   },
@@ -189,7 +189,7 @@
     "method": "VT",
     "category": "General",
     "source": "VTG-llA(개정판)-2016.10.18",
-    "question": "Every color has three physical characteristics. Which of the following is not described character of color?\n모든 색상은 세가지 물질적 특성을 가지는데 다음 중 색의 특성에 해당되지 않는 것은?",
+    "question": "Every color has three physical characteristics. Which of the following is not described character of color?\n모든 색상은 세 가지 물리적 특성을 가지는데 다음 중 색의 특성에 해당되지 않는 것은?",
     "options": [
       "hue or tone\n빛깔 또는 색조",
       "brightness or luminosity\n휘도 또는 광도",
@@ -206,7 +206,7 @@
     "source": "VTG-llA(개정판)-2016.10.18",
     "question": "Measurements are classified as being either:\n측정은 ______로써 분류한다.",
     "options": [
-      "Comparative of absolute\n절대비교",
+      "Comparative or absolute\n비교 또는 절대",
       "Comparative or dimensional\n비교 또는 치수",
       "General or specific\n일반 또는 전문",
       "Dimensional or angular\n치수 또는 각도의"
@@ -222,8 +222,8 @@
     "source": "VTG-llA(개정판)-2016.10.18",
     "question": "Frequently, dimensions are permitted to vary within specified limits. These variations are called:\n종종 치수는 규격된 제한 내에서 변화되는게 허용된다. 이러한 변화는 무엇이라 부르나?",
     "options": [
-      "Fudge factors\n퍼지 팩터",
-      "Absolute dimensions\n절대 차원",
+      "Fudge factors\n어림 보정값",
+      "Absolute dimensions\n절대 치수",
       "Factors of safety\n안전 계수",
       "Tolerance\n허용 공차"
     ],
@@ -236,12 +236,12 @@
     "method": "VT",
     "category": "General",
     "source": "VTG-llA(개정판)-2016.10.18",
-    "question": "Which of the following describes a function of NDT?\n비파괴검사 시험의 기능을 설명한 것은?",
+    "question": "Which of the following describes a function of NDT?\n비파괴검사가 하는 일을 설명한 것은?",
     "options": [
-      "Identification and sorting of material\n물질의 부류와 동일함",
-      "Identification of material properties\n물질의 특성의 동일함",
-      "Assuring absence of faults at defects that could cause a part of fail\n결함부재 평가는 실수를 야기 시킬 수 있다.",
-      "All of the above\n모두 답이다."
+      "Identification and sorting of material\n재료를 가려내고 분류하는 일",
+      "Identification of material properties\n재료의 성질을 알아내는 일",
+      "Assuring absence of faults at defects that could cause a part of fail\n부재를 못 쓰게 만들 수 있는 흠이나 결함이 없음을 확인하는 일",
+      "All of the above\n위의 모두"
     ],
     "answer": 3
   },
@@ -251,12 +251,12 @@
     "method": "VT",
     "category": "General",
     "source": "VTG-llA(개정판)-2016.10.18",
-    "question": "Most metals and plastics that are solids and have reasonable strength at room temperature are called?\n고체이고 상온에서 적당한 응력을 가지는 대부분의 금속과 플라스틱을 무엇이라고하나?",
+    "question": "Most metals and plastics that are solids and have reasonable strength at room temperature are called?\n고체이면서 상온에서 쓸 만한 강도를 지니는 대부분의 금속과 플라스틱을 무엇이라고하나?",
     "options": [
-      "Manufacturing materials.\n물질의 제조",
-      "Raw materials.\n가공하지 않은 물질",
-      "Allotropic materials.\n동소체의 물질",
-      "Engineering materials.\n공학 물질"
+      "Manufacturing materials.\n제조용 재료",
+      "Raw materials.\n원자재",
+      "Allotropic materials.\n동소체 재료",
+      "Engineering materials.\n공업용 재료"
     ],
     "answer": 3,
     "note": "보기를 넷으로 맞추면서 오답 「Composite materials.」을 덜어냈다. 정답과 묻는 내용은 그대로다."
@@ -270,7 +270,7 @@
     "question": "Which of the following may be performed to help prevent corrosion?\n부식을 막는 데 도움이 되는 것은?",
     "options": [
       "Anodizing\n양극처리",
-      "Dipping in molten metal\n주조처리",
+      "Dipping in molten metal\n녹인 금속에 담그기(용융 도금)",
       "Electroplating\n전기도금",
       "All of the above\n위의 모두"
     ],
@@ -316,8 +316,8 @@
     "source": "VTG-llA(개정판)-2016.10.18",
     "question": "Even at the early stages of product planning, nondestructive testing should be considered because:\n생산계획의 초기에 조차 비파괴시험이 고려 되어야 하는 이유는?",
     "options": [
-      "It may be required by codes and specifications.\n코드와 절차서에 의해서 요구된다.",
-      "The design of the part should permit easy access to critical areas for later inspections.\n영역의 설계는 검사후에 대한 위험한 지역에 의해서 쉽게 증가하는 것을 인정한다.",
+      "It may be required by codes and specifications.\n규격과 시방서가 요구한다",
+      "The design of the part should permit easy access to critical areas for later inspections.\n나중에 검사할 수 있도록, 중요한 자리에 쉽게 다가갈 수 있게 부재를 설계해야 한다",
       "The materials selected should be compatible with a NDT technique that can accurately evaluate the product.\n선택된 물질은 제품을 정확히 평가할 수 있는 비파괴기술과 호환가능해야 한다.",
       "All of the above are important.\n위의 모두 중요하다."
     ],
@@ -329,7 +329,7 @@
     "method": "VT",
     "category": "General",
     "source": "VTG-llA(개정판)-2016.10.18",
-    "question": "What characteristic is always common to the discontinuities of lamination, laminar tears, and seams and laps?\n열거된 결함의 공통점은",
+    "question": "What characteristic is always common to the discontinuities of lamination, laminar tears, and seams and laps?\n라미네이션·층상 터짐·심·랩의 공통점은?",
     "options": [
       "All are caused by stresses not associated with welding.\n모두 용접과 무관한 응력으로 생긴다",
       "All originate in the base metal, not the weld.\n모두 용접부가 아닌 모재에서 생긴다",
@@ -345,7 +345,7 @@
     "method": "VT",
     "category": "General",
     "source": "VTG-llA(개정판)-2016.10.18",
-    "question": "What discontinuity would give rise to a series of remelted dots beside a weld, resembling a trail left in striking a match?\n용접부위의 dots로 야기되는 불연속은",
+    "question": "What discontinuity would give rise to a series of remelted dots beside a weld, resembling a trail left in striking a match?\n용접부 옆에 성냥을 그은 자국처럼 다시 녹은 점들이 줄지어 생기는 불연속은?",
     "options": [
       "Linear porosity.\n선상 기공",
       "aligned microporosity\n정렬된 미세기공",
@@ -361,12 +361,12 @@
     "method": "VT",
     "category": "General",
     "source": "VTG-llA(개정판)-2016.10.18",
-    "question": "Direct hardness tests provide a measure of a material's ability to resist:\n직접경도시험은 저항 능력의 측정을 제공한다.",
+    "question": "Direct hardness tests provide a measure of a material's ability to resist:\n직접 경도시험은 재료가 무엇에 견디는 힘을 재는가?",
     "options": [
-      "Bending\n힘",
+      "Bending\n굽힘",
       "Surface and near-surface penetration\n표면과 표면근처에서 침투력",
-      "Tensile stresses.\n항장력",
-      "Elongation.\n인장력"
+      "Tensile stresses.\n인장 응력",
+      "Elongation.\n연신율"
     ],
     "answer": 1
   },
@@ -446,7 +446,7 @@
     "question": "Which of the following metal alloys has a density approximately two-thirds that of aluminum?\n밀도가 알루미늄의 2/3인 금속은?",
     "options": [
       "Magnesium\n마그네슘",
-      "Beryllium\n베리륨",
+      "Beryllium\n베릴륨",
       "Copper\n구리",
       "Nickel\n니켈"
     ],
@@ -477,8 +477,8 @@
     "options": [
       "Porosity and slag inclusions\n기공과 슬래그 개재물",
       "Incomplete fusion and melt-thru\n융합불량과 용락",
-      "Delamination and laminar tears\n박리와 라미나 균열",
-      "Overlap and excessive reinforcement\n오버랩과 과도한 보강"
+      "Delamination and laminar tears\n박리와 층상 터짐",
+      "Overlap and excessive reinforcement\n오버랩과 지나친 용접 덧살"
     ],
     "answer": 1,
     "note": "원본 시험지에 보기가 3개뿐이어서 4지선다로 맞추려고 오답 「Overlap and excessive reinforcement」 을 더했다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
@@ -489,7 +489,7 @@
     "method": "VT",
     "category": "General",
     "source": "VTG-llA(개정판)-2016.10.18",
-    "question": "Which of the following metals can typically be used in the as-cast state?\n주조상태내에 사용 되어질수 있는 금속은?",
+    "question": "Which of the following metals can typically be used in the as-cast state?\n주조한 그대로 쓸 수 있는 금속은?",
     "options": [
       "Zinc\n아연",
       "Steel\n강",
@@ -507,10 +507,10 @@
     "source": "VTG-llA(개정판)-2016.10.18",
     "question": "A casting process used to produce hollow products like large pipes and hollow shafts is:\n큰 파이프나 속이 빈 샤프트 같이 속이 빈 제품을 생산하는 주물 방식은?",
     "options": [
-      "Investment casting\n주물 피복",
-      "Blow casting\n주물 누설",
-      "Core casting\n자심을 이용한 주물",
-      "Centrifugal casting\n원심력을 이용한 주물"
+      "Investment casting\n정밀주조(로스트왁스)",
+      "Blow casting\n블로 주조",
+      "Core casting\n중자를 쓰는 주조",
+      "Centrifugal casting\n원심주조"
     ],
     "answer": 3
   },
@@ -520,7 +520,7 @@
     "method": "VT",
     "category": "General",
     "source": "VTG-llA(개정판)-2016.10.18",
-    "question": "What type inspection is most effective in elimination discontinuities?\n가장 효과적인 결함제거란?",
+    "question": "What type inspection is most effective in eliminating discontinuities?\n불연속을 없애는 데 가장 효과가 큰 검사는?",
     "options": [
       "In-process inspection before the weld is completed\n용접 완료 전 공정 중 검사",
       "Inspection after the weld is completed\n용접 완료 후 검사",
@@ -536,12 +536,12 @@
     "method": "VT",
     "category": "General",
     "source": "VTG-llA(개정판)-2016.10.18",
-    "question": "Welds and weldments have been known to develop cracks long after cooling but prior to being used in service. What is the principal cause for such cracks?\n냉각후 용접부에 크랙이 발견했다. 크랙은 야기시키는 원리는?",
+    "question": "Welds and weldments have been known to develop cracks long after cooling but prior to being used in service. What is the principal cause for such cracks?\n용접부가 식은 뒤 한참 지나, 쓰기 전에 균열이 생기는 일이 있다. 그 주된 까닭은?",
     "options": [
       "Accelerated corrosion at high temperature.\n높은 온도에서 부식증가",
       "Scattered porosity in the weld.\n용접부에서 기공분산",
-      "Improper selection of base material.\n기초재료의 부적당한 선택",
-      "Excessive residual stresses.\n지나친 잔여응력"
+      "Improper selection of base material.\n모재를 잘못 고른 것",
+      "Excessive residual stresses.\n지나친 잔류응력"
     ],
     "answer": 3
   },
@@ -554,8 +554,8 @@
     "question": "Most steel pipe is produced by forming and:\n대부분 강파이프는 포밍과 무엇에 의해 생산되나?",
     "options": [
       "Drawing\n늘림",
-      "Welding\n용접기술",
-      "Extrusion\n압축성형",
+      "Welding\n용접",
+      "Extrusion\n압출",
       "Casting\n주조"
     ],
     "answer": 1,
@@ -567,11 +567,11 @@
     "method": "VT",
     "category": "General",
     "source": "VTG-llA(개정판)-2016.10.18",
-    "question": "Risers, feeders, or feed heads in casting serve to provide sources of molten metal to compensate for:\n주조시에 riser, feeders,feed heads를 설치하는 것은 용융금속에 무엇을 보상하기 위함인가?",
+    "question": "Risers, feeders, or feed heads in casting serve to provide sources of molten metal to compensate for:\n주조시에 riser · feeder · feed head 를 설치하는 것은 용융금속에 무엇을 보상하기 위함인가?",
     "options": [
       "Cold shuts\n콜드 셧",
       "Hot tears\n핫 티어",
-      "Dendritic grain growth\n성장",
+      "Dendritic grain growth\n수지상 결정 성장",
       "Shrinkage\n수축"
     ],
     "answer": 3,
@@ -583,7 +583,7 @@
     "method": "VT",
     "category": "General",
     "source": "VTG-llA(개정판)-2016.10.18",
-    "question": "A nondestructive resting technique best-suited to locating discontinuities caused by inclusions rolled into steel plate is:\n강판을 감을 때 일어나는 불연속의 위치를 찾을 때 가장 적합한 비파괴 시험방법은?",
+    "question": "A nondestructive testing technique best-suited to locating discontinuities caused by inclusions rolled into steel plate is:\n강판으로 압연할 때 개재물이 말려들어 생긴 불연속의 자리를 찾을 때 가장 적합한 비파괴 시험방법은?",
     "options": [
       "Radiographic inspection\n방사선 검사",
       "Ultrasonic inspection\n초음파 검사",
@@ -598,11 +598,11 @@
     "method": "VT",
     "category": "General",
     "source": "VTG-llA(개정판)-2016.10.18",
-    "question": "Soldering, brazing, and braze welding all:\n황동, 청동 용접부 결합은 모두 ______",
+    "question": "Soldering, brazing, and braze welding all:\n납땜·경납땜·황동 용접은 모두 어떠한가?",
     "options": [
-      "Have the same strength characteristics\n같은 응력 특성을 가진다.",
-      "Utilize a process where only the filler metal is actually melted.\n용가재 금속만 정확히 녹아야 하는 공정에서 사용한다.",
-      "Are fusion-type weldments\n용접 융합형태",
+      "Have the same strength characteristics\n같은 강도 특성을 지닌다",
+      "Utilize a process where only the filler metal is actually melted.\n용가재만 실제로 녹는 공정을 쓴다",
+      "Are fusion-type weldments\n용융형 용접이다",
       "Utilize liquid penetrant inspection to reveal porosity within the joint.\n액체침투탐상을 이용하면 이음매 내에서 기공이 보인다."
     ],
     "answer": 1
@@ -613,12 +613,12 @@
     "method": "VT",
     "category": "General",
     "source": "VTG-llA(개정판)-2016.10.18",
-    "question": "In a casting, shrinkage occurs:\n주조내에서 수축발생",
+    "question": "In a casting, shrinkage occurs:\n주물에서 수축은 언제 일어나는가?",
     "options": [
       "Only after the transformation from liquid to solid.\n오직 액체로부터 고체로 변형후",
       "Only during the transformation from liquid to solid.\n오직 액체로부터 고체로 변형하는 동안",
-      "Before, during and after the transformation from liquid to solid.\n액체로부터 고체로 변형하는 후, 동안, 전",
-      "Only one the metal is in the liquid state\n오직 액체상태에서"
+      "Before, during and after the transformation from liquid to solid.\n액체에서 고체로 바뀌기 전·중·후 모두",
+      "Only when the metal is in the liquid state\n오직 액체상태에서"
     ],
     "answer": 2,
     "note": "원본 시험지의 철자 「trasnformation」을 「transformation」로 바로잡음 (2026-08-27)"
@@ -631,10 +631,10 @@
     "source": "VTG-llA(개정판)-2016.10.18",
     "question": "Which of the following may cause a discontinuity even though its intended purpose is to prevent shrinkage cavities by absorbing the heat from the molten metal in the center of the casting?\n그것의 의도된 목적이 주물의 중심에서 융융금속으로 부터 열을 흡수해 수축공을 방지하는 것이지만 불연속을 일으킬 수도 있는 것은?",
     "options": [
-      "Riser\n반도",
-      "Core\n자심",
+      "Riser\n압탕(riser)",
+      "Core\n중자(core)",
       "Internal chill\n내부냉각",
-      "Chaplet\n화관"
+      "Chaplet\n중자받침(chaplet)"
     ],
     "answer": 2
   },
@@ -644,10 +644,10 @@
     "method": "VT",
     "category": "General",
     "source": "VTG-llA(개정판)-2016.10.18",
-    "question": "Of the following, which is not a requirement for fusion bonding?\n융합결합에 대한 요구조건이 아닌것은?",
+    "question": "Of the following, which is not a requirement for fusion bonding?\n융합 접합에 필요한 조건이 아닌 것은?",
     "options": [
-      "Melting\n녹는",
-      "Atomic closeness\n원자 밀폐",
+      "Melting\n녹임",
+      "Atomic closeness\n원자 사이가 가까울 것",
       "Atomic cleanliness\n원자 청결",
       "Pressure\n압력"
     ],
@@ -662,10 +662,10 @@
     "source": "VTG-llA(개정판)-2016.10.18",
     "question": "The principle purpose of pre-heat treatment and post heat treatment in welds is to:\n전 열처리와 후 열처리의 근본적 목적은?",
     "options": [
-      "Reduce the probability of formation of porosity in the weld.\n용접부내에 기공의 형성의 확율감소",
-      "Neutralize residual stresses and geometric distortion.\n기하학적 뒤틀림과 잔여응력을 중화시킨다.",
+      "Reduce the probability of formation of porosity in the weld.\n용접부에 기공이 생길 확률을 줄인다",
+      "Neutralize residual stresses and geometric distortion.\n잔류응력과 뒤틀림을 누그러뜨린다",
       "Create grains in the weld that are the same as those in the base metal.\n용접부내에 모재와 동일한 결정을 만든다.",
-      "Cause the weld ripple and reinforcement to blend into the base metal.\n염기성금속을 중화시키기 위해 잔물결모양과 모강 용접을 한다."
+      "Cause the weld ripple and reinforcement to blend into the base metal.\n용접 물결무늬와 덧살이 모재에 매끄럽게 이어지게 한다"
     ],
     "answer": 1
   },
@@ -675,11 +675,11 @@
     "method": "VT",
     "category": "General",
     "source": "VTG-llA(개정판)-2016.10.18",
-    "question": "Which of the following product forms is generally selected for high strength and controlled property, directionality:\n높은 응력과 조절된 특성, 방향성을 위해 선택되는 제품 형태는 다음 중 어느것인가?",
+    "question": "Which of the following product forms is generally selected for high strength and controlled property, directionality:\n높은 강도와 다스려진 성질, 방향성을 위해 선택되는 제품 형태는 다음 중 어느것인가?",
     "options": [
       "Castings\n주조",
-      "Extrusions\n압축성형",
-      "Hot-rolled flat stock\n롤러",
+      "Extrusions\n압출재",
+      "Hot-rolled flat stock\n열간 압연 평판재",
       "Forgings\n단조"
     ],
     "answer": 3,
@@ -691,7 +691,7 @@
     "method": "VT",
     "category": "General",
     "source": "VTG-llA(개정판)-2016.10.18",
-    "question": "Most new development in sheet metal forming typically use non-conventional energy sources. What is a common feature of these processes?\n독특한 금속형의 새로운것들은 신에너지 원료로 사용한다. 이들 절차에 공통점은 무엇인가?",
+    "question": "Most new development in sheet metal forming typically use non-conventional energy sources. What is a common feature of these processes?\n판금 성형의 새 기법들은 대개 재래식이 아닌 에너지원을 쓴다. 이들의 공통점은 무엇인가?",
     "options": [
       "The use of lasers for controlled heat input\n열 입력을 제어하기 위한 레이저 사용",
       "The use of cryogenics to super-cool the metal prior to forming\n모형에 앞서 금속 과냉화를 위하여 저온화를 사용",
