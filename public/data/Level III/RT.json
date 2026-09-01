@@ -633,8 +633,9 @@
       "radiographic resolution\n방사선사진 분해능",
       "latitude\n관용도"
     ],
-    "answer": 0,
-    "part": "a"
+    "answer": 1,
+    "part": "a",
+    "note": "2026-09-01 : 답을 1번(대비)에서 2번(명료도)으로 바로잡았다. 농도가 다른 영역 사이 경계가 얼마나 뚜렷한가는 명료도(definition)다. 대비는 농도 차이의 크기를 뜻한다. 원본 RTM-III 16번의 보기 차례도 a 대비 · b 명료도 · c 분해능 · d 관용도로 같다."
   },
   {
     "id": 46,
