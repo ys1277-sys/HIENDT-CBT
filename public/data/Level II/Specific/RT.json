@@ -38,7 +38,7 @@
     "method": "RT",
     "category": "Specific",
     "source": "RTS-II(2020)(A)",
-    "question": "A lead symbol \"B\" for checking of back scattered radiation, shall have be minimum dimension of ______ in light and ______ thickness.\n후방산란 확인을 위해 사용되는 납글자 B의 크기는?",
+    "question": "A lead symbol \"B\" for checking of back scattered radiation, shall have be minimum dimension of ______ in height and ______ thickness.\n후방산란 확인을 위해 사용되는 납글자 B의 크기는?",
     "options": [
       "1/4\", 1/16\"",
       "1/2\", 1/8\"",
@@ -317,22 +317,6 @@
       "Cure\n치료"
     ],
     "answer": 0
-  },
-  {
-    "id": 23,
-    "level": "Level II",
-    "method": "RT",
-    "category": "Specific",
-    "source": "RTS-II(2020)(B)",
-    "question": "A lead symbol \"B\" for checking of back scattered radiation, shall have be minimum dimension of ______ in height and ______ thickness.\n후방산란 확인을 위해 사용되는 납글자 B의 크기는?",
-    "options": [
-      "1/4\", 1/16\"",
-      "1/2\", 1/8\"",
-      "1/4\", 1/8\"",
-      "7/16\", 1/16\""
-    ],
-    "answer": 3,
-    "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-RT-P11 (Rev.2) for radiographic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ, 2023 Edition.\n문제는 HIE 절차서에 언급되었다. 즉 ASME B & PV Sec.Ⅷ 규격에 따른 압력용기 제작의 방사선투과시험에 대한 절차서(HIE-NDT-RT-P11, Rev.2)"
   },
   {
     "id": 30,
