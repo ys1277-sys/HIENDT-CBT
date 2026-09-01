@@ -23,7 +23,7 @@
       "has a larger inter-coil spacing\n코일 간격이 더 크다",
       "requires more protection from vibration\n진동 보호가 더 필요하다",
       "generates greater adhesion forces to the tube wall\n튜브 벽에 더 큰 부착력을 발생시킨다",
-      "requires a great fill factor\n높은 충진율이 필요하다"
+      "requires a greater fill factor\n높은 충진율이 필요하다"
     ],
     "answer": 0
   },
@@ -261,7 +261,7 @@
       "observing the lift-off effect caused by the coating\n코팅으로 야기된 리프트-오프 효과 관찰",
       "testing both sides of the specimen\n시험편 양면 검사",
       "varying the current in the test coil\n시험 코일 전류 변화",
-      "varying the test frequency over a given range during the test\n시험하는 동안 주어진 범위 넘어 시험 주파수 변화"
+      "varying the test frequency over a given range during the test\n시험하는 동안 주어진 범위에서 시험 주파수 변화"
     ],
     "answer": 0
   },
@@ -298,7 +298,7 @@
     "level": "Level II",
     "method": "RFT",
     "category": "General",
-    "question": "The vector-point, ellipse, and linear time-base methods are subdivision of the:\n벡터-포인트법, 타원법, 선형 시간-기초법은 어떤 시험 방법의 세부 분류인가?",
+    "question": "The vector-point, ellipse, and linear time-base methods are subdivision of the:\n벡터-포인트법, 타원법, 선형 시간축법은 어떤 시험 방법의 세부 분류인가?",
     "options": [
       "impedance method of testing\n임피던스 법",
       "modulation analysis method of testing\n변조 분석 법",
@@ -359,7 +359,7 @@
       "diamagnetic\n반자성",
       "ferromagnetic\n강자성",
       "paramagnetic\n상자성",
-      "magnetic\n자력"
+      "magnetic\n자성"
     ],
     "answer": 0
   },
@@ -416,7 +416,7 @@
     "options": [
       "permeability\n투자율",
       "conductivity\n전도율",
-      "retentivity\n보자력",
+      "retentivity\n잔류자기",
       "coercive force\n항자력"
     ],
     "answer": 2,
@@ -445,7 +445,7 @@
     "question": "The symbol commonly used to signify impedance is:\n임피던스를 나타내는 데 일반적으로 사용되는 기호는?",
     "options": [
       "Z",
-      "Xξ",
+      "XL",
       "R",
       "Xc"
     ],
@@ -540,7 +540,7 @@
     "level": "Level II",
     "method": "RFT",
     "category": "General",
-    "question": "What is the signal of the support plate in the following picture?\n다음 그림에서 support plate의 신호는?",
+    "question": "What is the signal of the support plate in the following picture?\n다음 그림에서 지지판의 신호는?",
     "options": [
       "sketch no. a\n스케치 a",
       "sketch no. b\n스케치 b",
@@ -724,7 +724,7 @@
     "options": [
       "made of carbon steel in every case\n언제나 탄소강으로 만든다",
       "twice the wall thickness of the tubes to be examined\n검사할 튜브보다 벽 두께가 두 배여야 한다",
-      "of the same material specification and nominal size as the tubes to be examined\n검사할 튜브와 같은 재료 사양·공칭 크기여야 한다",
+      "of the same material specification and nominal size as the tubes to be examined\n검사할 튜브와 같은 재료 사양·호칭 크기여야 한다",
       "any tube with a smooth inside surface\n안쪽면이 매끄러운 튜브면 무엇이든"
     ],
     "answer": 2,
