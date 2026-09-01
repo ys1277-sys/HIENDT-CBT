@@ -156,7 +156,7 @@
     "method": "PAUT",
     "category": "Specific",
     "source": "PAUTSpec-II-A-type(2014)",
-    "question": "Which of the following is not examination area of weld for PAUT in ASME Sec. Ⅷ. Div.2? ASME Sec.\nⅧ. Div.2에서 PAUT에 대해 용접부 검사 영역이 아닌 것은?",
+    "question": "Which of the following is not examination area of weld for PAUT in ASME Sec.Ⅷ Div.2?\nASME Sec.Ⅷ Div.2에서 PAUT에 대해 용접부 검사 영역이 아닌 것은?",
     "options": [
       "For material thickness greater than 8in.(200mm), the ultrasonic examination area shall include the volume of the weld, plus 3in.(75mm) on each side of the weld\n200mm보다 두께가 큰 재료에서, 초음파 검사 영역은 용접부 부피와 용접부 각 측면에 75mm를 더한 영역을 포함하여야 한다.",
       "For material thickness 8in.(200mm) or less, the ultrasonic examination area shall include the volume of the weld, plus the lesser of 1in.(25mm) or t on each side of the weld.\n200mm보다 두께가 큰 재료에서, 초음파 검사 영역은 용접부 부피와 용접부 각 측면에 25mm를 더한 영역을 포함하여야 한다.",
