@@ -1,0 +1,2052 @@
+[
+  {
+    "en": "Absorption",
+    "key": "absorption",
+    "ko": "흡수",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Activity",
+    "key": "activity",
+    "ko": "방사능",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Ageing fog",
+    "key": "ageing fog",
+    "ko": "시효 뿌염",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Anode",
+    "key": "anode",
+    "ko": "양극",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Anode current",
+    "key": "anode current",
+    "ko": "양극 전류",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "arrangement",
+    "key": "arrangement",
+    "ko": "배치",
+    "또": [],
+    "규격": [
+      "KSBISO19232-1-2005RTIQI선형",
+      "KSBISO19232-2-2005RTIQI유공형"
+    ]
+  },
+  {
+    "en": "Artefact, false indication",
+    "key": "artefact, false indication",
+    "ko": "인공흠",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Attenuation",
+    "key": "attenuation",
+    "ko": "감쇠",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Attenuation coefficient",
+    "key": "attenuation coefficient",
+    "ko": "감쇠 계수",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "authorized qualifying body",
+    "key": "authorized qualifying body",
+    "ko": "자격인정단체",
+    "또": [
+      "자격 인정 단체"
+    ],
+    "규격": [
+      "KS-B-ISO-97122007비파괴검사-기술자의자격인정및인증",
+      "KS-B-ISO97122001"
+    ]
+  },
+  {
+    "en": "Average gradient",
+    "key": "average gradient",
+    "ko": "평균 측사도",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "background",
+    "key": "background",
+    "ko": "배경",
+    "또": [],
+    "규격": [
+      "KS-W-09142004항공우주용기기의침투탐상검사방법"
+    ]
+  },
+  {
+    "en": "basic examination",
+    "key": "basic examination",
+    "ko": "기초시험",
+    "또": [],
+    "규격": [
+      "KS-B-ISO-97122007비파괴검사-기술자의자격인정및인증"
+    ]
+  },
+  {
+    "en": "batch",
+    "key": "batch",
+    "ko": "배치",
+    "또": [],
+    "규격": [
+      "KS-B-ISO-9934-22007MT-2부-검출매체"
+    ]
+  },
+  {
+    "en": "Beam angle",
+    "key": "beam angle",
+    "ko": "빔각",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Betatron",
+    "key": "betatron",
+    "ko": "베타트론",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "black light",
+    "key": "black light",
+    "ko": "자외선",
+    "또": [
+      "자외선 조사 장치"
+    ],
+    "규격": [
+      "KS-B-ISO-3059-2001PTMT관찰조건ISO구판번역못씀",
+      "KS-W-09142004항공우주용기기의침투탐상검사방법"
+    ]
+  },
+  {
+    "en": "black lightfilter",
+    "key": "black lightfilter",
+    "ko": "자외선 필터",
+    "또": [],
+    "규격": [
+      "KS-W-09142004항공우주용기기의침투탐상검사방법"
+    ]
+  },
+  {
+    "en": "bleedout",
+    "key": "bleedout",
+    "ko": "스며 나옴",
+    "또": [],
+    "규격": [
+      "KS-W-09142004항공우주용기기의침투탐상검사방법"
+    ]
+  },
+  {
+    "en": "Blocking medium",
+    "key": "blocking medium",
+    "ko": "차단재",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Build-up factor",
+    "key": "build-up factor",
+    "ko": "축적 인자",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Calibrated density step wedge",
+    "key": "calibrated density step wedge",
+    "ko": "교정 농도 스텝 웨지 필름",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "candidate",
+    "key": "candidate",
+    "ko": "신청자",
+    "또": [],
+    "규격": [
+      "KS-B-ISO-97122007비파괴검사-기술자의자격인정및인증",
+      "KS-B-ISO97122001"
+    ]
+  },
+  {
+    "en": "carrier liquid",
+    "key": "carrier liquid",
+    "ko": "액체 용매",
+    "또": [],
+    "규격": [
+      "KS-B-ISO-3452-22001PT-2부-침투탐상제의시험"
+    ]
+  },
+  {
+    "en": "Cassette",
+    "key": "cassette",
+    "ko": "카세트",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Cathode",
+    "key": "cathode",
+    "ko": "음극",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "certificate",
+    "key": "certificate",
+    "ko": "자격증명서",
+    "또": [
+      "자격 증명서"
+    ],
+    "규격": [
+      "KS-B-ISO-97122007비파괴검사-기술자의자격인정및인증",
+      "KS-B-ISO97122001"
+    ]
+  },
+  {
+    "en": "certification",
+    "key": "certification",
+    "ko": "인증",
+    "또": [],
+    "규격": [
+      "KS-B-ISO-97122007비파괴검사-기술자의자격인정및인증",
+      "KS-B-ISO97122001"
+    ]
+  },
+  {
+    "en": "certification body",
+    "key": "certification body",
+    "ko": "인증기관",
+    "또": [
+      "인증 기관"
+    ],
+    "규격": [
+      "KS-B-ISO-97122007비파괴검사-기술자의자격인정및인증",
+      "KS-B-ISO97122001"
+    ]
+  },
+  {
+    "en": "Characteristic curve of a film",
+    "key": "characteristic curve of a film",
+    "ko": "필름 특성 곡선",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Clearing time",
+    "key": "clearing time",
+    "ko": "선명화 시간",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Collimation",
+    "key": "collimation",
+    "ko": "콜리메이션",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Collimator",
+    "key": "collimator",
+    "ko": "콜리메이터",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "component",
+    "key": "component",
+    "ko": "구성 부품",
+    "또": [],
+    "규격": [
+      "KS-W-09142004항공우주용기기의침투탐상검사방법"
+    ]
+  },
+  {
+    "en": "Compton scatter",
+    "key": "compton scatter",
+    "ko": "콤프턴 산란",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Computerized tomography",
+    "key": "computerized tomography",
+    "ko": "컴퓨터 단층 촬영",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "concentration of hydrophilic remover",
+    "key": "concentration of hydrophilic remover",
+    "ko": "물 베이스 유화제의 농도",
+    "또": [],
+    "규격": [
+      "KS-B-ISO-3452-22001PT-2부-침투탐상제의시험"
+    ]
+  },
+  {
+    "en": "Constant potential circuit",
+    "key": "constant potential circuit",
+    "ko": "정전위 회로",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "contaminant",
+    "key": "contaminant",
+    "ko": "오염 요인물",
+    "또": [],
+    "규격": [
+      "KS-W-09142004항공우주용기기의침투탐상검사방법"
+    ]
+  },
+  {
+    "en": "Continuous spectrum",
+    "key": "continuous spectrum",
+    "ko": "연속 스펙트럼",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "contracting agency",
+    "key": "contracting agency",
+    "ko": "계약 기관",
+    "또": [],
+    "규격": [
+      "KS-W-09142004항공우주용기기의침투탐상검사방법"
+    ]
+  },
+  {
+    "en": "Contrast",
+    "key": "contrast",
+    "ko": "콘트라스트",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Contrast medium",
+    "key": "contrast medium",
+    "ko": "콘트라스트 물질",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Contrast sensitivity, thickness sensitivity",
+    "key": "contrast sensitivity, thickness sensitivity",
+    "ko": "콘트라스트 감도",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "current flow techniques",
+    "key": "current flow techniques",
+    "ko": "직접 통전법",
+    "또": [],
+    "규격": [
+      "KS-B-ISO-9934-12006MT-1부-일반원리"
+    ]
+  },
+  {
+    "en": "DAC",
+    "key": "dac",
+    "ko": "거리 진폭 보상 방식의 조정",
+    "또": [],
+    "규격": [
+      "KS-B-08942003강용접부의초음파자동탐상방법"
+    ]
+  },
+  {
+    "en": "dark adaptation",
+    "key": "dark adaptation",
+    "ko": "암순응",
+    "또": [],
+    "규격": [
+      "KS-W-09142004항공우주용기기의침투탐상검사방법"
+    ]
+  },
+  {
+    "en": "Decay curve",
+    "key": "decay curve",
+    "ko": "붕괴 곡선",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "defect",
+    "key": "defect",
+    "ko": "결함",
+    "또": [],
+    "규격": [
+      "KS-W-09142004항공우주용기기의침투탐상검사방법"
+    ]
+  },
+  {
+    "en": "Densitometer",
+    "key": "densitometer",
+    "ko": "농도계",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "dessiccant",
+    "key": "dessiccant",
+    "ko": "건조제",
+    "또": [],
+    "규격": [
+      "KS-B-ISO-3452-22001PT-2부-침투탐상제의시험"
+    ]
+  },
+  {
+    "en": "developer",
+    "key": "developer",
+    "ko": "현상제",
+    "또": [],
+    "규격": [
+      "KS-W-09142004항공우주용기기의침투탐상검사방법"
+    ]
+  },
+  {
+    "en": "Development of a film or paper",
+    "key": "development of a film or paper",
+    "ko": "현상",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Diffraction mottle",
+    "key": "diffraction mottle",
+    "ko": "회절 반점",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Dose rate meter",
+    "key": "dose rate meter",
+    "ko": "선량률계",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Dosemeter, dosimeter",
+    "key": "dosemeter, dosimeter",
+    "ko": "선량계",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "drain time",
+    "key": "drain time",
+    "ko": "배액 시간",
+    "또": [],
+    "규격": [
+      "KS-W-09142004항공우주용기기의침투탐상검사방법"
+    ]
+  },
+  {
+    "en": "dry",
+    "key": "dry",
+    "ko": "이 규격은 강관 외면에 적용된 건조",
+    "또": [],
+    "규격": [
+      "KS-D-02812005강판코팅두께의비파괴측정방법"
+    ]
+  },
+  {
+    "en": "dry developer",
+    "key": "dry developer",
+    "ko": "건식 현상제",
+    "또": [],
+    "규격": [
+      "KS-W-09142004항공우주용기기의침투탐상검사방법"
+    ]
+  },
+  {
+    "en": "drying oven",
+    "key": "drying oven",
+    "ko": "건조로",
+    "또": [],
+    "규격": [
+      "KS-W-09142004항공우주용기기의침투탐상검사방법"
+    ]
+  },
+  {
+    "en": "Dual focus tube",
+    "key": "dual focus tube",
+    "ko": "이중 초점관",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Duplex wire image quality indicator",
+    "key": "duplex wire image quality indicator",
+    "ko": "복식 선형 상질계",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "dwell time",
+    "key": "dwell time",
+    "ko": "체류 시간",
+    "또": [],
+    "규격": [
+      "KS-W-09142004항공우주용기기의침투탐상검사방법"
+    ]
+  },
+  {
+    "en": "Edge-blocking material",
+    "key": "edge-blocking material",
+    "ko": "모서리 차단재",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "employer",
+    "key": "employer",
+    "ko": "고용주",
+    "또": [],
+    "규격": [
+      "KS-B-ISO-97122007비파괴검사-기술자의자격인정및인증"
+    ]
+  },
+  {
+    "en": "employer or responsible agency",
+    "key": "employer or responsible agency",
+    "ko": "고용주",
+    "또": [],
+    "규격": [
+      "KS-B-ISO97122001"
+    ]
+  },
+  {
+    "en": "emulsifier",
+    "key": "emulsifier",
+    "ko": "유화제",
+    "또": [],
+    "규격": [
+      "KS-W-09142004항공우주용기기의침투탐상검사방법"
+    ]
+  },
+  {
+    "en": "envelope",
+    "key": "envelope",
+    "ko": "외피",
+    "또": [],
+    "규격": [
+      "KS-F-28292005적외선촬영법에의한건축물단열성능í가방법"
+    ]
+  },
+  {
+    "en": "Equalizing filter, beam flattener",
+    "key": "equalizing filter, beam flattener",
+    "ko": "균질화 필터",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Equivalent X-ray voltage",
+    "key": "equivalent x-ray voltage",
+    "ko": "등가 X선 관전압",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "essential variable",
+    "key": "essential variable",
+    "ko": "인정 범위 하나의 필수 변수",
+    "또": [],
+    "규격": [
+      "KS-B-ISO-9606-12002용접사승인시험－1부강"
+    ]
+  },
+  {
+    "en": "etching",
+    "key": "etching",
+    "ko": "에칭",
+    "또": [],
+    "규격": [
+      "KS-W-09142004항공우주용기기의침투탐상검사방법"
+    ]
+  },
+  {
+    "en": "evaluation",
+    "key": "evaluation",
+    "ko": "평가",
+    "또": [],
+    "규격": [
+      "KS-W-09142004항공우주용기기의침투탐상검사방법"
+    ]
+  },
+  {
+    "en": "examination",
+    "key": "examination",
+    "ko": "기초 시험",
+    "또": [],
+    "규격": [
+      "KS-B-ISO97122001"
+    ]
+  },
+  {
+    "en": "examination centre",
+    "key": "examination centre",
+    "ko": "시험센터",
+    "또": [
+      "시험 센터"
+    ],
+    "규격": [
+      "KS-B-ISO-97122007비파괴검사-기술자의자격인정및인증",
+      "KS-B-ISO97122001"
+    ]
+  },
+  {
+    "en": "examination, general",
+    "key": "examination, general",
+    "ko": "일반 시험",
+    "또": [],
+    "규격": [
+      "KS-B-ISO97122001"
+    ]
+  },
+  {
+    "en": "examination, job-specific",
+    "key": "examination, job-specific",
+    "ko": "전문 작업 분야 시험",
+    "또": [],
+    "규격": [
+      "KS-B-ISO97122001"
+    ]
+  },
+  {
+    "en": "examination, main method",
+    "key": "examination, main method",
+    "ko": "주 방법 시험",
+    "또": [],
+    "규격": [
+      "KS-B-ISO97122001"
+    ]
+  },
+  {
+    "en": "examination, practical",
+    "key": "examination, practical",
+    "ko": "실기시험",
+    "또": [
+      "실기 시험"
+    ],
+    "규격": [
+      "KS-B-ISO-97122007비파괴검사-기술자의자격인정및인증",
+      "KS-B-ISO97122001"
+    ]
+  },
+  {
+    "en": "examination, qualification",
+    "key": "examination, qualification",
+    "ko": "자격 인정 시험",
+    "또": [],
+    "규격": [
+      "KS-B-ISO97122001"
+    ]
+  },
+  {
+    "en": "examination, specific",
+    "key": "examination, specific",
+    "ko": "전문 시험",
+    "또": [],
+    "규격": [
+      "KS-B-ISO97122001"
+    ]
+  },
+  {
+    "en": "examiner",
+    "key": "examiner",
+    "ko": "시험관",
+    "또": [],
+    "규격": [
+      "KS-B-ISO-97122007비파괴검사-기술자의자격인정및인증",
+      "KS-B-ISO97122001"
+    ]
+  },
+  {
+    "en": "experience",
+    "key": "experience",
+    "ko": "경험",
+    "또": [],
+    "규격": [
+      "KS-B-ISO97122001"
+    ]
+  },
+  {
+    "en": "Exposure",
+    "key": "exposure",
+    "ko": "노출",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Exposure calculator",
+    "key": "exposure calculator",
+    "ko": "노출자",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Exposure chart",
+    "key": "exposure chart",
+    "ko": "노출 도표",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Exposure latitude",
+    "key": "exposure latitude",
+    "ko": "노출 관용도",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Exposure time",
+    "key": "exposure time",
+    "ko": "노출 시간",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Film base",
+    "key": "film base",
+    "ko": "필름 기저",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Film gradient",
+    "key": "film gradient",
+    "ko": "필름 측사도",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Film illuminator, viewing screen",
+    "key": "film illuminator, viewing screen",
+    "ko": "필름 관찰기",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Film processing",
+    "key": "film processing",
+    "ko": "필름 현상 처리",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "film system",
+    "key": "film system",
+    "ko": "필름 시스템",
+    "또": [],
+    "규격": [
+      "KS-D-02272012주강품의RT시험"
+    ]
+  },
+  {
+    "en": "Film system speed",
+    "key": "film system speed",
+    "ko": "필름 시스템 속도",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Filter",
+    "key": "filter",
+    "ko": "필터",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Fixing",
+    "key": "fixing",
+    "ko": "정착",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Flaw sensitivity",
+    "key": "flaw sensitivity",
+    "ko": "결함 감도",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "fluorescence",
+    "key": "fluorescence",
+    "ko": "형광",
+    "또": [],
+    "규격": [
+      "KS-B-ISO-3059-2001PTMT관찰조건ISO구판번역못씀",
+      "KS-W-09142004항공우주용기기의침투탐상검사방법"
+    ]
+  },
+  {
+    "en": "Fluorescent intensifying screen",
+    "key": "fluorescent intensifying screen",
+    "ko": "형광 증감지",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "fluorimeter",
+    "key": "fluorimeter",
+    "ko": "형광 측정기",
+    "또": [],
+    "규격": [
+      "KS-B-ISO-3452-22001PT-2부-침투탐상제의시험"
+    ]
+  },
+  {
+    "en": "Fluorometallic intensifying screen",
+    "key": "fluorometallic intensifying screen",
+    "ko": "금속 형광 증감지",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Fluoroscopy",
+    "key": "fluoroscopy",
+    "ko": "형광 투시법",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Focal spot",
+    "key": "focal spot",
+    "ko": "초점",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Focal spot size",
+    "key": "focal spot size",
+    "ko": "초점 크기",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Fog density",
+    "key": "fog density",
+    "ko": "뿌염 농도",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Gamma radiography",
+    "key": "gamma radiography",
+    "ko": "감마선 투과 검사",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Gamma rays",
+    "key": "gamma rays",
+    "ko": "감마선",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Gamma-ray source",
+    "key": "gamma-ray source",
+    "ko": "감마선원",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Gamma-ray source container",
+    "key": "gamma-ray source container",
+    "ko": "감마선원 용기",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "general examination",
+    "key": "general examination",
+    "ko": "일반시험",
+    "또": [],
+    "규격": [
+      "KS-B-ISO-97122007비파괴검사-기술자의자격인정및인증"
+    ]
+  },
+  {
+    "en": "Geometric unsharpness",
+    "key": "geometric unsharpness",
+    "ko": "기하학적 불선명도",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "government procurement agency",
+    "key": "government procurement agency",
+    "ko": "조달 기관",
+    "또": [],
+    "규격": [
+      "KS-W-09142004항공우주용기기의침투탐상검사방법"
+    ]
+  },
+  {
+    "en": "Graininess",
+    "key": "graininess",
+    "ko": "입상성",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Granularity",
+    "key": "granularity",
+    "ko": "입상도",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Half life",
+    "key": "half life",
+    "ko": "반감기",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Half value thickness",
+    "key": "half value thickness",
+    "ko": "반가층",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "hydro-air nozzle",
+    "key": "hydro-air nozzle",
+    "ko": "물분무 노즐",
+    "또": [],
+    "규격": [
+      "KS-W-09142004항공우주용기기의침투탐상검사방법"
+    ]
+  },
+  {
+    "en": "hydrophilic emulsifier",
+    "key": "hydrophilic emulsifier",
+    "ko": "친수성 유화제",
+    "또": [],
+    "규격": [
+      "KS-W-09142004항공우주용기기의침투탐상검사방법"
+    ]
+  },
+  {
+    "en": "Illuminator",
+    "key": "illuminator",
+    "ko": "관찰기",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Image contrast",
+    "key": "image contrast",
+    "ko": "상 콘트라스트",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Image definition",
+    "key": "image definition",
+    "ko": "상 명료도",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Image enhancement",
+    "key": "image enhancement",
+    "ko": "상증강",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Image intensifier",
+    "key": "image intensifier",
+    "ko": "상 증배기",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Image quality",
+    "key": "image quality",
+    "ko": "상질",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Image quality indicator",
+    "key": "image quality indicator",
+    "ko": "상질계",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "in-process",
+    "key": "in-process",
+    "ko": "공정 중",
+    "또": [],
+    "규격": [
+      "KS-W-09142004항공우주용기기의침투탐상검사방법"
+    ]
+  },
+  {
+    "en": "in-service",
+    "key": "in-service",
+    "ko": "운용 중",
+    "또": [],
+    "규격": [
+      "KS-W-09142004항공우주용기기의침투탐상검사방법"
+    ]
+  },
+  {
+    "en": "Incident beam axis",
+    "key": "incident beam axis",
+    "ko": "입사 빔 축",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "indication",
+    "key": "indication",
+    "ko": "지시 무늬",
+    "또": [],
+    "규격": [
+      "KS-W-09142004항공우주용기기의침투탐상검사방법"
+    ]
+  },
+  {
+    "en": "industrial experience",
+    "key": "industrial experience",
+    "ko": "공업상의 경험",
+    "또": [],
+    "규격": [
+      "KS-B-ISO-97122007비파괴검사-기술자의자격인정및인증"
+    ]
+  },
+  {
+    "en": "Industrial radiology",
+    "key": "industrial radiology",
+    "ko": "공업용 방사선학",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "industrial sector",
+    "key": "industrial sector",
+    "ko": "공업 분야",
+    "또": [],
+    "규격": [
+      "KS-B-ISO97122001"
+    ]
+  },
+  {
+    "en": "infrared sensing system",
+    "key": "infrared sensing system",
+    "ko": "적외선 열화상 계측 장치",
+    "또": [],
+    "규격": [
+      "KS-F-28292005적외선촬영법에의한건축물단열성능í가방법"
+    ]
+  },
+  {
+    "en": "Inherent filtration",
+    "key": "inherent filtration",
+    "ko": "고유 여과",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Inherent unsharpness",
+    "key": "inherent unsharpness",
+    "ko": "고유 불선명도",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "inspection",
+    "key": "inspection",
+    "ko": "검사",
+    "또": [],
+    "규격": [
+      "KS-W-09142004항공우주용기기의침투탐상검사방법"
+    ]
+  },
+  {
+    "en": "Intensifying factor",
+    "key": "intensifying factor",
+    "ko": "증감 인자",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Intensifying screen",
+    "key": "intensifying screen",
+    "ko": "증감지",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "interpretation",
+    "key": "interpretation",
+    "ko": "판단",
+    "또": [],
+    "규격": [
+      "KS-W-09142004항공우주용기기의침투탐상검사방법"
+    ]
+  },
+  {
+    "en": "invigilator",
+    "key": "invigilator",
+    "ko": "감독자",
+    "또": [],
+    "규격": [
+      "KS-B-ISO-97122007비파괴검사-기술자의자격인정및인증"
+    ]
+  },
+  {
+    "en": "IQI",
+    "key": "iqi",
+    "ko": "이미지 품질 지시계",
+    "또": [],
+    "규격": [
+      "KS-D-ISO-9915_2007"
+    ]
+  },
+  {
+    "en": "jod-specific training",
+    "key": "jod-specific training",
+    "ko": "전문작업분야훈련",
+    "또": [],
+    "규격": [
+      "KS-B-ISO-97122007비파괴검사-기술자의자격인정및인증"
+    ]
+  },
+  {
+    "en": "Latent image",
+    "key": "latent image",
+    "ko": "잠상",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Linear electron accelerator",
+    "key": "linear electron accelerator",
+    "ko": "선형 가속기",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "linear indication",
+    "key": "linear indication",
+    "ko": "선 모양 지시 무늬",
+    "또": [],
+    "규격": [
+      "KS-W-09142004항공우주용기기의침투탐상검사방법"
+    ]
+  },
+  {
+    "en": "lipophilic emulsifier",
+    "key": "lipophilic emulsifier",
+    "ko": "친유성 유화제",
+    "또": [],
+    "규격": [
+      "KS-W-09142004항공우주용기기의침투탐상검사방법"
+    ]
+  },
+  {
+    "en": "magnetic flow techniques",
+    "key": "magnetic flow techniques",
+    "ko": "자기 통전법",
+    "또": [],
+    "규격": [
+      "KS-B-ISO-9934-12006MT-1부-일반원리"
+    ]
+  },
+  {
+    "en": "main positions",
+    "key": "main positions",
+    "ko": "주자세",
+    "또": [],
+    "규격": [
+      "KS-B-09032001"
+    ]
+  },
+  {
+    "en": "main-method examination",
+    "key": "main-method examination",
+    "ko": "주시험방법",
+    "또": [],
+    "규격": [
+      "KS-B-ISO-97122007비파괴검사-기술자의자격인정및인증"
+    ]
+  },
+  {
+    "en": "Masking",
+    "key": "masking",
+    "ko": "마스킹",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Metal screen",
+    "key": "metal screen",
+    "ko": "금속 증감지",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Microfocus radiography",
+    "key": "microfocus radiography",
+    "ko": "미소 초점 방사선 투과 검사",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Modulation transfer function",
+    "key": "modulation transfer function",
+    "ko": "변조 전달 함수",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Movement unsharpness",
+    "key": "movement unsharpness",
+    "ko": "이동 불선명도",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "multiple-choice examination question",
+    "key": "multiple-choice examination question",
+    "ko": "객관식 시험 문제",
+    "또": [],
+    "규격": [
+      "KS-B-ISO-97122007비파괴검사-기술자의자격인정및인증"
+    ]
+  },
+  {
+    "en": "NDT facility",
+    "key": "ndt facility",
+    "ko": "비파괴 검사 시설",
+    "또": [],
+    "규격": [
+      "KS-W-09142004항공우주용기기의침투탐상검사방법"
+    ]
+  },
+  {
+    "en": "nominal thickness",
+    "key": "nominal thickness",
+    "ko": "호칭 두께",
+    "또": [],
+    "규격": [
+      "KS-D-02272012주강품의RT시험"
+    ]
+  },
+  {
+    "en": "Object contrast",
+    "key": "object contrast",
+    "ko": "시험체 콘트라스트",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "operating authorization",
+    "key": "operating authorization",
+    "ko": "작업허가",
+    "또": [
+      "작업 허가"
+    ],
+    "규격": [
+      "KS-B-ISO-97122007비파괴검사-기술자의자격인정및인증",
+      "KS-B-ISO97122001"
+    ]
+  },
+  {
+    "en": "Pad",
+    "key": "pad",
+    "ko": "도체 패드",
+    "또": [],
+    "규격": [
+      "KSD0213_2014자분탐상검사"
+    ]
+  },
+  {
+    "en": "Panoramic exposure",
+    "key": "panoramic exposure",
+    "ko": "파노라마 노출",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "pattern",
+    "key": "pattern",
+    "ko": "열화상 특성",
+    "또": [],
+    "규격": [
+      "KS-F-28292005적외선촬영법에의한건축물단열성능í가방법"
+    ]
+  },
+  {
+    "en": "Penetrameter",
+    "key": "penetrameter",
+    "ko": "투과도계",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "penetrant",
+    "key": "penetrant",
+    "ko": "침투액",
+    "또": [],
+    "규격": [
+      "KS-W-09142004항공우주용기기의침투탐상검사방법"
+    ]
+  },
+  {
+    "en": "penetrated thickness",
+    "key": "penetrated thickness",
+    "ko": "투과 두께",
+    "또": [],
+    "규격": [
+      "KS-D-02272012주강품의RT시험"
+    ]
+  },
+  {
+    "en": "post emulsifiable penetrant",
+    "key": "post emulsifiable penetrant",
+    "ko": "후유화성 침투액",
+    "또": [],
+    "규격": [
+      "KS-W-09142004항공우주용기기의침투탐상검사방법"
+    ]
+  },
+  {
+    "en": "postcieaning",
+    "key": "postcieaning",
+    "ko": "후청정",
+    "또": [],
+    "규격": [
+      "KS-W-09142004항공우주용기기의침투탐상검사방법"
+    ]
+  },
+  {
+    "en": "precleaning",
+    "key": "precleaning",
+    "ko": "전청정",
+    "또": [],
+    "규격": [
+      "KS-W-09142004항공우주용기기의침투탐상검사방법"
+    ]
+  },
+  {
+    "en": "Pressure mark",
+    "key": "pressure mark",
+    "ko": "압흔",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "prime contractor",
+    "key": "prime contractor",
+    "ko": "주계약자",
+    "또": [],
+    "규격": [
+      "KS-W-09142004항공우주용기기의침투탐상검사방법"
+    ]
+  },
+  {
+    "en": "Projective magnification",
+    "key": "projective magnification",
+    "ko": "투영 확대",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Projective magnification technique",
+    "key": "projective magnification technique",
+    "ko": "투영 확대 기법",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "qualification",
+    "key": "qualification",
+    "ko": "자격인정",
+    "또": [
+      "자격 인정"
+    ],
+    "규격": [
+      "KS-B-ISO-97122007비파괴검사-기술자의자격인정및인증",
+      "KS-B-ISO97122001"
+    ]
+  },
+  {
+    "en": "qualification examination",
+    "key": "qualification examination",
+    "ko": "자격인정시험",
+    "또": [],
+    "규격": [
+      "KS-B-ISO-97122007비파괴검사-기술자의자격인정및인증"
+    ]
+  },
+  {
+    "en": "qualified supervision",
+    "key": "qualified supervision",
+    "ko": "적임 감독",
+    "또": [],
+    "규격": [
+      "KS-B-ISO-97122007비파괴검사-기술자의자격인정및인증"
+    ]
+  },
+  {
+    "en": "Quality of a beam of radiation",
+    "key": "quality of a beam of radiation",
+    "ko": "방사선질",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Radiation contrast",
+    "key": "radiation contrast",
+    "ko": "방사선 콘트라스트",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Radiation source",
+    "key": "radiation source",
+    "ko": "방사선원",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Radiograph",
+    "key": "radiograph",
+    "ko": "방사선 투과 사진",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Radiographic film",
+    "key": "radiographic film",
+    "ko": "방사선 투과 사진 필름",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Radiography",
+    "key": "radiography",
+    "ko": "방사선 투과 검사",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Radioisotope",
+    "key": "radioisotope",
+    "ko": "방사성 동위 원소",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Radioscopy",
+    "key": "radioscopy",
+    "ko": "방사선 투시 검사",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "relevant indication",
+    "key": "relevant indication",
+    "ko": "결함 지시 무늬",
+    "또": [],
+    "규격": [
+      "KS-W-09142004항공우주용기기의침투탐상검사방법"
+    ]
+  },
+  {
+    "en": "reprocess",
+    "key": "reprocess",
+    "ko": "재처리",
+    "또": [],
+    "규격": [
+      "KS-W-09142004항공우주용기기의침투탐상검사방법"
+    ]
+  },
+  {
+    "en": "Rod anode tube",
+    "key": "rod anode tube",
+    "ko": "막대 양극관",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Scattered Radiation",
+    "key": "scattered radiation",
+    "ko": "산란 방사선",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Screen type film",
+    "key": "screen type film",
+    "ko": "증감지형 필름",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "sector",
+    "key": "sector",
+    "ko": "분야",
+    "또": [],
+    "규격": [
+      "KS-B-ISO-97122007비파괴검사-기술자의자격인정및인증"
+    ]
+  },
+  {
+    "en": "significant interruption",
+    "key": "significant interruption",
+    "ko": "장기간 업무 중단",
+    "또": [],
+    "규격": [
+      "KS-B-ISO97122001"
+    ]
+  },
+  {
+    "en": "signification interruption",
+    "key": "signification interruption",
+    "ko": "장기간 업무중단",
+    "또": [],
+    "규격": [
+      "KS-B-ISO-97122007비파괴검사-기술자의자격인정및인증"
+    ]
+  },
+  {
+    "en": "solvent removable penetrant",
+    "key": "solvent removable penetrant",
+    "ko": "용제 제거성 침투액",
+    "또": [],
+    "규격": [
+      "KS-W-09142004항공우주용기기의침투탐상검사방법"
+    ]
+  },
+  {
+    "en": "solvent remover",
+    "key": "solvent remover",
+    "ko": "용제성 제거제",
+    "또": [],
+    "규격": [
+      "KS-W-09142004항공우주용기기의침투탐상검사방법"
+    ]
+  },
+  {
+    "en": "Source holder",
+    "key": "source holder",
+    "ko": "선원 홀더",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Source size",
+    "key": "source size",
+    "ko": "선원 크기",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Spatial resolution",
+    "key": "spatial resolution",
+    "ko": "공간 분해능",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Specific activity",
+    "key": "specific activity",
+    "ko": "비 방사능",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "specific examination",
+    "key": "specific examination",
+    "ko": "전문시험",
+    "또": [],
+    "규격": [
+      "KS-B-ISO-97122007비파괴검사-기술자의자격인정및인증"
+    ]
+  },
+  {
+    "en": "specification",
+    "key": "specification",
+    "ko": "시방서",
+    "또": [],
+    "규격": [
+      "KS-B-ISO-97122007비파괴검사-기술자의자격인정및인증"
+    ]
+  },
+  {
+    "en": "specimen",
+    "key": "specimen",
+    "ko": "시험편",
+    "또": [],
+    "규격": [
+      "KS-B-ISO-97122007비파괴검사-기술자의자격인정및인증"
+    ]
+  },
+  {
+    "en": "specimen master report",
+    "key": "specimen master report",
+    "ko": "시험편 마스터보고서",
+    "또": [],
+    "규격": [
+      "KS-B-ISO-97122007비파괴검사-기술자의자격인정및인증"
+    ]
+  },
+  {
+    "en": "STB",
+    "key": "stb",
+    "ko": "표준 시험편",
+    "또": [],
+    "규격": [
+      "KS-B-05211999",
+      "KS-B-05221999"
+    ]
+  },
+  {
+    "en": "Step wedge",
+    "key": "step wedge",
+    "ko": "스텝 웨지",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Stereo radiography",
+    "key": "stereo radiography",
+    "ko": "입체 방사선 투과 검사",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "supervision",
+    "key": "supervision",
+    "ko": "감독",
+    "또": [],
+    "규격": [
+      "KS-B-ISO-97122007비파괴검사-기술자의자격인정및인증",
+      "KS-B-ISO97122001"
+    ]
+  },
+  {
+    "en": "system performance",
+    "key": "system performance",
+    "ko": "탐상제의 성능",
+    "또": [],
+    "규격": [
+      "KS-B-ISO-3452-22001PT-2부-침투탐상제의시험"
+    ]
+  },
+  {
+    "en": "Target",
+    "key": "target",
+    "ko": "표적",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "TDRi",
+    "key": "tdri",
+    "ko": "내표면 온도차 비율",
+    "또": [],
+    "규격": [
+      "KS-F-28292005적외선촬영법에의한건축물단열성능í가방법"
+    ]
+  },
+  {
+    "en": "test piece",
+    "key": "test piece",
+    "ko": "시편",
+    "또": [
+      "시험 용접된 시편"
+    ],
+    "규격": [
+      "KS-B-ISO-9606-12002용접사승인시험－1부강"
+    ]
+  },
+  {
+    "en": "test specimen",
+    "key": "test specimen",
+    "ko": "시험편",
+    "또": [],
+    "규격": [
+      "KS-B-ISO-9606-12002용접사승인시험－1부강",
+      "KS-B-ISO97122001"
+    ]
+  },
+  {
+    "en": "thermal image",
+    "key": "thermal image",
+    "ko": "열화상",
+    "또": [],
+    "규격": [
+      "KS-F-28292005적외선촬영법에의한건축물단열성능í가방법"
+    ]
+  },
+  {
+    "en": "thermogram",
+    "key": "thermogram",
+    "ko": "열화상 기록물",
+    "또": [],
+    "규격": [
+      "KS-F-28292005적외선촬영법에의한건축물단열성능í가방법"
+    ]
+  },
+  {
+    "en": "thermography",
+    "key": "thermography",
+    "ko": "열화상법",
+    "또": [],
+    "규격": [
+      "KS-F-28292005적외선촬영법에의한건축물단열성능í가방법"
+    ]
+  },
+  {
+    "en": "trainee",
+    "key": "trainee",
+    "ko": "훈련생",
+    "또": [],
+    "규격": [
+      "KS-B-ISO97122001"
+    ]
+  },
+  {
+    "en": "Tube voltage",
+    "key": "tube voltage",
+    "ko": "관전압",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Unsealed source",
+    "key": "unsealed source",
+    "ko": "비밀봉 선원",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Unsharpness",
+    "key": "unsharpness",
+    "ko": "불선명도",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Useful density range",
+    "key": "useful density range",
+    "ko": "유효 농도 범위",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Vacuum cassette",
+    "key": "vacuum cassette",
+    "ko": "진공 카세트",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Viewing mask",
+    "key": "viewing mask",
+    "ko": "관찰용 마스크",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "Visual contrast",
+    "key": "visual contrast",
+    "ko": "육안 콘트라스트",
+    "또": [],
+    "규격": [
+      "KSBISO5576-2001RT용어"
+    ]
+  },
+  {
+    "en": "water-washable penetrant",
+    "key": "water-washable penetrant",
+    "ko": "수세성 침투액",
+    "또": [],
+    "규격": [
+      "KS-W-09142004항공우주용기기의침투탐상검사방법"
+    ]
+  },
+  {
+    "en": "welding operator",
+    "key": "welding operator",
+    "ko": "자동 용접사",
+    "또": [],
+    "규격": [
+      "KS-B-ISO-9606-12002용접사승인시험－1부강"
+    ]
+  },
+  {
+    "en": "WPS",
+    "key": "wps",
+    "ko": "용접 시공 설명서",
+    "또": [],
+    "규격": [
+      "KS-B-ISO-9606-12002용접사승인시험－1부강"
+    ]
+  }
+]
