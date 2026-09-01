@@ -8,9 +8,9 @@
     "question": "A focused phased array inspection is limited in path length by .\n집속 PA 검사는 무엇에 의해 경로의 길이가 제한되는가?",
     "options": [
       "The transducers near field\n탐촉자의 근거리음장",
-      "The frequency of the transducer\n탐촉자 근거리음장 탐촉자의 주파수",
+      "The frequency of the transducer\n탐촉자의 주파수",
       "The size of the elements\n진동자의 크기",
-      "The grain structure of the component inspected\n소자 크기 검사할 입자 구조의 구성"
+      "The grain structure of the component inspected\n검사할 부재의 결정립 구조"
     ],
     "answer": 0
   },
@@ -39,7 +39,7 @@
     "options": [
       "The Dead Zone of the elements\n소자의 Dead Zone",
       "Approximately 10% of the near field\n근거리 음장의 약 10%",
-      "There is no practical near limit\n입자의 근거리 제한은 없다.",
+      "There is no practical near limit\n실제로 근거리 제한은 없다.",
       "The near limit can be adjusted by focusing the probe.\n프로브 focusing에 의한 근거리 제한은 조정될 수 있다."
     ],
     "answer": 1
@@ -188,12 +188,12 @@
     "method": "PAUT",
     "category": "Specific",
     "source": "PAUTSpec-II-A-type(2014)",
-    "question": "When performing PAUT for weld according to Mandatory Appendix 5 of ASME Sec. V. Art 4, which of the following is not a minimum requirement of examination coverage. ASME Sec.\nV. Art 4 Mandatory Appendix 5에 따라 PAUT를 수행할 때, 검사 범위의 최소 요구조건이 아닌 것은?",
+    "question": "When performing PAUT for weld according to Mandatory Appendix 5 of ASME Sec. V. Art 4, which of the following is not a minimum requirement of examination coverage?\nASME Sec.V Art.4 Mandatory Appendix 5에 따라 PAUT를 수행할 때, 검사 범위의 최소 요구조건이 아닌 것은?",
     "options": [
       "The search unit shall be maintained at a fixed distance from the weld axis by a fixed guide or mechanical means.\n탐촉자는 고정 가이드 또는 기계적 수단에 의해 용접 축으로부터 고정된 거리가 유지되어야 한다.",
       "Scanning speed shall be such that data drop-out is less than 2 data lines per inch (25mm) of the linear scan length and that there are no adjacent data line skips\n주사속도는 데이터 누락이 선형주사 길이의 25mm 마다 2 데이터 라인보다 적고 인접한 데이터 라인을 건너뛰는 것이 없도록 해야 한다.",
       "For E-scan techniques, overlap between adjacent active apertures (i.e., aperture incremental change) shall be a minimum of 50% of the effective aperture height\nE-scan 기술에서, 인접한 활성 조리개 사이(즉, 조리개 점진적 변화)의 겹침은 유효 조리개 높이의 최소 50%이어야 한다.",
-      "For S-scan techniques, the angular sweep incremental change shall be a maximum of 2 deg. or sufficient to assure 50% beam overlap.\nF-scan 기술에서, 소자 각도의 점진적 변화는 최대 2도 또는 빔 50%는 충분히 겹쳐야만 한다."
+      "For S-scan techniques, the angular sweep incremental change shall be a maximum of 2 deg. or sufficient to assure 50% beam overlap.\nS-scan 기법에서, 각도 스윕의 점진적 변화는 최대 2도 또는 빔 50%는 충분히 겹쳐야만 한다."
     ],
     "answer": 3,
     "groupNote": "Answer the following questions using the PAUT procedure HIE-NDT-PAUT-P11 Rev.2, which reflects ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, and ASME Code Case 2235-10, 181, 179.\nASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, ASME Code Case 2235-10·181·179를 반영한 PAUT 절차서(HIE-NDT-PAUT-P11 Rev.2)를 이용하여 다음 물음에 답하시오."
@@ -236,12 +236,12 @@
     "method": "PAUT",
     "category": "Specific",
     "source": "PAUTSpec-II-A-type(2014)",
-    "question": "What is the recommended minimum digitization rate for PAUT in Mandatory Appendix V of ASME Sec. V. Art.4 ASME Sec.\nV. Art.4 Mandatory Appendix V에서 PAUT에 대해 최소 디지털화 비율은?",
+    "question": "What is the recommended minimum digitization rate for PAUT in Mandatory Appendix V of ASME Sec.V Art.4?\nASME Sec.V Art.4 Mandatory Appendix V에서 PAUT에 대해 최소 디지털화 비율은?",
     "options": [
       "3times the examination frequency\n검사 주파수의 3배",
-      "4times the examination frequency\n검사 주파수의 3배 검사 주차수의 4배",
+      "4times the examination frequency\n검사 주파수의 4배",
       "5times the examination frequency\n검사 주파수의 5배",
-      "10times the examination frequency\n검사 주파수의 5배 검사 주차수의 10배"
+      "10times the examination frequency\n검사 주파수의 10배"
     ],
     "answer": 2,
     "groupNote": "Answer the following questions using the PAUT procedure HIE-NDT-PAUT-P11 Rev.2, which reflects ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, and ASME Code Case 2235-10, 181, 179.\nASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, ASME Code Case 2235-10·181·179를 반영한 PAUT 절차서(HIE-NDT-PAUT-P11 Rev.2)를 이용하여 다음 물음에 답하시오."
@@ -303,9 +303,9 @@
     "question": "Phased array UT instrument shall meet the requirement of amplitude control linearity for ______.\nPAUT 장비는 어떤 것에 대한 증폭 직선성의 요구사항을 만족해야 하는가?",
     "options": [
       "For each focal law\n각 초점법칙마다",
-      "For each pulser-receiver circuit\n각 집속 법칙에 대한 각 펄스-리시버 회로에 대한",
+      "For each pulser-receiver circuit\n각 펄서-수신기 회로마다",
       "For each separate element\n각 진동자마다",
-      "All of the above\n분할된 각 소자에 대한 상기 모두"
+      "All of the above\n상기 모두"
     ],
     "answer": 1,
     "groupNote": "Answer the following questions using the PAUT procedure HIE-NDT-PAUT-P11 Rev.2, which reflects ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, and ASME Code Case 2235-10, 181, 179.\nASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, ASME Code Case 2235-10·181·179를 반영한 PAUT 절차서(HIE-NDT-PAUT-P11 Rev.2)를 이용하여 다음 물음에 답하시오."
