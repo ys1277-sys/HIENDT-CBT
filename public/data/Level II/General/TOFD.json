@@ -20,12 +20,12 @@
     "method": "TOFD",
     "category": "General",
     "source": "TOFD General - A 20200317",
-    "question": "It is possible to detect any defect using Rayleigh waves?\n표면파를 사용하여 어떤 결함을 검출가능한가?",
+    "question": "It is possible to detect any defect using Rayleigh waves?\n레일리파(표면파)로 검출할 수 있는 결함은 어디에 있는가?",
     "options": [
-      "one wavelength below the surface\n표면아래 하나의 파장",
-      "six wavelengths below the surface\n표면아래 여섯 개의 파장",
+      "one wavelength below the surface\n표면 아래 한 파장 깊이",
+      "six wavelengths below the surface\n표면 아래 여섯 파장 깊이",
       "close to or on the surface\n표면에 가깝거나 표면",
-      "three wavelengths below the surface\n표면아래 세개의 파장"
+      "three wavelengths below the surface\n표면 아래 세 파장 깊이"
     ],
     "answer": 2
   },
@@ -35,12 +35,12 @@
     "method": "TOFD",
     "category": "General",
     "source": "TOFD General - A 20200317",
-    "question": "When viewing a TOFD image from a single zone TOFD setup, what would cause the backwall signal to be smaller than the lateral wave?\n하나의 zone TOFD 설정에서 TOFD 이미지를 볼 때, backwall 신호가 lateral wave보다\n더 작은 원인 은 무엇인가?",
+    "question": "When viewing a TOFD image from a single zone TOFD setup, what would cause the backwall signal to be smaller than the lateral wave?\n하나의 zone TOFD 설정에서 TOFD 이미지를 볼 때, backwall 신호가 lateral wave보다\n더 작아지는 까닭은 무엇인가?",
     "options": [
       "Use of a beam with refracted angle less than 60°\n굴절각이 60°보다 적은 각도의 빔 사용",
       "PCS too small\nPCS가 너무 작음",
       "PCS too large\nPCS가 너무 큼",
-      "both 1 and 2\na,b 둘 다"
+      "both 1 and 2\n1번과 2번 둘 다"
     ],
     "answer": 1
   },
@@ -54,7 +54,7 @@
     "options": [
       "Matched size/frequency (and usually angle) for Tx/Rx\n송수신 탐촉자의 크기/주파수(각도)가 일치해야 한다.",
       "Wide divergence\n넓은 빔퍼짐",
-      "Highly damped (broadband)\n높은 감쇠(광대역)",
+      "Highly damped (broadband)\n댐핑이 큰 것(광대역)",
       "Built-in electrical impedance matching circuits\n내장된 전기 임피던스 정합회로"
     ],
     "answer": 3
@@ -68,9 +68,9 @@
     "question": "Lamb waves can be used to detect :\n판파를 사용하여 탐지할 수 있는 것은?",
     "options": [
       "laminar-type defects near the surface of a thin material\n얇은 소재의 표면 근처에 있는 층상결함",
-      "lack of fusion in the center of a thick weldment\n두꺼운 용접 중심부의 융착불량",
-      "internal voids in diffusion bonds\n분산된 내부의 빈 공간",
-      "thickness changes in heavy plate material\n두꺼운 판 재료로 바뀐 두께"
+      "lack of fusion in the center of a thick weldment\n두꺼운 용접부 가운데의 융합 불량",
+      "internal voids in diffusion bonds\n확산 접합부 안의 빈 공간",
+      "thickness changes in heavy plate material\n두꺼운 판재의 두께 변화"
     ],
     "answer": 0
   },
@@ -98,9 +98,9 @@
     "question": "What is the purpose of SAFT DSP on TOFD displays?\nTOFD 화면에서 SAFT DSP의 목적은?",
     "options": [
       "A form of TCG\nTCG의 한 형태",
-      "To determine flaw height\nTCG의 형태 결함 높이 측정",
+      "To determine flaw height\n결함 높이 측정",
       "To determine flaw length\n결함 길이 측정",
-      "For Sequenced Analysis of Frequency Technique\n결함 길이 측정 순차적 주파수 분석 기술"
+      "For Sequenced Analysis of Frequency Technique\n순차적 주파수 분석 기법"
     ],
     "answer": 2
   },
@@ -125,7 +125,7 @@
     "method": "TOFD",
     "category": "General",
     "source": "TOFD General - A 20200317",
-    "question": "When a Lateral wave is suddenly shifted later in time and the backwall is unperturbed. What is likely origin of the signal change?\nlateral wave가 시간축에서 갑자기 위치 이동되면 backwall은 교란된다.\n신호 변화의 원인은 무엇인가?",
+    "question": "When a Lateral wave is suddenly shifted later in time and the backwall is unperturbed. What is likely origin of the signal change?\nlateral wave 가 시간축에서 갑자기 뒤로 밀리는데 backwall 은 흔들리지 않을 때,\n신호 변화의 원인은 무엇인가?",
     "options": [
       "IP (incomplete penetration)\n용입불량",
       "Misalignment\n정렬불량",
@@ -140,9 +140,9 @@
     "method": "TOFD",
     "category": "General",
     "source": "TOFD General - A 20200317",
-    "question": "What aspect of instrument linearity is carried out on ultrasonic systems used for TOFD?\nTOFD에서 사용되는 초음파 시스템에서 직선성은 장비의 어떤 면에서 나타나는가?",
+    "question": "What aspect of instrument linearity is carried out on ultrasonic systems used for TOFD?\nTOFD 에 쓰는 초음파 장비에서 직선성은 어떤 항목을 확인하는가?",
     "options": [
-      "Amplitude control\n증폭기",
+      "Amplitude control\n진폭 조정",
       "Screen height\n화면 높이",
       "Timebase\n시간축",
       "All of the above\n상기 모두"
@@ -158,7 +158,7 @@
     "question": "What is used to establish sensitivity when performing a TOFD inspection?\nTOFD를 수행할 때, 감도를 설정하는데 무엇이 사용되는가?",
     "options": [
       "Machined targets\n가공된 타겟",
-      "Reference signals such as the lateral wave or backwall\nlateral wave 또는 backwall과 같은 대비 신호",
+      "Reference signals such as the lateral wave or backwall\n측면파(lateral wave)나 저면(backwall) 같은 기준 신호",
       "Grain noise\n입자 잡음",
       "Any of the above may be used if suitable\n상기의 어떤 것도 적절한 경우 사용될 수 있다."
     ],
@@ -200,7 +200,7 @@
     "method": "TOFD",
     "category": "General",
     "source": "TOFD General - A 20200317",
-    "question": "What is the approximate beam spread divergence that is used to estimate the volume coverage by a TOFD probe?\nTOFD 프로브에 의해 체적범위를 추정하는데 이용되는 대략적 빔 확산의 차이는 얼마인가?",
+    "question": "What is the approximate beam spread divergence that is used to estimate the volume coverage by a TOFD probe?\nTOFD 탐촉자의 검사 체적을 어림잡을 때, 빔 퍼짐을 몇 dB 로 잡는가?",
     "options": [
       "6dB",
       "12-14dB",
@@ -234,7 +234,7 @@
     "options": [
       "When the flaw is IP\n결함이 IP인 경우",
       "When the flaw is LF\n결함이 LF인 경우",
-      "When the upper and lower tip signals are not resolved\n상부 또는 하부 끝단부 신호가 분석되지 않을 때",
+      "When the upper and lower tip signals are not resolved\n위·아래 끝단 신호가 서로 분해되지 않을 때",
       "Never, TOFD is always the best option for sizing\n없다, TOFD는 항상 크기 측정에 최고의 옵션이다."
     ],
     "answer": 2
@@ -263,9 +263,9 @@
     "question": "Uncertainties in timing, PCS and sound velocity provide uncertainties in TOFD determination of( ).\n타이밍의 불확실성, PCS 그리고 음파 속도의 불확실성은 TOFD 판독의 어떤 불확실성을 제공하나?",
     "options": [
       "Indication depth\n지시 깊이",
-      "Indication amplitude\n결함 깊이 결함 진폭",
+      "Indication amplitude\n지시 진폭",
       "Indication phase\n지시의 위상",
-      "Refracted angle\n결함 상 반사된 각도"
+      "Refracted angle\n굴절각"
     ],
     "answer": 0
   },
@@ -275,7 +275,7 @@
     "method": "TOFD",
     "category": "General",
     "source": "TOFD General - A 20200317",
-    "question": "As frequency increases in ultrasonic testing, the angle of beam divergence of a given diameter crystal :\n초음파 시험에서 주파수가 증가함에 따라 주어진 직경의 빔 발산 각도는",
+    "question": "As frequency increases in ultrasonic testing, the angle of beam divergence of a given diameter crystal :\n초음파 시험에서 주파수가 증가함에 따라 주어진 지름의 진동자에서 빔 퍼짐 각도는",
     "options": [
       "decreases\n감소한다",
       "remains unchanged\n변하지 않는다",
@@ -293,9 +293,9 @@
     "question": "Hyperbolic curves are used for what purpose in TOFD displays?\n쌍곡선은 TOFD 표시에서 어떤 목적으로 사용되는가?",
     "options": [
       "Flaw height sizing\n결함 높이 측정",
-      "Flaw depth determination\n결함 높이 측정 결함 깊이 측정",
+      "Flaw depth determination\n결함 깊이 측정",
       "Flaw length measurement\n결함 길이 측정",
-      "No reason at all, they just look nice\n결함 길이 측정 모두 아니다, 그것들은 단지 좋게 보인다."
+      "No reason at all, they just look nice\n아무 까닭 없다. 그저 보기 좋을 뿐이다"
     ],
     "answer": 2
   },
@@ -309,7 +309,7 @@
     "options": [
       "Multiple imaging of a flaw\n결함의 다중 이미지",
       "Missed flaw due to pronounced dead zones\ndead zone으로 인한 결함 누락",
-      "Missed flaw due to poor divergence\n분산이 잘 되지 않아 결함 누락",
+      "Missed flaw due to poor divergence\n빔 퍼짐이 모자라 결함 누락",
       "All of the above\n상기 모두"
     ],
     "answer": 3
@@ -320,11 +320,11 @@
     "method": "TOFD",
     "category": "General",
     "source": "TOFD General - A 20200317",
-    "question": "When available for TOFD, what is amplitude equalization used on?\nTOFD가 가능한 경우, 진폭 균등화에 사용되는 것은?",
+    "question": "When available for TOFD, what is amplitude equalization used on?\nTOFD 장비에 진폭 균등화 기능이 있을 때, 그것은 무엇을 기준으로 하는가?",
     "options": [
       "The lateral wave signal\nlateral wave 신호",
       "The backwall signal\nbackwall 신호",
-      "The amplitude response from side drilled holes at two different depths\n두 개의 다른 깊이의 측면 공으로 부터의 진폭 응답",
+      "The amplitude response from side drilled holes at two different depths\n깊이가 다른 두 측면공에서 나오는 진폭 응답",
       "The ID and OD Vee notch diffractor signals\nID와 OD Vee 노치 회절 신호"
     ],
     "answer": 0
@@ -335,7 +335,7 @@
     "method": "TOFD",
     "category": "General",
     "source": "TOFD General - A 20200317",
-    "question": "When performing a TOFD inspection on the long seam of cylindrical vessel with the probes positioned either side of the weld on the OD surface, what correction for depth is required if a flaw is detected?\n원통형 용기의 롱심 부분을 OD 표면의 용접부 양 쪽에 프로브를 배치하여 TOFD 검사를\n수행할 때, 결함이 검출된다면, 깊이에 대한 어떤 보정이 요구되나?",
+    "question": "When performing a TOFD inspection on the long seam of cylindrical vessel with the probes positioned either side of the weld on the OD surface, what correction for depth is required if a flaw is detected?\n원통형 용기의 세로 이음(long seam)을 OD 표면의 용접부 양 쪽에 프로브를 배치하여 TOFD 검사를\n수행할 때, 결함이 검출된다면, 깊이에 대한 어떤 보정이 요구되나?",
     "options": [
       "The flaw relative to the vessel surface must be decreased by the probe elevations\n프로브 높이에 의해 용기 표면에서 결함은 상대적으로 감소되어야 한다.",
       "The flaw relative to the vessel surface must be increased by the probe elevations\n프로브 높이에 의해 용기 표면에서 결함은 상대적으로 증가되어야 한다.",
@@ -350,7 +350,7 @@
     "method": "TOFD",
     "category": "General",
     "source": "TOFD General - A 20200317",
-    "question": "When performing a TOFD inspection on the long seam of cylindrical vessel with the probes positioned either side of the weld on the ID surface, what correction for depth is required if a flaw is detected?\n원통형 용기의 롱심 부분을 ID 표면의 용접부 양 쪽에 프로브를 배치하여 TOFD 검사를\n수행할 때, 결함이 검출된다면, 깊이에 대한 어떤 보정이 요구되나?",
+    "question": "When performing a TOFD inspection on the long seam of cylindrical vessel with the probes positioned either side of the weld on the ID surface, what correction for depth is required if a flaw is detected?\n원통형 용기의 세로 이음(long seam)을 ID 표면의 용접부 양 쪽에 프로브를 배치하여 TOFD 검사를\n수행할 때, 결함이 검출된다면, 깊이에 대한 어떤 보정이 요구되나?",
     "options": [
       "The flaw relative to the vessel surface must be decreased by the probe elevations\n프로브 높이에 의해 용기 표면에서 결함은 상대적으로 감소되어야 한다.",
       "The flaw relative to the vessel surface must be increased by the probe elevations\n프로브 높이에 의해 용기 표면에서 결함은 상대적으로 증가되어야 한다.",
@@ -365,7 +365,7 @@
     "method": "TOFD",
     "category": "General",
     "source": "TOFD General - A 20200317",
-    "question": "A shift of the backwall arrival time to an earlier arrival would be indicative of ______.\nbackwall 도착 시간이 이전 도착시간으로 이동되는 경우는 다음중 어떤 결함인가?",
+    "question": "A shift of the backwall arrival time to an earlier arrival would be indicative of ______.\nbackwall 이 더 일찍 도착하도록 옮겨졌다면 다음 가운데 어떤 결함인가?",
     "options": [
       "Root erosion\n루트 침식",
       "IP (incomplete penetration)\n용입불량",
@@ -398,9 +398,9 @@
     "question": "Of the following sound wave modes, which one has multiple or varying wave velocities?\n다음 음파 모드 중 여러 가지 또는 다양한 파형 속도를 갖는 것은 무엇입니까?",
     "options": [
       "Longitudinal waves\n종파",
-      "Shear waves\n종파 전단파",
+      "Shear waves\n전단파",
       "Transverse waves\n횡파",
-      "Lamb waves\n횡파 판파"
+      "Lamb waves\n판파(램파)"
     ],
     "answer": 3
   },
@@ -425,7 +425,7 @@
     "method": "TOFD",
     "category": "General",
     "source": "TOFD General - A 20200317",
-    "question": "When inspecting on a 80mm thick steel butt weld, The focal depth is 5/6T. The wedge thickness is 6mm at the center axis. Calculate the approximate arrival time of lateral wave to appear in time(μs) if visible? (Vwedge = 2370m/s, Vsteel=5900m/s, refracted angle=60°)\n축에서 6mm이다. lateral wave가 가시적으로 나타내는 때(μs)의 도착시간을 계산하여라.\n80mm 두께의 강철 맞대기 용접부를 검사할 때, 초점 깊이는 5/6t이다. 웨지의 두께는 중심 웨지 속도 = 2370m/s, 철 속도 = 5900m/s, refracted angle=60°",
+    "question": "When inspecting on a 80mm thick steel butt weld, The focal depth is 5/6T. The wedge thickness is 6mm at the center axis. Calculate the approximate arrival time of lateral wave to appear in time(μs) if visible? (Vwedge = 2370m/s, Vsteel=5900m/s, refracted angle=60°)\n80mm 두께의 강철 맞대기 용접부를 검사한다. 초점 깊이는 5/6t 이고 웨지 두께는 중심축에서 6mm 이다. lateral wave 가 보인다면 그 도착 시간(μs)은 얼마인가? (웨지 음속 2370 m/s, 강 음속 5900 m/s, 굴절각 60°)",
     "options": [
       "33.20μs",
       "44.23μs",
@@ -444,7 +444,7 @@
     "options": [
       "Determination of a material’s elastic modulus\n재료의 탄성 계수를 결정한다",
       "Study of a material’s metallurgical structure\n재료의 금속조직을 검토한다",
-      "Measurement of a material’s\n재료의 크기를 측정한다",
+      "Measurement of a material’s dimensions\n재료의 크기를 잰다",
       "All of the above\n상기 모두"
     ],
     "answer": 3
@@ -458,9 +458,9 @@
     "question": "What do Synchronous TOFD systems use to trigger data acquisition?\n동기식 TOFD 시스템이 데이터 수집을 작동하는데 사용하는 것은?",
     "options": [
       "UT instrument’s PRF\n초음파 장비의 반복주파수(PRF)",
-      "Computer clocks\nUT기기의 PRF 컴퓨터 시계",
+      "Computer clocks\n컴퓨터 시계",
       "Encoder pulses\n엔코더 펄스",
-      "The lateral wave arrival time\n엔코더 펄스 횡파도달시간"
+      "The lateral wave arrival time\n측면파(lateral wave) 도달 시간"
     ],
     "answer": 2
   },
@@ -485,7 +485,7 @@
     "method": "TOFD",
     "category": "General",
     "source": "TOFD General - A 20200317",
-    "question": "Encoder shall be calibrated per manufacture’s recommendations and confirmed by moving a minimum distance of .\n엔코더는 제조사의 권장 사항에 따라 교정되어야 하고 최소 몇 mm를 이동하여 확인하여 야 하나?",
+    "question": "Encoder shall be calibrated per manufacturer’s recommendations and confirmed by moving a minimum distance of .\n엔코더는 제조사의 권장 사항에 따라 교정되어야 하고 최소 몇 mm를 이동하여 확인하여 야 하나?",
     "options": [
       "150mm",
       "400mm",
@@ -515,7 +515,7 @@
     "method": "TOFD",
     "category": "General",
     "source": "TOFD General - A 20200317",
-    "question": "Which is the maximum TOFD data sample spacing in accordance with ASME Sec.V. Art 4. for thickness under 2in.(50mm)? ASME Sec.V.\nArt 4.에 따라 50mm 미만 두께에서 최대 TOFD 데이터 샘플 간격은?",
+    "question": "Which is the maximum TOFD data sample spacing in accordance with ASME Sec.V Art.4 for thickness under 2 in.(50mm)?\nASME Sec.V Art.4 에 따라 두께 50mm 미만일 때 TOFD 자료 표본 간격의 최댓값은?",
     "options": [
       "0.5mm",
       "1mm",
@@ -548,7 +548,7 @@
     "question": "The TOFD principle is based on evaluation of the?\nTOFD의 원칙은 무엇의 평가에 근거하고 있나?",
     "options": [
       "Frequency\n주파수",
-      "Sound attenuation.\n음향특성",
+      "Sound attenuation.\n음파 감쇠",
       "Amplitude of the echo height\n에코높이의 진폭",
       "Diffraction Signals at Crack Edges\n균열 가장자리의 회절신호"
     ],
@@ -563,9 +563,9 @@
     "question": "Probes used for TOFD must deliver the performance:\nTOFD에 쓰는 탐촉자가 갖추어야 할 성능은?",
     "options": [
       "Low Frequency\n저주파수",
-      "High Frequency\n저주파수 고주파수",
+      "High Frequency\n고주파수",
       "Narrow Bandwidth\n좁은 대역폭",
-      "High Bandwidth\n좁은 대역폭 광대역폭"
+      "High Bandwidth\n넓은 대역폭"
     ],
     "answer": 3
   },
@@ -578,9 +578,9 @@
     "question": "In what area TOFD is uncertain?\nTOFD가 불확실한 영역은?",
     "options": [
       "Near surface\n표면 근처",
-      "Far surface\n표면부근 먼 표면",
+      "Far surface\n먼 쪽 표면",
       "Near and Far surface\n가까운 표면과 먼 표면",
-      "In the wall center\n가깝거나 먼 표면 벽 가운데"
+      "In the wall center\n벽 두께 가운데"
     ],
     "answer": 2
   },
