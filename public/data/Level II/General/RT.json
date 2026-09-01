@@ -38,9 +38,9 @@
     "question": "When sharp black bird-foot shaped marks which are known not to correspond with any discontinuities appear at random on radiographs, they are probably caused by:\n불연속과 관계없는 날카롭고, 검고 새 발가락 모양의 표시가 방사선 사진에 무질서하게 나타났다. 이것은 무슨 원인으로 나타난 것인가?",
     "options": [
       "prolonged development in old developer.\n오래된 현상액으로 긴 시간의 현상",
-      "exposure of the film by natural cosmic ray showers during storage\n저장시 자연 우주선에 의한 노출",
+      "exposure of the film by natural cosmic ray showers during storage\n보관 중 자연 우주선에 쬐인 것",
       "static charges caused by friction\n마찰로 인한 정전기",
-      "inadequate rinsing after fixing\n정착후 부당한 세척"
+      "inadequate rinsing after fixing\n정착 뒤 세척이 모자란 것"
     ],
     "answer": 2
   },
@@ -67,7 +67,7 @@
     "source": "RTG-II(A)",
     "question": "Filters used at the port of the X-ray tube:\n엑스선관의 필터는?",
     "options": [
-      "intensity the X-ray beam by contributing secondary radiation\n2차 방사선을 강하게 함으로 엑스선 빔의 강도를 증가시킨다.",
+      "intensify the X-ray beam by contributing secondary radiation\n2차 방사선을 강하게 함으로 엑스선 빔의 강도를 증가시킨다.",
       "filter short wavelength X-ray beams to provide \"softer\" radiation\n짧은 파장의 엑스선 빔을 제거하여 긴 파장의 방사선을 얻는다",
       "provide the most readily adjusted means of modifying X-ray intensity\n엑스선의 강도를 조절할 수 있는 가장 편리한 방법을 제공한다.",
       "filter out \"soft\" radiation to provide a more homogeneous X-ray beam.\n보다 균일한 엑스선 빔을 얻기 위해 긴 파장을 흡수한다."
@@ -99,7 +99,7 @@
     "options": [
       "by absorbing the longer wavelength components of the primary beam.\n일차 방사선의 긴 파장 부분을 흡수함으로",
       "by absorbing the shorter wavelength components of the primary beam\n일차 방사선의 짧은 파장 부분을 흡수함으로",
-      "by absorbing backsettler radiation\n후방 산란 방사선을 흡수함으로",
+      "by absorbing backscatter radiation\n후방 산란 방사선을 흡수함으로",
       "by decreasing the intensity of the beam\n빔의 강도를 약하게 하므로"
     ],
     "answer": 0
@@ -113,7 +113,7 @@
     "question": "Besides servings as a filter, screens of high atomic number such as lead and lead antimony, also:\n납과 같은 높은 원자 번호의 스크린은 필터로서 기능을 하며 또한 무엇을 하는가?",
     "options": [
       "decrease the source to-film distance needed for a proper radiography\n적당한 방사선 사진을 위해서 필요한 선원과 필름간의 거리를 감소시킨다.",
-      "provide some image intensifying action\n상의 감도를 증가시킨다",
+      "provide some image intensifying action\n상을 어느 정도 증감시킨다",
       "permit the use of higher speed film\n보다 빠른 속도의 필름을 사용할 수 있도록 한다.",
       "decrease the graininess in a radiograph\n방사선 사진의 입도를 감소시킨다."
     ],
@@ -125,7 +125,7 @@
     "method": "RT",
     "category": "General",
     "source": "RTG-II(A)",
-    "question": "The range of thickness over which densities are obtained that are satisfactory for interpretation is a measure of the :\n해석하기에 만족스러운 밀도를 얻을 수 있도록 두께 이상의 범위는?",
+    "question": "The range of thickness over which densities are obtained that are satisfactory for interpretation is a measure of the :\n판독하기에 알맞은 사진 농도가 나오는 두께 범위는 무엇을 재는 잣대인가?",
     "options": [
       "a subject contrast of a radiograph\n방사선 사진의 시험물 명암도",
       "sensitivity of a radiograph\n방사선 사진의 감도",
@@ -170,11 +170,11 @@
     "method": "RT",
     "category": "General",
     "source": "RTG-II(A)",
-    "question": "The quantity of radiation which will produce, by means of ionization one electrostatic unit of electricity in 0.001293 grams of dry air in known as:\n이온화 효과에 의해 공기 0.001293속에 만들어지는 전하량이 1 정전단위 일 때 선량을 얼마로 정하는가?",
+    "question": "The quantity of radiation which will produce, by means of ionization one electrostatic unit of electricity in 0.001293 grams of dry air in known as:\n이온화 효과에 의해 건조 공기 0.001293 g 속에 만들어지는 전하량이 1 정전단위 일 때 선량을 얼마로 정하는가?",
     "options": [
-      "1 millicurie\n1 미리큐리",
+      "1 millicurie\n1 밀리큐리",
       "1 gamma\n1 감마",
-      "1 roentgen\n1 렌트겐",
+      "1 roentgen\n1 뢴트겐",
       "1 curie\n1 큐리"
     ],
     "answer": 2
@@ -185,7 +185,7 @@
     "method": "RT",
     "category": "General",
     "source": "RTG-II(A)",
-    "question": "Which of the following isotopes has the longest half-life?\n다음 동위원소중 반감기가 가장 긴 것은?",
+    "question": "Which of the following isotopes has the longest half-life?\n다음 동위원소 가운데 반감기가 가장 긴 것은?",
     "options": [
       "Thulium-170 (Tm-170)",
       "Cobalt-60 (Co 60)",
@@ -200,7 +200,7 @@
     "method": "RT",
     "category": "General",
     "source": "RTG-II(A)",
-    "question": "The primary form of energy conversion when electrons strike a target in an X-ray tube results in the production of:\n전자가 엑스선관내의 표적에 충돌할 때 에너지의 최초의 변환은?",
+    "question": "The primary form of energy conversion when electrons strike a target in an X-ray tube results in the production of:\n전자가 엑스선관내의 표적에 충돌할 때 에너지의 주된 변환은?",
     "options": [
       "primary X-ray\n1차 엑스선",
       "secondary X-rays\n2차 엑스선",
@@ -230,12 +230,12 @@
     "method": "RT",
     "category": "General",
     "source": "RTG-II(A)",
-    "question": "An X-ray tube with small focal spot is considered better than one with a large focal spot when it is desired to obtain:\n적은 초점을 가진 엑스선관은 큰 초점을 가진 것보다 무엇을 얻기에 바람직한가?",
+    "question": "An X-ray tube with small focal spot is considered better than one with a large focal spot when it is desired to obtain:\n작은 초점을 가진 엑스선관은 큰 초점을 가진 것보다 무엇을 얻기에 바람직한가?",
     "options": [
       "greater penetrating power\n큰 투과력",
       "better definition\n좋은 선명도",
-      "less contrast\n낮은 선명도",
-      "greater film density\n필름의 높은 밀도"
+      "less contrast\n낮은 명암도",
+      "greater film density\n필름의 높은 사진 농도"
     ],
     "answer": 1
   },
@@ -249,7 +249,7 @@
     "options": [
       "increase the distance between the radiation source and the object\n선원과 시험물 사이의 거리를 증가한다.",
       "decrease the distance between the object and the film\n시험물과 필름사이의 거리를 감소한다.",
-      "decrease the wavelength of the radiation used\n사용하는 선원의 파장을 감소한다.",
+      "decrease the wavelength of the radiation used\n쓰는 방사선의 파장을 줄인다",
       "increase development time within manufacturer's recommendations.\n제작자의 지시 범위 내에서 현상 시간을 증가한다."
     ],
     "answer": 2
@@ -260,9 +260,9 @@
     "method": "RT",
     "category": "General",
     "source": "RTG-II(A)",
-    "question": "An X-ray tube is rated for a maximum of 250 KVP. This tube may be operated at a maximum of:\n어떤 엑스선관의 최대 250 KVP로 정격 되어 있다. 이관이 최대로 작동할 수 있는 전압은?",
+    "question": "An X-ray tube is rated for a maximum of 250 KVP. This tube may be operated at a maximum of:\n어떤 엑스선관이 최대 250 KVP 로 정격되어 있다. 이 관이 최대로 작동할 수 있는 전압은?",
     "options": [
-      "250,000 volts peak voltage\n250,000V의 피이크 전압",
+      "250,000 volts peak voltage\n250,000V의 피크 전압",
       "250 KV effective voltage\n250KV의 유효전압",
       "250,000,000 Volts rms voltage\n250,000,000 V rms 전압",
       "250 KV average voltage\n250KV의 평균 전압"
@@ -305,7 +305,7 @@
     "method": "RT",
     "category": "General",
     "source": "RTG-II(A)",
-    "question": "In certain cases, it may be advantageous to pack lead shot around a specimen. The purpose for doing this is:\n어떤 경우에는 시험물을 납으로 둘러싸는데 그 목적은?",
+    "question": "In certain cases, it may be advantageous to pack lead shot around a specimen. The purpose for doing this is:\n어떤 경우에는 시험체 둘레에 납 알갱이를 채우는데, 그 목적은?",
     "options": [
       "to prevent movement of the specimen\n시험물의 흔들림 방지",
       "to increase the subject contrast\n시험물의 명암도를 증가",
@@ -324,8 +324,8 @@
     "options": [
       "Cobalt-60 (Co 60)\n코발트-60(Co 60)",
       "220 KVP X-ray tube\n220KVP X선 발생장치",
-      "15 Mev X-ray betatron\n15 Mev X선 베타트론",
-      "electrons from iridium-192\nIr 192부터 나오는 전자"
+      "15 Mev X-ray betatron\n15 MeV X선 베타트론",
+      "electrons from iridium-192\n이리듐-192 에서 나오는 전자"
     ],
     "answer": 2
   },
@@ -335,14 +335,15 @@
     "method": "RT",
     "category": "General",
     "source": "RTG-II(A)",
-    "question": "Low voltage X-ray tubes are generally fitted with windows made of:\n저 전압 엑스선 발생 장치의 창으로서 적합한 재질은?",
+    "question": "Low voltage X-ray tubes are generally fitted with windows made of:\n저전압 엑스선 발생 장치의 창으로서 적합한 재질은?",
     "options": [
       "Plastic\n플라스틱",
       "Glass\n유리",
-      "Beryllium\n베리리움",
+      "Beryllium\n베릴륨",
       "Lead\n납"
     ],
-    "answer": 1
+    "answer": 2,
+    "note": "2026-09-01 : 답을 2번(유리)에서 3번(베릴륨)으로 바로잡았다. 저전압(연질) 엑스선관은 방사선이 잘 빠져나가야 하므로 원자번호가 낮고 흡수가 적은 베릴륨 창을 쓴다. 유리 창은 저전압 연질 엑스선을 많이 흡수한다."
   },
   {
     "id": 24,
@@ -444,7 +445,7 @@
     "options": [
       "source to-object distance increase\n선원과 시험물의 거리 증가",
       "the thickness of the specimen increase\n시험물 두께의 증가",
-      "the size of the focal spot decrease\n선원의 크기가 감소",
+      "the size of the focal spot decrease\n초점 크기가 감소",
       "the thickness of the specimen decrease\n시험물 두께의 감소"
     ],
     "answer": 1
@@ -455,10 +456,10 @@
     "method": "RT",
     "category": "General",
     "source": "RTG-II(A)",
-    "question": "The inherent filtration of an X-ray tube is a function of:\n엑스선관의 고유 여과 작용은 무엇의 기능인가?",
+    "question": "The inherent filtration of an X-ray tube is a function of:\n엑스선관의 고유 여과는 무엇에 따라 달라지는가?",
     "options": [
       "the thickness and composition of the X-ray tube port\n엑스선관의 창의 두께와 성질",
-      "the voltage setting of the instrument\n엑스선 발생 장치의 전원 부",
+      "the voltage setting of the instrument\n장비의 전압 설정",
       "the source-to-object distance\n선원과 시험물의 거리",
       "the material used as a target\n표적으로 사용되는 물질"
     ],
@@ -521,7 +522,7 @@
       "the thickness and density of the material\n물체의 두께와 밀도",
       "the atomic number of the material\n물체의 원자 번호",
       "both 1 and 2 above\n위 1, 2 모두",
-      "neither 1 nor 2\nA, B 모두 아니다."
+      "neither 1 nor 2\n위 1, 2 모두 아니다"
     ],
     "answer": 2
   },
@@ -531,7 +532,7 @@
     "method": "RT",
     "category": "General",
     "source": "RTG-II(A)",
-    "question": "The radiographic absorption of a material will tend to become less dependent upon the composition of the material when:\n물질의 방사선 사진의 흡수는 언제 물질의 혼합에 덜 의존되는가?",
+    "question": "The radiographic absorption of a material will tend to become less dependent upon the composition of the material when:\n물질의 방사선 사진의 흡수는 언제 물질의 조성에 덜 좌우되는가?",
     "options": [
       "the kilovoltage is increased\n전압이 증가할 때",
       "the source-to-film distance is decreased\n선원과 필름간의 거리가 감소될 때",
@@ -548,7 +549,7 @@
     "source": "RTG-II(A)",
     "question": "The formula (milliamperes × time) ÷ distance² is: (M × T) / D²\n(M × T) / D² 공식은 무엇인가?",
     "options": [
-      "used to calculate film gradient\n필름의 명암도 계산에 사용된다.",
+      "used to calculate film gradient\n필름 측사도를 셈하는 데 쓴다",
       "the reciprocity law\n역수 법칙",
       "used to determine radiographic contrast\n방사선 사진의 명암도 결정하는데 사용",
       "the exposure factor\n노출 인자"
@@ -561,7 +562,7 @@
     "method": "RT",
     "category": "General",
     "source": "RTG-II(A)",
-    "question": "The load that can be handled by an X-ray tube focal spot is governed by:\n엑스선과 초점에 의해 조절될 수 있는 부하는?",
+    "question": "The load that can be handled by an X-ray tube focal spot is governed by:\n엑스선관 초점이 견딜 수 있는 부하는 무엇으로 정해지는가?",
     "options": [
       "the composition of the cathode\n음극의 조성",
       "the size of the focal spot and the efficiency of the cooling system of the anode.\n초점의 크기와 양극의 냉각 계통의 효율",
@@ -739,7 +740,7 @@
     "level": "Level II",
     "method": "RT",
     "category": "General",
-    "question": "A densitometer used to measure radiographic film density shall be calibrated at least : (Ref. : ASME Sec.V Art.2)\n사진 농도를 재는 밀도계는 최소 얼마마다 교정해야 하는가? (ASME Sec.V Art.2 기준)",
+    "question": "A densitometer used to measure radiographic film density shall be calibrated at least : (Ref. : ASME Sec.V Art.2)\n사진 농도를 재는 농도계는 최소 얼마마다 교정해야 하는가? (ASME Sec.V Art.2 기준)",
     "options": [
       "every 30 days\n30일마다",
       "every 90 days\n90일마다",
