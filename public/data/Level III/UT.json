@@ -524,7 +524,7 @@
       "4.18mm high x 6.4mm long\n높이 4.18mm × 길이 6.4mm"
     ],
     "answer": 2,
-    "note": "절차서로 확정했다. HIE-NDT-PAUT-P11 9.0 합격기준 「Table 9. Flaw Acceptance Criteria for Welds With Thicknesses Between 13 ㎜ and Less Than 25 ㎜」는 표면결함을 a/t ≤ 0.087, l ≤ 6.4 ㎜ 로 정한다. 두께 24㎜ 는 이 구간이므로 a = 0.087 × 24 = 2.09㎜, 길이 6.4㎜ 다. 원본 답지의 d(4.18㎜)는 두 배 값이고 은행에 있던 b(1.04㎜)는 표 8 의 t=10㎜ 값이다. 오답 보기가 그렇게 만들어져 있다 — ①0.087 은 비(比)를 ㎜ 로 착각한 것.",
+    "note": "절차서로 확정했다. HIE-NDT-PAUT-P11 9.0 합격기준 「Table 9. Flaw Acceptance Criteria for Welds With Thicknesses Between 13 mm and Less Than 25 mm」는 표면결함을 a/t ≤ 0.087, l ≤ 6.4 mm 로 정한다. 두께 24mm 는 이 구간이므로 a = 0.087 × 24 = 2.09mm, 길이 6.4mm 다. 원본 답지의 d(4.18mm)는 두 배 값이고 은행에 있던 b(1.04mm)는 표 8 의 t=10mm 값이다. 오답 보기가 그렇게 만들어져 있다 — ①0.087 은 비(比)를 mm 로 착각한 것.",
     "part": "c"
   },
   {

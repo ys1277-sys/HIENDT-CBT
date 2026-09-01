@@ -383,10 +383,10 @@
     "source": "RTG-II(A)",
     "question": "A cobalt-60 gamma-ray source has an approximate practical thickness limit of:\nCo 60 감마선원의 실용적인 시험물 두께의 한계는?",
     "options": [
-      "2 ½ inches of steel or its equivalent\n2 ½“ 두께의 철",
-      "4 inches of steel or its equivalent\n4“ 두께의 철",
-      "9 inches of steel or its equivalent\n9“ 두께의 철",
-      "11 inches of steel or its equivalent\n11“ 두께의 철"
+      "2 ½ inches of steel or its equivalent\n2 ½\" 두께의 철",
+      "4 inches of steel or its equivalent\n4\" 두께의 철",
+      "9 inches of steel or its equivalent\n9\" 두께의 철",
+      "11 inches of steel or its equivalent\n11\" 두께의 철"
     ],
     "answer": 2
   },

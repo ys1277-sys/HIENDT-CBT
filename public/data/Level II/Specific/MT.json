@@ -148,10 +148,10 @@
     "source": "MTS-II(2020)(A)",
     "question": "Magnetic dry particle examination shall not be done in the surface of part whose temperature exceeds __________.\n제품의 온도가 초과시 건식 자분탐상검사를 수행할 수 없다.",
     "options": [
-      "500 ˚F",
-      "550 ˚F",
-      "600 ˚F",
-      "650 ˚F"
+      "500 °F",
+      "550 °F",
+      "600 °F",
+      "650 °F"
     ],
     "answer": 2,
     "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-MT-P11 (Rev.2) for magnetic particle examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1 & Div.2(2023 Edition).\n(문제는 HIE절차서에 따라 언급한다.)"
@@ -230,10 +230,10 @@
     "source": "MTS-II(2020)(A)",
     "question": "Cleaning for magnetic particle examination shall extend at least ________ inch on each side beyond the area to be examined.\n자분탐상을 위한 세척은 시험될 표면의 양쪽으로 적어도 몇 인치까지 실시해야 하는가?",
     "options": [
-      "1“",
-      "0.5”",
-      "2“",
-      "3”"
+      "1\"",
+      "0.5\"",
+      "2\"",
+      "3\""
     ],
     "answer": 0
   },

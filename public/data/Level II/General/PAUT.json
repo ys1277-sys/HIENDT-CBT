@@ -80,12 +80,12 @@
     "method": "PAUT",
     "category": "General",
     "source": "PAUT General - A 20200317",
-    "question": "A 16/128 PA unit is used to perform a focused inspection, the 1D linear probe has 64 elements, Calculate the maximum limit of the probes focus with no wedge present in the active plane using a 0° compression wave. Frequency : 5MHz / Element width : 0.9mm / Gap between elements : 0.1mm Vs : 3.24㎜/㎲ / Vc : 5.96㎜/㎲\n16/128 PA 장비가 초점 검사를 수행하는 데 사용되며, 64 진동자의 1D 선형 프로브를 사용 한다. 0도 종파를 사용하여 활성 평면에 쐐기가 없는 프로브 포커스의 최대 한계를 계산하 시오.",
+    "question": "A 16/128 PA unit is used to perform a focused inspection, the 1D linear probe has 64 elements, Calculate the maximum limit of the probes focus with no wedge present in the active plane using a 0° compression wave. Frequency : 5MHz / Element width : 0.9mm / Gap between elements : 0.1mm Vs : 3.24mm/μs / Vc : 5.96mm/μs\n16/128 PA 장비가 초점 검사를 수행하는 데 사용되며, 64 진동자의 1D 선형 프로브를 사용 한다. 0도 종파를 사용하여 활성 평면에 쐐기가 없는 프로브 포커스의 최대 한계를 계산하 시오.",
     "options": [
-      "53.7㎜",
-      "98.8㎜",
-      "107.4㎜",
-      "197.5㎜"
+      "53.7mm",
+      "98.8mm",
+      "107.4mm",
+      "197.5mm"
     ],
     "answer": 0
   },
