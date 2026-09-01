@@ -484,7 +484,7 @@
       "If the part is to be radiographed after magnetic particle inspection, residual\nmagnetism may interfere with the electromagnetic radiation spectrum\n자분탐상 후 방사선촬영을 하면 잔류자기가 전자기 방사 스펙트럼을 방해할 수 있다",
       "Residual magnetism may attract chips or small particles in service, causing\ngalling or mechanical wear\n잔류자기가 사용 중 칩이나 작은 입자를 끌어당겨 소착이나 기계적 마모를 일으킬 수 있다",
       "Residual magnetism could interfere with the operation or accuracy of instruments\nplaced on or near the part during service\n잔류자기가 사용 중 부품 위나 근처에 놓인 계기의 작동이나 정확도를 방해할 수 있다",
-      "Residual magnetism can disturb the welding are path on parts to be welded\n잔류자기가 용접할 부품의 아크 경로를 흐트러뜨릴 수 있다"
+      "Residual magnetism can disturb the welding arc path on parts to be welded\n잔류자기가 용접할 부품의 아크 경로를 흐트러뜨릴 수 있다"
     ],
     "answer": 0,
     "part": "a"
