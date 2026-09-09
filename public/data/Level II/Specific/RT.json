@@ -5,7 +5,7 @@
     "method": "RT",
     "category": "Specific",
     "source": "RTS-II(2020)(A)",
-    "question": "The welds that is shown by radiography to have 1/3 inch elongated indication is acceptable, if the thickness of thinner portion of the welds is 2 inch. (Ref.: ASME Sec.Ⅷ Div.1 UW-51,\nSec.Ⅷ Div.2) (2인치 두께의 용접물에서 1/3인치 길이의 연결성 결함은 합격이다.)",
+    "question": "The welds that is shown by radiography to have 1/3 inch elongated indication is acceptable, if the thickness of thinner portion of the welds is 2 inch. (Ref.: ASME Sec.Ⅷ Div.1 UW-51,\nSec.Ⅷ Div.2) (2인치 두께의 용접물에서 1/3인치 길이의 길쭉한 지시는 합격이다.)",
     "options": [
       "True\n맞음",
       "False\n틀림",
@@ -22,7 +22,7 @@
     "method": "RT",
     "category": "Specific",
     "source": "RTS-II(2020)(A)",
-    "question": "In this procedure, lead intensifying screen shall be used. The front and back screen shall be used. The front and back screen shall be used ______ inch thick.\n본 절차서에서, 연박 증감지를 이용토록 되어 있다. 전, 후방 증감지의 두께는 ______ 의 두께가 사용된다",
+    "question": "In this procedure, lead intensifying screen shall be used. The front and back screen shall be used. The front and back screen shall be used ______ inch thick.\n본 절차서에서, 연박 증감지를 이용토록 되어 있다. 전, 후방 증감지의 두께는 ______의 두께를 쓴다",
     "options": [
       "0.05",
       "0.127",
@@ -153,7 +153,7 @@
     "options": [
       "to be considered\n고려한다.",
       "not to be considered\n고려하지 않는다.",
-      "both to be considered and not to be\n고려하지도 안하기도 한다.",
+      "both to be considered and not to be\n고려할 때도 있고 안 할 때도 있다.",
       "all of the above are not correct\n정답 없다."
     ],
     "answer": 1,
@@ -165,7 +165,7 @@
     "method": "RT",
     "category": "Specific",
     "source": "RTS-II(2020)(A)",
-    "question": "The density of the radiograph anywhere through the area of interest shall be between minus ______ % or plus ______ % from the density through the body of the penetrameter.\n방사선 사진의 농도 범위는 투과도계상의 농도를 기준으로 마이너스 ______ % 에서 플러스 % 이어야 한다.",
+    "question": "The density of the radiograph anywhere through the area of interest shall be between minus ______ % or plus ______ % from the density through the body of the penetrameter.\n방사선 사진의 농도 범위는 투과도계상의 농도를 기준으로 마이너스 ______%에서 플러스 ______% 안에 있어야 한다.",
     "options": [
       "30,15",
       "15,30",
@@ -197,7 +197,7 @@
     "method": "RT",
     "category": "Specific",
     "source": "RTS-II(2020)(A)",
-    "question": "For continuous radiographing with X-ray Apparatus, RF-300EGS3, report the radiographing and OFF intervals at a duty cycle of ______ or more?\n모델 RF-300EGS3로써 연속적으로 방사성 투과검사를 하기 위해 얼마 이상의 Duty Cycle을 유지하여야 하는가?",
+    "question": "For continuous radiographing with X-ray Apparatus, RF-300EGS3, report the radiographing and OFF intervals at a duty cycle of ______ or more?\n모델 RF-300EGS3으로 연속적으로 방사선 투과검사를 하기 위해 얼마 이상의 Duty Cycle을 유지하여야 하는가?",
     "options": [
       "1 : 1",
       "1 : 2",
@@ -213,7 +213,7 @@
     "method": "RT",
     "category": "Specific",
     "source": "RTS-II(2020)(A)",
-    "question": "For materials and for welds in pipe and tubes with a nominal outside diameter greater than ______ in, radiographic examination shall be performed for ______ wall viewing only.\n공칭 외경이 ( ) 인치 보다 큰 파이프나 튜브자재 및 용접부에 대한 방사선 사진은 ( ) 벽 보기만 행해야 한다.",
+    "question": "For materials and for welds in pipe and tubes with a nominal outside diameter greater than ______ in, radiographic examination shall be performed for ______ wall viewing only.\n공칭 외경이 ( )인치보다 큰 파이프나 튜브 자재 및 용접부에 대한 방사선 사진은 ( ) 벽 보기만 행해야 한다.",
     "options": [
       "3, double",
       "3-3/4, double",
@@ -231,7 +231,7 @@
     "source": "RTS-II(2020)(A)",
     "question": "Based on the acceptance standards given in the ASME Sec.I, PW-51, which of the following would cause the weldment to be rejected?\nASME Sec.I, PW-51의 판정기준에 따라, 다음 중 불합격인 용접부는?",
     "options": [
-      "Any group of aligned indications that have an aggregate length less than 1/2t in a length of 12t.\n12t 길이내에서 동일선상에 군집된 지시들의 합계길이가 1/2t 보다 작을 때",
+      "Any group of aligned indications that have an aggregate length less than 1/2t in a length of 12t.\n12t 길이 안에서 같은 선상에 모인 지시의 합계 길이가 1/2t보다 작을 때",
       "A slag inclusion 1/5inch in length in a weldment with a thickness of 1/2inch.\n두께가 1/2인치인 용접부에서 길이가 1/5인치인 슬래그 개재물",
       "A slag inclusion 1/2inch in length in a weldment with a thickness of 2inch.\n두께가 2인치인 용접부에서 길이가 1/2인치인 슬래그 개재물",
       "All of the above are rejectable.\n위 모두 불합격"
@@ -261,7 +261,7 @@
     "method": "RT",
     "category": "Specific",
     "source": "RTS-II(2020)(A)",
-    "question": "The surface of the quality grade PSL2 is inspected by RT. A round indication of 1/4in.(6mm) appeared. Is it acceptable?\n품질등급 PSL2 용접부(두께 20mm)를 RT검사할 때 6mm의 슬래그가 나타났다 합격인가?",
+    "question": "The surface of the quality grade PSL2 is inspected by RT. A round indication of 1/4in.(6mm) appeared. Is it acceptable?\n품질등급 PSL2 용접부(두께 20mm)를 RT 검사할 때 6mm 슬래그가 나타났다. 합격인가?",
     "options": [
       "Accept\n합격",
       "Reject\n불합격",
@@ -294,7 +294,7 @@
     "method": "RT",
     "category": "Specific",
     "source": "RTS-II(2020)(A)",
-    "question": "What is checked of the pigtail female?\n피그테일 연결부위는 무엇으로 점검되어지나?",
+    "question": "What is checked of the pigtail female?\n피그테일 연결부는 무엇으로 점검하는가?",
     "options": [
       "NO-GO gauge\nNO-GO 게이지",
       "Connector\n연결부",
@@ -309,7 +309,7 @@
     "method": "RT",
     "category": "Specific",
     "source": "RTS-II(2020)(A)",
-    "question": "It is necessary to enclose all radioactive isotopes for ( ) reasons.\n방사성 동위원소의 밀봉은 무슨 이유 때문에 필요하다.",
+    "question": "It is necessary to enclose all radioactive isotopes for ( ) reasons.\n방사성 동위원소를 밀봉하는 까닭은 무엇인가?",
     "options": [
       "Safety\n안전",
       "Moving\n이동",
@@ -324,7 +324,7 @@
     "method": "RT",
     "category": "Specific",
     "source": "RTS-II(2020)(A)",
-    "question": "The RT film showed a slag inclusion of 2 x 15 mm. Is it acceptable?\n2X15mm 크기의 슬래그가 투과사진에 나타났다. 합격인가?",
+    "question": "The RT film showed a slag inclusion of 2 x 15 mm. Is it acceptable?\n2×15mm 크기의 슬래그가 투과사진에 나타났다. 합격인가?",
     "options": [
       "Accept\n합격",
       "Reject\n불합격",

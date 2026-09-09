@@ -50,11 +50,11 @@
     "method": "TOFD",
     "category": "Specific",
     "source": "TOFDSpec-II-A-type(2014)",
-    "question": "A shift of the backwall arrival time to an earlier arrival would be indicative of ______.\n이른 도착으로 backwall 도착 시간의 이동은 어떤 결함인가?",
+    "question": "A shift of the backwall arrival time to an earlier arrival would be indicative of ______.\nbackwall 도착 시간이 앞당겨졌다면 어떤 결함을 뜻하는가?",
     "options": [
-      "Root erosion\n루트부식",
+      "Root erosion\n루트 부식",
       "IP\n용입불량",
-      "Concave root\n오목루트",
+      "Concave root\n오목 루트",
       "Any of the above\n상기 모두"
     ],
     "answer": 3
@@ -84,7 +84,7 @@
     "options": [
       "When the flaw is IP\n결함이 IP인 경우",
       "When the flaw is LF\n결함이 LF인 경우",
-      "When the upper and lower tip signals are not resolved\n상부 또는 하부 끝단부 신호가 분석되지 않을 때",
+      "When the upper and lower tip signals are not resolved\n위·아래 끝단 신호가 분해되지 않을 때",
       "Never, TOFD is always the best option for sizing\n없다, TOFD는 항상 크기 측정에 최고의 옵션이다."
     ],
     "answer": 2
@@ -97,10 +97,10 @@
     "source": "TOFDSpec-II-A-type(2014)",
     "question": "When viewing a TOFD image from a single zone TOFD setup, what would cause the backwall signal to be smaller than the lateral wave?\n하나의 zone TOFD 설정에서 TOFD 이미지를 볼 때, backwall 신호가 lateral wave보다 더 작은 원인은 무엇인가?",
     "options": [
-      "Use of a beam with refracted angle less than 60°\n굴절각이 60°보다 적은 각도의 빔 사용",
+      "Use of a beam with refracted angle less than 60°\n굴절각이 60°보다 작은 빔 사용",
       "PCS too small\nPCS가 너무 작음",
       "PCS too large\nPCS가 너무 큼",
-      "both 1 and 2\na,b 둘 다"
+      "both 1 and 2\n1번과 2번 둘 다"
     ],
     "answer": 1
   },
@@ -142,7 +142,7 @@
     "source": "TOFDSpec-II-A-type(2014)",
     "question": "What aspect of TOFD incorrect setup would cause the Backwall signal to be distorted?\nTOFD 어느 부분의 잘못된 설정은 backwall 신호 왜곡의 원인이 되는가?",
     "options": [
-      "Use of a beam with refracted angle less than 60°\n굴절각이 60°보다 적은 각도의 빔 사용",
+      "Use of a beam with refracted angle less than 60°\n굴절각이 60°보다 작은 빔 사용",
       "PCS too small\nPCS가 너무 작음",
       "PCS too large\nPCS가 너무 큼",
       "Testing at temperature of 80℃\n80℃의 검사 온도"
@@ -158,7 +158,7 @@
     "question": "When performing a TOFD inspection on the long seam of cylindrical vessel with the probes positioned either side of the weld on the ID surface, what correction for depth is required if a flaw is detected?\n원통형 용기의 롱심 부분을 ID 표면의 용접부 양 쪽에 프로브를 배치하여 TOFD 검사를 수행할 때, 결함이 검출된다면, 깊이에 대한 어떤 보정이 요구되나?",
     "options": [
       "The flaw relative to the vessel surface must be decreased by the probe elevations\n프로브 높이에 의해 용기 표면에서 결함은 상대적으로 감소되어야 한다.",
-      "The flaw relative to the vessel surface must be increased by the probe elevations\n프로브 높이에 의해 용기 표면에서 결함은 상대적으로 증가 되어야 한다.",
+      "The flaw relative to the vessel surface must be increased by the probe elevations\n프로브 높이에 의해 용기 표면에서 결함은 상대적으로 증가되어야 한다.",
       "The flaw depth calculated is not affected by the geometry\n계산된 결함 깊이는 형상에 영향을 받지 않는다.",
       "It is not possible to correct for this geometric effect\n형상의 영향에 대한 보정은 가능하지 않다."
     ],
@@ -173,7 +173,7 @@
     "source": "TOFDSpec-II-A-type(2014)",
     "question": "What aspect of instrument linearity is carried out on ultrasonic systems used for TOFD?\nTOFD에서 사용되는 초음파 시스템에서 직선성은 장비의 어떤 면에서 나타나는가?",
     "options": [
-      "Amplitude control\n증폭기",
+      "Amplitude control\n진폭 조정",
       "Screen height\n화면 높이",
       "Timebase\n시간축",
       "All of the above\n상기 모두"
@@ -204,9 +204,9 @@
     "question": "Uncertainties in timing, PCS and sound velocity provide uncertainties in TOFD determination of( ).\ntiming, PCS 그리고 음파 속도의 불확실성은 TOFD 판독의 어떤 불확실성을 제공하나?",
     "options": [
       "Indication depth\n지시 깊이",
-      "Indication amplitude\n결함 깊이 결함 진폭",
+      "Indication amplitude\n지시 진폭",
       "Indication phase\n지시의 위상",
-      "Refracted angle\n결함 상 반사된 각도"
+      "Refracted angle\n굴절각"
     ],
     "answer": 0
   },
@@ -216,11 +216,11 @@
     "method": "TOFD",
     "category": "Specific",
     "source": "TOFDSpec-II-A-type(2014)",
-    "question": "When a Lateral wave is suddenly shifted later in time and the backwall is unperturbed. What is likely origin of the signal change?\nlateral wave가 시간축에서 갑자기 위치 이동되면 backwall은 교란된다. 신호 변화의 원인은 무엇인가?",
+    "question": "When a Lateral wave is suddenly shifted later in time and the backwall is unperturbed. What is likely origin of the signal change?\nlateral wave가 시간축에서 갑자기 뒤로 밀리는데 backwall은 교란되지 않을 때, 신호 변화의 원인은 무엇인가?",
     "options": [
       "IP\n용입불량",
       "Misalignment\n정렬불량",
-      "Surface breaking flaw\n표면에 깨진결함",
+      "Surface breaking flaw\n표면개구 결함",
       "Porosity\n기공"
     ],
     "answer": 2
@@ -388,7 +388,7 @@
     "method": "TOFD",
     "category": "Specific",
     "source": "TOFDSpec-II-A-type(2014)",
-    "question": "ASME Code Case 2235-10 describes that a qualification block must be used to qualify the TOFD written procedure for weld inspection as a minimum the block shall contain .\nASME Code Case 2235-10에서 인정시험편이 용접부 검사에 대해 작성된 TOFD 절차서를 인증하는데, 인정 시험편은 최소한 무엇을 포함하게 언급되나?",
+    "question": "ASME Code Case 2235-10 describes that a qualification block must be used to qualify the TOFD written procedure for weld inspection as a minimum the block shall contain .\nASME Code Case 2235-10에서 용접부 검사용 TOFD 절차서를 인정하려면 인정 시험편을 써야 한다고 규정한다. 시험편이 최소한 담아야 하는 것은?",
     "options": [
       "2 flaws on the OD or ID surface and 1 subsurface flaw if access to both sides of the block.\n시험편 양쪽에 접근하는 경우 OD 또는 ID 표면의 2개 결함과 1개의 표면하 결함",
       "2 flaws on the OD surface and 1 flaw on the ID surface\nOD 표면의 2개 결함과 ID 표면의 1개 결함",
@@ -453,8 +453,8 @@
     "question": "What is NOT a recommended requirement of probes used for TOFD?\nTOFD에 사용되는 프로브의 권장 요구 사항이 아닌 것은?",
     "options": [
       "Matched size/frequency (and usually angle) for Tx/Rx\n송수신 탐촉자의 크기/주파수(각도)가 일치해야 한다.",
-      "Wide divergence\n넓은 빔퍼짐",
-      "highly damped (broadband)\n높은 감쇠(광대역)",
+      "Wide divergence\n넓은 빔 퍼짐",
+      "highly damped (broadband)\n댐핑이 큰 것(광대역)",
       "Built-in electrical impedance matching circuits\n내장된 전기 임피던스 정합회로"
     ],
     "answer": 3,

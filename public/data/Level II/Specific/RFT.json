@@ -5,7 +5,7 @@
     "method": "RFT",
     "category": "Specific",
     "source": "RFTS-II.hwp",
-    "question": "Nonmetallic solid material entrapped in weld metal or between weld metal and base metal is called\n용접금속이나 용접금속과 모재금속 사이에 비금속 고체 물질이 갇혀있는 것을 무엇이라 하는가?",
+    "question": "Nonmetallic solid material entrapped in weld metal or between weld metal and base metal is called\n용접금속이나 용접금속과 모재금속 사이에 비금속 고체 물질이 갇혀 있는 것을 무엇이라 하는가?",
     "options": [
       "Slag\n슬래그",
       "Porosity\n기공",
@@ -21,7 +21,7 @@
     "method": "RFT",
     "category": "Specific",
     "source": "RFTS-II.hwp",
-    "question": "Large porosity, pipe and nonmetallic inclusions in slabs or billets are flattened and spread out during the rolling and forging processes. This discontinuity is called\n긴 기포로, 압연이나 단조 공정 중에 철판이나 빌렛 속에서 파이프와 비금속 개재물이 평평해지고 넓혀지게 된 것, 이 불연속을 무엇이라 하는가?",
+    "question": "Large porosity, pipe and nonmetallic inclusions in slabs or billets are flattened and spread out during the rolling and forging processes. This discontinuity is called\n슬래브나 빌릿 속의 큰 기공·파이프·비금속 개재물이 압연이나 단조를 거치며 납작하게 퍼진 것을 무엇이라 하는가?",
     "options": [
       "Slag inclusion\n슬래그 개재물",
       "Lamination\n라미네이션",
@@ -85,7 +85,7 @@
     "method": "RFT",
     "category": "Specific",
     "source": "RFTS-II.hwp",
-    "question": "Who shall be evaluation of \"continuing satisfactory performances record\"?\n\"연속적인 만족스런 수행 기록\"의 평가는 누가 하는가?",
+    "question": "Who shall be evaluation of \"continuing satisfactory performances record\"?\n\"연속적인 만족스러운 수행 기록\"의 평가는 누가 하는가?",
     "options": [
       "Level Ⅰ\nLevel Ⅰ 자격자",
       "Level Ⅱ\nLevel Ⅱ 자격자",
@@ -119,10 +119,10 @@
     "source": "RFTS-II.hwp",
     "question": "What kind of vision test?\n시력 검사의 종류는 무엇인가?",
     "options": [
-      "Near vision acuity only\n근거리시력만",
-      "Near vision acuity, Color vision\n근거리시력, 색맹",
-      "Near vision acuity, Color vision, shade of gray\n근거리시력, 색맹, 회색음영 구분",
-      "Far vision acuity, Color vision\n원거리시력, 색맹"
+      "Near vision acuity only\n근거리 시력만",
+      "Near vision acuity, Color vision\n근거리 시력, 색맹",
+      "Near vision acuity, Color vision, shade of gray\n근거리 시력, 색맹, 회색음영 구분",
+      "Far vision acuity, Color vision\n원거리 시력, 색맹"
     ],
     "answer": 2,
     "groupNote": "* Answers to questions 5 through 8 may use the supplement QM Procedure (HIE-QP-E01)\n(5번부터 8번까지 품질경영 절차서 중 HIE-QP-E01에 관한 질문이다.)"
@@ -151,10 +151,10 @@
     "source": "RFTS-II.hwp",
     "question": "In the ASME Sec. V, Art. 17, what is not a required capability in RFT equipment?\nASME Sec. V, Art.17에서, RFT 장비에 필요한 성능이 아닌 것은?",
     "options": [
-      "capable of operating in the absolute or differential mode\n절대모드 또는 차동모드에서 운용 능력",
+      "capable of operating in the absolute or differential mode\n절대 모드 또는 차동 모드에서 운용 능력",
       "a format suitable for evaluation and archival storage\n데이터 평가 및 저장에 적절한 형태로 기록하는 장치",
-      "displaying signals shall be on a Voltage Plane\n신호 표시는 전압평면으로 해야 한다",
-      "can be set to three or more multi-channel frequency\n3채널 이상의 다중주파수 설정 가능"
+      "displaying signals shall be on a Voltage Plane\n신호 표시는 전압 평면으로 해야 한다",
+      "can be set to three or more multi-channel frequency\n3채널 이상의 다중 주파수 설정 가능"
     ],
     "answer": 3,
     "groupNote": "※ The following questions (9-17) refer to HIE procedure, HIE-NDT-ET-P11(Rev.2) for Remote Field Test of heat exchanger tube in accordance with ASME Sec. V Code, 2023 Edition.\n(문제 9-17은 ASME Sec. V 규격 2023 Edition에 따른 열교환기 튜브의 원격장 시험 절차서 HIE-NDT-ET-P11(Rev.2)에 관한 것이다.)"
@@ -165,7 +165,7 @@
     "method": "RFT",
     "category": "Specific",
     "source": "RFTS-II.hwp",
-    "question": "In the ASME Sec. V, Art.17, what kind of discontinuities in pit reference tube?\nASME Sec. V, Art.17에서, 대비시편 튜브의 불연속 종류는?",
+    "question": "In the ASME Sec. V, Art.17, what kind of discontinuities in pit reference tube?\nASME Sec. V, Art.17에서, 대비 시험편 튜브의 불연속 종류는?",
     "options": [
       "100% through hole\n100% 관통 구멍",
       "50% flat bottom hole of tube wall from the OD\n외경으로부터 튜브 두께의 50%에 해당하는 평저공",
@@ -182,7 +182,7 @@
     "method": "RFT",
     "category": "Specific",
     "source": "RFTS-II.hwp",
-    "question": "In the ASME Sec. V, Art. 17, how much set the phase angle for through hole of reference tube on system setting and calibration?\n시스템 설정 및 교정 시 대비시편의 관통홀에 대한 위상각은 얼마로 설정하는가?",
+    "question": "In the ASME Sec. V, Art. 17, how much set the phase angle for through hole of reference tube on system setting and calibration?\n시스템 설정 및 교정 시 대비 시험편의 관통홀에 대한 위상각은 얼마로 설정하는가?",
     "options": [
       "40°",
       "90°",
@@ -268,7 +268,7 @@
     "source": "RFTS-II.hwp",
     "question": "In the ASME Sec. V, Art.17, what is not necessarily required to be included in the test report?\n검사 보고서에 반드시 포함되어야 할 사항이 아닌 것은?",
     "options": [
-      "owner, location, type, serial number, and identification of component examined\n검사대상 기기의 소유자, 위치, 형태, 일련번호 및 식별정보",
+      "owner, location, type, serial number, and identification of component examined\n검사 대상 기기의 소유자, 위치, 형태, 일련번호 및 식별정보",
       "size, wall thickness, material type, and configuration of installed tubes\n튜브의 크기, 두께, 재료형태 및 구성",
       "tube numbering system\n튜브번호 부여 체계",
       "certificate level and certificate issue date of inspector\n검사자의 자격 및 자격 취득일"
@@ -282,7 +282,7 @@
     "method": "RFT",
     "category": "Specific",
     "source": "RFTS-II.hwp",
-    "question": "Separate each signal in the following voltage plane display (ASME Sec. V, Art.17, Fig. T-1763.1(b))\n다음 전압평면 표시에서 각 신호를 구분하시오.",
+    "question": "Separate each signal in the following voltage plane display (ASME Sec. V, Art.17, Fig. T-1763.1(b))\n다음 전압 평면 표시에서 각 신호를 구분하시오.",
     "options": [
       "① 20% groove  ② through hole  ③ TSP\n① 20% 홈 ② 관통 구멍 ③ 관지지판(TSP)",
       "① through hole  ② TSP  ③ 20% groove\n① 관통 구멍 ② 관지지판(TSP) ③ 20% 홈",

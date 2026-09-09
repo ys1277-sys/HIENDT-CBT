@@ -85,12 +85,12 @@
     "method": "VT",
     "category": "Specific",
     "source": "VTS-II(2020)(A)",
-    "question": "Which of the following should be noted on the examination report of a surface visual examination:\n표면 육안검사의 시험기록은 다음 사항에 따른다.",
+    "question": "Which of the following should be noted on the examination report of a surface visual examination:\n표면 육안검사 기록에 적어야 할 것은?",
     "options": [
-      "procedure used to perform examination\n절차서대로 시험을 수행한다",
-      "equipment used during the examination\n장비는 시험하는 동안 사용된다",
-      "examiner's name and level of certification\n검사자의 이름과 인증서의 레벨",
-      "all of the above would be noted on the report\n위의 모든 사항이 기록지에 포함된다"
+      "procedure used to perform examination\n검사에 쓴 절차서",
+      "equipment used during the examination\n검사하는 동안 쓴 장비",
+      "examiner's name and level of certification\n검사자의 이름과 자격 등급",
+      "all of the above would be noted on the report\n위의 모두를 기록지에 적는다"
     ],
     "answer": 3,
     "groupNote": "* Question pertain to requirement in B & PV Code. Sect V. 2023 Edition.\n(다음 문제는 ASME B & PV Code Sec.Ⅴ 2023 Edition 의 요구사항에 따라 답하시오.)"
@@ -101,12 +101,12 @@
     "method": "VT",
     "category": "Specific",
     "source": "VTS-II(2020)(A)",
-    "question": "Which of the following statements related to fiberscope is not true?\n파이버스코프와 관계된 제시에서 사실이 아닌 것은?",
+    "question": "Which of the following statements related to fiberscope is not true?\n파이버스코프에 대한 설명 가운데 사실이 아닌 것은?",
     "options": [
-      "the image guide is a coherent bundle\n상지침은 간섭다발로 되어있다.",
-      "the light guide is a coherent bundle\n빛의 지침은 간섭다발로 되어있다.",
-      "a diopter is used to adjust difference in eyesight\n디옵터는 시력차이를 바로잡아준다.",
-      "the fibers are generally about 30 microns each in diameter\n섬유는 일반적으로 각 직경내에서 30마이크론을 갖는다."
+      "the image guide is a coherent bundle\n상 도광(image guide)은 정렬 다발이다.",
+      "the light guide is a coherent bundle\n광 도광(light guide)은 정렬 다발이다.",
+      "a diopter is used to adjust difference in eyesight\n디옵터는 시력 차이를 바로잡아 준다.",
+      "the fibers are generally about 30 microns each in diameter\n섬유 한 올의 지름은 보통 30마이크론쯤이다."
     ],
     "answer": 1,
     "groupNote": "* Questions pertain to visual examination equipment.\n(다음 문제는 육안검사 장비에 관한 것이다.)"
@@ -117,12 +117,12 @@
     "method": "VT",
     "category": "Specific",
     "source": "VTS-II(2020)(A)",
-    "question": "Which of the following surface texture features may be \"felt\" with the fingernail?\n손톱으로 느낄수 있는 표면 조직의 특성은 다음 중 어느 것인가?",
+    "question": "Which of the following surface texture features may be \"felt\" with the fingernail?\n손톱으로 느낄 수 있는 표면 조직의 특성은 다음 중 어느 것인가?",
     "options": [
       "roughness\n거칠기",
-      "surface flaws\n표면홈",
-      "waviness\n파동적인",
-      "profile\n측면도"
+      "surface flaws\n표면 흠",
+      "waviness\n굴곡(waviness)",
+      "profile\n단면 곡선(profile)"
     ],
     "answer": 0,
     "groupNote": "* Questions pertain to visual examination equipment.\n(다음 문제는 육안검사 장비에 관한 것이다.)"
@@ -149,10 +149,10 @@
     "method": "VT",
     "category": "Specific",
     "source": "VTS-II(2020)(A)",
-    "question": "A standard commercially available weld fillet gage may be used to verify all the following features except :\n필렛 용접게이지는 다음 특징을 제외하고 모든 것을 입증해야 한다.",
+    "question": "A standard commercially available weld fillet gage may be used to verify all the following features except :\n상용 필렛 용접 게이지로 확인할 수 없는 것은?",
     "options": [
       "concavity\n오목함",
-      "leg size\n구간크기",
+      "leg size\n각장(leg size)",
       "convexity\n볼록함",
       "fillet weld width\n필렛 용접부 폭"
     ],
@@ -166,7 +166,7 @@
     "method": "VT",
     "category": "Specific",
     "source": "VTS-II(2020)(A)",
-    "question": "Translucent visual examination is a supplement of visual examination.\n반투명 육안 검사는 어떤 육안 검사의 부록인가?",
+    "question": "Translucent visual examination is a supplement of visual examination.\n반투명 육안검사는 어떤 육안검사를 보조하는가?",
     "options": [
       "direct\n직접",
       "remote\n원격",
@@ -199,7 +199,7 @@
     "method": "VT",
     "category": "Specific",
     "source": "VTS-II(2020)(A)",
-    "question": "Which of following parts of Level I and Level Ⅱ examinations shall be written?\nLevel I과 II 시험중 서면시험은?",
+    "question": "Which of following parts of Level I and Level Ⅱ examinations shall be written?\nLevel Ⅰ과 Ⅱ 시험 가운데 서면시험으로 치르는 것은?",
     "options": [
       "the general and specific\n일반과 전문",
       "the general and practical\n일반과 실기",
@@ -231,7 +231,7 @@
     "method": "VT",
     "category": "Specific",
     "source": "VTS-II(2020)(A)",
-    "question": "Chevrons may occur in :\n갈매기모양의 결함이 발생될 수 있는 재료는?",
+    "question": "Chevrons may occur in :\n갈매기 모양의 결함이 발생될 수 있는 재료는?",
     "options": [
       "plate\n판재",
       "weldments\n용접물",
@@ -246,7 +246,7 @@
     "method": "VT",
     "category": "Specific",
     "source": "VTS-II(2020)(A)",
-    "question": "is usually at the initiation or completion of welds.\n용접의 시작 또는 끝에서 생기는 결함은",
+    "question": "is usually at the initiation or completion of welds.\n용접의 시작이나 끝에서 생기는 결함은?",
     "options": [
       "crater cracks\n크레이터 균열",
       "blowholes\n블로홀",
@@ -277,7 +277,7 @@
     "method": "VT",
     "category": "Specific",
     "source": "VTS-II(2020)(A)",
-    "question": "Which of the following is wrong requirement of ASME Sec.III.NF-5210 class 1 support welds?\n다음 ASME Sec.III.NF-5210 class 1 support welds에 대한 요건 중 틀린것은 어떤 것인가?",
+    "question": "Which of the following is wrong requirement of ASME Sec.III.NF-5210 class 1 support welds?\n다음 ASME Sec.III.NF-5210 class 1 support welds에 대한 요건 가운데 틀린 것은 어떤 것인가?",
     "options": [
       "All full penetration butt welded joints in primary members shall be examined by radiographic method.\n1차 부재의 완전 용입 맞대기 용접부는 방사선투과검사를 해야 한다.",
       "The exposed ends of welds shall be examined by penetrant method.\n용접부의 노출 끝단부는 침투 탐상 검사를 해야 한다.",
@@ -293,12 +293,12 @@
     "method": "VT",
     "category": "Specific",
     "source": "VTS-II(2020)(A)",
-    "question": "Which of the following is wrong requirement for acceptability of undercuts in accordance with ASME Sec.III.NF-5000?\n다음 ASME Sec.III.NF-5000에 따른 합격 가능한 언더컷 중 틀린것은 어떤 것인가?",
+    "question": "Which of the following is wrong requirement for acceptability of undercuts in accordance with ASME Sec.III.NF-5000?\n다음 ASME Sec.III.NF-5000에 따른 합격 가능한 언더컷 가운데 틀린 것은 어떤 것인가?",
     "options": [
       "For material 3/8in. and less nominal thickness, undercut depth of 1/32in. on one side of the member for the full length of the weld.\n호칭 두께가 3/8인치 이하인 재료에 대해서, 용접부 전 길이에 대해 한쪽에서 언더컷 깊이가 1/32인치인 경우.",
-      "For material 3/8in. and less nominal thickness, undercut depth 1/32in. on one side for one-half the length of the weld, and 1/16in. for one-fourth the length of the weld on the same side of the member\n호칭 두께가 3/8인치 이하인 재료에 대해서, 용접부 길이의 1/2에 대해서는 1/32인치 이고, 같은 쪽에 있는 언더컷은 용접부 길이의 1/4에 대해 1/16인치인 경우.",
-      "When either welds or undercut exist only on one side of the member or are not in the same plan, the allowable undercut depth of 1/32in. may be increased to 1/8in. for the full length of the weld.\n부재의 같은면이 아닌 한쪽면에 용접부나 언더컷이 존재할 경우, 용접부의 전 길이에 대해서 허용 가능한 언더컷 깊이는 1/32인치에서 1/8인치로 증가 시켜도 된다.",
-      "For material greater than 3/8in. nominal thickness, undercut depth of 1/32in. for the full length of the weld and 1/16in. for one-fourth the length of the weld on both sides of the members.\n호칭 두께가 3/8인치 보다 큰 재료에 대해서, 용접부의 전 길이에 대해 부재의 양쪽면에 있는 언더컷의 깊이가 1/32인치. 또는 용접부길이의 1/4에 대해 부재의 양쪽면에 있는 언더컷의 깊이가 1/16인치 인 경우."
+      "For material 3/8in. and less nominal thickness, undercut depth 1/32in. on one side for one-half the length of the weld, and 1/16in. for one-fourth the length of the weld on the same side of the member\n호칭 두께가 3/8인치 이하인 재료에 대해서, 용접부 길이의 1/2에 대해서는 1/32인치이고, 같은 쪽에 있는 언더컷은 용접부 길이의 1/4에 대해 1/16인치인 경우.",
+      "When either welds or undercut exist only on one side of the member or are not in the same plan, the allowable undercut depth of 1/32in. may be increased to 1/8in. for the full length of the weld.\n부재의 같은 면이 아닌 한쪽 면에 용접부나 언더컷이 존재할 경우, 용접부의 전 길이에 대해서 허용 가능한 언더컷 깊이는 1/32인치에서 1/8인치로 늘려도 된다.",
+      "For material greater than 3/8in. nominal thickness, undercut depth of 1/32in. for the full length of the weld and 1/16in. for one-fourth the length of the weld on both sides of the members.\n호칭 두께가 3/8인치보다 큰 재료에 대해서, 용접부의 전 길이에 대해 부재의 양쪽 면에 있는 언더컷의 깊이가 1/32인치. 또는 용접부 길이의 1/4에 대해 부재의 양쪽 면에 있는 언더컷의 깊이가 1/16인치인 경우."
     ],
     "answer": 2,
     "groupNote": "* Questions pertain to requirement in B & PV Code, Sec Ⅲ 2023 Edition.\n(다음 문제는 ASME B & PV Code Sec.Ⅲ 2023 Edition 의 요구사항에 따라 답하시오.)"
@@ -311,10 +311,10 @@
     "source": "VTS-II(2020)(A)",
     "question": "Which of the following is wrong acceptance standards of visual examination for fillet and groove welds in accordance with ASME Sec.III.NF-5000?\n다음 중 ASME Sec.III.NF-5000에 따른 필렛 및 홈 용접부의 육안검사 합격기준으로 틀린 것은?",
     "options": [
-      "Only surface porosity whose major surface dimension exceeds 1/16in. shall be considered relevant.\n주 표면치수가 1/16인치를 초과하는 표면 기공들만 관련 지시로 간주한다.",
-      "Ten or more rounded indications in any 6sq.in. of surface with the major dimension of this area not to exceed 6in. are unacceptable.\n길이가 6인치를 초과하지 않는 6제곱인치 영역에 10개 이상의 원형 지시는 불합격 이다.",
+      "Only surface porosity whose major surface dimension exceeds 1/16in. shall be considered relevant.\n주 표면치수가 1/16인치를 초과하는 표면 기공만 관련 지시로 간주한다.",
+      "Ten or more rounded indications in any 6sq.in. of surface with the major dimension of this area not to exceed 6in. are unacceptable.\n길이가 6인치를 초과하지 않는 6제곱인치 영역에 10개 이상의 원형 지시는 불합격이다.",
       "The sum of diameters of random porosity exceeds 3/8in. in any linear inch of weld or 3/4in. in any 12in. of weld are unacceptable.\n임의로 분포된 기공의 지름의 합이 용접부의 임의 선상에서 3/8인치를 초과하거나 용접부의 임의 선상 12인치에서 3/4인치를 초과하는 경우는 불합격이다.",
-      "Four or more pores are aligned and the pores are separated by 1/16in. or less, edge to edge are unacceptable.\n4개 이상의 기포들이 정렬되어 있고 각각의 가장 자리사이의 간격이 1/16인치 이하로 분리 되어있는 경우는 불합격이다."
+      "Four or more pores are aligned and the pores are separated by 1/16in. or less, edge to edge are unacceptable.\n기포 4개 이상이 정렬되어 있고 각 가장자리 사이의 간격이 1/16인치 이하로 떨어져 있는 경우는 불합격이다."
     ],
     "answer": 1,
     "groupNote": "* Questions pertain to requirement in B & PV Code, Sec Ⅲ 2023 Edition.\n(다음 문제는 ASME B & PV Code Sec.Ⅲ 2023 Edition 의 요구사항에 따라 답하시오.)"
@@ -343,8 +343,8 @@
     "source": "VTS-II(2020)(A)",
     "question": "Which one of the following would not be rejectable for B & PV Code Sec.Ⅲ. Subsection.NG welds?\nB & PV Code Sec.Ⅲ. Subsection.NG 용접부에 불합격이 아닌 경우는?",
     "options": [
-      "a crack of 1/16\" long\n1/16\"긴 크랙",
-      "two 1/32\" diameter rounded indications separated by 1/16\"\n1/16\"에 만큼 떨어진 직경이 1/32\"인 두 개의 원형 지시",
+      "a crack of 1/16\" long\n길이 1/16\" 균열",
+      "two 1/32\" diameter rounded indications separated by 1/16\"\n1/16\" 떨어진, 지름 1/32\"인 두 개의 원형 지시",
       "a rounded indication of 1/4\" diameter\n직경 1/4\"의 원형 지시",
       "weld undercut 1/8\" deep\n언더컷의 1/8\" 깊이"
     ],
@@ -357,10 +357,10 @@
     "method": "VT",
     "category": "Specific",
     "source": "VTS-II(2020)(A)",
-    "question": "Weld area examination shall include the weld and adjacent base metal for at least ( ) beyond each edge of the weld.\n용접부 검사는 용접비드를 포함하고 적어도 ______에 대한 인접한 베이스 메탈은 용접부 각 꼭지점을 초과한다.",
+    "question": "Weld area examination shall include the weld and adjacent base metal for at least ( ) beyond each edge of the weld.\n용접부 검사는 용접부와, 그 양쪽 가장자리 바깥으로 적어도 ______까지의 모재를 포함해야 한다.",
     "options": [
       "one inch\n1인치",
-      "one wall thickness\n벽두께",
+      "one wall thickness\n벽 두께",
       "1/2 inch\n1/2인치",
       "one weld bead width\n용접부 폭"
     ],

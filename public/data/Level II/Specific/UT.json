@@ -21,7 +21,7 @@
     "method": "UT",
     "category": "Specific",
     "source": "UTS-II(2020)(A)",
-    "question": "Acceptance standard shall be used ______.\n합격기준은 을 따른다",
+    "question": "Acceptance standard shall be used ______.\n합격기준은 무엇을 따르는가?",
     "options": [
       "ASME Sec Ⅲ. NB 2500",
       "ASME Sec Ⅲ. NB 5000",
@@ -90,7 +90,7 @@
       "reference\n참고",
       "scanning\n탐상",
       "all of above\n위 모두",
-      "none of above\n해당사항 없음"
+      "none of above\n해당 없음"
     ],
     "answer": 0,
     "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-UT-P11 (Rev.1) for ultrasonic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1 2021 Edition.\n(다음 문제는 HIE 절차서에 언급된다. ASME B & PV 규격에 따른 압력용기 제작의 초음파 시험에 대한 절차서(HIE-NDT-UT-P11,Rev.1)"
@@ -133,7 +133,7 @@
     "method": "UT",
     "category": "Specific",
     "source": "UTS-II(2020)(A)",
-    "question": "Ultrasonic indication show on the screen with echo dynamic pattern as follow(weldment thickness:20mm). Indication length is 6mm and echo height is 1/2 DAC. Is this indication acceptable?\n20mm두께의 용접부를 UT 탐상하였더니 다음과 같은 에코 패턴이 나타났다. 지시의 길이는 6mm이고, 에코의 높이는 1/2 DAC선에 위치하였다. 합격인가?",
+    "question": "Ultrasonic indication show on the screen with echo dynamic pattern as follow(weldment thickness:20mm). Indication length is 6mm and echo height is 1/2 DAC. Is this indication acceptable?\n20mm 두께의 용접부를 UT 탐상하였더니 다음과 같은 에코 패턴이 나타났다. 지시의 길이는 6mm이고, 에코의 높이는 1/2 DAC선에 위치하였다. 합격인가?",
     "options": [
       "Retest indication\n재검사 지시",
       "Accept\n합격",
@@ -166,7 +166,7 @@
     "method": "UT",
     "category": "Specific",
     "source": "UTS-II(2020)(A)",
-    "question": "What kind of hole in calibration block shall be used to verify the soundness of screen height linearity in instruments?\n어떤 종류의 구멍이 장비의 스크린 높이 직선상의 건전성을 증명하기 위해서 사용되어야 할까?",
+    "question": "What kind of hole in calibration block shall be used to verify the soundness of screen height linearity in instruments?\n장비의 화면 높이 직선성을 확인하는 데 쓰는 구멍은 어떤 것인가?",
     "options": [
       "1/2T, 3/4T, Side drilled hole\n1/2T, 3/4T, 측면 구멍",
       "1/2T, 1/4T, Side drilled hole\n1/2T, 1/4T, 측면 구멍",
@@ -182,7 +182,7 @@
     "method": "UT",
     "category": "Specific",
     "source": "UTS-II(2020)(A)",
-    "question": "What is the maximum allowed length of indication in a 3in. thick weld? (This indication is not interpreted to be a crack, lack of fusion and incomplete penetration.)\n두께 3인치 맞대기 용접부에서의 최대허용지시의 길이는? 이 지시는 균열, 용입부족 및 융합불량으로 판정되지 않는다.",
+    "question": "What is the maximum allowed length of indication in a 3in. thick weld? (This indication is not interpreted to be a crack, lack of fusion and incomplete penetration.)\n두께 3인치 맞대기 용접부에서의 최대 허용 지시 길이는? 이 지시는 균열, 용입부족 및 융합불량으로 판정되지 않는다.",
     "options": [
       "1/4in.",
       "2/4in.",
@@ -212,7 +212,7 @@
     "method": "UT",
     "category": "Specific",
     "source": "UTS-II(2020)(A)",
-    "question": "During inspection of the PSL3 weld, a single indication of 5mm in length exceeded the reference distance amplitude curve. Is it acceptable?\nPSL3 용접부를 검사하는 동안, 기준 거리진폭곡선을 초과하는 5mm길이의 단일 지시가 나타났다. 합격인가?",
+    "question": "During inspection of the PSL3 weld, a single indication of 5mm in length exceeded the reference distance amplitude curve. Is it acceptable?\nPSL3 용접부를 검사하는 동안, 기준 거리진폭곡선을 초과하는 5mm 길이의 단일 지시가 나타났다. 합격인가?",
     "options": [
       "Accept\n합격",
       "Reject\n불합격",
@@ -229,7 +229,7 @@
     "method": "UT",
     "category": "Specific",
     "source": "UTS-II(2020)(A)",
-    "question": "During inspection of a 25mm thickness PSL2 weld, a 6mm length of slag inclusion exceeded the reference distance amplitude curve. Is it acceptable?\n25mm두께의 PSL2 용접부를 검사하는 동안, 6mm길이의 슬래그가 기준 거리진폭곡선을 초과하여 나타났다. 합격인가?",
+    "question": "During inspection of a 25mm thickness PSL2 weld, a 6mm length of slag inclusion exceeded the reference distance amplitude curve. Is it acceptable?\n25mm 두께의 PSL2 용접부를 검사하는 동안, 6mm 길이의 슬래그가 기준 거리진폭곡선을 초과하여 나타났다. 합격인가?",
     "options": [
       "Accept\n합격",
       "Reject\n불합격",
@@ -267,7 +267,7 @@
       "screen height linearity\n수직 방향 직선성",
       "amplitude control linearity\n증폭 조절 직선성",
       "beam spread measurement\n빔 확산 측정",
-      "all of the above\n위의 것 모두 해당 사항임"
+      "all of the above\n위의 모두"
     ],
     "answer": 3,
     "note": "보기를 넷으로 맞추면서 오답 「none of the above」을 덜어냈다. 정답과 묻는 내용은 그대로다."
@@ -294,7 +294,7 @@
     "method": "UT",
     "category": "Specific",
     "source": "UTS-II(2020)(A)",
-    "question": "When ultrasonic testing EW seam welds, use a notch as a reference indicators. What is the depth of the notch?\nEW seam 용접부를 UT검사할 때, 대비반사체는 노치를 사용하려 한다. 노치의 깊이는 얼마인가?",
+    "question": "When ultrasonic testing EW seam welds, use a notch as a reference indicators. What is the depth of the notch?\nEW seam 용접부를 UT 검사할 때, 대비 반사체로 노치를 쓴다. 노치의 깊이는 얼마인가?",
     "options": [
       "12.5% of thickness",
       "5% of thickness",
@@ -310,7 +310,7 @@
     "method": "UT",
     "category": "Specific",
     "source": "UTS-II(2020)(A)",
-    "question": "Discontinuity A is interpreted as slag inclusion with 3mm in height, 6mm in length, 50 reference level in amplitude. Is it acceptable(ref : ASME B31.1)?\n불연속 A는 길이 6mm 높이 3mm 증폭 감도 수준이 제 1차 감도 수준의 50%인 스래그로 판단된다. 이것은 합격이냐?",
+    "question": "Discontinuity A is interpreted as slag inclusion with 3mm in height, 6mm in length, 50 reference level in amplitude. Is it acceptable(ref : ASME B31.1)?\n불연속 A는 길이 6mm 높이 3mm 증폭 감도 수준이 제 1차 감도 수준의 50%인 슬래그로 판정되었다. 이것은 합격인가?",
     "options": [
       "Acceptable\n합격",
       "Unacceptable\n불합격",
@@ -369,7 +369,7 @@
     "level": "Level II",
     "method": "UT",
     "category": "Specific",
-    "question": "A side-drilled hole shall be used as a calibration reflector to establish the primary reference response of the equipment. At what depth shall the hole be located?\n장비의 1차 기준감도를 설정하기 위한 대비반사체로 측면 구멍을 사용한다. 이 구멍의 깊이 위치는?",
+    "question": "A side-drilled hole shall be used as a calibration reflector to establish the primary reference response of the equipment. At what depth shall the hole be located?\n장비의 1차 기준감도를 설정하기 위한 대비 반사체로 측면 구멍을 사용한다. 이 구멍의 깊이 위치는?",
     "options": [
       "¼T",
       "½T",
@@ -383,7 +383,7 @@
     "level": "Level II",
     "method": "UT",
     "category": "Specific",
-    "question": "Discontinuity \"A\" is interpreted as lack of fusion with 1 mm in width, 3 mm in height, 4 mm in length, and 25% of reference level in amplitude. Is it acceptable? (Ref.: ASME B31.1)\n불연속 \"A\"는 폭 1mm, 높이 3mm, 길이 4mm, 진폭은 기준레벨의 25%인 융합불량으로 판정되었다. 합격인가? (ASME B31.1 기준)",
+    "question": "Discontinuity \"A\" is interpreted as lack of fusion with 1 mm in width, 3 mm in height, 4 mm in length, and 25% of reference level in amplitude. Is it acceptable? (Ref.: ASME B31.1)\n불연속 \"A\"는 폭 1mm, 높이 3mm, 길이 4mm, 진폭은 기준 레벨의 25%인 융합불량으로 판정되었다. 합격인가? (ASME B31.1 기준)",
     "options": [
       "Acceptable\n합격",
       "Unacceptable\n불합격",
