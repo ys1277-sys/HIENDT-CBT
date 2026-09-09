@@ -166,7 +166,7 @@
     "method": "PT",
     "category": "Specific",
     "source": "PTS-II(2020)(A)",
-    "question": "A minimum period of time shall be established to ensure that the cleaning solution has evaporated prior to application of the penetrant. What is the minimum time for drying time of solvent cleaning?\n최소 건조시간은 세척제가 침투액의 적용 전 세척제가 증발되었다는 것을 확인 가능한 시간으로 정해야 하는다. 솔벤트 세척의 건조시간은 최소 얼마인가?",
+    "question": "A minimum period of time shall be established to ensure that the cleaning solution has evaporated prior to application of the penetrant. What is the minimum time for drying time of solvent cleaning?\n침투액을 적용하기 전에 세척액이 증발했음을 확인할 수 있도록 최소 건조시간을 정해야 한다. 솔벤트 세척의 건조시간은 최소 얼마인가?",
     "options": [
       "Not required\n요구되지 않음",
       "10 sec\n10초",
@@ -247,7 +247,7 @@
     "method": "PT",
     "category": "Specific",
     "source": "PTS-II(2020)(A)",
-    "question": "Which of the following types of discontinuities would not be detectable by liquid penetrant examination?\n다음중 침투탐상검사로 검출해 낼 수 없는 불연속의 종류는?",
+    "question": "Which of the following types of discontinuities would not be detectable by liquid penetrant examination?\n다음 중 침투탐상검사로 검출해 낼 수 없는 불연속의 종류는?",
     "options": [
       "Forging lap\n단조겹침",
       "Seam\n심",

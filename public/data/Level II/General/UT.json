@@ -563,10 +563,10 @@
     "source": "UTG-II(A)",
     "question": "In which zone does the amplitude of an indication from a given discontinuity diminish exponentially as the distance increase?\n불연속으로 나온 지시의 높이가 거리의 증가에 따라 기하급수적으로 감소하는 지역은?",
     "options": [
-      "Far field zone\n먼 거리의 음장",
-      "New field zone\n근거리 음장",
-      "Dead zone\n불 감대",
-      "Fresnel zone\n프레스넬의 지역"
+      "Far field zone\n원거리 음장",
+      "Near field zone\n근거리 음장",
+      "Dead zone\n불감대",
+      "Fresnel zone\n프레넬 영역"
     ],
     "answer": 0
   },
@@ -576,11 +576,11 @@
     "method": "UT",
     "category": "General",
     "source": "UTG-II(A)",
-    "question": "Gas discontinuities are reduced to flat discontinuities or other shapes parallel to the surface by:\n가스 불연속은 어떠한 공정으로 표면에 평행한 형태로 만들어 지는가?",
+    "question": "Gas discontinuities are reduced to flat discontinuities or other shapes parallel to the surface by:\n가스 불연속은 어떠한 공정으로 표면에 평행한 형태로 만들어지는가?",
     "options": [
       "rolling\n압연",
       "machining\n기계가공",
-      "casting\n주소",
+      "casting\n주조",
       "welding\n용접"
     ],
     "answer": 0

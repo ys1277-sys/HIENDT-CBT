@@ -67,7 +67,7 @@
     "method": "VT",
     "category": "General",
     "source": "VTG-llA(개정판)-2016.10.18",
-    "question": "Which formula is correct to calculate the focal length of the lens?   where a : distance from object to lens,  b : distance from lens to image,  f : focal length of the lens\n다음 계산식중 렌즈의 초점길이를 계산하는데 올바른 것은?   여기서 a : 사물-렌즈 거리,  b : 렌즈-상 거리,  f : 렌즈의 초점길이",
+    "question": "Which formula is correct to calculate the focal length of the lens?   where a : distance from object to lens,  b : distance from lens to image,  f : focal length of the lens\n다음 계산식중 렌즈의 초점길이를 계산하는데 올바른 것은? 여기서 a : 사물-렌즈 거리, b : 렌즈-상 거리, f : 렌즈의 초점길이",
     "options": [
       "1/a - 1/b = 1/f",
       "1/a + 1/b = 1/f",
@@ -83,12 +83,12 @@
     "method": "VT",
     "category": "General",
     "source": "VTG-llA(개정판)-2016.10.18",
-    "question": "Which is not correct to describe the borescope?\n다음중 내시경에 대해 설명한 것중 틀린 것은?",
+    "question": "Which is not correct to describe the borescope?\n다음 중 내시경에 대해 설명한 것 중 틀린 것은?",
     "options": [
       "It is widely used for testing hollow tubes, deep holes.\n내시경은 빈 관, 깊은 홀에 넓게 사용된다.",
       "Relatively large industrial borescopes range from 1/2 in to 1-3/4 in, in diameter and from 20 in, to 72 ft, in length.\n상대적으로 큰 산업용 내시경은 직경 1/2~ 1 3/4 in. 길이는 20 in ~ 72 ft에 이른다",
       "Most borescopes are equipped with light sources to illuminate the area being inspected.\n대부분의 내시경은 검사부위를 밝히기 위한 광원을 가지고 있다.",
-      "None of the above.\n해답 없음"
+      "None of the above.\n위의 어느 것도 아님"
     ],
     "answer": 3,
     "note": "원본 시험지의 철자 「equiped」을 「equipped」로 바로잡음 (2026-08-27)"
@@ -251,7 +251,7 @@
     "method": "VT",
     "category": "General",
     "source": "VTG-llA(개정판)-2016.10.18",
-    "question": "Most metals and plastics that are solids and have reasonable strength at room temperature are called?\n고체이고 상온에서 적당한 응력을 가지는 대부분의 금속과 플라스틱을 무엇이라고하나?",
+    "question": "Most metals and plastics that are solids and have reasonable strength at room temperature are called?\n고체이고 상온에서 적당한 강도를 가지는 대부분의 금속과 플라스틱을 무엇이라고 하나?",
     "options": [
       "Manufacturing materials.\n물질의 제조",
       "Raw materials.\n가공하지 않은 물질",
@@ -598,11 +598,11 @@
     "method": "VT",
     "category": "General",
     "source": "VTG-llA(개정판)-2016.10.18",
-    "question": "Soldering, brazing, and braze welding all:\n황동, 청동 용접부 결합은 모두 ______",
+    "question": "Soldering, brazing, and braze welding all:\n연납땜·경납땜·경납용접은 모두 ______",
     "options": [
-      "Have the same strength characteristics\n같은 응력 특성을 가진다.",
-      "Utilize a process where only the filler metal is actually melted.\n용가재 금속만 정확히 녹아야 하는 공정에서 사용한다.",
-      "Are fusion-type weldments\n용접 융합형태",
+      "Have the same strength characteristics\n같은 강도 특성을 가진다.",
+      "Utilize a process where only the filler metal is actually melted.\n용가재만 실제로 녹는 공정을 쓴다.",
+      "Are fusion-type weldments\n융접형 용접부이다",
       "Utilize liquid penetrant inspection to reveal porosity within the joint.\n액체침투탐상을 이용하면 이음매 내에서 기공이 보인다."
     ],
     "answer": 1

@@ -218,8 +218,8 @@
     "question": "All certification shall be automatically terminated:\n모든 인증서는 언제 자동적으로 끝나는가?",
     "options": [
       "at the end of five years\n유효기간은 5년이다",
-      "when the employee becomes qualified and certified in a new NDT method\n피고용인은 NDT 새로운 방식으로 자격검, 인증된다.",
-      "if an employee has not worked in the method for which certified within the past six months\n만약, 피고용인이 과거에 6개월동안 일을 하지 않했다면",
+      "when the employee becomes qualified and certified in a new NDT method\n피고용인이 새로운 NDT 방법으로 자격 부여·인증을 받았을 때",
+      "if an employee has not worked in the method for which certified within the past six months\n만약, 피고용인이 과거에 6개월 동안 일을 하지 않았다면",
       "when an employee leaves the employee where he had been certified\n피고용인이 인증받았던 곳을 떠나면"
     ],
     "answer": 3,

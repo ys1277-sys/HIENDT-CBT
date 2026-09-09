@@ -22,7 +22,7 @@
     "source": "PAUTSpec-II-A-type(2014)",
     "question": "At what range is the width of a conventional ultrasonic beam smallest?\n어떤 범위에서 기존 초음파 빔의 폭이 가장 작은가?",
     "options": [
-      "It depends on the wedge interface shape.\n웻지 계면 형상에 따라 달라진다.",
+      "It depends on the wedge interface shape.\n웨지 계면 형상에 따라 달라진다.",
       "At the end of the nearfield\n근거리음장의 끝부분",
       "It varies with frequency, crystal size and excitation voltage.\n주파수, 결정 크기와 구동 전압에 따라 달라진다.",
       "At 3 times the crystal diameter.\n결정 직경의 3배"
@@ -95,7 +95,7 @@
     "method": "PAUT",
     "category": "Specific",
     "source": "PAUTSpec-II-A-type(2014) / PAUTSpec-II-B-type(2014)",
-    "question": "A phased array UT of 24mm thick single V butt weld is to be performed using single sectorial scan with an angle sweep range of 40~70°. The weld cap is 20mm and HAZ(6mm width). If Omniscan index offset of 40° [B] is set to 25 mm, what is the index offset[C]?\n단독 V 맞대기 용접부 24mm의 PAUT는 40~70°의 각도 범위를 가진 단독 섹토리얼 주사로 수행된다. 용접 비드가 20mm이고 열영향부는6mm이다. 40°[B]에서 Omniscan 인덱스 오프셋을 25mm로 설정하였다면 인덱스 오프셋[C]은 얼마인가?",
+    "question": "A phased array UT of 24mm thick single V butt weld is to be performed using single sectorial scan with an angle sweep range of 40~70°. The weld cap is 20mm and HAZ(6mm width). If Omniscan index offset of 40° [B] is set to 25 mm, what is the index offset[C]?\n단일 V 맞대기 용접부 24mm의 PAUT는 40~70°의 각도 범위를 가진 단일 섹토리얼 주사로 수행된다. 용접 비드가 20mm이고 열영향부는 6mm이다. 40°[B]에서 Omniscan 인덱스 오프셋을 25mm로 설정하였다면 인덱스 오프셋[C]은 얼마인가?",
     "options": [
       "28.3",
       "30.3",
@@ -160,7 +160,7 @@
     "options": [
       "For material thickness greater than 8in.(200mm), the ultrasonic examination area shall include the volume of the weld, plus 3in.(75mm) on each side of the weld\n200mm보다 두께가 큰 재료에서, 초음파 검사 영역은 용접부 부피와 용접부 각 측면에 75mm를 더한 영역을 포함하여야 한다.",
       "For material thickness 8in.(200mm) or less, the ultrasonic examination area shall include the volume of the weld, plus the lesser of 1in.(25mm) or t on each side of the weld.\n200mm보다 두께가 큰 재료에서, 초음파 검사 영역은 용접부 부피와 용접부 각 측면에 25mm를 더한 영역을 포함하여야 한다.",
-      "examination volume may be reduced to include the actual heat affected zone (HAZ) plus 1⁄4in.(6mm) of base material beyond the heat affected zone on each side of the weld\n검사 체적는 용접 양쪽 열영향부 영역을 이상으로 실제 열영향부에 6mm를 더한 실제 열영향부를 포함하도록 감소 될 수 있다.",
+      "examination volume may be reduced to include the actual heat affected zone (HAZ) plus 1⁄4in.(6mm) of base material beyond the heat affected zone on each side of the weld\n검사 체적은 용접 양쪽 열영향부 영역을 이상으로 실제 열영향부에 6mm를 더한 실제 열영향부를 포함하도록 감소 될 수 있다.",
       "10times the examination frequency\n검사 주파수의 10배"
     ],
     "answer": 0,

@@ -452,7 +452,7 @@
     "method": "MT",
     "category": "General",
     "source": "MTG-II(A)",
-    "question": "Why are parts demagnetized (check correct answer (s))?\n(탈자는 왜 필요한가?) 다수 선택",
+    "question": "Why are parts demagnetized (check correct answer (s))?\n탈자는 왜 필요한가?",
     "options": [
       "so that parts can be handled easier · to assure removal of residual magnetism · to assist in cleaning of parts\n제품을 더 쉽게 취급할 수 있도록 하기 위해 · 잔류 자기를 없애기 위해 · 제품의 세척을 돕기 위해",
       "so that parts can be handled easier · to assure removal of residual magnetism · if not done, subsequent machining operations may be more difficult to accomplish satisfactorily\n제품을 더 쉽게 취급할 수 있도록 하기 위해 · 잔류 자기를 없애기 위해 · 탈자를 하지 않으면, 이어서 실시되는 기계 가공 작업을 하는데 어려움을 줄지도 모르므로",
