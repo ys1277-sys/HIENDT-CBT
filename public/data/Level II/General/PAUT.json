@@ -700,7 +700,7 @@
     "options": [
       "it needs no calibration block\n교정 시험편이 필요 없다",
       "it increases the probe frequency\n탐촉자 주파수를 높인다",
-      "equal reflectors give equal screen height at every depth, so C-scan colours are comparable\n같은 반사체가 어느 깊이에서나 같은 화면 높이로 나와 C-주사의 색을 견줄 수 있다",
+      "equal reflectors give equal screen height at every depth, so C-scan colors are comparable\n같은 반사체가 어느 깊이에서나 같은 화면 높이로 나와 C-주사의 색을 견줄 수 있다",
       "it removes the need for an encoder\n엔코더를 안 써도 된다"
     ],
     "answer": 2,

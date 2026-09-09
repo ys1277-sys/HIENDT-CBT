@@ -538,7 +538,7 @@
     "question": "Contrast in visual examination is best described as :\n육안검사에서 말하는 대비(contrast)를 바르게 설명한 것은?",
     "options": [
       "the total amount of light falling on the surface\n표면에 떨어지는 빛의 총량",
-      "the difference in brightness or colour between a feature and its background\n살펴볼 것과 그 바탕 사이의 밝기나 색 차이",
+      "the difference in brightness or color between a feature and its background\n살펴볼 것과 그 바탕 사이의 밝기나 색 차이",
       "the distance from the eye to the surface\n눈과 표면 사이의 거리",
       "the angle of view\n보는 각도"
     ],
@@ -556,7 +556,7 @@
       "increases the contrast of small features\n작은 것의 대비를 키우기 때문",
       "lowers the light intensity below the minimum\n조도를 최소 아래로 떨어뜨리기 때문",
       "reduces the ability of the eye to see detail and can mask discontinuities\n눈이 잔 것을 가려내는 힘을 떨어뜨려 결함을 가리기 때문",
-      "changes the colour of the surface\n표면의 색을 바꾸기 때문"
+      "changes the color of the surface\n표면의 색을 바꾸기 때문"
     ],
     "answer": 2,
     "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : 빛이 매끄러운 면에서 곧바로 눈으로 되쏘이면 눈이 부셔 잔 것을 못 본다. 빛의 각도를 바꾸거나 산란광을 써서 없앤다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1",
@@ -570,7 +570,7 @@
     "question": "Oblique (low-angle) lighting is used in visual examination mainly to :\n육안검사에서 비스듬한 저각 조명을 쓰는 가장 큰 까닭은?",
     "options": [
       "increase the overall brightness\n전체 밝기를 높이려고",
-      "change the colour temperature\n색온도를 바꾸려고",
+      "change the color temperature\n색온도를 바꾸려고",
       "reduce the required light intensity\n필요한 조도를 낮추려고",
       "cast shadows that reveal surface relief such as cracks and undercut\n그림자를 지워 균열이나 언더컷 같은 표면 굴곡을 드러내려고"
     ],
@@ -955,7 +955,7 @@
     "options": [
       "increases the weld strength too much\n용접 강도를 지나치게 높이기 때문",
       "always contains hydrogen\n언제나 수소를 품고 있기 때문",
-      "changes the colour of the base metal\n모재의 색을 바꾸기 때문",
+      "changes the color of the base metal\n모재의 색을 바꾸기 때문",
       "is weld metal lying on the base metal without fusion, forming a sharp notch\n모재에 붙지 않고 얹혀 있어 날카로운 노치를 만들기 때문"
     ],
     "answer": 3,
@@ -1049,7 +1049,7 @@
     "category": "Method",
     "question": "Under ASME B31.1, when evaluating undercut the examiner shall also consider :\nASME B31.1에 따라 언더컷을 판정할 때 함께 따져야 하는 것은?",
     "options": [
-      "the colour of the weld metal\n용접금속의 색",
+      "the color of the weld metal\n용접금속의 색",
       "whether the remaining section is less than the minimum required thickness\n남은 단면이 최소 요구 두께보다 얇아지지 않았는지",
       "the welder's certification date\n용접사의 자격 취득일",
       "the ambient temperature\n둘레 온도"

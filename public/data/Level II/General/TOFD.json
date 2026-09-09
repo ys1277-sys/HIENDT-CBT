@@ -680,7 +680,7 @@
     "level": "Level II",
     "method": "TOFD",
     "category": "General",
-    "question": "The probe centre spacing (PCS) in TOFD is normally set so that the beams cross at :\nTOFD의 탐촉자 중심 간격(PCS)은 보통 빔이 어디에서 만나도록 잡는가?",
+    "question": "The probe center spacing (PCS) in TOFD is normally set so that the beams cross at :\nTOFD의 탐촉자 중심 간격(PCS)은 보통 빔이 어디에서 만나도록 잡는가?",
     "options": [
       "the scanning surface\n검사면",
       "about two-thirds of the wall thickness\n벽 두께의 약 3분의 2 되는 깊이",
@@ -714,7 +714,7 @@
     "options": [
       "increase the penetration depth\n투과 깊이를 늘리려고",
       "increase the amplitude of the lateral wave\n측면파를 키우려고",
-      "reduce the probe centre spacing\n탐촉자 중심 간격을 줄이려고",
+      "reduce the probe center spacing\n탐촉자 중심 간격을 줄이려고",
       "produce a short pulse so that closely spaced signals can be separated\n펄스를 짧게 만들어 가까이 붙은 신호를 갈라내려고"
     ],
     "answer": 3,
@@ -757,7 +757,7 @@
     "category": "General",
     "question": "An encoder is used in TOFD scanning to :\nTOFD 주사에서 엔코더를 쓰는 까닭은?",
     "options": [
-      "set the probe centre spacing\n탐촉자 중심 간격을 잡으려고",
+      "set the probe center spacing\n탐촉자 중심 간격을 잡으려고",
       "measure the couplant thickness\n접촉매질 두께를 재려고",
       "record the position of the probe along the weld\n용접선을 따라간 탐촉자의 자리를 기록하려고",
       "calibrate the time base\n시간축을 교정하려고"
