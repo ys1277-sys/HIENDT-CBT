@@ -13,8 +13,9 @@
       "20 inch"
     ],
     "answer": 1,
-    "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-PT-P11(Rev.3) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME Code Section Ⅷ, 2023 Edition.\n문제는 HIE 절차서에 언급되었다. 즉 ASME 규격 Sec.Ⅷ(2023 Edition)에 따른 압력용기 제작의 침투탐상 시험에 대한 절차서(HIE-NDT-PT-P11. Rev.3)",
-    "part": "a"
+    "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-PT-P11(Rev.2) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME Code Section Ⅷ, 2023 Edition.\n문제는 HIE 절차서에 언급되었다. 즉 ASME 규격 Sec.Ⅷ(2023 Edition)에 따른 압력용기 제작의 침투탐상 시험에 대한 절차서(HIE-NDT-PT-P11. Rev.2)",
+    "part": "a",
+    "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-PT-P11 Rev.3 에서 Rev.2 로 맞췄다. CBT 에 실린 HIE-NDT-PT-P11 가 Rev.2 인데 지문만 Rev.3 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1"
   },
   {
     "id": 2,
@@ -30,8 +31,9 @@
       "20 Min"
     ],
     "answer": 3,
-    "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-PT-P11(Rev.3) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME Code Section Ⅷ, 2023 Edition.\n문제는 HIE 절차서에 언급되었다. 즉 ASME 규격 Sec.Ⅷ(2023 Edition)에 따른 압력용기 제작의 침투탐상 시험에 대한 절차서(HIE-NDT-PT-P11. Rev.3)",
-    "part": "a"
+    "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-PT-P11(Rev.2) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME Code Section Ⅷ, 2023 Edition.\n문제는 HIE 절차서에 언급되었다. 즉 ASME 규격 Sec.Ⅷ(2023 Edition)에 따른 압력용기 제작의 침투탐상 시험에 대한 절차서(HIE-NDT-PT-P11. Rev.2)",
+    "part": "a",
+    "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-PT-P11 Rev.3 에서 Rev.2 로 맞췄다. CBT 에 실린 HIE-NDT-PT-P11 가 Rev.2 인데 지문만 Rev.3 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1"
   },
   {
     "id": 3,
@@ -47,8 +49,9 @@
       "No distinction\n구분 없음"
     ],
     "answer": 2,
-    "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-PT-P11(Rev.3) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME Code Section Ⅷ, 2023 Edition.\n문제는 HIE 절차서에 언급되었다. 즉 ASME 규격 Sec.Ⅷ(2023 Edition)에 따른 압력용기 제작의 침투탐상 시험에 대한 절차서(HIE-NDT-PT-P11. Rev.3)",
-    "part": "a"
+    "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-PT-P11(Rev.2) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME Code Section Ⅷ, 2023 Edition.\n문제는 HIE 절차서에 언급되었다. 즉 ASME 규격 Sec.Ⅷ(2023 Edition)에 따른 압력용기 제작의 침투탐상 시험에 대한 절차서(HIE-NDT-PT-P11. Rev.2)",
+    "part": "a",
+    "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-PT-P11 Rev.3 에서 Rev.2 로 맞췄다. CBT 에 실린 HIE-NDT-PT-P11 가 Rev.2 인데 지문만 Rev.3 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1"
   },
   {
     "id": 4,
@@ -64,8 +67,9 @@
       "Removed by water only\n물로만 제거"
     ],
     "answer": 0,
-    "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-PT-P11(Rev.3) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME Code Section Ⅷ, 2023 Edition.\n문제는 HIE 절차서에 언급되었다. 즉 ASME 규격 Sec.Ⅷ(2023 Edition)에 따른 압력용기 제작의 침투탐상 시험에 대한 절차서(HIE-NDT-PT-P11. Rev.3)",
-    "part": "a"
+    "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-PT-P11(Rev.2) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME Code Section Ⅷ, 2023 Edition.\n문제는 HIE 절차서에 언급되었다. 즉 ASME 규격 Sec.Ⅷ(2023 Edition)에 따른 압력용기 제작의 침투탐상 시험에 대한 절차서(HIE-NDT-PT-P11. Rev.2)",
+    "part": "a",
+    "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-PT-P11 Rev.3 에서 Rev.2 로 맞췄다. CBT 에 실린 HIE-NDT-PT-P11 가 Rev.2 인데 지문만 Rev.3 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1"
   },
   {
     "id": 5,
@@ -98,8 +102,9 @@
       "None\n없음"
     ],
     "answer": 1,
-    "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-PT-P11(Rev.3) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME Code Section Ⅷ, 2023 Edition.\n문제는 HIE 절차서에 언급되었다. 즉 ASME 규격 Sec.Ⅷ(2023 Edition)에 따른 압력용기 제작의 침투탐상 시험에 대한 절차서(HIE-NDT-PT-P11. Rev.3)",
-    "part": "c"
+    "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-PT-P11(Rev.2) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME Code Section Ⅷ, 2023 Edition.\n문제는 HIE 절차서에 언급되었다. 즉 ASME 규격 Sec.Ⅷ(2023 Edition)에 따른 압력용기 제작의 침투탐상 시험에 대한 절차서(HIE-NDT-PT-P11. Rev.2)",
+    "part": "c",
+    "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-PT-P11 Rev.3 에서 Rev.2 로 맞췄다. CBT 에 실린 HIE-NDT-PT-P11 가 Rev.2 인데 지문만 Rev.3 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1"
   },
   {
     "id": 7,
@@ -115,8 +120,9 @@
       "3/64 in"
     ],
     "answer": 2,
-    "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-PT-P11(Rev.3) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME Code Section Ⅷ, 2023 Edition.\n문제는 HIE 절차서에 언급되었다. 즉 ASME 규격 Sec.Ⅷ(2023 Edition)에 따른 압력용기 제작의 침투탐상 시험에 대한 절차서(HIE-NDT-PT-P11. Rev.3)",
-    "part": "a"
+    "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-PT-P11(Rev.2) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME Code Section Ⅷ, 2023 Edition.\n문제는 HIE 절차서에 언급되었다. 즉 ASME 규격 Sec.Ⅷ(2023 Edition)에 따른 압력용기 제작의 침투탐상 시험에 대한 절차서(HIE-NDT-PT-P11. Rev.2)",
+    "part": "a",
+    "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-PT-P11 Rev.3 에서 Rev.2 로 맞췄다. CBT 에 실린 HIE-NDT-PT-P11 가 Rev.2 인데 지문만 Rev.3 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1"
   },
   {
     "id": 8,
