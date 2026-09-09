@@ -276,7 +276,7 @@
     "method": "TOFD",
     "category": "Specific",
     "source": "TOFDSpec-II-A-type(2014)",
-    "question": "How to setup the reference sensitivity for TOFD testing in accordance with in HIE-NDT-U09 and ASME Sec. V art. 4?\n이 절차서와 ASME Sec. V art. 4에 따라 TOFD 검사를 위한 기준감도 설정방법은?",
+    "question": "How to setup the reference sensitivity for TOFD testing in accordance with in HIE-NDT-TOFD-U09 and ASME Sec. V art. 4?\n이 절차서와 ASME Sec. V art. 4에 따라 TOFD 검사를 위한 기준감도 설정방법은?",
     "options": [
       "Set the TOFD probes on the surface to be utilized for calibration and set the gain control so that the lateral wave amplitude is from 40% to 90% of the full screen height (FSH)\n교정을 위해 이용될 표면에 TOFD 프로브를 위치시키고 lateral wave 진폭이 전체 스크린 높이(FSH)의 40 ~ 90%가 되도록 게인 값을 조절한다.",
       "The noise (grass) level is less than 5–10% FSH.\n잡음은 5~10% FSH보다 적게 한다.",
@@ -284,7 +284,7 @@
       "All of above are correct\n상기 모두 맞다."
     ],
     "answer": 3,
-    "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-P11 Rev.2, which reflects ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, and ASME Code Case 2235-9/10.\nASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, ASME Code Case 2235-9/10을 반영한 TOFD 절차서(HIE-NDT-P11 Rev.2)를 이용하여 다음 물음에 답하시오."
+    "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-TOFD-U09 Rev.2, which reflects ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, and ASME Code Case 2235-9/10.\n다음 문제는 ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, ASME Code Case 2235-9/10을 반영한 TOFD 절차서(HIE-NDT-TOFD-U09 Rev.2)에 관한 것이다."
   },
   {
     "id": 20,
@@ -292,7 +292,7 @@
     "method": "TOFD",
     "category": "Specific",
     "source": "TOFDSpec-II-A-type(2014)",
-    "question": "What reference is used for personnel qualification and certification in HIE-NDT-U09 and ASME Code Case 2235-10?\nHIE-NDT-U09와 ASME Code Case 2235-10에서 인원 자격 및 인증에 사용되는 기준은 무엇인가?",
+    "question": "What reference is used for personnel qualification and certification in HIE-NDT-TOFD-U09 and ASME Code Case 2235-10?\nHIE-NDT-TOFD-U09와 ASME Code Case 2235-10에서 인원 자격 및 인증에 사용되는 기준은 무엇인가?",
     "options": [
       "EN 473",
       "ISO 9712",
@@ -300,7 +300,7 @@
       "SNT-TC-1A"
     ],
     "answer": 3,
-    "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-P11 Rev.2, which reflects ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, and ASME Code Case 2235-9/10.\nASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, ASME Code Case 2235-9/10을 반영한 TOFD 절차서(HIE-NDT-P11 Rev.2)를 이용하여 다음 물음에 답하시오."
+    "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-TOFD-U09 Rev.2, which reflects ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, and ASME Code Case 2235-9/10.\n다음 문제는 ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, ASME Code Case 2235-9/10을 반영한 TOFD 절차서(HIE-NDT-TOFD-U09 Rev.2)에 관한 것이다."
   },
   {
     "id": 21,
@@ -316,7 +316,7 @@
       "All of the above.\n상기 모두"
     ],
     "answer": 1,
-    "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-P11 Rev.2, which reflects ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, and ASME Code Case 2235-9/10.\nASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, ASME Code Case 2235-9/10을 반영한 TOFD 절차서(HIE-NDT-P11 Rev.2)를 이용하여 다음 물음에 답하시오."
+    "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-TOFD-U09 Rev.2, which reflects ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, and ASME Code Case 2235-9/10.\n다음 문제는 ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, ASME Code Case 2235-9/10을 반영한 TOFD 절차서(HIE-NDT-TOFD-U09 Rev.2)에 관한 것이다."
   },
   {
     "id": 22,
@@ -332,7 +332,7 @@
       "A substitute for a parallel scan\n평행 주사를 대신하는 것"
     ],
     "answer": 2,
-    "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-P11 Rev.2, which reflects ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, and ASME Code Case 2235-9/10.\nASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, ASME Code Case 2235-9/10을 반영한 TOFD 절차서(HIE-NDT-P11 Rev.2)를 이용하여 다음 물음에 답하시오."
+    "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-TOFD-U09 Rev.2, which reflects ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, and ASME Code Case 2235-9/10.\n다음 문제는 ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, ASME Code Case 2235-9/10을 반영한 TOFD 절차서(HIE-NDT-TOFD-U09 Rev.2)에 관한 것이다."
   },
   {
     "id": 23,
@@ -348,7 +348,7 @@
       "6.86mm high x 6.4mm long\n높이 6.86mm × 길이 6.4mm"
     ],
     "answer": 3,
-    "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-P11 Rev.2, which reflects ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, and ASME Code Case 2235-9/10.\nASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, ASME Code Case 2235-9/10을 반영한 TOFD 절차서(HIE-NDT-P11 Rev.2)를 이용하여 다음 물음에 답하시오."
+    "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-TOFD-U09 Rev.2, which reflects ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, and ASME Code Case 2235-9/10.\n다음 문제는 ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, ASME Code Case 2235-9/10을 반영한 TOFD 절차서(HIE-NDT-TOFD-U09 Rev.2)에 관한 것이다."
   },
   {
     "id": 24,
@@ -364,7 +364,7 @@
       "4mm"
     ],
     "answer": 1,
-    "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-P11 Rev.2, which reflects ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, and ASME Code Case 2235-9/10.\nASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, ASME Code Case 2235-9/10을 반영한 TOFD 절차서(HIE-NDT-P11 Rev.2)를 이용하여 다음 물음에 답하시오."
+    "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-TOFD-U09 Rev.2, which reflects ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, and ASME Code Case 2235-9/10.\n다음 문제는 ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, ASME Code Case 2235-9/10을 반영한 TOFD 절차서(HIE-NDT-TOFD-U09 Rev.2)에 관한 것이다."
   },
   {
     "id": 25,
@@ -380,7 +380,7 @@
       "4.18mm high x 6.4mm long\n높이 4.18mm × 길이 6.4mm"
     ],
     "answer": 2,
-    "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-P11 Rev.2, which reflects ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, and ASME Code Case 2235-9/10.\nASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, ASME Code Case 2235-9/10을 반영한 TOFD 절차서(HIE-NDT-P11 Rev.2)를 이용하여 다음 물음에 답하시오."
+    "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-TOFD-U09 Rev.2, which reflects ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, and ASME Code Case 2235-9/10.\n다음 문제는 ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, ASME Code Case 2235-9/10을 반영한 TOFD 절차서(HIE-NDT-TOFD-U09 Rev.2)에 관한 것이다."
   },
   {
     "id": 26,
@@ -396,7 +396,7 @@
       "1 flaw on the OD surface, 1 flaw on the ID surface and 1 sub surface flaw\nOD 표면의 1개 결함, ID 표면의 1개 결함과 1개의 표면하 결함"
     ],
     "answer": 3,
-    "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-P11 Rev.2, which reflects ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, and ASME Code Case 2235-9/10.\nASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, ASME Code Case 2235-9/10을 반영한 TOFD 절차서(HIE-NDT-P11 Rev.2)를 이용하여 다음 물음에 답하시오."
+    "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-TOFD-U09 Rev.2, which reflects ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, and ASME Code Case 2235-9/10.\n다음 문제는 ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, ASME Code Case 2235-9/10을 반영한 TOFD 절차서(HIE-NDT-TOFD-U09 Rev.2)에 관한 것이다."
   },
   {
     "id": 27,
@@ -412,7 +412,7 @@
       "600mm"
     ],
     "answer": 2,
-    "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-P11 Rev.2, which reflects ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, and ASME Code Case 2235-9/10.\nASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, ASME Code Case 2235-9/10을 반영한 TOFD 절차서(HIE-NDT-P11 Rev.2)를 이용하여 다음 물음에 답하시오."
+    "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-TOFD-U09 Rev.2, which reflects ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, and ASME Code Case 2235-9/10.\n다음 문제는 ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, ASME Code Case 2235-9/10을 반영한 TOFD 절차서(HIE-NDT-TOFD-U09 Rev.2)에 관한 것이다."
   },
   {
     "id": 31,
@@ -427,7 +427,7 @@
       "1 flaw on the OD surface, 1 flaw on the ID surface and 1 subsurface flaw\nOD 표면의 결함 1개, ID 표면의 결함 1개, 표면하 결함 1개"
     ],
     "answer": 3,
-    "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-P11 Rev.2, which reflects ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, and ASME Code Case 2235-9/10.\nASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, ASME Code Case 2235-9/10을 반영한 TOFD 절차서(HIE-NDT-P11 Rev.2)를 이용하여 다음 물음에 답하시오."
+    "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-TOFD-U09 Rev.2, which reflects ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, and ASME Code Case 2235-9/10.\n다음 문제는 ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, ASME Code Case 2235-9/10을 반영한 TOFD 절차서(HIE-NDT-TOFD-U09 Rev.2)에 관한 것이다."
   },
   {
     "id": 32,
@@ -442,7 +442,7 @@
       "6.86 mm high × 6.4 mm long\n높이 6.86mm × 길이 6.4mm"
     ],
     "answer": 3,
-    "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-P11 Rev.2, which reflects ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, and ASME Code Case 2235-9/10.\nASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, ASME Code Case 2235-9/10을 반영한 TOFD 절차서(HIE-NDT-P11 Rev.2)를 이용하여 다음 물음에 답하시오."
+    "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-TOFD-U09 Rev.2, which reflects ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, and ASME Code Case 2235-9/10.\n다음 문제는 ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, ASME Code Case 2235-9/10을 반영한 TOFD 절차서(HIE-NDT-TOFD-U09 Rev.2)에 관한 것이다."
   },
   {
     "id": 33,

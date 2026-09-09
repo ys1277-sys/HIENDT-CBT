@@ -118,6 +118,10 @@ for (const p of banks) {
   };
 
   for (const q of list) {
+    if (q.groupNote) {
+      const 새지문 = 훑기(q.groupNote, "지문", q.id);
+      if (쓰기) q.groupNote = 새지문;
+    }
     const 새물음 = 훑기(q.question, "물음", q.id);
     if (쓰기) q.question = 새물음;
     if (q.options) {

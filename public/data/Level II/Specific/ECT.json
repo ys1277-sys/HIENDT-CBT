@@ -13,7 +13,7 @@
       "Undercut\n언더컷"
     ],
     "answer": 0,
-    "groupNote": "※ Answers to questions 1 through 4 for the materials.\n(1번부터 4번까지는 재질에 관한 문제로 답하시오.)"
+    "groupNote": "※ Answers to questions for the materials.\n(다음 문제는 재질에 관한 것이다.)"
   },
   {
     "id": 2,
@@ -29,7 +29,7 @@
       "Hot tear\n열간 균열"
     ],
     "answer": 1,
-    "groupNote": "※ Answers to questions 1 through 4 for the materials.\n(1번부터 4번까지는 재질에 관한 문제로 답하시오.)"
+    "groupNote": "※ Answers to questions for the materials.\n(다음 문제는 재질에 관한 것이다.)"
   },
   {
     "id": 3,
@@ -45,7 +45,7 @@
       "A casting\n주물"
     ],
     "answer": 2,
-    "groupNote": "※ Answers to questions 1 through 4 for the materials.\n(1번부터 4번까지는 재질에 관한 문제로 답하시오.)"
+    "groupNote": "※ Answers to questions for the materials.\n(다음 문제는 재질에 관한 것이다.)"
   },
   {
     "id": 4,
@@ -61,7 +61,7 @@
       "Forging laps\n단조 겹침"
     ],
     "answer": 1,
-    "groupNote": "※ Answers to questions 1 through 4 for the materials.\n(1번부터 4번까지는 재질에 관한 문제로 답하시오.)"
+    "groupNote": "※ Answers to questions for the materials.\n(다음 문제는 재질에 관한 것이다.)"
   },
   {
     "id": 5,
@@ -77,7 +77,7 @@
       "4step\n4단계"
     ],
     "answer": 2,
-    "groupNote": "* Answers to questions 5 through 8 may use the supplement QM Procedure (HIE-QP-E01)\n(5번부터 8번까지 품질경영 절차서 중 HIE-QP-E01에 관한 질문이다.)"
+    "groupNote": "* Answers to questions may use the supplement QM Procedure (HIE-QP-E01)\n(다음 문제는 품질경영 절차서 가운데 HIE-QP-E01에 관한 것이다.)"
   },
   {
     "id": 6,
@@ -93,7 +93,7 @@
       "The customer\n발주처"
     ],
     "answer": 2,
-    "groupNote": "* Answers to questions 5 through 8 may use the supplement QM Procedure (HIE-QP-E01)\n(5번부터 8번까지 품질경영 절차서 중 HIE-QP-E01에 관한 질문이다.)"
+    "groupNote": "* Answers to questions may use the supplement QM Procedure (HIE-QP-E01)\n(다음 문제는 품질경영 절차서 가운데 HIE-QP-E01에 관한 것이다.)"
   },
   {
     "id": 7,
@@ -109,7 +109,7 @@
       "50 questions\n50문항"
     ],
     "answer": 2,
-    "groupNote": "* Answers to questions 5 through 8 may use the supplement QM Procedure (HIE-QP-E01)\n(5번부터 8번까지 품질경영 절차서 중 HIE-QP-E01에 관한 질문이다.)"
+    "groupNote": "* Answers to questions may use the supplement QM Procedure (HIE-QP-E01)\n(다음 문제는 품질경영 절차서 가운데 HIE-QP-E01에 관한 것이다.)"
   },
   {
     "id": 8,
@@ -125,7 +125,7 @@
       "An outside medical institution\n외부 의료기관"
     ],
     "answer": 2,
-    "groupNote": "* Answers to questions 5 through 8 may use the supplement QM Procedure (HIE-QP-E01)\n(5번부터 8번까지 품질경영 절차서 중 HIE-QP-E01에 관한 질문이다.)"
+    "groupNote": "* Answers to questions may use the supplement QM Procedure (HIE-QP-E01)\n(다음 문제는 품질경영 절차서 가운데 HIE-QP-E01에 관한 것이다.)"
   },
   {
     "id": 9,
@@ -141,7 +141,7 @@
       "neither 1 nor 2\n위 1, 2 모두 아님"
     ],
     "answer": 2,
-    "groupNote": "※ The following questions (9-20) refer to HIE procedure, HIE-NDT-ET-P11(Rev.2) for Eddy current examination of heat exchanger & condenser tube in accordance with ASME Sec. V Code, 2023 Edition.\n(문제 9-20은 ASME Sec. V 규격 2023 Edition에 따른 열교환기 및 콘덴서 튜브의 와전류탐상 시험 절차서 HIE-NDT-ET-P11(Rev.2)에 관한 것이다.)"
+    "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-ET-P11(Rev.2) for Eddy current examination of heat exchanger & condenser tube in accordance with ASME Sec. V Code, 2023 Edition.\n(다음 문제는 ASME Sec. V 규격 2023 Edition에 따른 열교환기 및 콘덴서 튜브의 와전류탐상 시험 절차서 HIE-NDT-ET-P11(Rev.2)에 관한 것이다.)"
   },
   {
     "id": 10,
@@ -157,7 +157,7 @@
       "all of the above\n위의 것 모두"
     ],
     "answer": 3,
-    "groupNote": "※ The following questions (9-20) refer to HIE procedure, HIE-NDT-ET-P11(Rev.2) for Eddy current examination of heat exchanger & condenser tube in accordance with ASME Sec. V Code, 2023 Edition.\n(문제 9-20은 ASME Sec. V 규격 2023 Edition에 따른 열교환기 및 콘덴서 튜브의 와전류탐상 시험 절차서 HIE-NDT-ET-P11(Rev.2)에 관한 것이다.)"
+    "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-ET-P11(Rev.2) for Eddy current examination of heat exchanger & condenser tube in accordance with ASME Sec. V Code, 2023 Edition.\n(다음 문제는 ASME Sec. V 규격 2023 Edition에 따른 열교환기 및 콘덴서 튜브의 와전류탐상 시험 절차서 HIE-NDT-ET-P11(Rev.2)에 관한 것이다.)"
   },
   {
     "id": 11,
@@ -173,7 +173,7 @@
       "all of the above\n위의 것 모두"
     ],
     "answer": 3,
-    "groupNote": "※ The following questions (9-20) refer to HIE procedure, HIE-NDT-ET-P11(Rev.2) for Eddy current examination of heat exchanger & condenser tube in accordance with ASME Sec. V Code, 2023 Edition.\n(문제 9-20은 ASME Sec. V 규격 2023 Edition에 따른 열교환기 및 콘덴서 튜브의 와전류탐상 시험 절차서 HIE-NDT-ET-P11(Rev.2)에 관한 것이다.)"
+    "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-ET-P11(Rev.2) for Eddy current examination of heat exchanger & condenser tube in accordance with ASME Sec. V Code, 2023 Edition.\n(다음 문제는 ASME Sec. V 규격 2023 Edition에 따른 열교환기 및 콘덴서 튜브의 와전류탐상 시험 절차서 HIE-NDT-ET-P11(Rev.2)에 관한 것이다.)"
   },
   {
     "id": 12,
@@ -189,7 +189,7 @@
       "2.5mm"
     ],
     "answer": 1,
-    "groupNote": "※ The following questions (9-20) refer to HIE procedure, HIE-NDT-ET-P11(Rev.2) for Eddy current examination of heat exchanger & condenser tube in accordance with ASME Sec. V Code, 2023 Edition.\n(문제 9-20은 ASME Sec. V 규격 2023 Edition에 따른 열교환기 및 콘덴서 튜브의 와전류탐상 시험 절차서 HIE-NDT-ET-P11(Rev.2)에 관한 것이다.)"
+    "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-ET-P11(Rev.2) for Eddy current examination of heat exchanger & condenser tube in accordance with ASME Sec. V Code, 2023 Edition.\n(다음 문제는 ASME Sec. V 규격 2023 Edition에 따른 열교환기 및 콘덴서 튜브의 와전류탐상 시험 절차서 HIE-NDT-ET-P11(Rev.2)에 관한 것이다.)"
   },
   {
     "id": 13,
@@ -205,7 +205,7 @@
       "minimum 85% over\n최소 85% 이상"
     ],
     "answer": 2,
-    "groupNote": "※ The following questions (9-20) refer to HIE procedure, HIE-NDT-ET-P11(Rev.2) for Eddy current examination of heat exchanger & condenser tube in accordance with ASME Sec. V Code, 2023 Edition.\n(문제 9-20은 ASME Sec. V 규격 2023 Edition에 따른 열교환기 및 콘덴서 튜브의 와전류탐상 시험 절차서 HIE-NDT-ET-P11(Rev.2)에 관한 것이다.)",
+    "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-ET-P11(Rev.2) for Eddy current examination of heat exchanger & condenser tube in accordance with ASME Sec. V Code, 2023 Edition.\n(다음 문제는 ASME Sec. V 규격 2023 Edition에 따른 열교환기 및 콘덴서 튜브의 와전류탐상 시험 절차서 HIE-NDT-ET-P11(Rev.2)에 관한 것이다.)",
     "question_original": "The procedure HIE-NDT-ET-P11 specifies fill factor. Write this (include formula)"
   },
   {
@@ -222,7 +222,7 @@
       "ASME Sec. V, Art. 8"
     ],
     "answer": 0,
-    "groupNote": "※ The following questions (9-20) refer to HIE procedure, HIE-NDT-ET-P11(Rev.2) for Eddy current examination of heat exchanger & condenser tube in accordance with ASME Sec. V Code, 2023 Edition.\n(문제 9-20은 ASME Sec. V 규격 2023 Edition에 따른 열교환기 및 콘덴서 튜브의 와전류탐상 시험 절차서 HIE-NDT-ET-P11(Rev.2)에 관한 것이다.)",
+    "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-ET-P11(Rev.2) for Eddy current examination of heat exchanger & condenser tube in accordance with ASME Sec. V Code, 2023 Edition.\n(다음 문제는 ASME Sec. V 규격 2023 Edition에 따른 열교환기 및 콘덴서 튜브의 와전류탐상 시험 절차서 HIE-NDT-ET-P11(Rev.2)에 관한 것이다.)",
     "question_original": "Describe NDE personnel requirements in accordance with the procedure HIE-NDT-ET-P11."
   },
   {
@@ -239,7 +239,7 @@
       "four through-wall drilled holes, 50°, 120°\n관통 구멍 4개, 50°, 120°"
     ],
     "answer": 0,
-    "groupNote": "* In the procedure HIE-NDT-ET-P11, the examination system shall be calibrated utilizing the reference standard described in 6.5. Complete the following basis frequency calibration procedure using differential bobbin coil technique. (Questions 15 through 18)\n(절차서 HIE-NDT-ET-P11의 6.5항 대비 기준으로 시험 시스템을 교정한다. 차동 내삽 코일 기법을 사용한 기본 주파수 교정 절차를 완성하시오. 15~18번)"
+    "groupNote": "* In the procedure HIE-NDT-ET-P11, the examination system shall be calibrated utilizing the reference standard described in 6.5. Complete the following basis frequency calibration procedure using differential bobbin coil technique.\n(절차서 HIE-NDT-ET-P11의 6.5항 대비 기준으로 시험 시스템을 교정한다. 다음 문제는 차동 내삽 코일 기법을 쓴 기본 주파수 교정 절차를 완성하는 것이다.)"
   },
   {
     "id": 16,
@@ -255,7 +255,7 @@
       "20% deep outside diameter groove\n20% 깊이 외경 홈"
     ],
     "answer": 0,
-    "groupNote": "* In the procedure HIE-NDT-ET-P11, the examination system shall be calibrated utilizing the reference standard described in 6.5. Complete the following basis frequency calibration procedure using differential bobbin coil technique. (Questions 15 through 18)\n(절차서 HIE-NDT-ET-P11의 6.5항 대비 기준으로 시험 시스템을 교정한다. 차동 내삽 코일 기법을 사용한 기본 주파수 교정 절차를 완성하시오. 15~18번)"
+    "groupNote": "* In the procedure HIE-NDT-ET-P11, the examination system shall be calibrated utilizing the reference standard described in 6.5. Complete the following basis frequency calibration procedure using differential bobbin coil technique.\n(절차서 HIE-NDT-ET-P11의 6.5항 대비 기준으로 시험 시스템을 교정한다. 다음 문제는 차동 내삽 코일 기법을 쓴 기본 주파수 교정 절차를 완성하는 것이다.)"
   },
   {
     "id": 17,
@@ -271,7 +271,7 @@
       "5V, 10V"
     ],
     "answer": 1,
-    "groupNote": "* In the procedure HIE-NDT-ET-P11, the examination system shall be calibrated utilizing the reference standard described in 6.5. Complete the following basis frequency calibration procedure using differential bobbin coil technique. (Questions 15 through 18)\n(절차서 HIE-NDT-ET-P11의 6.5항 대비 기준으로 시험 시스템을 교정한다. 차동 내삽 코일 기법을 사용한 기본 주파수 교정 절차를 완성하시오. 15~18번)"
+    "groupNote": "* In the procedure HIE-NDT-ET-P11, the examination system shall be calibrated utilizing the reference standard described in 6.5. Complete the following basis frequency calibration procedure using differential bobbin coil technique.\n(절차서 HIE-NDT-ET-P11의 6.5항 대비 기준으로 시험 시스템을 교정한다. 다음 문제는 차동 내삽 코일 기법을 쓴 기본 주파수 교정 절차를 완성하는 것이다.)"
   },
   {
     "id": 18,
@@ -287,7 +287,7 @@
       "through-wall hole, 20%, ±10°\n관통홀, 20%, ±10°"
     ],
     "answer": 0,
-    "groupNote": "* In the procedure HIE-NDT-ET-P11, the examination system shall be calibrated utilizing the reference standard described in 6.5. Complete the following basis frequency calibration procedure using differential bobbin coil technique. (Questions 15 through 18)\n(절차서 HIE-NDT-ET-P11의 6.5항 대비 기준으로 시험 시스템을 교정한다. 차동 내삽 코일 기법을 사용한 기본 주파수 교정 절차를 완성하시오. 15~18번)"
+    "groupNote": "* In the procedure HIE-NDT-ET-P11, the examination system shall be calibrated utilizing the reference standard described in 6.5. Complete the following basis frequency calibration procedure using differential bobbin coil technique.\n(절차서 HIE-NDT-ET-P11의 6.5항 대비 기준으로 시험 시스템을 교정한다. 다음 문제는 차동 내삽 코일 기법을 쓴 기본 주파수 교정 절차를 완성하는 것이다.)"
   },
   {
     "id": 19,
@@ -303,7 +303,7 @@
       "All defects are recorded regardless of depth\n깊이와 무관하게 모든 결함을 기록한다"
     ],
     "answer": 1,
-    "groupNote": "※ The following questions (9-20) refer to HIE procedure, HIE-NDT-ET-P11(Rev.2) for Eddy current examination of heat exchanger & condenser tube in accordance with ASME Sec. V Code, 2023 Edition.\n(문제 9-20은 ASME Sec. V 규격 2023 Edition에 따른 열교환기 및 콘덴서 튜브의 와전류탐상 시험 절차서 HIE-NDT-ET-P11(Rev.2)에 관한 것이다.)"
+    "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-ET-P11(Rev.2) for Eddy current examination of heat exchanger & condenser tube in accordance with ASME Sec. V Code, 2023 Edition.\n(다음 문제는 ASME Sec. V 규격 2023 Edition에 따른 열교환기 및 콘덴서 튜브의 와전류탐상 시험 절차서 HIE-NDT-ET-P11(Rev.2)에 관한 것이다.)"
   },
   {
     "id": 20,
@@ -319,7 +319,7 @@
       "not exceed 16\"/sec (406mm/s)\n초당 16\"를 초과하면 안 됨"
     ],
     "answer": 2,
-    "groupNote": "※ The following questions (9-20) refer to HIE procedure, HIE-NDT-ET-P11(Rev.2) for Eddy current examination of heat exchanger & condenser tube in accordance with ASME Sec. V Code, 2023 Edition.\n(문제 9-20은 ASME Sec. V 규격 2023 Edition에 따른 열교환기 및 콘덴서 튜브의 와전류탐상 시험 절차서 HIE-NDT-ET-P11(Rev.2)에 관한 것이다.)"
+    "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-ET-P11(Rev.2) for Eddy current examination of heat exchanger & condenser tube in accordance with ASME Sec. V Code, 2023 Edition.\n(다음 문제는 ASME Sec. V 규격 2023 Edition에 따른 열교환기 및 콘덴서 튜브의 와전류탐상 시험 절차서 HIE-NDT-ET-P11(Rev.2)에 관한 것이다.)"
   },
   {
     "id": 21,

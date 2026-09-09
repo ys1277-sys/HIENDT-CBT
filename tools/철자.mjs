@@ -80,7 +80,7 @@ for (const p of banks) {
   const 이름 = p.replace(/^public[\/]data[\/]/, "").replace(/\.json$/, "").split(path.sep).join("/");
   const list = JSON.parse(fs.readFileSync(p, "utf8"));
   for (const q of list) {
-    for (const 덩이 of [q.question, ...(q.options || [])]) {
+    for (const 덩이 of [q.groupNote || "", q.question, ...(q.options || [])]) {
       for (const w of 어절뽑기(덩이)) {
         셈.set(w, (셈.get(w) || 0) + 1);
         if (!보기글.has(w)) {

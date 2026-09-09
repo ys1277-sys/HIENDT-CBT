@@ -44,6 +44,13 @@ for (const p of banks) {
 
   const 탈 = [];
   for (const q of list) {
+    if (q.groupNote) {
+      const 새지문 = 줄이기(q.groupNote);
+      if (새지문 !== q.groupNote) {
+        탈.push("[" + String(q.id).padStart(3) + "] 지문  " + 새지문.slice(0, 46));
+        if (쓰기) q.groupNote = 새지문;
+      }
+    }
     const 새물음 = 줄이기(q.question);
     if (새물음 !== q.question) {
       탈.push("[" + String(q.id).padStart(3) + "] 물음  " + 새물음.slice(0, 46));

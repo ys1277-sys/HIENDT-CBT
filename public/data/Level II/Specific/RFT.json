@@ -13,7 +13,7 @@
       "Undercut\n언더컷"
     ],
     "answer": 0,
-    "groupNote": "※ Answers to questions 1 through 4 for the materials.\n(1번부터 4번까지는 재질에 관한 문제로 답하시오.)"
+    "groupNote": "※ Answers to questions for the materials.\n(다음 문제는 재질에 관한 것이다.)"
   },
   {
     "id": 2,
@@ -29,7 +29,7 @@
       "Hot tear\n열간 균열"
     ],
     "answer": 1,
-    "groupNote": "※ Answers to questions 1 through 4 for the materials.\n(1번부터 4번까지는 재질에 관한 문제로 답하시오.)"
+    "groupNote": "※ Answers to questions for the materials.\n(다음 문제는 재질에 관한 것이다.)"
   },
   {
     "id": 3,
@@ -45,7 +45,7 @@
       "Erosion\n침식"
     ],
     "answer": 2,
-    "groupNote": "※ Answers to questions 1 through 4 for the materials.\n(1번부터 4번까지는 재질에 관한 문제로 답하시오.)"
+    "groupNote": "※ Answers to questions for the materials.\n(다음 문제는 재질에 관한 것이다.)"
   },
   {
     "id": 4,
@@ -61,7 +61,7 @@
       "Forging laps\n단조 겹침"
     ],
     "answer": 1,
-    "groupNote": "※ Answers to questions 1 through 4 for the materials.\n(1번부터 4번까지는 재질에 관한 문제로 답하시오.)"
+    "groupNote": "※ Answers to questions for the materials.\n(다음 문제는 재질에 관한 것이다.)"
   },
   {
     "id": 5,
@@ -77,7 +77,7 @@
       "4step\n4단계"
     ],
     "answer": 2,
-    "groupNote": "* Answers to questions 5 through 8 may use the supplement QM Procedure (HIE-QP-E01)\n(5번부터 8번까지 품질경영 절차서 중 HIE-QP-E01에 관한 질문이다.)"
+    "groupNote": "* Answers to questions may use the supplement QM Procedure (HIE-QP-E01)\n(다음 문제는 품질경영 절차서 가운데 HIE-QP-E01에 관한 것이다.)"
   },
   {
     "id": 6,
@@ -93,7 +93,7 @@
       "The customer\n발주처"
     ],
     "answer": 2,
-    "groupNote": "* Answers to questions 5 through 8 may use the supplement QM Procedure (HIE-QP-E01)\n(5번부터 8번까지 품질경영 절차서 중 HIE-QP-E01에 관한 질문이다.)"
+    "groupNote": "* Answers to questions may use the supplement QM Procedure (HIE-QP-E01)\n(다음 문제는 품질경영 절차서 가운데 HIE-QP-E01에 관한 것이다.)"
   },
   {
     "id": 7,
@@ -109,7 +109,7 @@
       "general : 50, specific : 25\n일반 50문항, 전문 25문항"
     ],
     "answer": 1,
-    "groupNote": "* Answers to questions 5 through 8 may use the supplement QM Procedure (HIE-QP-E01)\n(5번부터 8번까지 품질경영 절차서 중 HIE-QP-E01에 관한 질문이다.)"
+    "groupNote": "* Answers to questions may use the supplement QM Procedure (HIE-QP-E01)\n(다음 문제는 품질경영 절차서 가운데 HIE-QP-E01에 관한 것이다.)"
   },
   {
     "id": 8,
@@ -125,7 +125,7 @@
       "Far vision acuity, Color vision\n원거리 시력, 색맹"
     ],
     "answer": 2,
-    "groupNote": "* Answers to questions 5 through 8 may use the supplement QM Procedure (HIE-QP-E01)\n(5번부터 8번까지 품질경영 절차서 중 HIE-QP-E01에 관한 질문이다.)"
+    "groupNote": "* Answers to questions may use the supplement QM Procedure (HIE-QP-E01)\n(다음 문제는 품질경영 절차서 가운데 HIE-QP-E01에 관한 것이다.)"
   },
   {
     "id": 9,
@@ -141,7 +141,7 @@
       "neither 1 nor 2\n위 1, 2 모두 아님"
     ],
     "answer": 2,
-    "groupNote": "※ The following questions (9-17) refer to HIE procedure, HIE-NDT-ET-P11(Rev.2) for Remote Field Test of heat exchanger tube in accordance with ASME Sec. V Code, 2023 Edition.\n(문제 9-17은 ASME Sec. V 규격 2023 Edition에 따른 열교환기 튜브의 원격장 시험 절차서 HIE-NDT-ET-P11(Rev.2)에 관한 것이다.)"
+    "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-ET-P99(Rev.1) for Remote Field Test of heat exchanger tube in accordance with ASME Sec. V Code, 2023 Edition.\n(다음 문제는 ASME Sec. V 규격 2023 Edition에 따른 열교환기 튜브의 원격장 시험 절차서 HIE-NDT-ET-P99(Rev.1)에 관한 것이다.)"
   },
   {
     "id": 10,
@@ -157,7 +157,7 @@
       "can be set to three or more multi-channel frequency\n3채널 이상의 다중 주파수 설정 가능"
     ],
     "answer": 3,
-    "groupNote": "※ The following questions (9-17) refer to HIE procedure, HIE-NDT-ET-P11(Rev.2) for Remote Field Test of heat exchanger tube in accordance with ASME Sec. V Code, 2023 Edition.\n(문제 9-17은 ASME Sec. V 규격 2023 Edition에 따른 열교환기 튜브의 원격장 시험 절차서 HIE-NDT-ET-P11(Rev.2)에 관한 것이다.)"
+    "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-ET-P99(Rev.1) for Remote Field Test of heat exchanger tube in accordance with ASME Sec. V Code, 2023 Edition.\n(다음 문제는 ASME Sec. V 규격 2023 Edition에 따른 열교환기 튜브의 원격장 시험 절차서 HIE-NDT-ET-P99(Rev.1)에 관한 것이다.)"
   },
   {
     "id": 11,
@@ -173,7 +173,7 @@
       "Both 1 & 2\n1과 2"
     ],
     "answer": 3,
-    "groupNote": "※ The following questions (9-17) refer to HIE procedure, HIE-NDT-ET-P11(Rev.2) for Remote Field Test of heat exchanger tube in accordance with ASME Sec. V Code, 2023 Edition.\n(문제 9-17은 ASME Sec. V 규격 2023 Edition에 따른 열교환기 튜브의 원격장 시험 절차서 HIE-NDT-ET-P11(Rev.2)에 관한 것이다.)",
+    "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-ET-P99(Rev.1) for Remote Field Test of heat exchanger tube in accordance with ASME Sec. V Code, 2023 Edition.\n(다음 문제는 ASME Sec. V 규격 2023 Edition에 따른 열교환기 튜브의 원격장 시험 절차서 HIE-NDT-ET-P99(Rev.1)에 관한 것이다.)",
     "note": "보기를 넷으로 맞추면서 「all of the above」을 덜어냈다. 정답 ④ 「Both 1 & 2」가 가리키는 ①·②가 그대로 남아 참조가 살아 있다. ⑤만 덜어냈다."
   },
   {
@@ -190,7 +190,7 @@
       "0°"
     ],
     "answer": 1,
-    "groupNote": "※ The following questions (9-17) refer to HIE procedure, HIE-NDT-ET-P11(Rev.2) for Remote Field Test of heat exchanger tube in accordance with ASME Sec. V Code, 2023 Edition.\n(문제 9-17은 ASME Sec. V 규격 2023 Edition에 따른 열교환기 튜브의 원격장 시험 절차서 HIE-NDT-ET-P11(Rev.2)에 관한 것이다.)"
+    "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-ET-P99(Rev.1) for Remote Field Test of heat exchanger tube in accordance with ASME Sec. V Code, 2023 Edition.\n(다음 문제는 ASME Sec. V 규격 2023 Edition에 따른 열교환기 튜브의 원격장 시험 절차서 HIE-NDT-ET-P99(Rev.1)에 관한 것이다.)"
   },
   {
     "id": 13,
@@ -206,7 +206,7 @@
       "minimum 80%"
     ],
     "answer": 2,
-    "groupNote": "※ The following questions (9-17) refer to HIE procedure, HIE-NDT-ET-P11(Rev.2) for Remote Field Test of heat exchanger tube in accordance with ASME Sec. V Code, 2023 Edition.\n(문제 9-17은 ASME Sec. V 규격 2023 Edition에 따른 열교환기 튜브의 원격장 시험 절차서 HIE-NDT-ET-P11(Rev.2)에 관한 것이다.)",
+    "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-ET-P99(Rev.1) for Remote Field Test of heat exchanger tube in accordance with ASME Sec. V Code, 2023 Edition.\n(다음 문제는 ASME Sec. V 규격 2023 Edition에 따른 열교환기 튜브의 원격장 시험 절차서 HIE-NDT-ET-P99(Rev.1)에 관한 것이다.)",
     "note": "원본 시험지가 절차서 번호를 HIE-NDT-ET-P11(와전류탐상 절차서)로 잘못 적어 두었다. 이 문항은 원격장탐상 전문시험이고 정답도 HIE-NDT-ET-P99(원격장탐상 절차서)의 값이라 번호를 바로잡았다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
   },
   {
@@ -223,7 +223,7 @@
       "ASME Sec. V, Art.17"
     ],
     "answer": 0,
-    "groupNote": "※ The following questions (9-17) refer to HIE procedure, HIE-NDT-ET-P11(Rev.2) for Remote Field Test of heat exchanger tube in accordance with ASME Sec. V Code, 2023 Edition.\n(문제 9-17은 ASME Sec. V 규격 2023 Edition에 따른 열교환기 튜브의 원격장 시험 절차서 HIE-NDT-ET-P11(Rev.2)에 관한 것이다.)",
+    "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-ET-P99(Rev.1) for Remote Field Test of heat exchanger tube in accordance with ASME Sec. V Code, 2023 Edition.\n(다음 문제는 ASME Sec. V 규격 2023 Edition에 따른 열교환기 튜브의 원격장 시험 절차서 HIE-NDT-ET-P99(Rev.1)에 관한 것이다.)",
     "question_original": "Describe NDE personnel requirements in accordance with the procedure HIE-NDT-ET-P11.",
     "note": "원본 시험지가 절차서 번호를 HIE-NDT-ET-P11(와전류탐상 절차서)로 잘못 적어 두었다. 이 문항은 원격장탐상 전문시험이고 정답도 HIE-NDT-ET-P99(원격장탐상 절차서)의 값이라 번호를 바로잡았다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
   },
@@ -241,7 +241,7 @@
       "300 ～ 1000 mm/sec"
     ],
     "answer": 1,
-    "groupNote": "※ The following questions (9-17) refer to HIE procedure, HIE-NDT-ET-P11(Rev.2) for Remote Field Test of heat exchanger tube in accordance with ASME Sec. V Code, 2023 Edition.\n(문제 9-17은 ASME Sec. V 규격 2023 Edition에 따른 열교환기 튜브의 원격장 시험 절차서 HIE-NDT-ET-P11(Rev.2)에 관한 것이다.)",
+    "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-ET-P99(Rev.1) for Remote Field Test of heat exchanger tube in accordance with ASME Sec. V Code, 2023 Edition.\n(다음 문제는 ASME Sec. V 규격 2023 Edition에 따른 열교환기 튜브의 원격장 시험 절차서 HIE-NDT-ET-P99(Rev.1)에 관한 것이다.)",
     "note": "원본 시험지가 절차서 번호를 HIE-NDT-ET-P11(와전류탐상 절차서)로 잘못 적어 두었다. 이 문항은 원격장탐상 전문시험이고 정답도 HIE-NDT-ET-P99(원격장탐상 절차서)의 값이라 번호를 바로잡았다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
   },
   {
@@ -258,7 +258,7 @@
       "0°"
     ],
     "answer": 3,
-    "groupNote": "※ The following questions (9-17) refer to HIE procedure, HIE-NDT-ET-P11(Rev.2) for Remote Field Test of heat exchanger tube in accordance with ASME Sec. V Code, 2023 Edition.\n(문제 9-17은 ASME Sec. V 규격 2023 Edition에 따른 열교환기 튜브의 원격장 시험 절차서 HIE-NDT-ET-P11(Rev.2)에 관한 것이다.)"
+    "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-ET-P99(Rev.1) for Remote Field Test of heat exchanger tube in accordance with ASME Sec. V Code, 2023 Edition.\n(다음 문제는 ASME Sec. V 규격 2023 Edition에 따른 열교환기 튜브의 원격장 시험 절차서 HIE-NDT-ET-P99(Rev.1)에 관한 것이다.)"
   },
   {
     "id": 17,
@@ -274,7 +274,7 @@
       "certificate level and certificate issue date of inspector\n검사자의 자격 및 자격 취득일"
     ],
     "answer": 3,
-    "groupNote": "※ The following questions (9-17) refer to HIE procedure, HIE-NDT-ET-P11(Rev.2) for Remote Field Test of heat exchanger tube in accordance with ASME Sec. V Code, 2023 Edition.\n(문제 9-17은 ASME Sec. V 규격 2023 Edition에 따른 열교환기 튜브의 원격장 시험 절차서 HIE-NDT-ET-P11(Rev.2)에 관한 것이다.)"
+    "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-ET-P99(Rev.1) for Remote Field Test of heat exchanger tube in accordance with ASME Sec. V Code, 2023 Edition.\n(다음 문제는 ASME Sec. V 규격 2023 Edition에 따른 열교환기 튜브의 원격장 시험 절차서 HIE-NDT-ET-P99(Rev.1)에 관한 것이다.)"
   },
   {
     "id": 18,

@@ -96,7 +96,7 @@
       "Yoke with wet fluorescent magnetic particle\n요크 + 습식 형광 자분"
     ],
     "answer": 3,
-    "groupNote": "* Refer to HIE-NDT-MT-P6A(SKB) written in accordance with API 6A and answer question.(API 6A에 따라 작성된 HIE-NDT-MT-P6A(SKB)를 참고하여 9번 물음에 답하시오.)",
+    "groupNote": "* Refer to HIE-NDT-MT-P6A(SKB) written in accordance with API 6A and answer questions.\n(다음 문제는 API 6A에 따라 작성된 HIE-NDT-MT-P6A(SKB)에 관한 것이다.)",
     "part": "a"
   },
   {
@@ -289,7 +289,7 @@
       "2.4 kAm-1 to 4.8 kAm-1\n2.4 kA/m ~ 4.8 kA/m"
     ],
     "answer": 1,
-    "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-MT-N21 (Rev.2) for magnetic particle examination of pressure vessels fabricated in accordance with ASME Code Section Ⅲ, 2023 Edition.\n문제는 HIE 절차서에 언급되었다. 즉 ASME 규격 Sec.Ⅲ(2023 Edition)에 따른 압력용기 제작의 자분탐상검사에 대한 절차서(HIE-NDT-MT-N21.Rev.3)",
+    "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-MT-N21 (Rev.2) for magnetic particle examination of pressure vessels fabricated in accordance with ASME Code Section Ⅲ, 2023 Edition.\n다음 문제는 ASME 규격 Sec.Ⅲ(2023 Edition)에 따른 압력용기 제작의 자분탐상검사 절차서(HIE-NDT-MT-N21, Rev.2)에 관한 것이다.",
     "part": "a"
   },
   {
@@ -404,7 +404,7 @@
       "All of the above\n위의 모두"
     ],
     "answer": 2,
-    "groupNote": "* The following questions refer to ASME B 31.1.\nASME B31.1에 따라 29번 물음에 답하시오.",
+    "groupNote": "* The following questions refer to ASME B 31.1.\n다음 문제는 ASME B31.1에 관한 것이다.",
     "part": "c"
   },
   {
@@ -421,7 +421,7 @@
       "The edition of the referencing code must be known to judge it\n적용 규격의 판(edition)을 알아야 판정할 수 있다"
     ],
     "answer": 1,
-    "groupNote": "* The following questions refer to ASME Code Section. I\nASME Sec. I.에 따라 30번 물음에 답하시오.",
+    "groupNote": "* The following questions refer to ASME Code Section I\n다음 문제는 ASME Sec. I 에 관한 것이다.",
     "note": "원본 시험지에 보기가 2개(합격·불합격)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2",
     "part": "c"
   },

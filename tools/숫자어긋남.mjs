@@ -48,7 +48,7 @@ for (const p of banks) {
 
   const 탈 = [];
   for (const q of list) {
-    for (const [어디, 덩이] of [["물음", q.question], ...(q.options || []).map((o, i) => ["보기" + (i + 1), o])]) {
+    for (const [어디, 덩이] of [["지문", q.groupNote || ""], ["물음", q.question], ...(q.options || []).map((o, i) => ["보기" + (i + 1), o])]) {
       if (!덩이) continue;
       const 줄 = String(덩이).split("\n");
       const 영 = 줄.filter((l) => !/[가-힣]/.test(l)).join(" ");

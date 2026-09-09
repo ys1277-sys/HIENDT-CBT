@@ -198,7 +198,7 @@
       "Fillet weld width\n필릿 용접 폭"
     ],
     "answer": 3,
-    "groupNote": "* Questions pertain to visual examination equipment.\n(12번에서 13번은 육안검사용 장비와 관련한 문제임)",
+    "groupNote": "* Questions pertain to visual examination equipment.\n(다음 문제는 육안검사용 장비에 관한 것이다.)",
     "part": "c"
   },
   {
@@ -215,7 +215,7 @@
       "The fibers are generally about 30 microns each in diameter\n광섬유는 보통 가닥마다 지름이 약 30마이크론이다"
     ],
     "answer": 1,
-    "groupNote": "* Questions pertain to visual examination equipment.\n(12번에서 13번은 육안검사용 장비와 관련한 문제임)",
+    "groupNote": "* Questions pertain to visual examination equipment.\n(다음 문제는 육안검사용 장비에 관한 것이다.)",
     "part": "b"
   },
   {
@@ -298,7 +298,7 @@
       "Verifying valve body markings\n밸브 몸체 각인 확인"
     ],
     "answer": 0,
-    "groupNote": "* The following questions refer to ASME B16.34\nASME B16.34에 따라 18번 물음에 답하시오.",
+    "groupNote": "* The following questions refer to ASME B16.34\n다음 문제는 ASME B16.34에 관한 것이다.",
     "part": "c"
   },
   {
@@ -381,7 +381,7 @@
       "None of the above\n위의 어느 것도 아님"
     ],
     "answer": 2,
-    "groupNote": "* Questions pertain to materials.\n(23번에서 25번은 재료와 관련된 문제임.)",
+    "groupNote": "* Questions pertain to materials.\n(다음 문제는 재료에 관한 것이다.)",
     "part": "a"
   },
   {
@@ -398,7 +398,7 @@
       "A casting\n주조품"
     ],
     "answer": 2,
-    "groupNote": "* Questions pertain to materials.\n(23번에서 25번은 재료와 관련된 문제임.)",
+    "groupNote": "* Questions pertain to materials.\n(다음 문제는 재료에 관한 것이다.)",
     "part": "a"
   },
   {
@@ -415,7 +415,7 @@
       "Forging laps\n단조 겹침(랩)"
     ],
     "answer": 1,
-    "groupNote": "* Questions pertain to materials.\n(23번에서 25번은 재료와 관련된 문제임.)",
+    "groupNote": "* Questions pertain to materials.\n(다음 문제는 재료에 관한 것이다.)",
     "part": "a"
   },
   {
