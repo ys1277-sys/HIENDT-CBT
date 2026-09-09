@@ -80,7 +80,7 @@
     "method": "RT",
     "category": "General",
     "source": "RTG-II(A)",
-    "question": "An ASME Penetrameter for use when inspecting a one-half inch thick steel plate to the 2-2T quality level using a 15 inch source-to-film distance would be made of:\n선원과 필름간의 거리가 15인치, 2-2T로 2분의 1인치 철판을 검사할 때 투과도계는 무엇으로 만드는가?",
+    "question": "An ASME Penetrameter for use when inspecting a one-half inch thick steel plate to the 2-2T quality level using a 15 inch source-to-film distance would be made of:\n선원과 필름 간의 거리가 15인치, 2-2T로 2분의 1인치 철판을 검사할 때 투과도계는 무엇으로 만드는가?",
     "options": [
       "5 mil thick aluminum\n5mil 두께의 알루미늄",
       "50 mil thick aluminum or steel\n50mil 두께의 알루미늄이나 철",
@@ -170,7 +170,7 @@
     "method": "RT",
     "category": "General",
     "source": "RTG-II(A)",
-    "question": "The quantity of radiation which will produce, by means of ionization one electrostatic unit of electricity in 0.001293 grams of dry air in known as:\n이온화 효과에 의해 건조 공기 0.001293 g 속에 만들어지는 전하량이 1 정전단위 일 때 선량을 얼마로 정하는가?",
+    "question": "The quantity of radiation which will produce, by means of ionization one electrostatic unit of electricity in 0.001293 grams of dry air in known as:\n이온화 효과에 의해 건조 공기 0.001293 g 속에 만들어지는 전하량이 1 정전단위일 때 선량을 얼마로 정하는가?",
     "options": [
       "1 millicurie\n1 밀리큐리",
       "1 gamma\n1 감마",
@@ -185,7 +185,7 @@
     "method": "RT",
     "category": "General",
     "source": "RTG-II(A)",
-    "question": "Which of the following isotopes has the longest half-life?\n다음 동위원소중 반감기가 가장 긴 것은?",
+    "question": "Which of the following isotopes has the longest half-life?\n다음 동위원소 중 반감기가 가장 긴 것은?",
     "options": [
       "Thulium-170 (Tm-170)",
       "Cobalt-60 (Co 60)",
@@ -200,7 +200,7 @@
     "method": "RT",
     "category": "General",
     "source": "RTG-II(A)",
-    "question": "The primary form of energy conversion when electrons strike a target in an X-ray tube results in the production of:\n전자가 엑스선관내의 표적에 충돌할 때 에너지의 최초의 변환은?",
+    "question": "The primary form of energy conversion when electrons strike a target in an X-ray tube results in the production of:\n전자가 엑스선관 내의 표적에 충돌할 때 에너지의 최초의 변환은?",
     "options": [
       "primary X-ray\n1차 엑스선",
       "secondary X-rays\n2차 엑스선",
@@ -230,7 +230,7 @@
     "method": "RT",
     "category": "General",
     "source": "RTG-II(A)",
-    "question": "An X-ray tube with small focal spot is considered better than one with a large focal spot when it is desired to obtain:\n적은 초점을 가진 엑스선관은 큰 초점을 가진 것보다 무엇을 얻기에 바람직한가?",
+    "question": "An X-ray tube with small focal spot is considered better than one with a large focal spot when it is desired to obtain:\n작은 초점을 가진 엑스선관은 큰 초점을 가진 것보다 무엇을 얻기에 바람직한가?",
     "options": [
       "greater penetrating power\n큰 투과력",
       "better definition\n좋은 선명도",
@@ -247,10 +247,10 @@
     "source": "RTG-II(A)",
     "question": "One method of reducing radiographic contrast is to:\n방사선 사진의 명암도를 감소시키는 한 방법은?",
     "options": [
-      "increase the distance between the radiation source and the object\n선원과 시험물 사이의 거리를 증가한다.",
-      "decrease the distance between the object and the film\n시험물과 필름사이의 거리를 감소한다.",
-      "decrease the wavelength of the radiation used\n사용하는 선원의 파장을 감소한다.",
-      "increase development time within manufacturer's recommendations.\n제작자의 지시 범위 내에서 현상 시간을 증가한다."
+      "increase the distance between the radiation source and the object\n선원과 시험물 사이의 거리를 늘린다.",
+      "decrease the distance between the object and the film\n시험물과 필름 사이의 거리를 줄인다.",
+      "decrease the wavelength of the radiation used\n사용하는 선원의 파장을 줄인다.",
+      "increase development time within manufacturer's recommendations.\n제작자의 지시 범위 내에서 현상 시간을 늘린다."
     ],
     "answer": 2
   },
@@ -260,9 +260,9 @@
     "method": "RT",
     "category": "General",
     "source": "RTG-II(A)",
-    "question": "An X-ray tube is rated for a maximum of 250 KVP. This tube may be operated at a maximum of:\n어떤 엑스선관의 최대 250 KVP로 정격 되어 있다. 이관이 최대로 작동할 수 있는 전압은?",
+    "question": "An X-ray tube is rated for a maximum of 250 KVP. This tube may be operated at a maximum of:\n어떤 엑스선관이 최대 250 KVP로 정격되어 있다. 이 관이 최대로 작동할 수 있는 전압은?",
     "options": [
-      "250,000 volts peak voltage\n250,000V의 피이크 전압",
+      "250,000 volts peak voltage\n250,000V의 피크 전압",
       "250 KV effective voltage\n250KV의 유효전압",
       "250,000,000 Volts rms voltage\n250,000,000 V rms 전압",
       "250 KV average voltage\n250KV의 평균 전압"
@@ -325,7 +325,7 @@
       "Cobalt-60 (Co 60)\n코발트-60(Co 60)",
       "220 KVP X-ray tube\n220KVP X선 발생장치",
       "15 Mev X-ray betatron\n15 MeV X선 베타트론",
-      "electrons from iridium-192\nIr 192부터 나오는 전자"
+      "electrons from iridium-192\nIr 192에서 나오는 전자"
     ],
     "answer": 2
   },
@@ -351,7 +351,7 @@
     "method": "RT",
     "category": "General",
     "source": "RTG-II(A)",
-    "question": "The general method of producing X-rays involves the sudden deceleration of high velocity electrons in a solid body called a:\n고속도의 전자를 감속시키므로 해서 엑스선을 발생시키는 기능을 가진 것은?",
+    "question": "The general method of producing X-rays involves the sudden deceleration of high velocity electrons in a solid body called a:\n고속 전자를 갑자기 감속시킴으로써 엑스선을 발생시키는 기능을 가진 것은?",
     "options": [
       "focus cup\n포커스 컵",
       "filament\n필라멘트",
@@ -426,7 +426,7 @@
     "method": "RT",
     "category": "General",
     "source": "RTG-II(A)",
-    "question": "A source of iridium-192, whose half-life is 75 days, provides an optimum exposure of a given test object today in a period of 20 minutes. Five months from now, what exposure time would be required for the same radiographic density, under similar exposure condition?\nIr 192 반감기는 75일 이다. 어떤 시험물에 20분 노출시간으로 최적의 방사선 사진을 얻었다. 지금부터 5개월 후에 같은 조건하에서 똑같은 방사선 사진을 얻기 위해 노출 시간을 얼마로 해야 하나?",
+    "question": "A source of iridium-192, whose half-life is 75 days, provides an optimum exposure of a given test object today in a period of 20 minutes. Five months from now, what exposure time would be required for the same radiographic density, under similar exposure condition?\nIr 192 반감기는 75일이다. 어떤 시험물에 20분 노출시간으로 최적의 방사선 사진을 얻었다. 지금부터 5개월 후에 같은 조건하에서 똑같은 방사선 사진을 얻기 위해 노출 시간을 얼마로 해야 하나?",
     "options": [
       "10 minutes\n10분",
       "20 minutes\n20분",
@@ -506,7 +506,7 @@
     "options": [
       "the X-ray should proceed from as large a focal spot as other consideration will allow\n엑스선은 가능한 한 큰 선원으로부터 나와야 한다.",
       "the distance between the radiation source and the material examined should be as small as practical\n선원과 시험물의 거리는 작게 해야 한다.",
-      "the film should be as far as possible from the object being radiographed.\n필름은 가능한 한 시험 물에서 떨어져 있어야 한다.",
+      "the film should be as far as possible from the object being radiographed.\n필름은 가능한 한 시험물에서 떨어져 있어야 한다.",
       "the central ray should be as nearly perpendicular to the film as possible, to preserve spatial relationships.\n방사선의 중앙선은 필름과 거의 수직을 이루어야 한다."
     ],
     "answer": 3
@@ -535,7 +535,7 @@
     "question": "The radiographic absorption of a material will tend to become less dependent upon the composition of the material when:\n물질의 방사선 사진의 흡수는 언제 물질의 조성에 덜 의존되는가?",
     "options": [
       "the kilovoltage is increased\n전압이 증가할 때",
-      "the source-to-film distance is decreased\n선원과 필름간의 거리가 감소될 때",
+      "the source-to-film distance is decreased\n선원과 필름 간의 거리가 감소될 때",
       "the kilovoltage is decreased\n전압이 감소될 때",
       "a filter is used\n필터가 사용될 때"
     ],
@@ -549,7 +549,7 @@
     "source": "RTG-II(A)",
     "question": "The formula (milliamperes × time) ÷ distance² is: (M × T) / D²\n(M × T) / D² 공식은 무엇인가?",
     "options": [
-      "used to calculate film gradient\n필름 측사도 계산에 사용된다.",
+      "used to calculate film gradient\n필름 경사도(gradient) 계산에 쓴다.",
       "the reciprocity law\n역수 법칙",
       "used to determine radiographic contrast\n방사선 사진의 명암도 결정하는 데 사용",
       "the exposure factor\n노출 인자"

@@ -24,7 +24,7 @@
     "options": [
       "Oil or grease\n기름이나 그리스",
       "Acids or chromates\n산이나 크롬산염",
-      "Traces of water\n물자국",
+      "Traces of water\n물 자국",
       "All of the above\n위 모두"
     ],
     "answer": 3
@@ -86,7 +86,7 @@
       "It will cause permanent damage to the eyes\n눈에 영구적인 손상을 주므로",
       "It will possibly cloud the vision of the person looking into the light for a short period of time\n잠시나마 시력을 흐리게 할 가능성이 있으므로",
       "It will cause temporary total blindness\n일시적으로 완전 시력 장애를 유발하므로",
-      "None of the above\n해당 무"
+      "None of the above\n해당 없음"
     ],
     "answer": 1
   },
@@ -189,7 +189,7 @@
     "question": "Which of the following surface conditions could have a detrimental effect on a liquid penetrant test?\n다음의 표면의 조건 중 침투 탐상 시험을 방해하는 것은?",
     "options": [
       "A wet surface\n젖은 표면",
-      "a rough weld\n거칠은 용접부",
+      "a rough weld\n거친 용접부",
       "An oily surface\n기름이 붙은 표면",
       "All of the above\n위의 모두"
     ],
@@ -248,7 +248,7 @@
     "method": "PT",
     "category": "General",
     "source": "PTG-II(A)",
-    "question": "Which of the materials listed below is not normally tested by the liquid penetrant test method?\n다음 재질중 침투 탐상 시험을 할 수 없는 것은?",
+    "question": "Which of the materials listed below is not normally tested by the liquid penetrant test method?\n다음 재질 중 침투 탐상 시험을 할 수 없는 것은?",
     "options": [
       "Rubber\n고무",
       "aluminum\n알루미늄",
@@ -280,7 +280,7 @@
     "method": "PT",
     "category": "General",
     "source": "PTG-II(A)",
-    "question": "A black light lamp should not be used with a cracked filter or without the filter in place because of the harmful effects to the human eyes caused by ______ emitted from such a lamp.\n흑광은 금이 간 필터를 끼우거나 필터 없이 쓰면 안 된다. 램프에서 나오는 ______ 이 눈에 해롭기 때문이다.",
+    "question": "A black light lamp should not be used with a cracked filter or without the filter in place because of the harmful effects to the human eyes caused by ______ emitted from such a lamp.\n흑광은 금이 간 필터를 끼우거나 필터 없이 쓰면 안 된다. 램프에서 나오는 ______이 눈에 해롭기 때문이다.",
     "options": [
       "black light\n흑광",
       "Ultraviolet light\n자외선",
@@ -295,7 +295,7 @@
     "method": "PT",
     "category": "General",
     "source": "PTG-II(A)",
-    "question": "A continuous linear indication can be caused by which of the following discontinuities?\n연속적인 선형 지시는 다음 불연속중 어느 것에 의한 것인가?",
+    "question": "A continuous linear indication can be caused by which of the following discontinuities?\n연속적인 선형 지시는 다음 불연속 중 어느 것에 의한 것인가?",
     "options": [
       "Porosity\n기공",
       "Slag inclusions\n슬래그",
@@ -330,7 +330,7 @@
       "viscosity of the penetrant may be too high\n침투액의 점도가 너무 높아진다",
       "penetrant may lose some of its more volatile materials\n침투액의 휘발성 재료 몇몇을 잃을 수 있다",
       "surface tension of the penetrant increase\n침투액의 표면장력이 증가된다",
-      "contact angle increases\n접촉 각을 증가된다"
+      "contact angle increases\n침투액의 접촉각이 커진다"
     ],
     "answer": 1
   },
@@ -340,7 +340,7 @@
     "method": "PT",
     "category": "General",
     "source": "PTG-II(A)",
-    "question": "The contrast ratio of a red dry penetrant to a white developer is normally about:\n붉은 건식 침투액과 흰색 현상제의 색 대비 율은 보통 얼마인가?",
+    "question": "The contrast ratio of a red dry penetrant to a white developer is normally about:\n붉은 건식 침투액과 흰색 현상제의 색 대비율은 보통 얼마인가?",
     "options": [
       "33 to 1",
       "6 to 1",
@@ -370,7 +370,7 @@
     "method": "PT",
     "category": "General",
     "source": "PTG-II(A)",
-    "question": "Which of the following techniques has been found to be effective for aiding penetration in certain instances in commercial application?\n다음 목록중 효과적인 침투를 더해 주기 위해 상업적 적용의 실 예는?",
+    "question": "Which of the following techniques has been found to be effective for aiding penetration in certain instances in commercial application?\n현장에서 침투를 돕는 데 효과가 있다고 알려진 방법은?",
     "options": [
       "heating the penetrant\n침투액 가열",
       "ultrasonic pumping\n초음파 펌프",
@@ -405,7 +405,7 @@
       "so that a heavy coat of developer cover all surfaces\n모든 표면에 현상제를 두껍게 도포",
       "so that a light dusting covers all surfaces to be inspected\n모든 표면을 면밀히 조사할 수 있게 엷게 가루를 도포",
       "with a dry paint brush\n마른 붓을 사용",
-      "by dipping\n담궈서"
+      "by dipping\n담가서"
     ],
     "answer": 1
   },
@@ -449,7 +449,7 @@
     "options": [
       "rinse before the penetrant is completely emulsified\n침투액이 완전히 유화되기 전에 세척한다",
       "rinse after the penetrant is completely emulsified\n침투액이 완전히 유화된 뒤에 세척한다",
-      "discontinue the rinse as soon as the surface penetrant is removed from the part\n부품의 표면 침투액이 제거 되자마자 그만둔다",
+      "discontinue the rinse as soon as the surface penetrant is removed from the part\n부품의 표면 침투액이 제거되자마자 그만둔다",
       "rinse only with water hotter than 43℃(110℉)\n세척은 43℃ 이상 뜨거운 물로"
     ],
     "answer": 2
@@ -460,7 +460,7 @@
     "method": "PT",
     "category": "General",
     "source": "PTG-II(A)",
-    "question": "Which of the following discontinuities could be classified as a servicing discontinuity?\n다음의 불연속 중에서 가동중의 결함으로 분류 할 수 있는 것은?",
+    "question": "Which of the following discontinuities could be classified as a servicing discontinuity?\n다음의 불연속 중에서 가동 중의 결함으로 분류할 수 있는 것은?",
     "options": [
       "Fatigue crack\n피로 균열",
       "Porosity\n기공",
@@ -580,7 +580,7 @@
     "method": "PT",
     "category": "General",
     "source": "PTG-II(A)",
-    "question": "Which of the following discontinuities are not normally found by the penetrant test method?\n다음의 불연속중 보통 침투탐상 시험법으로 찾지 않는 것은?",
+    "question": "Which of the following discontinuities are not normally found by the penetrant test method?\n다음의 불연속 중 보통 침투탐상 시험법으로 찾지 않는 것은?",
     "options": [
       "Surface porosity\n표면 기공",
       "Surface cracks\n표면 균열",
@@ -639,7 +639,7 @@
     "level": "Level II",
     "method": "PT",
     "category": "General",
-    "question": "In the liquid penetrant method classification, Type I and Type II refer to : (Ref. : ASME Sec.V Art.6)\n침투탐상에서 Type I 과 Type II 는 무엇을 가르는 말인가? (ASME Sec.V Art.6 기준)",
+    "question": "In the liquid penetrant method classification, Type I and Type II refer to : (Ref. : ASME Sec.V Art.6)\n침투탐상에서 Type I 과 Type II는 무엇을 가르는 말인가? (ASME Sec.V Art.6 기준)",
     "options": [
       "the removal method of the excess penetrant\n남은 침투액을 없애는 방법",
       "the type of developer used\n쓰는 현상제의 종류",

@@ -20,12 +20,12 @@
     "method": "TOFD",
     "category": "General",
     "source": "TOFD General - A 20200317",
-    "question": "It is possible to detect any defect using Rayleigh waves?\n표면파를 사용하여 어떤 결함을 검출가능한가?",
+    "question": "It is possible to detect any defect using Rayleigh waves?\n표면파로는 어떤 결함을 검출할 수 있는가?",
     "options": [
-      "one wavelength below the surface\n표면아래 하나의 파장",
-      "six wavelengths below the surface\n표면아래 여섯 개의 파장",
+      "one wavelength below the surface\n표면 아래 한 파장",
+      "six wavelengths below the surface\n표면 아래 여섯 파장",
       "close to or on the surface\n표면에 가깝거나 표면",
-      "three wavelengths below the surface\n표면아래 세개의 파장"
+      "three wavelengths below the surface\n표면 아래 세 파장"
     ],
     "answer": 2
   },
@@ -35,9 +35,9 @@
     "method": "TOFD",
     "category": "General",
     "source": "TOFD General - A 20200317",
-    "question": "When viewing a TOFD image from a single zone TOFD setup, what would cause the backwall signal to be smaller than the lateral wave?\n하나의 zone TOFD 설정에서 TOFD 이미지를 볼 때, backwall 신호가 lateral wave보다\n더 작은 원인 은 무엇인가?",
+    "question": "When viewing a TOFD image from a single zone TOFD setup, what would cause the backwall signal to be smaller than the lateral wave?\n하나의 zone TOFD 설정에서 TOFD 이미지를 볼 때, backwall 신호가 lateral wave보다\n더 작은 원인은 무엇인가?",
     "options": [
-      "Use of a beam with refracted angle less than 60°\n굴절각이 60°보다 적은 각도의 빔 사용",
+      "Use of a beam with refracted angle less than 60°\n굴절각이 60°보다 작은 빔 사용",
       "PCS too small\nPCS가 너무 작음",
       "PCS too large\nPCS가 너무 큼",
       "both 1 and 2\n1번과 2번 둘 다"
@@ -53,7 +53,7 @@
     "question": "What is NOT a recommended requirement of probes used for TOFD?\nTOFD에 사용되는 프로브의 권장 요구 사항이 아닌 것은?",
     "options": [
       "Matched size/frequency (and usually angle) for Tx/Rx\n송수신 탐촉자의 크기/주파수(각도)가 일치해야 한다.",
-      "Wide divergence\n넓은 빔퍼짐",
+      "Wide divergence\n넓은 빔 퍼짐",
       "Highly damped (broadband)\n댐핑이 큰 것(광대역)",
       "Built-in electrical impedance matching circuits\n내장된 전기 임피던스 정합회로"
     ],
@@ -382,7 +382,7 @@
     "source": "TOFD General - A 20200317",
     "question": "What aspect of TOFD incorrect setup would cause the Backwall signal to be distorted?\nTOFD 어느 부분의 잘못된 설정은 backwall 신호 왜곡의 원인이 되는가?",
     "options": [
-      "Use of a beam with refracted angle less than 60°\n굴절각이 60°보다 적은 각도의 빔 사용",
+      "Use of a beam with refracted angle less than 60°\n굴절각이 60°보다 작은 빔 사용",
       "PCS too small\nPCS가 너무 작음",
       "PCS too large\nPCS가 너무 큼",
       "Testing at temperature of 80℃\n80℃의 검사 온도"
@@ -395,7 +395,7 @@
     "method": "TOFD",
     "category": "General",
     "source": "TOFD General - A 20200317",
-    "question": "Of the following sound wave modes, which one has multiple or varying wave velocities?\n다음 음파 모드 중 여러 가지 또는 다양한 파형 속도를 갖는 것은 무엇입니까?",
+    "question": "Of the following sound wave modes, which one has multiple or varying wave velocities?\n다음 음파 모드 중 여러 가지 또는 여러 가지 속도를 갖는 것은 무엇인가?",
     "options": [
       "Longitudinal waves\n종파",
       "Shear waves\n전단파",
@@ -440,7 +440,7 @@
     "method": "TOFD",
     "category": "General",
     "source": "TOFD General - A 20200317",
-    "question": "Which of the following would be considered application of ultrasonic techniques?\n초음파 기술의 응용이라고 생각되는 것은 다음 중 어느 것입니까?",
+    "question": "Which of the following would be considered application of ultrasonic techniques?\n초음파 기법을 쓰는 일이라 할 수 있는 것은?",
     "options": [
       "Determination of a material’s elastic modulus\n재료의 탄성 계수를 결정한다",
       "Study of a material’s metallurgical structure\n재료의 금속조직을 검토한다",
@@ -486,7 +486,7 @@
     "method": "TOFD",
     "category": "General",
     "source": "TOFD General - A 20200317",
-    "question": "Encoder shall be calibrated per manufacturer’s recommendations and confirmed by moving a minimum distance of .\n엔코더는 제조사의 권장 사항에 따라 교정되어야 하고 최소 몇 mm를 이동하여 확인하여 야 하나?",
+    "question": "Encoder shall be calibrated per manufacturer’s recommendations and confirmed by moving a minimum distance of .\n엔코더는 제조사의 권장 사항에 따라 교정되어야 하고 최소 몇 mm를 움직여 확인해야 하는가?",
     "options": [
       "150mm",
       "400mm",
@@ -501,11 +501,11 @@
     "method": "TOFD",
     "category": "General",
     "source": "TOFD General - A 20200317",
-    "question": "For non amplitude-based technique, the location and extent of all image that have an indicated length greater than the limits in below, as applicable, shall be investigated. Which of the following is not a true?\n진폭 기준 기법이 사용되지 않는다면, 한계 이하보다 큰 길이를 갖는 결함에 대한 모든 이미지의 위치와 범위는 적용가능하다면 조사되어야 한다. 다음 중 사실이 아닌 것은?",
+    "question": "For non amplitude-based technique, the location and extent of all image that have an indicated length greater than the limits in below, as applicable, shall be investigated. Which of the following is not a true?\n진폭 기준 기법이 사용되지 않는다면, 한계 이하보다 큰 길이를 갖는 결함에 대한 모든 이미지의 위치와 범위는 적용 가능하다면 조사되어야 한다. 다음 중 사실이 아닌 것은?",
     "options": [
-      "For welds in material equal to or less than 1-1⁄2in.(38mm) thick at the weld, images\nwith indicated lengths greater than 0.150in.(3.8mm) shall be investigated.\n38mm 두께 이하인 재료의 용접부에서, 3.8mm 보다 큰 길이를 갖는 결함 이미지는\n조사되어야 한다.",
-      "For welds in material greater than 1-1⁄2in.(38mm) thick but less than 4in.(100 mm)\nthick at the weld, images with indicated lengths greater than 0.300in.(7.67 mm) shall be\ninvestigated.\n38mm 초과 100mm 미만인 재료의 용접부에서, 7.67mm 보다 큰 길이를 갖는 결함\n이미지는 조사되어야 한다.",
-      "For welds in material greater than 4in.(100mm) thick at the weld, images with indicated\nlengths greater than 0.05t or 0.75in.(19mm), whichever is smaller, shall be investigated\n100mm 초과인 재료의 용접부에서, 0.05t 또는 19mm 둘 중 작은 쪽보다 큰 길이를\n갖는 결함 이미지는 조사되어야 한다.",
+      "For welds in material equal to or less than 1-1⁄2in.(38mm) thick at the weld, images\nwith indicated lengths greater than 0.150in.(3.8mm) shall be investigated.\n38mm 두께 이하인 재료의 용접부에서, 3.8mm보다 큰 길이를 갖는 결함 이미지는\n조사되어야 한다.",
+      "For welds in material greater than 1-1⁄2in.(38mm) thick but less than 4in.(100 mm)\nthick at the weld, images with indicated lengths greater than 0.300in.(7.67 mm) shall be\ninvestigated.\n38mm 초과 100mm 미만인 재료의 용접부에서, 7.67mm보다 큰 길이를 갖는 결함\n이미지는 조사되어야 한다.",
+      "For welds in material greater than 4in.(100mm) thick at the weld, images with indicated\nlengths greater than 0.05t or 0.75in.(19mm), whichever is smaller, shall be investigated\n100mm 초과인 재료의 용접부에서, 0.05t 또는 19mm 가운데 작은 쪽보다 큰 길이를\n갖는 결함 이미지는 조사되어야 한다.",
       "All of the above.\n상기 모두"
     ],
     "answer": 1
@@ -533,10 +533,10 @@
     "source": "TOFD General - A 20200317",
     "question": "TOFD is suitable for?\nTOFD가 적합한 것은?",
     "options": [
-      "Partially for Flaw Detection\n부분적으로 결함 검출을 위하여",
-      "Not for Flaw Detection\n결함검출 위함이 아님",
-      "Flaw Sizing and Flaw Detection\n결함의 사이징과 결함검출",
-      "For Flaw Detection\n결함검출의 경우"
+      "Partially for Flaw Detection\n결함 검출만을 위하여",
+      "Not for Flaw Detection\n결함 검출을 위한 것이 아님",
+      "Flaw Sizing and Flaw Detection\n결함 크기 재기와 결함 검출",
+      "For Flaw Detection\n결함 검출의 경우"
     ],
     "answer": 2
   },
@@ -550,7 +550,7 @@
     "options": [
       "Frequency\n주파수",
       "Sound attenuation.\n음파 감쇠",
-      "Amplitude of the echo height\n에코높이의 진폭",
+      "Amplitude of the echo height\n에코 높이의 진폭",
       "Diffraction Signals at Crack Edges\n균열 가장자리의 회절신호"
     ],
     "answer": 3
@@ -620,7 +620,7 @@
     "level": "Level II",
     "method": "TOFD",
     "category": "General",
-    "question": "In TOFD, the depth of a flaw tip is determined from :\nTOFD 에서 결함 끝의 깊이는 무엇으로 정하는가?",
+    "question": "In TOFD, the depth of a flaw tip is determined from :\nTOFD에서 결함 끝의 깊이는 무엇으로 정하는가?",
     "options": [
       "the amplitude of the diffracted signal\n회절 신호의 크기",
       "the arrival time of the diffracted signal\n회절 신호가 닿은 시각",
@@ -650,7 +650,7 @@
     "level": "Level II",
     "method": "TOFD",
     "category": "General",
-    "question": "The dead zone immediately below the scanning surface in TOFD is caused by :\nTOFD 에서 검사면 바로 아래에 생기는 불감대의 원인은?",
+    "question": "The dead zone immediately below the scanning surface in TOFD is caused by :\nTOFD에서 검사면 바로 아래에 생기는 불감대의 원인은?",
     "options": [
       "the backwall signal\n저면 신호",
       "the couplant layer\n접촉매질 층",
@@ -665,7 +665,7 @@
     "level": "Level II",
     "method": "TOFD",
     "category": "General",
-    "question": "A second dead zone in TOFD occurs :\nTOFD 의 또 다른 불감대는 어디에 생기는가?",
+    "question": "A second dead zone in TOFD occurs :\nTOFD의 또 다른 불감대는 어디에 생기는가?",
     "options": [
       "just above the backwall\n저면 바로 위",
       "at mid-wall\n두께 한가운데",
@@ -680,7 +680,7 @@
     "level": "Level II",
     "method": "TOFD",
     "category": "General",
-    "question": "The probe centre spacing (PCS) in TOFD is normally set so that the beams cross at :\nTOFD 의 탐촉자 중심 간격(PCS)은 보통 빔이 어디에서 만나도록 잡는가?",
+    "question": "The probe centre spacing (PCS) in TOFD is normally set so that the beams cross at :\nTOFD의 탐촉자 중심 간격(PCS)은 보통 빔이 어디에서 만나도록 잡는가?",
     "options": [
       "the scanning surface\n검사면",
       "about two-thirds of the wall thickness\n벽 두께의 약 3분의 2 되는 깊이",
@@ -725,7 +725,7 @@
     "level": "Level II",
     "method": "TOFD",
     "category": "General",
-    "question": "Compared with pulse-echo, a major advantage of TOFD is that :\n펄스에코와 견주어 TOFD 가 나은 큰 점은?",
+    "question": "Compared with pulse-echo, a major advantage of TOFD is that :\n펄스에코와 견주어 TOFD가 나은 큰 점은?",
     "options": [
       "it detects flaws regardless of their orientation\n결함이 어느 쪽으로 기울어 있든 찾아낸다",
       "it requires no couplant\n접촉매질이 필요 없다",
@@ -830,7 +830,7 @@
     "level": "Level II",
     "method": "TOFD",
     "category": "General",
-    "question": "The through-wall height of a flaw in TOFD is measured as :\nTOFD 에서 결함의 두께 방향 높이는 어떻게 재는가?",
+    "question": "The through-wall height of a flaw in TOFD is measured as :\nTOFD에서 결함의 두께 방향 높이는 어떻게 재는가?",
     "options": [
       "the amplitude difference between the two tip signals\n두 끝 신호의 진폭 차이로",
       "the width of the lateral wave\n측면파의 폭으로",

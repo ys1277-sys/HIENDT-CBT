@@ -583,7 +583,7 @@
     "level": "Level III",
     "method": "VT",
     "category": "Method",
-    "question": "Under ASME Sec.XI, a VT-2 visual examination is performed to detect :\nASME Sec.XI 에서 VT-2 육안검사는 무엇을 찾으려고 하는가?",
+    "question": "Under ASME Sec.XI, a VT-2 visual examination is performed to detect :\nASME Sec.XI에서 VT-2 육안검사는 무엇을 찾으려고 하는가?",
     "options": [
       "evidence of leakage from pressure-retaining components\n압력경계 부품에서 새어 나온 흔적",
       "cracks in the weld surface\n용접부 표면의 균열",
@@ -599,7 +599,7 @@
     "level": "Level III",
     "method": "VT",
     "category": "Method",
-    "question": "Under procedure HIE-NDT-VT-P11, the minimum light intensity on the examination surface is :\n절차서 HIE-NDT-VT-P11 에 따른 검사면의 최소 조도는?",
+    "question": "Under procedure HIE-NDT-VT-P11, the minimum light intensity on the examination surface is :\n절차서 HIE-NDT-VT-P11에 따른 검사면의 최소 조도는?",
     "options": [
       "50 ft-cd (538 lux)",
       "100 ft-cd (1,076 lux)",
@@ -615,7 +615,7 @@
     "level": "Level III",
     "method": "VT",
     "category": "Method",
-    "question": "Under procedure HIE-NDT-VT-P11, the light meter shall be calibrated at least :\n절차서 HIE-NDT-VT-P11 에 따르면 조도계는 최소 얼마마다 교정하는가?",
+    "question": "Under procedure HIE-NDT-VT-P11, the light meter shall be calibrated at least :\n절차서 HIE-NDT-VT-P11에 따르면 조도계는 최소 얼마마다 교정하는가?",
     "options": [
       "every 6 months\n6개월마다",
       "every 2 years\n2년마다",
@@ -631,7 +631,7 @@
     "level": "Level III",
     "method": "VT",
     "category": "Method",
-    "question": "Under procedure HIE-NDT-VT-P11, personnel shall have their near vision checked :\n절차서 HIE-NDT-VT-P11 에 따르면 검사요원의 근거리 시력은 얼마마다 확인하는가?",
+    "question": "Under procedure HIE-NDT-VT-P11, personnel shall have their near vision checked :\n절차서 HIE-NDT-VT-P11에 따르면 검사요원의 근거리 시력은 얼마마다 확인하는가?",
     "options": [
       "only at initial qualification\n최초 자격인정 때만",
       "every 2 years\n2년마다",
@@ -647,7 +647,7 @@
     "level": "Level III",
     "method": "VT",
     "category": "Method",
-    "question": "Under procedure HIE-NDT-VT-P11, the results of a visual examination shall be evaluated by :\n절차서 HIE-NDT-VT-P11 에 따르면 육안검사 결과는 누가 평가하는가?",
+    "question": "Under procedure HIE-NDT-VT-P11, the results of a visual examination shall be evaluated by :\n절차서 HIE-NDT-VT-P11에 따르면 육안검사 결과는 누가 평가하는가?",
     "options": [
       "a VT Level II or Level III examiner\nVT Level Ⅱ 또는 Level Ⅲ 자격자",
       "any qualified examiner\n자격 있는 검사자면 누구든",
@@ -663,7 +663,7 @@
     "level": "Level III",
     "method": "VT",
     "category": "Method",
-    "question": "Under procedure HIE-NDT-VT-P11, before examination the surface shall be :\n절차서 HIE-NDT-VT-P11 에 따르면 검사 전 표면은 어떻게 해야 하는가?",
+    "question": "Under procedure HIE-NDT-VT-P11, before examination the surface shall be :\n절차서 HIE-NDT-VT-P11에 따르면 검사 전 표면은 어떻게 해야 하는가?",
     "options": [
       "painted to improve contrast\n대비를 높이려고 도장한다",
       "cleaned of oxide, slag, scale and spatter with wire brushes or suitable means\n산화물·슬래그·스케일·스패터를 강선 브러시나 알맞은 장비로 없앤다",
@@ -679,7 +679,7 @@
     "level": "Level III",
     "method": "VT",
     "category": "Method",
-    "question": "Under procedure HIE-NDT-VT-P11, procedure demonstration may be considered using :\n절차서 HIE-NDT-VT-P11 에 따르면 절차서 증명은 무엇으로 할 수 있는가?",
+    "question": "Under procedure HIE-NDT-VT-P11, procedure demonstration may be considered using :\n절차서 HIE-NDT-VT-P11에 따르면 절차서 증명은 무엇으로 할 수 있는가?",
     "options": [
       "a written statement by the examiner\n검사자의 서면 진술",
       "a radiograph of the same weld\n같은 용접부의 방사선 사진",
@@ -743,7 +743,7 @@
     "level": "Level III",
     "method": "VT",
     "category": "Method",
-    "question": "Under procedure HIE-NDT-VT-P11, the extent of examination is :\n절차서 HIE-NDT-VT-P11 에 따른 검사 범위는?",
+    "question": "Under procedure HIE-NDT-VT-P11, the extent of examination is :\n절차서 HIE-NDT-VT-P11에 따른 검사 범위는?",
     "options": [
       "10% of the welds selected at random\n무작위로 고른 용접부의 10%",
       "the weld cap only\n용접 덧살만",
@@ -791,7 +791,7 @@
     "level": "Level III",
     "method": "VT",
     "category": "Method",
-    "question": "Under procedure HIE-NDT-VT-P11, requalification of the written procedure by demonstration is required when :\n절차서 HIE-NDT-VT-P11 에 따르면 실증에 의한 절차서 재인정이 필요한 때는?",
+    "question": "Under procedure HIE-NDT-VT-P11, requalification of the written procedure by demonstration is required when :\n절차서 HIE-NDT-VT-P11에 따르면 실증에 의한 절차서 재인정이 필요한 때는?",
     "options": [
       "any variable is changed\n어떤 변수든 바뀔 때",
       "an essential variable is changed beyond its specified value or range\n필수변수가 정해진 값이나 범위를 벗어나게 바뀔 때",
@@ -903,7 +903,7 @@
     "level": "Level III",
     "method": "VT",
     "category": "Method",
-    "question": "Under procedure HIE-NDT-VT-P11, an indication that exceeds the criteria given in Table 1 shall be :\n절차서 HIE-NDT-VT-P11 에 따르면 표 1 의 기준을 넘는 지시는 어떻게 하는가?",
+    "question": "Under procedure HIE-NDT-VT-P11, an indication that exceeds the criteria given in Table 1 shall be :\n절차서 HIE-NDT-VT-P11에 따르면 표 1 의 기준을 넘는 지시는 어떻게 하는가?",
     "options": [
       "rejected\n불합격 처리한다",
       "recorded but accepted\n기록만 하고 합격시킨다",
@@ -919,7 +919,7 @@
     "level": "Level III",
     "method": "VT",
     "category": "Method",
-    "question": "Under procedure HIE-NDT-VT-P11, the examination results shall be documented :\n절차서 HIE-NDT-VT-P11 에 따르면 검사 결과는 어떻게 문서로 남기는가?",
+    "question": "Under procedure HIE-NDT-VT-P11, the examination results shall be documented :\n절차서 HIE-NDT-VT-P11에 따르면 검사 결과는 어떻게 문서로 남기는가?",
     "options": [
       "in the examiner's personal notebook\n검사자의 개인 수첩에",
       "on the attached visual examination report form\n첨부된 육안시험 양식대로",
@@ -935,7 +935,7 @@
     "level": "Level III",
     "method": "VT",
     "category": "Method",
-    "question": "The scope of procedure HIE-NDT-VT-P11 covers welds made to :\n절차서 HIE-NDT-VT-P11 이 다루는 용접부는 어느 규격에 따른 것인가?",
+    "question": "The scope of procedure HIE-NDT-VT-P11 covers welds made to :\n절차서 HIE-NDT-VT-P11이 다루는 용접부는 어느 규격에 따른 것인가?",
     "options": [
       "API 1104 only\nAPI 1104 만",
       "AWS D1.1 only\nAWS D1.1 만",

@@ -696,7 +696,7 @@
     "level": "Level II",
     "method": "PAUT",
     "category": "General",
-    "question": "The main advantage of a time corrected gain (TCG) over a DAC curve in phased array is that :\n위상배열에서 DAC 곡선보다 TCG 가 나은 점은?",
+    "question": "The main advantage of a time corrected gain (TCG) over a DAC curve in phased array is that :\n위상배열에서 DAC 곡선보다 TCG가 나은 점은?",
     "options": [
       "it needs no calibration block\n교정 시험편이 필요 없다",
       "it increases the probe frequency\n탐촉자 주파수를 높인다",
@@ -773,7 +773,7 @@
     "category": "General",
     "question": "In the designation 16/128 for a phased array instrument, the numbers mean :\n위상배열 장비를 16/128 이라 적을 때 두 숫자는 무엇을 뜻하는가?",
     "options": [
-      "16 MHz maximum frequency and 128 focal laws\n최대 주파수 16 MHz 와 초점 법칙 128개",
+      "16 MHz maximum frequency and 128 focal laws\n최대 주파수 16 MHz와 초점 법칙 128개",
       "16 degrees minimum and 128 degrees maximum steering\n조향 각도 최소 16도, 최대 128도",
       "16 elements in the probe and a 128 mm aperture\n탐촉자 진동자 16개와 구경 128 mm",
       "16 pulser-receiver channels used at one time, out of 128 element connections\n한 번에 쓰는 송수신 채널 16개, 이을 수 있는 진동자 128개"

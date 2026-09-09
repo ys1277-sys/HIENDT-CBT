@@ -328,7 +328,7 @@
     "level": "Level II",
     "method": "RFT",
     "category": "Specific",
-    "question": "Under procedure HIE-NDT-ET-P99, the depth of a calibration discontinuity shall be within :\n절차서 HIE-NDT-ET-P99 에 따르면 교정용 불연속의 깊이는 어느 범위 안에 들어야 하는가?",
+    "question": "Under procedure HIE-NDT-ET-P99, the depth of a calibration discontinuity shall be within :\n절차서 HIE-NDT-ET-P99에 따르면 교정용 불연속의 깊이는 어느 범위 안에 들어야 하는가?",
     "options": [
       "± 20% of the specified depth or ± 0.003 in., whichever is smaller\n지정 깊이의 ±20% 또는 ±0.003 in. 가운데 작은 값",
       "± 10% of the specified depth or ± 0.005 in., whichever is smaller\n지정 깊이의 ±10% 또는 ±0.005 in. 가운데 작은 값",
@@ -343,7 +343,7 @@
     "level": "Level II",
     "method": "RFT",
     "category": "Specific",
-    "question": "Under procedure HIE-NDT-ET-P99, the flat machined flaw in the calibration tube is made with a milling tool of :\n절차서 HIE-NDT-ET-P99 에 따르면 교정 튜브의 평면 가공 결함은 지름 얼마인 밀링 공구로 만드는가?",
+    "question": "Under procedure HIE-NDT-ET-P99, the flat machined flaw in the calibration tube is made with a milling tool of :\n절차서 HIE-NDT-ET-P99에 따르면 교정 튜브의 평면 가공 결함은 지름 얼마인 밀링 공구로 만드는가?",
     "options": [
       "0.125 in.",
       "0.250 in.",
@@ -358,7 +358,7 @@
     "level": "Level II",
     "method": "RFT",
     "category": "Specific",
-    "question": "Under procedure HIE-NDT-ET-P99, the edges of the short circumferential groove in the calibration tube shall be bevelled at :\n절차서 HIE-NDT-ET-P99 에 따르면 교정 튜브의 짧은 원주 그루브 가장자리는 몇 도로 기울이는가?",
+    "question": "Under procedure HIE-NDT-ET-P99, the edges of the short circumferential groove in the calibration tube shall be bevelled at :\n절차서 HIE-NDT-ET-P99에 따르면 교정 튜브의 짧은 원주 그루브 가장자리는 몇 도로 기울이는가?",
     "options": [
       "45°",
       "60°",
@@ -373,7 +373,7 @@
     "level": "Level II",
     "method": "RFT",
     "category": "Specific",
-    "question": "Under procedure HIE-NDT-ET-P99, sensitivity is set so that the artificial flaw signal is :\n절차서 HIE-NDT-ET-P99 에 따르면 감도는 인공 결함 지시가 얼마로 나오도록 맞추는가?",
+    "question": "Under procedure HIE-NDT-ET-P99, sensitivity is set so that the artificial flaw signal is :\n절차서 HIE-NDT-ET-P99에 따르면 감도는 인공 결함 지시가 얼마로 나오도록 맞추는가?",
     "options": [
       "as high as possible without limit\n한도 없이 될 수 있는 대로 높게",
       "10% to 30% of screen height\n화면 높이의 10~30%",
@@ -388,7 +388,7 @@
     "level": "Level II",
     "method": "RFT",
     "category": "Specific",
-    "question": "Under procedure HIE-NDT-ET-P99, the transfer device shall be able to pull the coil at a constant speed of about :\n절차서 HIE-NDT-ET-P99 에 따르면 이송 장치는 코일을 얼마의 일정한 속도로 당길 수 있어야 하는가?",
+    "question": "Under procedure HIE-NDT-ET-P99, the transfer device shall be able to pull the coil at a constant speed of about :\n절차서 HIE-NDT-ET-P99에 따르면 이송 장치는 코일을 얼마의 일정한 속도로 당길 수 있어야 하는가?",
     "options": [
       "0.2 m/s",
       "0.05 m/s",
@@ -403,7 +403,7 @@
     "level": "Level II",
     "method": "RFT",
     "category": "Specific",
-    "question": "Under procedure HIE-NDT-ET-P99, a calibration standard of a material different from the tubes may be used only if the frequencies used differ by :\n절차서 HIE-NDT-ET-P99 에 따르면 검사할 튜브와 재질이 다른 대비 시험편은 쓰는 주파수가 몇 배 이내일 때만 쓸 수 있는가?",
+    "question": "Under procedure HIE-NDT-ET-P99, a calibration standard of a material different from the tubes may be used only if the frequencies used differ by :\n절차서 HIE-NDT-ET-P99에 따르면 검사할 튜브와 재질이 다른 대비 시험편은 쓰는 주파수가 몇 배 이내일 때만 쓸 수 있는가?",
     "options": [
       "less than 5 times\n5배 미만",
       "less than 2 times\n2배 미만",
@@ -418,7 +418,7 @@
     "level": "Level II",
     "method": "RFT",
     "category": "Specific",
-    "question": "Under procedure HIE-NDT-ET-P99, if the system goes out of calibration during the examination :\n절차서 HIE-NDT-ET-P99 에 따르면 검사 도중 장비가 교정에서 벗어나면 어떻게 하는가?",
+    "question": "Under procedure HIE-NDT-ET-P99, if the system goes out of calibration during the examination :\n절차서 HIE-NDT-ET-P99에 따르면 검사 도중 장비가 교정에서 벗어나면 어떻게 하는가?",
     "options": [
       "record the fact and continue\n그 사실을 기록하고 그대로 이어 간다",
       "re-examine only the last tube\n마지막 튜브만 다시 검사한다",
@@ -433,7 +433,7 @@
     "level": "Level II",
     "method": "RFT",
     "category": "Specific",
-    "question": "Under procedure HIE-NDT-ET-P99, the wear scar in the calibration tube is a tapered groove of :\n절차서 HIE-NDT-ET-P99 에 따르면 교정 튜브의 마모 흠(wear scar)은 깊이 얼마인 홈인가?",
+    "question": "Under procedure HIE-NDT-ET-P99, the wear scar in the calibration tube is a tapered groove of :\n절차서 HIE-NDT-ET-P99에 따르면 교정 튜브의 마모 흠(wear scar)은 깊이 얼마인 홈인가?",
     "options": [
       "20% depth\n깊이 20%",
       "80% depth\n깊이 80%",
@@ -448,7 +448,7 @@
     "level": "Level II",
     "method": "RFT",
     "category": "Specific",
-    "question": "Under procedure HIE-NDT-ET-P99, the tapered flaw near the support has a depth of :\n절차서 HIE-NDT-ET-P99 에 따르면 지지대 부근 침식을 본뜬 테이퍼형 결함의 깊이는?",
+    "question": "Under procedure HIE-NDT-ET-P99, the tapered flaw near the support has a depth of :\n절차서 HIE-NDT-ET-P99에 따르면 지지대 부근 침식을 본뜬 테이퍼형 결함의 깊이는?",
     "options": [
       "60%",
       "40%",
@@ -463,7 +463,7 @@
     "level": "Level II",
     "method": "RFT",
     "category": "Specific",
-    "question": "Under procedure HIE-NDT-ET-P99, before eddy current examination the tubes shall be :\n절차서 HIE-NDT-ET-P99 에 따르면 검사 전에 튜브는 어떤 상태여야 하는가?",
+    "question": "Under procedure HIE-NDT-ET-P99, before eddy current examination the tubes shall be :\n절차서 HIE-NDT-ET-P99에 따르면 검사 전에 튜브는 어떤 상태여야 하는가?",
     "options": [
       "magnetically saturated\n자기포화되어 있어야 한다",
       "clean\n깨끗해야 한다",
