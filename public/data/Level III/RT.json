@@ -6,10 +6,10 @@
     "category": "Method",
     "question": "You are radiographing a 1/2\" thick specimen using a 24\" SFD, 200KVP, 10mA, 1.2 minute, with an X-Ray tube with a 4mm focal spot. What is the Ug?\n시편두께가 1/2인치이고 24인치 SFD, 200KVP, 10mA, 1.2분, 초점 크기가 4mm일 때 기하학적 불선명도(Ug)는?",
     "options": [
-      "Ug = 0.084 mm\nUg = 0.084 mm",
-      "Ug = 0.042 mm\nUg = 0.042 mm",
-      "Ug = 0.168 mm\nUg = 0.168 mm",
-      "Ug = 0.84 mm\nUg = 0.84 mm"
+      "Ug = 0.084 mm",
+      "Ug = 0.042 mm",
+      "Ug = 0.168 mm",
+      "Ug = 0.84 mm"
     ],
     "answer": 0,
     "note": "원본이 서술형인 문항이다. 객관식으로 옮기며 보기 2~4번이 비어 있던 것을, 원본대로 주관식으로 되돌렸다. 정답은 원본 답지 그대로다.\n원본은 주관식이고 정답이 「Ug = 0.084 inch」였다. 4지선다로 바꾸며 오답 「Ug = 0.042 mm」 · 「Ug = 0.168 mm」 · 「Ug = 0.84 mm」 을 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2",

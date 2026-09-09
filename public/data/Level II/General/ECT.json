@@ -442,7 +442,7 @@
     "level": "Level II",
     "method": "ECT",
     "category": "General",
-    "question": "The symbol commonly used to signify impedance is:\n임피던스를 의미하는데 일반적으로 사용되는 기호는?",
+    "question": "The symbol commonly used to signify impedance is:\n임피던스를 의미하는 데 일반적으로 사용되는 기호는?",
     "options": [
       "Z",
       "XL",
@@ -545,11 +545,11 @@
       "sketch no. 1\n그림 1",
       "sketch no. 2\n그림 2",
       "sketch no. 3\n그림 3",
-      "all of the above\n위 모두",
-      "both A and B\n그림 1과 2 (A와 B)"
+      "all of the above\n위 모두"
     ],
     "answer": 3,
-    "image": "ECT_DIFFERENTIAL_COILS.jpg"
+    "image": "ECT_DIFFERENTIAL_COILS.jpg",
+    "note": "2026-09-09 : 원본에 보기가 다섯이었다. 사지선다로 맞추려고 「both A and B」를 덜어냈다. 정답(위 모두)과 나머지 보기는 그대로다."
   },
   {
     "id": 40,
@@ -561,10 +561,10 @@
       "the secondary winding of a differential coil\n차동 코일의 2차 권선",
       "an absolute coil\n절대 코일",
       "a single winding coil\n단일 권선 코일",
-      "all of the above\n위 모두",
-      "both A and B\n①과 ② (A와 B)"
+      "all of the above\n위 모두"
     ],
-    "answer": 3
+    "answer": 3,
+    "note": "2026-09-09 : 원본에 보기가 다섯이었다. 사지선다로 맞추려고 「both A and B」를 덜어냈다. 정답(위 모두)과 나머지 보기는 그대로다."
   },
   {
     "id": 41,

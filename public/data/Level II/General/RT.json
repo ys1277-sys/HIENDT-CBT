@@ -38,9 +38,9 @@
     "question": "When sharp black bird-foot shaped marks which are known not to correspond with any discontinuities appear at random on radiographs, they are probably caused by:\n불연속과 관계없는 날카롭고, 검고 새 발가락 모양의 표시가 방사선 사진에 무질서하게 나타났다. 이것은 무슨 원인으로 나타난 것인가?",
     "options": [
       "prolonged development in old developer.\n오래된 현상액으로 긴 시간의 현상",
-      "exposure of the film by natural cosmic ray showers during storage\n저장시 자연 우주선에 의한 노출",
+      "exposure of the film by natural cosmic ray showers during storage\n저장 시 자연 우주선에 의한 노출",
       "static charges caused by friction\n마찰로 인한 정전기",
-      "inadequate rinsing after fixing\n정착후 부당한 세척"
+      "inadequate rinsing after fixing\n정착 후 부당한 세척"
     ],
     "answer": 2
   },
@@ -305,7 +305,7 @@
     "method": "RT",
     "category": "General",
     "source": "RTG-II(A)",
-    "question": "In certain cases, it may be advantageous to pack lead shot around a specimen. The purpose for doing this is:\n어떤 경우에는 시험물 둘레에 납 알갱이를 채우는데 그 목적은?",
+    "question": "In certain cases, it may be advantageous to pack lead shot around a specimen. The purpose for doing this is:\n어떤 경우에는 시험물 둘레에 납 알갱이를 채우는 데 그 목적은?",
     "options": [
       "to prevent movement of the specimen\n시험물의 흔들림 방지",
       "to increase the subject contrast\n시험물의 명암도를 증가",
@@ -502,7 +502,7 @@
     "method": "RT",
     "category": "General",
     "source": "RTG-II(A)",
-    "question": "A general rule governing the application of the geometric principles of shadow formation states that:\n그림자 형성의 기하학적 원리를 적용하는데 일반적 법칙은 무엇인가?",
+    "question": "A general rule governing the application of the geometric principles of shadow formation states that:\n그림자 형성의 기하학적 원리를 적용하는 데 일반적 법칙은 무엇인가?",
     "options": [
       "the X-ray should proceed from as large a focal spot as other consideration will allow\n엑스선은 가능한 한 큰 선원으로부터 나와야 한다.",
       "the distance between the radiation source and the material examined should be as small as practical\n선원과 시험물의 거리는 작게 해야 한다.",
@@ -551,7 +551,7 @@
     "options": [
       "used to calculate film gradient\n필름 측사도 계산에 사용된다.",
       "the reciprocity law\n역수 법칙",
-      "used to determine radiographic contrast\n방사선 사진의 명암도 결정하는데 사용",
+      "used to determine radiographic contrast\n방사선 사진의 명암도 결정하는 데 사용",
       "the exposure factor\n노출 인자"
     ],
     "answer": 3
@@ -637,10 +637,10 @@
     "category": "General",
     "question": "The geometric unsharpness (Ug) of a radiograph is calculated as : (Ref. : ASME Sec.V Art.2)\n방사선투과사진의 기하학적 불선명도(Ug)를 구하는 식은? (ASME Sec.V Art.2 기준)",
     "options": [
-      "Ug = F × d / t\nUg = F × d / t",
-      "Ug = t × d / F\nUg = t × d / F",
-      "Ug = F × t / d\nUg = F × t / d",
-      "Ug = F + t + d\nUg = F + t + d"
+      "Ug = F × d / t",
+      "Ug = t × d / F",
+      "Ug = F × t / d",
+      "Ug = F + t + d"
     ],
     "answer": 2,
     "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : ASME Sec.V Art.2 T-274.1. F 는 선원 크기, t 는 시험체에서 필름까지 거리, d 는 선원에서 시험체 선원쪽 면까지 거리다. 선원이 작을수록, 필름을 붙일수록, 거리를 멀리 둘수록 상이 또렷하다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
@@ -802,9 +802,9 @@
     "category": "General",
     "question": "Which film class has the finest grain and the highest contrast?\n입도가 가장 곱고 대비가 가장 높은 필름 등급은?",
     "options": [
-      "Class II\nClass II",
-      "Class I\nClass I",
-      "Class III\nClass III",
+      "Class II",
+      "Class I",
+      "Class III",
       "all classes are the same\n등급이 달라도 다 같다"
     ],
     "answer": 1,
@@ -832,10 +832,10 @@
     "category": "General",
     "question": "When two or more films are viewed superimposed (composite viewing), the density of each film shall be at least : (Ref. : ASME Sec.V Art.2)\n필름 두 장 이상을 겹쳐 볼 때 각 장의 농도는 최소 얼마여야 하는가? (ASME Sec.V Art.2 기준)",
     "options": [
-      "2.0\n2.0",
-      "0.5\n0.5",
-      "1.8\n1.8",
-      "1.3\n1.3"
+      "2.0",
+      "0.5",
+      "1.8",
+      "1.3"
     ],
     "answer": 3,
     "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : ASME Sec.V Art.2 T-282.1. 겹쳐 보면 농도가 더해지므로 한 장씩은 1.3 이상이면 된다. 한 장으로 볼 때의 1.8(X선)·2.0(감마선)과 헷갈리기 쉽다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"

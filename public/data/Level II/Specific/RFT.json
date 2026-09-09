@@ -345,10 +345,10 @@
     "category": "Specific",
     "question": "Under procedure HIE-NDT-ET-P99, the flat machined flaw in the calibration tube is made with a milling tool of :\n절차서 HIE-NDT-ET-P99 에 따르면 교정 튜브의 평면 가공 결함은 지름 얼마인 밀링 공구로 만드는가?",
     "options": [
-      "0.125 in.\n0.125 in.",
-      "0.250 in.\n0.250 in.",
-      "0.500 in.\n0.500 in.",
-      "1.000 in.\n1.000 in."
+      "0.125 in.",
+      "0.250 in.",
+      "0.500 in.",
+      "1.000 in."
     ],
     "answer": 1,
     "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : HIE-NDT-ET-P99 4.3.1. 지름 0.250 in. 밀링 공구로 측면 밀링해 모서리를 둥글게 만든다. 깊이는 50%, 축 방향 길이는 튜브 공칭 외경의 절반이다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
@@ -360,10 +360,10 @@
     "category": "Specific",
     "question": "Under procedure HIE-NDT-ET-P99, the edges of the short circumferential groove in the calibration tube shall be bevelled at :\n절차서 HIE-NDT-ET-P99 에 따르면 교정 튜브의 짧은 원주 그루브 가장자리는 몇 도로 기울이는가?",
     "options": [
-      "45°\n45°",
-      "60°\n60°",
-      "105°\n105°",
-      "90°\n90°"
+      "45°",
+      "60°",
+      "105°",
+      "90°"
     ],
     "answer": 2,
     "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : HIE-NDT-ET-P99 4.3.1. 105°다. 깊이 20%, 축 방향 길이 0.625 in. 인 짧은 원주 홈이며, 마모 흠과 긴 원주 그루브도 같은 105°로 기울인다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
@@ -390,10 +390,10 @@
     "category": "Specific",
     "question": "Under procedure HIE-NDT-ET-P99, the transfer device shall be able to pull the coil at a constant speed of about :\n절차서 HIE-NDT-ET-P99 에 따르면 이송 장치는 코일을 얼마의 일정한 속도로 당길 수 있어야 하는가?",
     "options": [
-      "0.2 m/s\n0.2 m/s",
-      "0.05 m/s\n0.05 m/s",
-      "1.0 m/s\n1.0 m/s",
-      "2.0 m/s\n2.0 m/s"
+      "0.2 m/s",
+      "0.05 m/s",
+      "1.0 m/s",
+      "2.0 m/s"
     ],
     "answer": 0,
     "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : HIE-NDT-ET-P99 4.4. 0.2 m/s 로 당길 수 있고 그 속도를 조절할 수 있어야 한다. 이송 장치를 쓸 수 없으면 사람이 코일을 일정한 속도로 당긴다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
@@ -450,10 +450,10 @@
     "category": "Specific",
     "question": "Under procedure HIE-NDT-ET-P99, the tapered flaw near the support has a depth of :\n절차서 HIE-NDT-ET-P99 에 따르면 지지대 부근 침식을 본뜬 테이퍼형 결함의 깊이는?",
     "options": [
-      "60%\n60%",
-      "40%\n40%",
-      "20%\n20%",
-      "80%\n80%"
+      "60%",
+      "40%",
+      "20%",
+      "80%"
     ],
     "answer": 0,
     "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : HIE-NDT-ET-P99 4.3.1. 깊이 60%의 홈이며, 급한 쪽 면은 튜브 축에 대해 65°, 가장 깊은 자리에서의 원주 방향 범위는 90°다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"

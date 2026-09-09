@@ -5,11 +5,11 @@
     "method": "MT",
     "category": "General",
     "source": "MTG-II(A)",
-    "question": "For a given current through a conductor, doubling the diameter of the conductor will ______ the field strength at the surface.\n도체에 흐르는 전류가 일정할 때 도체의 직경이 두배로 되면 표면에서의 자장의 강도는 ______ 것이다.",
+    "question": "For a given current through a conductor, doubling the diameter of the conductor will ______ the field strength at the surface.\n도체에 흐르는 전류가 일정할 때 도체의 직경이 두 배로 되면 표면에서의 자장의 강도는 ______ 것이다.",
     "options": [
       "increase\n증가할",
       "decrease\n감소할",
-      "double\n두배가 될",
+      "double\n두 배가 될",
       "quadruple\n4배가 될"
     ],
     "answer": 1
@@ -24,8 +24,8 @@
     "options": [
       "wire brush the weld to remove scale and slag\n철솔로 스케일과 슬래그를 제거한다.",
       "use standard test weldments for comparison\n비교를 위해 표준 시험 용접시편을 사용한다.",
-      "coat weld bead with lacquer\n용접 비이드를 락카로 칠한다.",
-      "grind bead flush on plate surfaces\n용접 비드를 그라인드 하여 편평하게 한다."
+      "coat weld bead with lacquer\n용접 비드를 래커로 칠한다.",
+      "grind bead flush on plate surfaces\n용접 비드를 그라인딩하여 평평하게 한다."
     ],
     "answer": 3
   },
@@ -66,7 +66,7 @@
     "method": "MT",
     "category": "General",
     "source": "MTG-II(A)",
-    "question": "Inspecting a part by magnetizing then applying the medium is called:\n자화 시킨 후 자분을 도포 하는 검사법은?",
+    "question": "Inspecting a part by magnetizing then applying the medium is called:\n자화시킨 후 자분을 도포하는 검사법은?",
     "options": [
       "continuous method\n연속법",
       "wet method\n습식법",
@@ -81,7 +81,7 @@
     "method": "MT",
     "category": "General",
     "source": "MTG-II(A)",
-    "question": "The gauss is the unit of measurement of the magnetic field strength. What is the term which is used in this regard?\n가우스는 자장의 강도를 재는 단위이다. 다음의 어느 용어를 나타내는데 사용되는가?",
+    "question": "The gauss is the unit of measurement of the magnetic field strength. What is the term which is used in this regard?\n가우스는 자장의 강도를 재는 단위이다. 다음의 어느 용어를 나타내는 데 사용되는가?",
     "options": [
       "current\n전류",
       "flux density\n자속밀도",
@@ -112,12 +112,12 @@
     "method": "MT",
     "category": "General",
     "source": "MTG-II(A)",
-    "question": "When using the wet continuous method, the flow of suspension from the hose should be shut off :\n습식 연속법에서 호오스로부터 현탁액의 공급을 언제 중단해야 하는가?",
+    "question": "When using the wet continuous method, the flow of suspension from the hose should be shut off :\n습식 연속법에서 호스에서 현탁액 공급을 언제 중단해야 하는가?",
     "options": [
       "immediately after applying current\n전류를 통한 후 즉시",
       "immediately before applying current\n전류를 통하기 바로 직전",
       "while current is flowing\n전류가 흐르고 있는 동안",
-      "30 seconds before applying current\n전류를 통하기 30초전"
+      "30 seconds before applying current\n전류를 통하기 30초 전"
     ],
     "answer": 1,
     "note": "2026-09-01 : 답을 3번(전류가 흐르는 동안)에서 2번(전류를 통하기 바로 직전)으로 바로잡았다. 습식 연속법은 현탁액을 뿌리다가 전류를 넣기 직전에 흐름을 끊는다. 전류가 흐르는 동안 계속 뿌리면 자분이 씻겨 나간다. 종목 NDE Level Ⅲ 확인을 받았다."
@@ -192,7 +192,7 @@
     "source": "MTG-II(A)",
     "question": "Check those discontinuities which may not be found in castings?\n주조물에서 찾아보기 힘든 불연속은?",
     "options": [
-      "seams\n이음부",
+      "seams\n심(seam)",
       "hot tear\n열간 균열",
       "gas pocket\n공기 주머니",
       "shrink\n수축"
@@ -236,7 +236,7 @@
     "method": "MT",
     "category": "General",
     "source": "MTG-II(A)",
-    "question": "Seams in rolled bars are best detected in magnetic particle inspection with : (check one)\n봉재의 심(seam)은 자분 탐상 시험법중 어느 방법이 가장 효과적인가?",
+    "question": "Seams in rolled bars are best detected in magnetic particle inspection with : (check one)\n봉재의 심(seam)은 자분 탐상 시험법 중 어느 방법이 가장 효과적인가?",
     "options": [
       "longitudinal magnetization\n종축 자화",
       "circular magnetization\n원형 자화",
@@ -271,7 +271,7 @@
       "slag pocket\n슬래그",
       "grinding crack\n그라인딩 크랙",
       "abrupt change in hardness of part\n제품 경도의 급격한 변화",
-      "none of the above\n해당 무"
+      "none of the above\n해당 없음"
     ],
     "answer": 2
   },
@@ -327,7 +327,7 @@
     "method": "MT",
     "category": "General",
     "source": "MTG-II(A)",
-    "question": "A large forging is repaired by welding. Magnetic particle inspection of the repair weld reveals an irregular indication running parallel with the weld passes. It is located in the center of the bead and starts and ends by turning off slightly from the axial direction. This indication is indicative of:\n큰 단조품은 용접으로 수정한다. 이 단조품에서 자분탐상검사시 용접 패스와 평행하게 불규칙적 지시가 나타나며, 비드 중앙에서 시작해 축 방향으로부터 조금씩 벗어나며 끝나는 결함은?",
+    "question": "A large forging is repaired by welding. Magnetic particle inspection of the repair weld reveals an irregular indication running parallel with the weld passes. It is located in the center of the bead and starts and ends by turning off slightly from the axial direction. This indication is indicative of:\n큰 단조품은 용접으로 수정한다. 이 단조품에서 자분탐상검사 시 용접 패스와 평행하게 불규칙적 지시가 나타나며, 비드 중앙에서 시작해 축 방향으로부터 조금씩 벗어나며 끝나는 결함은?",
     "options": [
       "inclusions\n개재물",
       "crater cracks\n크레이터 균열",
@@ -343,7 +343,7 @@
     "method": "MT",
     "category": "General",
     "source": "MTG-II(A)",
-    "question": "Plated parts can be reliably tested using the magnetic particle method if the plating is less than:\n자분탐상검사에서 도금부위가 신뢰성 있게 검사되려면 어느 두께 보다 적어야 하는가?",
+    "question": "Plated parts can be reliably tested using the magnetic particle method if the plating is less than:\n자분탐상검사에서 도금부위가 신뢰성 있게 검사되려면 어느 두께보다 얇아야 하는가?",
     "options": [
       "0.1 mm(0.004in.) thick",
       "0.2 mm(0.008in.) thick",
@@ -378,7 +378,7 @@
       "along one axis using a coil\n코일로 한 축을 따라",
       "two shots using a coil at the X and Y axis\n코일로 X축과 Y축에서 2번 시도",
       "two head shots along the X and Y, and Z axis\nX, Y, Z축을 따라 두 번의 head shot법",
-      "induced current shots along X, Y and Z axis rotating 360 degree during each-shot\n(360도 회전하는 동안 X, Y, Z축을 따라 각각 유도전류를 발사)"
+      "induced current shots along X, Y and Z axis rotating 360 degree during each-shot\n한 번 통전할 때마다 360도 돌리면서 X, Y, Z축을 따라 유도전류 통전"
     ],
     "answer": 3
   },
@@ -388,11 +388,11 @@
     "method": "MT",
     "category": "General",
     "source": "MTG-II(A)",
-    "question": "Which of the statements made below is most appropriate concerning material Ⅰ and Ⅱ represented by the hysteresis curves shown in Figure 1?\n아래 항목 중 그림 1에 보여진 자기이력곡선에 의해 묘사된 재질Ⅰ과 Ⅱ에 관해 가장 적합한 내용인가?",
+    "question": "Which of the statements made below is most appropriate concerning material Ⅰ and Ⅱ represented by the hysteresis curves shown in Figure 1?\n아래 항목 중 그림 1에 보여진 자기이력곡선에 의해 묘사된 재질 Ⅰ과 Ⅱ에 관해 가장 적합한 내용인가?",
     "options": [
-      "material Ⅰ is not a good subject for magnetic particle inspection\n재질Ⅰ은 자분탐상검사에 적당하지 못하다",
-      "material Ⅰ could be used for dry powder magnetic particles\n재질Ⅰ은 건식자분을 사용할 수 있다.",
-      "material Ⅱ could be used for dry powder magnetic particles\n재질 Ⅱ은 건식자분을 사용할 수 있다.",
+      "material Ⅰ is not a good subject for magnetic particle inspection\n재질 Ⅰ은 자분탐상검사에 적당하지 못하다",
+      "material Ⅰ could be used for dry powder magnetic particles\n재질 Ⅰ은 건식자분을 사용할 수 있다.",
+      "material Ⅱ could be used for dry powder magnetic particles\n재질 Ⅱ는 건식자분을 사용할 수 있다.",
       "material Ⅱ is paramagnetic\n재질 Ⅱ는 상자성체이다."
     ],
     "answer": 2,
@@ -404,7 +404,7 @@
     "method": "MT",
     "category": "General",
     "source": "MTG-II(A)",
-    "question": "The curve shown in Figure 1 for material Ⅱ indicates that it:\n그림 1의 재질Ⅱ의 곡선은 무엇을 뜻하나?",
+    "question": "The curve shown in Figure 1 for material Ⅱ indicates that it:\n그림 1의 재질 Ⅱ의 곡선은 무엇을 뜻하나?",
     "options": [
       "has a high coercive force\n높은 항자력",
       "has a high retentivity\n높은 잔류자기",
@@ -420,7 +420,7 @@
     "method": "MT",
     "category": "General",
     "source": "MTG-II(A)",
-    "question": "Point B on the hysteresis curve for material Ⅰ shown in Figure 1:\n그림 1의 재질Ⅰ의 자기이력 곡선의 B점은 무엇을 뜻하나?",
+    "question": "Point B on the hysteresis curve for material Ⅰ shown in Figure 1:\n그림 1의 재질 Ⅰ의 자기이력 곡선의 B점은 무엇을 뜻하나?",
     "options": [
       "represents the mid-point of the rectified AC current applied\n정류된 교류전류가 적용된 중앙 점을 나타냄",
       "is the material's magnetic saturation point\n재질의 자기포화점",
@@ -455,9 +455,9 @@
     "question": "Why are parts demagnetized (check correct answer (s))?\n탈자는 왜 필요한가?",
     "options": [
       "so that parts can be handled easier · to assure removal of residual magnetism · to assist in cleaning of parts\n제품을 더 쉽게 취급할 수 있도록 하기 위해 · 잔류 자기를 없애기 위해 · 제품의 세척을 돕기 위해",
-      "so that parts can be handled easier · to assure removal of residual magnetism · if not done, subsequent machining operations may be more difficult to accomplish satisfactorily\n제품을 더 쉽게 취급할 수 있도록 하기 위해 · 잔류 자기를 없애기 위해 · 탈자를 하지 않으면, 이어서 실시되는 기계 가공 작업을 하는데 어려움을 줄지도 모르므로",
-      "to assure removal of residual magnetism · to assist in cleaning of parts · if not done, subsequent machining operations may be more difficult to accomplish satisfactorily\n잔류 자기를 없애기 위해 · 제품의 세척을 돕기 위해 · 탈자를 하지 않으면, 이어서 실시되는 기계 가공 작업을 하는데 어려움을 줄지도 모르므로",
-      "so that parts can be handled easier · to assist in cleaning of parts · if not done, subsequent machining operations may be more difficult to accomplish satisfactorily\n제품을 더 쉽게 취급할 수 있도록 하기 위해 · 제품의 세척을 돕기 위해 · 탈자를 하지 않으면, 이어서 실시되는 기계 가공 작업을 하는데 어려움을 줄지도 모르므로"
+      "so that parts can be handled easier · to assure removal of residual magnetism · if not done, subsequent machining operations may be more difficult to accomplish satisfactorily\n제품을 더 쉽게 취급할 수 있도록 하기 위해 · 잔류 자기를 없애기 위해 · 탈자를 하지 않으면, 이어서 실시되는 기계 가공 작업을 하는 데 어려움을 줄지도 모르므로",
+      "to assure removal of residual magnetism · to assist in cleaning of parts · if not done, subsequent machining operations may be more difficult to accomplish satisfactorily\n잔류 자기를 없애기 위해 · 제품의 세척을 돕기 위해 · 탈자를 하지 않으면, 이어서 실시되는 기계 가공 작업을 하는 데 어려움을 줄지도 모르므로",
+      "so that parts can be handled easier · to assist in cleaning of parts · if not done, subsequent machining operations may be more difficult to accomplish satisfactorily\n제품을 더 쉽게 취급할 수 있도록 하기 위해 · 제품의 세척을 돕기 위해 · 탈자를 하지 않으면, 이어서 실시되는 기계 가공 작업을 하는 데 어려움을 줄지도 모르므로"
     ],
     "answer": 2,
     "note": "넷 가운데 3개가 정답인 복수정답 문항이라 찍어도 맞을 확률이 높았다. 항목을 묶어 조합형 단일정답으로 바꿨다. 정답 조합은 원본 정답 그대로다. ★ 오답 조합은 해당 종목 NDE Level Ⅲ 의 확인이 필요하다 (HIE-QP-E02 6.1.2, 6.3.1)."
@@ -468,12 +468,12 @@
     "method": "MT",
     "category": "General",
     "source": "MTG-II(A)",
-    "question": "Why should be parts cleaned after demagnetization?\n탈자후 제품은 왜 세척을 실시해야 하는가?",
+    "question": "Why should be parts cleaned after demagnetization?\n탈자 후 제품은 왜 세척을 실시해야 하는가?",
     "options": [
       "to assure that magnetic particles are removed\n자분을 제거하기 위해",
       "to prevent corrosive action\n부식 작용을 방지하기 위해",
       "to save the solids of the suspension\n현탁액의 고형화를 방지하기 위해",
-      "to prevent cracking during heat treatment\n열처리시 균열이 생기는 것을 방지하기 위해"
+      "to prevent cracking during heat treatment\n열처리 시 균열이 생기는 것을 방지하기 위해"
     ],
     "answer": 2
   },
@@ -486,8 +486,8 @@
     "question": "When demagnetizing with the prod method the initial magnetizing force used to demagnetize must :\n프로드 방법으로 탈자할 때 탈자에 사용되는 최초의 자화력은?",
     "options": [
       "higher than that used to magnetize the part\n제품을 자화시키는 데 사용된 것보다 높아야 한다.",
-      "lower than that used to magnetize the part\n제품을 자화시키는데 사용된 것보다 낮아야 한다.",
-      "the same as that used to magnetize the part\n제품을 자화시키는데 사용된 것과 같아야 한다.",
+      "lower than that used to magnetize the part\n제품을 자화시키는 데 사용된 것보다 낮아야 한다.",
+      "the same as that used to magnetize the part\n제품을 자화시키는 데 사용된 것과 같아야 한다.",
       "doesn't matter\n문제 될 것 없다"
     ],
     "answer": 3
@@ -498,7 +498,7 @@
     "method": "MT",
     "category": "General",
     "source": "MTG-II(A)",
-    "question": "The approximate amperage used to circularly magnetize a 1/2 inch diameter bolt is:\n직경 1/2 인치인 볼트를 원형자화 시키는 데 사용되는 전류의 근사치는?",
+    "question": "The approximate amperage used to circularly magnetize a 1/2 inch diameter bolt is:\n직경 1/2 인치인 볼트를 원형자화시키는 데 사용되는 전류의 근사치는?",
     "options": [
       "100",
       "500",
@@ -589,7 +589,7 @@
     "method": "MT",
     "category": "General",
     "source": "MTG-II(A)",
-    "question": "An important factor that should be considered when selecting a method of magnetization is:\n자화방법의 선택시 가장 중요시 되는 사항은?",
+    "question": "An important factor that should be considered when selecting a method of magnetization is:\n자화방법을 고를 때 가장 중요시되는 사항은?",
     "options": [
       "field strength value\n자장의 세기",
       "available equipment\n이용 장비",
@@ -650,10 +650,10 @@
     "category": "General",
     "question": "When performing a visible (nonfluorescent) magnetic particle examination, the minimum light intensity at the examination surface shall be : (Ref. : ASME Sec.V Art.7)\n비형광(가시광) 자분탐상검사에서 검사면의 최소 조도는 얼마인가? (ASME Sec.V Art.7 기준)",
     "options": [
-      "10 fc (100 lx)\n10 fc (100 lx)",
-      "50 fc (500 lx)\n50 fc (500 lx)",
-      "100 fc (1,000 lx)\n100 fc (1,000 lx)",
-      "200 fc (2,000 lx)\n200 fc (2,000 lx)"
+      "10 fc (100 lx)",
+      "50 fc (500 lx)",
+      "100 fc (1,000 lx)",
+      "200 fc (2,000 lx)"
     ],
     "answer": 2,
     "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : ASME Sec.V Art.7 T-777.1 · HIE-NDT-MT-P11 4.3.2 「최소 조도는 100 fc (1,000 lx)」. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
@@ -665,10 +665,10 @@
     "category": "General",
     "question": "The minimum black light intensity at the examination surface for fluorescent magnetic particle examination is : (Ref. : ASME Sec.V Art.7)\n형광 자분탐상검사에서 검사면의 최소 자외선 세기는 얼마인가? (ASME Sec.V Art.7 기준)",
     "options": [
-      "2,000 μW/cm²\n2,000 μW/cm²",
-      "100 μW/cm²\n100 μW/cm²",
-      "500 μW/cm²\n500 μW/cm²",
-      "1,000 μW/cm²\n1,000 μW/cm²"
+      "2,000 μW/cm²",
+      "100 μW/cm²",
+      "500 μW/cm²",
+      "1,000 μW/cm²"
     ],
     "answer": 3,
     "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : ASME Sec.V Art.7 T-777.2 · HIE-NDT-MT-P11 4.3.3 (d) 「검사 기간 내내 최소 1000 μW/cm² 이상」. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
@@ -680,10 +680,10 @@
     "category": "General",
     "question": "During fluorescent magnetic particle examination, the ambient white light at the examination surface shall not exceed : (Ref. : ASME Sec.V Art.7)\n형광 자분탐상검사를 하는 동안 검사면의 주변 백색광은 얼마를 넘지 않아야 하는가? (ASME Sec.V Art.7 기준)",
     "options": [
-      "2 fc (21.5 lx)\n2 fc (21.5 lx)",
-      "5 fc (54 lx)\n5 fc (54 lx)",
-      "10 fc (108 lx)\n10 fc (108 lx)",
-      "20 fc (215 lx)\n20 fc (215 lx)"
+      "2 fc (21.5 lx)",
+      "5 fc (54 lx)",
+      "10 fc (108 lx)",
+      "20 fc (215 lx)"
     ],
     "answer": 0,
     "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : ASME Sec.V Art.7 T-777.2 · HIE-NDT-MT-P11 4.3.3 (a) 「보정된 조도계로 측정한 최대 주변 조도가 2 fc(21.5 lx)인 어두운 영역에서 수행」. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
@@ -725,10 +725,10 @@
     "category": "General",
     "question": "An alternating current electromagnetic yoke shall have a lifting power of at least ______ at the maximum pole spacing that will be used. (Ref. : ASME Sec.V Art.7)\n교류 전자 요크는 쓰려는 최대 극간 간격에서 최소 얼마의 리프팅 파워를 내야 하는가? (ASME Sec.V Art.7 기준)",
     "options": [
-      "40 lb (18 kg)\n40 lb (18 kg)",
-      "25 lb (11 kg)\n25 lb (11 kg)",
-      "5 lb (2.3 kg)\n5 lb (2.3 kg)",
-      "10 lb (4.5 kg)\n10 lb (4.5 kg)"
+      "40 lb (18 kg)",
+      "25 lb (11 kg)",
+      "5 lb (2.3 kg)",
+      "10 lb (4.5 kg)"
     ],
     "answer": 3,
     "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : ASME Sec.V Art.7 T-762.2. 교류 요크는 10 lb, 직류·영구자석 요크는 40 lb 다. 둘을 뒤바꿔 아는 일이 잦다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"

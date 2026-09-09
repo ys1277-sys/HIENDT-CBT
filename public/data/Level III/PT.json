@@ -5,7 +5,7 @@
     "method": "PT",
     "category": "Method",
     "topic": "ASME Sec.VIII",
-    "question": "How far is the aerosol can or sprayer held from the surface to be examined when applying the developer?\n현상제 적용시 시험체 표면으로부터 스프레이 또는 에어로솔은 어느 정도 떨어져야 하는가?",
+    "question": "How far is the aerosol can or sprayer held from the surface to be examined when applying the developer?\n현상제 적용 시 시험체 표면으로부터 스프레이 또는 에어로솔은 어느 정도 떨어져야 하는가?",
     "options": [
       "5 inch",
       "10 inch",
@@ -157,7 +157,7 @@
     "method": "PT",
     "category": "Method",
     "topic": "ASME B16.34",
-    "question": "A 18mm linear indication was found during inspection of a 50mm thick casting. What is the pass/fail decision?\n50mm 두께의 주조품 검사시 선형 결함 18mm가 발견되었습니다. 합부는?",
+    "question": "A 18mm linear indication was found during inspection of a 50mm thick casting. What is the pass/fail decision?\n50mm 두께의 주조품 검사 시 선형 결함 18mm가 발견되었습니다. 합부는?",
     "options": [
       "Accept\n합격",
       "Reject\n불합격",
@@ -174,7 +174,7 @@
     "level": "Level III",
     "method": "PT",
     "category": "Method",
-    "question": "A 15mm linear indication was found during inspection of a 30mm thick forging. What is the pass/fail decision?\n30mm 두께의 단조품 검사시 선형 결함 15mm가 발견되었습니다. 합부는?",
+    "question": "A 15mm linear indication was found during inspection of a 30mm thick forging. What is the pass/fail decision?\n30mm 두께의 단조품 검사 시 선형 결함 15mm가 발견되었습니다. 합부는?",
     "options": [
       "Accept\n합격",
       "Reject\n불합격",
@@ -328,7 +328,7 @@
     "level": "Level III",
     "method": "PT",
     "category": "Method",
-    "question": "The wavelength of ultraviolet light(Model:BD-100) generally used in fluorescent penetrant inspection is:\n형광 침투탐상 시험시 사용하는 자외선(BD-100)의 파장은?",
+    "question": "The wavelength of ultraviolet light(Model:BD-100) generally used in fluorescent penetrant inspection is:\n형광 침투탐상 시험 시 사용하는 자외선(BD-100)의 파장은?",
     "options": [
       "3000 Å",
       "2650 Å",
@@ -1509,7 +1509,7 @@
     "method": "PT",
     "category": "Method",
     "source": "PTM-III.HWP",
-    "question": "Liquid penetrant examiner shall have vision, with correction if necessary, to enable him to read ______________ at a distance of not less than 12 in, and is capable of distinguishing and differentiating contrast between colors used.\n침투탐상 검사자는 필요시 교정시력으로 최소 12인치 거리에서 무엇을 읽을 수 있어야 하며, 사용된 색상의 대비를 구별할 수 있어야 하는가?",
+    "question": "Liquid penetrant examiner shall have vision, with correction if necessary, to enable him to read ______________ at a distance of not less than 12 in, and is capable of distinguishing and differentiating contrast between colors used.\n침투탐상 검사자는 필요 시 교정시력으로 최소 12인치 거리에서 무엇을 읽을 수 있어야 하며, 사용된 색상의 대비를 구별할 수 있어야 하는가?",
     "options": [
       "a Jaeger Type No. 1 Standard Chart\nJaeger Type No. 1 표준 시력표",
       "a Jaeger Type No. 2 Standard Chart\nJaeger Type No. 2 표준 시력표",

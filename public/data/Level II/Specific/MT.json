@@ -130,7 +130,7 @@
     "method": "MT",
     "category": "Specific",
     "source": "MTS-II(2020)(A)",
-    "question": "Examination of welds or surfaces by the magnetic particle method shall be made over an area extending at least ________inch beyond the area of interest.\n자분 탐상 시험시 용접부나 표면의 시험은 시험대상 지역외에 적어도 몇 인치까지 실시해야 하는가?",
+    "question": "Examination of welds or surfaces by the magnetic particle method shall be made over an area extending at least ________inch beyond the area of interest.\n자분 탐상 시험 시 용접부나 표면의 시험은 시험대상 지역외에 적어도 몇 인치까지 실시해야 하는가?",
     "options": [
       "1 inch",
       "2 inch",
@@ -146,7 +146,7 @@
     "method": "MT",
     "category": "Specific",
     "source": "MTS-II(2020)(A)",
-    "question": "Magnetic dry particle examination shall not be done in the surface of part whose temperature exceeds __________.\n제품의 온도가 초과시 건식 자분탐상검사를 수행할 수 없다.",
+    "question": "Magnetic dry particle examination shall not be done in the surface of part whose temperature exceeds __________.\n제품의 온도가 초과 시 건식 자분탐상검사를 수행할 수 없다.",
     "options": [
       "500 °F",
       "550 °F",
@@ -274,7 +274,7 @@
     "method": "MT",
     "category": "Specific",
     "source": "MTS-II(2020)(A)",
-    "question": "What is classified as an acceptable imperfections in the MT inspection of seamless pipes?\n심리스파이프의 MT 검사시 허용가능 결함으로 분류하는 것은?",
+    "question": "What is classified as an acceptable imperfections in the MT inspection of seamless pipes?\n심리스파이프의 MT 검사 시 허용가능 결함으로 분류하는 것은?",
     "options": [
       "Imperfections that have a depth ≤ 0.125 t and do not encroach on the minimum permissible wall thickness\n깊이가 0.125 t 이하이고 최소 허용 파이프 두께를 침범하지 않는 결점",
       "Imperfections that have a depth > 0.125 t and do not encroach on the minimum permissible wall thickness\n깊이가 0.125 t를 초과하고 최소 허용 파이프 두께를 침범하지 않는 결점",

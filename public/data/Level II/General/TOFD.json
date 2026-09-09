@@ -155,7 +155,7 @@
     "method": "TOFD",
     "category": "General",
     "source": "TOFD General - A 20200317",
-    "question": "What is used to establish sensitivity when performing a TOFD inspection?\nTOFD를 수행할 때, 감도를 설정하는데 무엇이 사용되는가?",
+    "question": "What is used to establish sensitivity when performing a TOFD inspection?\nTOFD를 수행할 때, 감도를 설정하는 데 무엇이 사용되는가?",
     "options": [
       "Machined targets\n가공된 타겟",
       "Reference signals such as the lateral wave or backwall\nlateral wave 또는 backwall과 같은 대비 신호",
@@ -200,7 +200,7 @@
     "method": "TOFD",
     "category": "General",
     "source": "TOFD General - A 20200317",
-    "question": "What is the approximate beam spread divergence that is used to estimate the volume coverage by a TOFD probe?\nTOFD 프로브에 의해 체적범위를 추정하는데 이용되는 빔 퍼짐은 몇 dB로 잡는가?",
+    "question": "What is the approximate beam spread divergence that is used to estimate the volume coverage by a TOFD probe?\nTOFD 프로브에 의해 체적범위를 추정하는 데 이용되는 빔 퍼짐은 몇 dB로 잡는가?",
     "options": [
       "6dB",
       "12-14dB",
@@ -324,7 +324,7 @@
     "options": [
       "The lateral wave signal\nlateral wave 신호",
       "The backwall signal\nbackwall 신호",
-      "The amplitude response from side drilled holes at two different depths\n두 개의 다른 깊이의 측면 공으로 부터의 진폭 응답",
+      "The amplitude response from side drilled holes at two different depths\n두 개의 다른 깊이의 측면 공으로부터의 진폭 응답",
       "The ID and OD Vee notch diffractor signals\nID와 OD Vee 노치 회절 신호"
     ],
     "answer": 0
@@ -455,7 +455,7 @@
     "method": "TOFD",
     "category": "General",
     "source": "TOFD General - A 20200317",
-    "question": "What do Synchronous TOFD systems use to trigger data acquisition?\n동기식 TOFD 시스템이 데이터 수집을 작동하는데 사용하는 것은?",
+    "question": "What do Synchronous TOFD systems use to trigger data acquisition?\n동기식 TOFD 시스템이 데이터 수집을 작동하는 데 사용하는 것은?",
     "options": [
       "UT instrument’s PRF\n초음파 장비의 반복주파수(PRF)",
       "Computer clocks\n컴퓨터 시계",

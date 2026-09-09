@@ -58,7 +58,7 @@
       "side drill hole\n측면 구멍(SDH)",
       "Flat bottom hole\n평저공(FBH)",
       "Notch\n노치",
-      "STB-A3\nSTB-A3"
+      "STB-A3"
     ],
     "answer": 2,
     "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-UT-N21 (Rev.1) for ultrasonic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec Ⅲ. 2021 Edition.\n(다음 문제는 HIE 절차서에 언급된다. ASME B & PV 규격에 따른 압력용기 제작의 초음파 시험에 대한 절차서(HIE-NDT-UT-N21,Rev.1)"
@@ -85,7 +85,7 @@
     "method": "UT",
     "category": "Specific",
     "source": "UTS-II(2020)(A)",
-    "question": "For both manual and automated examination, recording of indications shall be carried out with gain setting at ______ level.\n수동이나 자동탐상시 지시를 기록할 때 이득은 ______ 수준에 맞추어야 한다.",
+    "question": "For both manual and automated examination, recording of indications shall be carried out with gain setting at ______ level.\n수동이나 자동탐상 시 지시를 기록할 때 이득은 ______ 수준에 맞추어야 한다.",
     "options": [
       "reference\n참고",
       "scanning\n탐상",
@@ -101,7 +101,7 @@
     "method": "UT",
     "category": "Specific",
     "source": "UTS-II(2020)(A)",
-    "question": "Straight beam shall be performed using a longitudinal wave search unit having a ceramic transducer with a nominal frequency of A MHz and a size of B mm.\n수직빔 탐상시 공칭주파수는 A 이고 직경이 B mm와 C mm 사이의 것을 이용해야만 한다.",
+    "question": "Straight beam shall be performed using a longitudinal wave search unit having a ceramic transducer with a nominal frequency of A MHz and a size of B mm.\n수직빔 탐상 시 공칭주파수는 A 이고 직경이 B mm와 C mm 사이의 것을 이용해야만 한다.",
     "options": [
       "A:2 or 4 B:8×9 or 20×22",
       "A:2.5 or 5 B:10×10 or 22×24",
@@ -121,7 +121,7 @@
     "options": [
       "IIW Block\nIIW 시험편",
       "RB-4",
-      "STB-A2\nSTB-A2",
+      "STB-A2",
       "10% Notch Block\n10% 노치 시험편"
     ],
     "answer": 0,
@@ -152,8 +152,8 @@
     "source": "UTS-II(2020)(A)",
     "question": "Where the component material is clad, the calibration block shall be clad by ______.\n만약 제품이 크래드 되어 있으면 교정 블록은 어떻게 Clad 되어야 하는가?",
     "options": [
-      "the same welding procedure as the production part.\n제품 크래드시 이용한 것과 동일한 방법",
-      "the different welding procedure as the production part.\n제품 크래드시 이용한 것과 다른 방법",
+      "the same welding procedure as the production part.\n제품 크래드 시 이용한 것과 동일한 방법",
+      "the different welding procedure as the production part.\n제품 크래드 시 이용한 것과 다른 방법",
       "SMAW Procedure\nSMAW 방법",
       "all of the above\n위 1, 2, 3 모두"
     ],

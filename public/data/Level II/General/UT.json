@@ -96,7 +96,7 @@
     "method": "UT",
     "category": "General",
     "source": "UTG-II(A)",
-    "question": "Which of the following would be considered application (s) of ultrasonic technique?\n초음파 검사시 숙고할 기술적 사항은?",
+    "question": "Which of the following would be considered application (s) of ultrasonic technique?\n초음파 검사 시 숙고할 기술적 사항은?",
     "options": [
       "Determination of material's modulus\n재료의 탄성계수 측정",
       "Study of a material's metallurgical structure\n재료의 금속 조직의 지식",
@@ -186,7 +186,7 @@
     "method": "UT",
     "category": "General",
     "source": "UTG-II(A)",
-    "question": "If a contact angle beam transducer produces a 45° shear wave in steel, the angle produced by the same transducer in an aluminum specimen would be: (Vs steel=0.323 cm/μsec : Vs AL=0.310 cm/μsec)\n(접촉 사각빔 탐상시 “철”에서는 45도 각도를 만드는 탐촉자라면 “알루미늄”시편에서는 어떻게 될까?)\n단 Vs steel=0.323 cm/μsec : Vs AL=0.310 cm/μsec",
+    "question": "If a contact angle beam transducer produces a 45° shear wave in steel, the angle produced by the same transducer in an aluminum specimen would be: (Vs steel=0.323 cm/μsec : Vs AL=0.310 cm/μsec)\n(접촉 사각빔 탐상 시 “철”에서는 45도 각도를 만드는 탐촉자라면 “알루미늄”시편에서는 어떻게 될까?)\n단 Vs steel=0.323 cm/μsec : Vs AL=0.310 cm/μsec",
     "options": [
       "Less than 45°\n45° 미만",
       "Greater than 45°\n45° 보다 크다",
@@ -201,7 +201,7 @@
     "method": "UT",
     "category": "General",
     "source": "UTG-II(A)",
-    "question": "The ultrasonic test method in which finger damping is most effective in locating a discontinuity is:\n초음파 탐상법 중 불연속을 찾는데 손가락을 이용하여 가장 잘 감지되는 것은?",
+    "question": "The ultrasonic test method in which finger damping is most effective in locating a discontinuity is:\n초음파 탐상법 중 불연속을 찾는 데 손가락을 이용하여 가장 잘 감지되는 것은?",
     "options": [
       "shear wave\n횡파",
       "longitudinal wave\n종파",
@@ -291,7 +291,7 @@
     "method": "UT",
     "category": "General",
     "source": "UTG-II(A)",
-    "question": "As frequency increase in ultrasonic testing, the angle of beam divergence of a given diameter crystal:\n초음파 탐상시 주파수가 증가하면 주어진 진동자의 사각빔의 확산은 어떻게 변화되나?",
+    "question": "As frequency increase in ultrasonic testing, the angle of beam divergence of a given diameter crystal:\n초음파 탐상 시 주파수가 증가하면 주어진 진동자의 사각빔의 확산은 어떻게 변화되나?",
     "options": [
       "decreases\n감소한다",
       "remains unchanged\n변하지 않음",
@@ -336,7 +336,7 @@
     "method": "UT",
     "category": "General",
     "source": "UTG-II(A)",
-    "question": "What law can be used to calculate the angle of refraction within a metal for both longitudinal and shear wave?\n금속 내에 종파와 횡파의 굴절각을 계산하는데 사용하는 법칙은?",
+    "question": "What law can be used to calculate the angle of refraction within a metal for both longitudinal and shear wave?\n금속 내에 종파와 횡파의 굴절각을 계산하는 데 사용하는 법칙은?",
     "options": [
       "Poisson's Ratio Law\n푸아송비 법칙",
       "Snell's Law\n스넬의 법칙",
@@ -426,7 +426,7 @@
     "method": "UT",
     "category": "General",
     "source": "UTG-II(A)",
-    "question": "During straight beam testing, test specimens with non-parallel front and back surfaces can cause:\n수직빔 탐상시 전면과 후면이 평행하지 않는 시험편은 무엇을 초래하는가?",
+    "question": "During straight beam testing, test specimens with non-parallel front and back surfaces can cause:\n수직빔 탐상 시 전면과 후면이 평행하지 않는 시험편은 무엇을 초래하는가?",
     "options": [
       "partial or total loss of back reflection\n저면 반사의 부분 또는 완전 소멸",
       "no loss in back reflection\n저면 반사의 감소는 없다",
@@ -637,10 +637,10 @@
     "category": "General",
     "question": "What is the sound path distance to the first leg reflection point when using a 45° shear wave on a 25 mm thick plate?\n두께 25 mm 판재에 45° 횡파를 쓸 때 1스킵 첫 반사점까지의 음향 거리는?",
     "options": [
-      "25 mm\n25 mm",
-      "50 mm\n50 mm",
-      "35.4 mm\n35.4 mm",
-      "17.7 mm\n17.7 mm"
+      "25 mm",
+      "50 mm",
+      "35.4 mm",
+      "17.7 mm"
     ],
     "answer": 2,
     "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : 음향 거리 = 두께 ÷ cos(굴절각) = 25 ÷ cos45° = 25 ÷ 0.707 = 35.4 mm. 표면 거리는 두께 × tan45° = 25 mm 다. 둘을 헷갈리기 쉽다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
@@ -727,10 +727,10 @@
     "category": "General",
     "question": "The velocity of a shear wave in steel is approximately :\n강에서 횡파의 속도는 대략 얼마인가?",
     "options": [
-      "3,230 m/s\n3,230 m/s",
-      "5,900 m/s\n5,900 m/s",
-      "1,480 m/s\n1,480 m/s",
-      "2,900 m/s\n2,900 m/s"
+      "3,230 m/s",
+      "5,900 m/s",
+      "1,480 m/s",
+      "2,900 m/s"
     ],
     "answer": 0,
     "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : 강에서 종파는 약 5,900 m/s, 횡파는 약 3,230 m/s 로 종파의 절반쯤이다. 물에서는 약 1,480 m/s 다. 같은 주파수라면 횡파의 파장이 짧아 작은 결함을 더 잘 찾는다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
@@ -742,10 +742,10 @@
     "category": "General",
     "question": "The wavelength of a 5 MHz longitudinal wave in steel (velocity 5,900 m/s) is approximately :\n강(음속 5,900 m/s)에서 5 MHz 종파의 파장은 대략 얼마인가?",
     "options": [
-      "0.59 mm\n0.59 mm",
-      "1.18 mm\n1.18 mm",
-      "2.95 mm\n2.95 mm",
-      "11.8 mm\n11.8 mm"
+      "0.59 mm",
+      "1.18 mm",
+      "2.95 mm",
+      "11.8 mm"
     ],
     "answer": 1,
     "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : λ = V / f = 5,900 ÷ 5,000,000 = 0.00118 m = 1.18 mm 다. 보통 파장의 절반보다 작은 결함은 찾기 어렵다고 본다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"

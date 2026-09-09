@@ -67,7 +67,7 @@
     "method": "VT",
     "category": "General",
     "source": "VTG-llA(개정판)-2016.10.18",
-    "question": "Which formula is correct to calculate the focal length of the lens?   where a : distance from object to lens,  b : distance from lens to image,  f : focal length of the lens\n다음 계산식중 렌즈의 초점길이를 계산하는데 올바른 것은? 여기서 a : 사물-렌즈 거리, b : 렌즈-상 거리, f : 렌즈의 초점길이",
+    "question": "Which formula is correct to calculate the focal length of the lens?   where a : distance from object to lens,  b : distance from lens to image,  f : focal length of the lens\n다음 계산식중 렌즈의 초점길이를 계산하는 데 올바른 것은? 여기서 a : 사물-렌즈 거리, b : 렌즈-상 거리, f : 렌즈의 초점길이",
     "options": [
       "1/a - 1/b = 1/f",
       "1/a + 1/b = 1/f",
@@ -189,7 +189,7 @@
     "method": "VT",
     "category": "General",
     "source": "VTG-llA(개정판)-2016.10.18",
-    "question": "Every color has three physical characteristics. Which of the following is not described character of color?\n모든 색상은 세가지 물질적 특성을 가지는데 다음 중 색의 특성에 해당되지 않는 것은?",
+    "question": "Every color has three physical characteristics. Which of the following is not described character of color?\n모든 색상은 세 가지 물질적 특성을 가지는데 다음 중 색의 특성에 해당되지 않는 것은?",
     "options": [
       "hue or tone\n빛깔 또는 색조",
       "brightness or luminosity\n휘도 또는 광도",
@@ -615,7 +615,7 @@
     "source": "VTG-llA(개정판)-2016.10.18",
     "question": "In a casting, shrinkage occurs:\n주조내에서 수축발생",
     "options": [
-      "Only after the transformation from liquid to solid.\n오직 액체로부터 고체로 변형후",
+      "Only after the transformation from liquid to solid.\n오직 액체로부터 고체로 변형 후",
       "Only during the transformation from liquid to solid.\n오직 액체로부터 고체로 변형하는 동안",
       "Before, during and after the transformation from liquid to solid.\n액체로부터 고체로 변형하는 후, 동안, 전",
       "Only when the metal is in the liquid state\n오직 액체상태에서"
@@ -629,7 +629,7 @@
     "method": "VT",
     "category": "General",
     "source": "VTG-llA(개정판)-2016.10.18",
-    "question": "Which of the following may cause a discontinuity even though its intended purpose is to prevent shrinkage cavities by absorbing the heat from the molten metal in the center of the casting?\n그것의 의도된 목적이 주물의 중심에서 융융금속으로 부터 열을 흡수해 수축공을 방지하는 것이지만 불연속을 일으킬 수도 있는 것은?",
+    "question": "Which of the following may cause a discontinuity even though its intended purpose is to prevent shrinkage cavities by absorbing the heat from the molten metal in the center of the casting?\n그것의 의도된 목적이 주물의 중심에서 용융금속으로부터 열을 흡수해 수축공을 방지하는 것이지만 불연속을 일으킬 수도 있는 것은?",
     "options": [
       "Riser\n압탕(riser)",
       "Core\n중자(core)",
@@ -706,7 +706,7 @@
     "method": "VT",
     "category": "General",
     "source": "VTG-llA(개정판)-2016.10.18",
-    "question": "A cutting operation that is commonly used to remove surface defects on castings and forging by \"scarfing\" is called:\n주로 주조품과 단조품의 표면 결함을 “스카핑”으로 제거하는데 사용되는 절단 방법은?",
+    "question": "A cutting operation that is commonly used to remove surface defects on castings and forging by \"scarfing\" is called:\n주로 주조품과 단조품의 표면 결함을 “스카핑”으로 제거하는 데 사용되는 절단 방법은?",
     "options": [
       "Friction cutting\n마찰 컷팅",
       "Oxyacetylene cutting\n산소와 아세틀린 혼합물 컷팅",

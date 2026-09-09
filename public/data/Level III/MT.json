@@ -39,10 +39,10 @@
     "category": "Method",
     "question": "How much is minimum lifting power at the maximum pole spacing that will be used of alternating current electromagnetic yoke?\n교류 전자 요크 사용 시 최대 극간 간격에서 최소 리프팅 파워는?",
     "options": [
-      "10 lb (4.5 kg)\n10 lb (4.5 kg)",
-      "40 lb (18 kg)\n40 lb (18 kg)",
-      "25 lb (11 kg)\n25 lb (11 kg)",
-      "5 lb (2.3 kg)\n5 lb (2.3 kg)"
+      "10 lb (4.5 kg)",
+      "40 lb (18 kg)",
+      "25 lb (11 kg)",
+      "5 lb (2.3 kg)"
     ],
     "answer": 0,
     "note": "원본이 서술형인 문항이다. 객관식으로 옮기며 보기 2~4번이 비어 있던 것을, 원본대로 주관식으로 되돌렸다. 정답은 원본 답지 그대로다.\n원본은 주관식이고 정답이 「10 lb (4.5 kg)」였다. 4지선다로 바꾸며 오답 「40 lb (18 kg)」 · 「25 lb (11 kg)」 · 「5 lb (2.3 kg)」 을 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2",
@@ -1251,10 +1251,10 @@
     "source": "MTM-III.HWP",
     "question": "With Visible (Color Contrast) Magnetic Particles are used , A minimum light intensity of ____ Lx is required on the surface to be examined to ensure adequate sensitivity during the examination and evaluation of indications.(ASME Sec. V)\n가시광(색대비) 자분을 사용할 때, 지시의 검사와 평가에서 충분한 감도를 확보하려면 검사면에 최소 몇 Lx의 조도가 필요한가? (ASME Sec. V)",
     "options": [
-      "500 Lx\n500 Lx",
-      "750 Lx\n750 Lx",
-      "1000 Lx\n1000 Lx",
-      "2000 Lx\n2000 Lx"
+      "500 Lx",
+      "750 Lx",
+      "1000 Lx",
+      "2000 Lx"
     ],
     "answer": 2,
     "part": "c"
@@ -1267,10 +1267,10 @@
     "source": "MTM-III.HWP",
     "question": "With Fluorescent Magnetic Particles, Black lights shall achieve a minimum of ____ μW/cm2 on the surface of the part being examined throughout the examination. (ASME Sec. V)\n형광 자분을 사용할 때, 자외선등은 검사하는 동안 부품 표면에서 최소 몇 μW/cm²를 확보해야 하는가? (ASME Sec. V)",
     "options": [
-      "500 μW/cm²\n500 μW/cm²",
-      "1000 μW/cm²\n1000 μW/cm²",
-      "1500 μW/cm²\n1500 μW/cm²",
-      "2000 μW/cm²\n2000 μW/cm²"
+      "500 μW/cm²",
+      "1000 μW/cm²",
+      "1500 μW/cm²",
+      "2000 μW/cm²"
     ],
     "answer": 1,
     "part": "c"
@@ -1313,7 +1313,7 @@
     "method": "MT",
     "category": "Method",
     "source": "MTM-III.HWP",
-    "question": "The manufacturer shall certify that each magnetic particle examiner meets t he requirements that he/she has vision, with correction if necessary, to enable him/her to read ____ at a distance of not less than 12 in.\n제조자는 각 자분탐상 검사자가 필요시 교정시력으로 최소 12인치 거리에서 무엇을 읽을 수 있는지 인증해야 하는가?",
+    "question": "The manufacturer shall certify that each magnetic particle examiner meets t he requirements that he/she has vision, with correction if necessary, to enable him/her to read ____ at a distance of not less than 12 in.\n제조자는 각 자분탐상 검사자가 필요 시 교정시력으로 최소 12인치 거리에서 무엇을 읽을 수 있는지 인증해야 하는가?",
     "options": [
       "a Jaeger Type No. 2 Standard Chart\nJaeger Type No. 2 표준 시력표",
       "a Alphabet Chart\n알파벳 시력표",
@@ -1476,7 +1476,7 @@
     "method": "MT",
     "category": "Method",
     "source": "MTM-III.HWP",
-    "question": "Each magnetic particle examiner has vision, with correction if necessary, to enable him to read a Jaeger Type No. 2 Standard Chart at a distance of not less than ________.\n자분탐상 검사자는 필요시 교정시력으로 Jaeger Type No. 2 표준 시력표를 최소 얼마의 거리에서 읽을 수 있어야 하는가?",
+    "question": "Each magnetic particle examiner has vision, with correction if necessary, to enable him to read a Jaeger Type No. 2 Standard Chart at a distance of not less than ________.\n자분탐상 검사자는 필요 시 교정시력으로 Jaeger Type No. 2 표준 시력표를 최소 얼마의 거리에서 읽을 수 있어야 하는가?",
     "options": [
       "6 in. (150 mm)",
       "12 in. (300 mm)",

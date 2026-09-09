@@ -198,7 +198,7 @@
     "method": "PT",
     "category": "Specific",
     "source": "PTS-II(2020)(A)",
-    "question": "A 18mm linear indication was found during inspection of a 50mm thick casting. What is the pass/fail decision?\n50mm 두께의 주조품 검사시 선형 결함(Linear Indication) 18mm가 발견되었습니다. 합부는?",
+    "question": "A 18mm linear indication was found during inspection of a 50mm thick casting. What is the pass/fail decision?\n50mm 두께의 주조품 검사 시 선형 결함(Linear Indication) 18mm가 발견되었습니다. 합부는?",
     "options": [
       "Accept\n합격",
       "Reject\n불합격",
@@ -215,7 +215,7 @@
     "method": "PT",
     "category": "Specific",
     "source": "PTS-II(2020)(A)",
-    "question": "A 15mm linear indication was found during inspection of a 30mm thick forging. What is the pass/fail decision?\n15mm 두께의 단조품 검사시 선형 결함(Linear Indication) 30mm가 발견되었습니다. 합부는?",
+    "question": "A 15mm linear indication was found during inspection of a 30mm thick forging. What is the pass/fail decision?\n15mm 두께의 단조품 검사 시 선형 결함(Linear Indication) 30mm가 발견되었습니다. 합부는?",
     "options": [
       "Accept\n합격",
       "Reject\n불합격",

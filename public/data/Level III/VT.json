@@ -5,7 +5,7 @@
     "method": "VT",
     "category": "Method",
     "topic": "BPVC Section V",
-    "question": "For direct visual examination, the eye should be placed within:\n직접 육안 검사시 시험체와 눈사이의 간격은 얼마 이내이어야 하는가?",
+    "question": "For direct visual examination, the eye should be placed within:\n직접 육안 검사 시 시험체와 눈사이의 간격은 얼마 이내이어야 하는가?",
     "options": [
       "36 inches",
       "12 inches",
@@ -22,7 +22,7 @@
     "method": "VT",
     "category": "Method",
     "topic": "BPVC Section V",
-    "question": "For direct visual examination, the angle of vision from the surface being examined should not be less than:\n직접 육안 검사시 표면에서부터의 관찰 각도는 몇도 이상이어야 하는가?",
+    "question": "For direct visual examination, the angle of vision from the surface being examined should not be less than:\n직접 육안 검사 시 표면에서부터의 관찰 각도는 몇도 이상이어야 하는가?",
     "options": [
       "90 degrees",
       "20 degrees",
@@ -39,7 +39,7 @@
     "method": "VT",
     "category": "Method",
     "topic": "BPVC Section V",
-    "question": "Visual examinations may be conducted using a reference standard that is:\n육안검사시 사용하는 대비 표준은 다음 중 어떠한 것이 사용되어야 하는가?",
+    "question": "Visual examinations may be conducted using a reference standard that is:\n육안검사 시 사용하는 대비 표준은 다음 중 어떠한 것이 사용되어야 하는가?",
     "options": [
       "equivalent to a 2T penetrameter\n2T 투과도계에 상당하는 것",
       "at least 408 lumens\n최소 408루멘",
@@ -56,7 +56,7 @@
     "method": "VT",
     "category": "Method",
     "topic": "BPVC Section V",
-    "question": "Remote visual examination methods shall, if utilized, have a resolution capability at least:\n원격 육안검사시 분해능은 직접 육안검사보다 최소 얼마 이상이어야 하는가?",
+    "question": "Remote visual examination methods shall, if utilized, have a resolution capability at least:\n원격 육안검사 시 분해능은 직접 육안검사보다 최소 얼마 이상이어야 하는가?",
     "options": [
       "2 times",
       "5 percent",
@@ -123,7 +123,7 @@
     "method": "VT",
     "category": "Method",
     "topic": "ASME Section III",
-    "question": "In judging acceptance of an undercut, which shall be taken into consideration?\n언더컷 합부 판정시 고려해야 할 사항은?",
+    "question": "In judging acceptance of an undercut, which shall be taken into consideration?\n언더컷 합부 판정 시 고려해야 할 사항은?",
     "options": [
       "component thickness · undercut depth · undercut length\n부재 두께 · 언더컷 깊이 · 언더컷 길이",
       "component thickness · undercut depth · weld reinforcement\n부재 두께 · 언더컷 깊이 · 용접 덧살",
@@ -601,10 +601,10 @@
     "category": "Method",
     "question": "Under procedure HIE-NDT-VT-P11, the minimum light intensity on the examination surface is :\n절차서 HIE-NDT-VT-P11 에 따른 검사면의 최소 조도는?",
     "options": [
-      "50 ft-cd (538 lux)\n50 ft-cd (538 lux)",
-      "100 ft-cd (1,076 lux)\n100 ft-cd (1,076 lux)",
-      "200 ft-cd (2,152 lux)\n200 ft-cd (2,152 lux)",
-      "15 ft-cd (161 lux)\n15 ft-cd (161 lux)"
+      "50 ft-cd (538 lux)",
+      "100 ft-cd (1,076 lux)",
+      "200 ft-cd (2,152 lux)",
+      "15 ft-cd (161 lux)"
     ],
     "answer": 1,
     "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : HIE-NDT-VT-P11 4.2. 최소 100 ft-cd(1,076 lux)다. 자분탐상·침투탐상의 가시광 조건 100 fc 와 같은 값이다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1",
