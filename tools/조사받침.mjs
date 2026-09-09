@@ -50,6 +50,17 @@ const 낱말 = new Set([
   "차이", "사이", "길이", "높이", "깊이", "넓이", "종이", "가까이", "빨리", "많이",
   "산란", "혼란", "교란", "반란",
   "새로", "따로", "서로", "대로", "정도로", "별도로", "자료", "재료", "원료", "연료",
+  /*
+   * 「-이」로 끝나는 외래어. 절차서에 많다. 어간 끝 두 글자로 걸러진다.
+   *   디스플레이 · 스프레이 · 오버레이 · 맨웨이 · 어레이 · 릴레이
+   */
+  "레이", "웨이", "에이", "케이", "베이", "메이", "데이", "세이", "제이",
+  /*
+   * 「은」이 조사가 아니라 낱말인 것.
+   *   브롬화은(silver bromide) — 「은」은 銀이다. 「브롬화는」으로
+   *   고쳐서는 안 된다. 실제로 한 번 잘못 고쳤다가 되돌렸다.
+   */
+  "화은", "질산은", "화银",
 ]);
 
 /*
@@ -138,6 +149,63 @@ for (const p of banks) {
       " 「" + t.앞 + "」→「" + t.뒤 + "」\n        " + t.글);
   }
   if (쓰기 && 바뀜) fs.writeFileSync(p, JSON.stringify(list, null, 2) + "\n", "utf8");
+}
+
+/*
+ * ── 절차서 ─────────────────────────────────────────
+ * 응시자가 시험 중에 열어 보는 글이다. 은행과 같은 {t, s} 짜임이다.
+ */
+const 절차서터 = "public/data/procedures";
+if (!찾을것 && fs.existsSync(절차서터)) {
+  for (const f of fs.readdirSync(절차서터).filter((x) => x.endsWith(".json") && x !== "index.json").sort()) {
+    const P = path.join(절차서터, f);
+    const j = JSON.parse(fs.readFileSync(P, "utf8"));
+    const 탈 = [];
+    let 바뀜 = false;
+
+    const 훑기 = (원) => {
+      if (typeof 원 !== "string") return 원;
+      return 원.split("\n").map((줄) => {
+        let 결과 = 줄;
+        for (const [있, 없] of 짝) {
+          for (const [현재, 바를] of [[있, 없], [없, 있]]) {
+            const re = new RegExp("([가-힣]{2,})" + 현재 + "(?=[ ,][^ ])", "g");
+            결과 = 결과.replace(re, (m, 어간) => {
+              const 끝 = 어간[어간.length - 1];
+              const 받 = 받침(끝);
+              if (받 == null) return m;
+              if (낱말.has(어간 + 현재) || 낱말.has(어간.slice(-2) + 현재) || 낱말.has(끝 + 현재)) return m;
+              if ((현재 === "은" || 현재 === "는") && 용언끝.has(끝)) return m;
+              if (현재 === "가" && 물음어미.test(어간)) return m;
+              const ㄹ무리 = 현재.endsWith("로") || 현재.endsWith("로써") || 현재.endsWith("로서");
+              const 있어야 = ㄹ무리 ? 받 !== 0 && 받 !== 8 : 받 !== 0;
+              if (있어야 === (현재 === 있)) return m;
+              탈.push({ 앞: 어간 + 현재, 뒤: 어간 + 바를, 글: 줄.trim().slice(0, 66) });
+              바뀜 = true;
+              return 어간 + 바를;
+            });
+          }
+        }
+        return 결과;
+      }).join("\n");
+    };
+
+    (function 걷기(v) {
+      if (Array.isArray(v)) { for (const x of v) 걷기(x); return; }
+      if (!v || typeof v !== "object") return;
+      for (const [k, x] of Object.entries(v)) {
+        if (k === "s" && typeof x === "string") v[k] = 훑기(x);
+        else if (x && typeof x === "object") 걷기(x);
+      }
+    })(j.blocks);
+
+    if (!탈.length) continue;
+    모두 += 탈.length;
+    console.log("\n══ 절차서 " + f.replace(/\.json$/, "") + "  " + 탈.length + "곳 ══");
+    for (const t of 탈) console.log("  「" + t.앞 + "」→「" + t.뒤 + "」\n        " + t.글);
+    /* 절차서는 한 줄로 눌러 둔 파일이다. 서식을 풀면 diff 가 수만 줄이 된다 */
+    if (쓰기 && 바뀜) fs.writeFileSync(P, JSON.stringify(j), "utf8");
+  }
 }
 
 console.log("\n" + "─".repeat(64));
