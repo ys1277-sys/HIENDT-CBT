@@ -5,7 +5,7 @@
     "method": "PAUT",
     "category": "Specific",
     "source": "PAUTSpec-II-A-type(2014)",
-    "question": "A focused phased array inspection is limited in path length by .\n집속 PA 검사는 무엇에 의해 경로의 길이가 제한되는가?",
+    "question": "A focused phased array inspection is limited in path length by ______.\n집속 PA 검사는 무엇에 의해 경로의 길이가 제한되는가?",
     "options": [
       "The transducers near field\n탐촉자의 근거리음장",
       "The frequency of the transducer\n탐촉자의 주파수",
@@ -52,8 +52,8 @@
     "source": "PAUTSpec-II-A-type(2014)",
     "question": "Electronic scanning is\n전자 주사는?",
     "options": [
-      "Using a robot to automatically scan an component\n구성 요소를 자동으로 주사하는 로봇을 사용",
-      "Utilising a linear scan with a defined aperture to increment along an array and scan a component with no mechanical movement.\n정해진 구경을 배열을 따라 옮겨 가며, 기계적 움직임 없이 부재를 훑는 선형 주사",
+      "Using a robot to automatically scan a component\n구성 요소를 자동으로 주사하는 로봇을 사용",
+      "Utilizing a linear scan with a defined aperture to increment along an array and scan a component with no mechanical movement.\n정해진 구경을 배열을 따라 옮겨 가며, 기계적 움직임 없이 부재를 훑는 선형 주사",
       "Is the PA term that equates to PRF in conventional UT\n기존 UT에서 PRF에 상응하는 PA용어이다.",
       "Is the process of digitising an analogue signal.\n아날로그 신호를 디지털화하는 과정이다."
     ],
@@ -65,12 +65,12 @@
     "method": "PAUT",
     "category": "Specific",
     "source": "PAUTSpec-II-A-type(2014)",
-    "question": "A phased array linear scan is .\n선형 주사PA는 무엇인가?",
+    "question": "A phased array linear scan is ______.\n선형 주사PA는 무엇인가?",
     "options": [
       "A straight line scan.\n직선 주사",
       "A scan using a fixed focal law but incrementing different groups of elements.\n집속 법칙은 그대로 두고 활성 진동자 무리만 옮겨 가는 주사",
       "A scan using the whole array to produce an electronic rastering scan.\n전자 래스터링 주사를 생성하는 전체 배열을 사용하는 주사",
-      "A scan that inspects with a range a angles to cover a linear volume of material.\n재료의 선형 볼륨을 커버하는 다양한 각도로 검사하는 주사"
+      "A scan that inspects with a range of angles to cover a linear volume of material.\n재료의 선형 볼륨을 커버하는 다양한 각도로 검사하는 주사"
     ],
     "answer": 1
   },
@@ -293,7 +293,7 @@
     "method": "PAUT",
     "category": "Specific",
     "source": "PAUTSpec-II-A-type(2014)",
-    "question": "Encoder shall be calibrated per manufacture’s recommendations and confirmed by moving a minimum distance of .\n엔코더는 제조사의 권장 사항에 따라 교정되어야 하고 최소 몇 mm를 이동하여 확인하여야 하나?",
+    "question": "Encoder shall be calibrated per manufacture’s recommendations and confirmed by moving a minimum distance of ______.\n엔코더는 제조사의 권장 사항에 따라 교정되어야 하고 최소 몇 mm를 이동하여 확인하여야 하나?",
     "options": [
       "150mm",
       "400mm",
@@ -327,7 +327,7 @@
     "method": "PAUT",
     "category": "Specific",
     "source": "PAUTSpec-II-A-type(2014)",
-    "question": "What reference is used for personnel qualification and certification in HIE-NDT-PAUT-P11(Rev.2) according to ASME Code ?\nASME Code Case 2235-10에 따른 HIE-NDT-PAUT-P11(Rev.2)에서 인원 자격 및 인증에 사용되는 기준은 무엇인가?",
+    "question": "What reference is used for personnel qualification and certification in HIE-NDT-PAUT-P11(Rev.2) according to ASME Code?\nASME Code Case 2235-10에 따른 HIE-NDT-PAUT-P11(Rev.2)에서 인원 자격 및 인증에 사용되는 기준은 무엇인가?",
     "options": [
       "EN 473",
       "ISO 9712",
@@ -344,7 +344,7 @@
     "method": "PAUT",
     "category": "Specific",
     "source": "PAUTSpec-II-A-type(2014)",
-    "question": "ASME Code Case 2235-10 and Sec. Ⅷ Div.1&2 describes that a qualification block must be used to qualify the PAUT written procedure for weld inspection as a minimum the block shall contain .\nASME Code Case 2235-10과 ASME Sec. Ⅷ Div.1&2에서 용접부 검사용 PAUT 절차서를 인정하려면 인정 시험편을 써야 한다고 규정한다. 시험편이 최소한 담아야 하는 것은?",
+    "question": "ASME Code Case 2235-10 and Sec. Ⅷ Div.1&2 describes that a qualification block must be used to qualify the PAUT written procedure for weld inspection as a minimum the block shall contain ______.\nASME Code Case 2235-10과 ASME Sec. Ⅷ Div.1&2에서 용접부 검사용 PAUT 절차서를 인정하려면 인정 시험편을 써야 한다고 규정한다. 시험편이 최소한 담아야 하는 것은?",
     "options": [
       "2 flaws on the OD or ID surface and 1 subsurface flaw if access to both sides of the block.\n시험편 양쪽에 접근하는 경우 OD 또는 ID 표면의 2개 결함과 1개의 표면하 결함",
       "2 flaws on the OD surface and 1 flaw on the ID surface\nOD 표면의 2개 결함과 ID 표면의 1개 결함",
@@ -459,7 +459,7 @@
     "source": "PAUTSpec-II-A-type(2014)",
     "question": "What is the correct definition to describe a Phased Array transducer?\nPA 탐촉자를 설명하는 정확한 정의는?",
     "options": [
-      "A ultrasonic probe with natural focusing and scanning abilities.\n초음파 탐촉자는 고유 집속력과 주사력을 가지고 있다.",
+      "An ultrasonic probe with natural focusing and scanning abilities.\n초음파 탐촉자는 고유 집속력과 주사력을 가지고 있다.",
       "An ultrasonic probe that generates it’s own pulses\n초음파 탐촉자는 자신의 펄스를 발생한다.",
       "Numerous separate ultrasonic probes that can be individually pulsed to offer electronic scanning, focused beams and angled inspections\n개별적으로 전자 주사, 집속 빔과 각도 제공을 펄스 할 수 있는 수 많이 분활된 초음파 프로브",
       "An ultrasonic crystal diced into elements that can be individually pulsed to offer electronic scanning, focused beams and angled\n개별적으로 전자 주사, 집속 빔과 각도 제공을 펄스 할 수 있는 소자로 깍여진 초음파 결정"
@@ -523,7 +523,7 @@
     "source": "PAUTSpec-II-A-type(2014)",
     "question": "In PA terminology ‘Aperture’ refers to\nPA 용어에서 ‘조리개’ 의미는?",
     "options": [
-      "The area available to site the probe on an component.\n구성요소에 프로브를 위치시킬 수 있는 영역",
+      "The area available to site the probe on a component.\n구성요소에 프로브를 위치시킬 수 있는 영역",
       "The number of elements addressed by a given focal law\n주어진 집속 법칙에 의해 회신되어는 소자의 수",
       "The length of the transducer in the ‘active’ axis\n순방향축에서 탐촉자의 길이",
       "The electronic ‘snapshot’ i.e. the area along the path length that data is collected.\n전자 ‘스냅샷’ 즉, 데이터가 수집되는 경로 길이를 따른 영역."

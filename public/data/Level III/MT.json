@@ -1169,7 +1169,7 @@
     "method": "MT",
     "category": "Method",
     "source": "MTM-III.HWP",
-    "question": "Magnetic particle examination shall be performed in accordance with a written procedure, which shall as a minimum, contain the requirements of a magnetic particle examination. Which one of the following is not a Essential Variable?(ASME Sec. V)\n자분탐상검사는 최소한 자분탐상의 요구사항을 담은 절차서에 따라 수행해야 한다. 다음 중 필수변수(Essential Variable)가 아닌 것은? (ASME Sec. V)",
+    "question": "Magnetic particle examination shall be performed in accordance with a written procedure, which shall as a minimum, contain the requirements of a magnetic particle examination. Which one of the following is not an Essential Variable?(ASME Sec. V)\n자분탐상검사는 최소한 자분탐상의 요구사항을 담은 절차서에 따라 수행해야 한다. 다음 중 필수변수(Essential Variable)가 아닌 것은? (ASME Sec. V)",
     "options": [
       "Magnetizing technique\n자화 기법",
       "Surface preparation\n표면 전처리",
@@ -1185,7 +1185,7 @@
     "method": "MT",
     "category": "Method",
     "source": "MTM-III.HWP",
-    "question": "Magnetic particle examination shall be performed in accordance with a written procedure, which shall as a minimum, contain the requirements of a magnetic particle examination. Which one of the following is a Essential Variable?(ASME Sec. V)\n자분탐상검사는 최소한 자분탐상의 요구사항을 담은 절차서에 따라 수행해야 한다. 다음 중 필수변수(Essential Variable)인 것은? (ASME Sec. V)",
+    "question": "Magnetic particle examination shall be performed in accordance with a written procedure, which shall as a minimum, contain the requirements of a magnetic particle examination. Which one of the following is an Essential Variable?(ASME Sec. V)\n자분탐상검사는 최소한 자분탐상의 요구사항을 담은 절차서에 따라 수행해야 한다. 다음 중 필수변수(Essential Variable)인 것은? (ASME Sec. V)",
     "options": [
       "Shape or size of the examination object\n검사 대상물의 형상이나 크기",
       "Demagnetizing technique\n탈자 기법",
@@ -1249,7 +1249,7 @@
     "method": "MT",
     "category": "Method",
     "source": "MTM-III.HWP",
-    "question": "With Visible (Color Contrast) Magnetic Particles are used , A minimum light intensity of ____ Lx is required on the surface to be examined to ensure adequate sensitivity during the examination and evaluation of indications.(ASME Sec. V)\n가시광(색대비) 자분을 사용할 때, 지시의 검사와 평가에서 충분한 감도를 확보하려면 검사면에 최소 몇 Lx의 조도가 필요한가? (ASME Sec. V)",
+    "question": "With Visible (Color Contrast) Magnetic Particles are used, a minimum light intensity of ____ Lx is required on the surface to be examined to ensure adequate sensitivity during the examination and evaluation of indications.(ASME Sec. V)\n가시광(색대비) 자분을 사용할 때, 지시의 검사와 평가에서 충분한 감도를 확보하려면 검사면에 최소 몇 Lx의 조도가 필요한가? (ASME Sec. V)",
     "options": [
       "500 Lx",
       "750 Lx",
@@ -1313,10 +1313,10 @@
     "method": "MT",
     "category": "Method",
     "source": "MTM-III.HWP",
-    "question": "The manufacturer shall certify that each magnetic particle examiner meets t he requirements that he/she has vision, with correction if necessary, to enable him/her to read ____ at a distance of not less than 12 in.\n제조자는 각 자분탐상 검사자가 필요 시 교정시력으로 최소 12인치 거리에서 무엇을 읽을 수 있는지 인증해야 하는가?",
+    "question": "The manufacturer shall certify that each magnetic particle examiner meets the requirements that he/she has vision, with correction if necessary, to enable him/her to read ____ at a distance of not less than 12 in.\n제조자는 각 자분탐상 검사자가 필요 시 교정시력으로 최소 12인치 거리에서 무엇을 읽을 수 있는지 인증해야 하는가?",
     "options": [
       "a Jaeger Type No. 2 Standard Chart\nJaeger Type No. 2 표준 시력표",
-      "a Alphabet Chart\n알파벳 시력표",
+      "an Alphabet Chart\n알파벳 시력표",
       "a Strip Chart\n스트립 차트",
       "a Pie Chart\n파이 차트"
     ],
@@ -1397,7 +1397,7 @@
     "options": [
       "an imperfection\n불완전부(imperfection)",
       "a defect\n결함(defect)",
-      "a irrelevant indication\n비관련 지시",
+      "an irrelevant indication\n비관련 지시",
       "a flaw\n흠(flaw)"
     ],
     "answer": 0,
@@ -1494,11 +1494,11 @@
     "method": "MT",
     "category": "Method",
     "source": "MTM-III.HWP",
-    "question": "Which of the followings is \"Correct\" ?\n다음 중 옳은 것은?",
+    "question": "Which of the following is \"Correct\"?\n다음 중 옳은 것은?",
     "options": [
       "All indications are necessarily imperfections.\n모든 지시는 반드시 결함이다",
       "For evaluation of indications, the size of the indication is not important.\n지시를 평가할 때 지시의 크기는 중요하지 않다",
-      "A Indication of 2 mm length is not relevant indication.\n길이 2mm인 지시는 관련 지시가 아니다",
+      "An indication of 2 mm length is not a relevant indication.\n길이 2mm인 지시는 관련 지시가 아니다",
       "Doubtful indications shall be reexamined to determine whether or not they are relevant.\n의심스러운 지시는 관련 지시인지 판정하기 위해 재검사해야 한다"
     ],
     "answer": 3,

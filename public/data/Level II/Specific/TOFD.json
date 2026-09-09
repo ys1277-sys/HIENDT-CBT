@@ -388,7 +388,7 @@
     "method": "TOFD",
     "category": "Specific",
     "source": "TOFDSpec-II-A-type(2014)",
-    "question": "ASME Code Case 2235-10 describes that a qualification block must be used to qualify the TOFD written procedure for weld inspection as a minimum the block shall contain .\nASME Code Case 2235-10에서 용접부 검사용 TOFD 절차서를 인정하려면 인정 시험편을 써야 한다고 규정한다. 시험편이 최소한 담아야 하는 것은?",
+    "question": "ASME Code Case 2235-10 describes that a qualification block must be used to qualify the TOFD written procedure for weld inspection as a minimum the block shall contain ______.\nASME Code Case 2235-10에서 용접부 검사용 TOFD 절차서를 인정하려면 인정 시험편을 써야 한다고 규정한다. 시험편이 최소한 담아야 하는 것은?",
     "options": [
       "2 flaws on the OD or ID surface and 1 subsurface flaw if access to both sides of the block.\n시험편 양쪽에 접근하는 경우 OD 또는 ID 표면의 2개 결함과 1개의 표면하 결함",
       "2 flaws on the OD surface and 1 flaw on the ID surface\nOD 표면의 2개 결함과 ID 표면의 1개 결함",
@@ -404,7 +404,7 @@
     "method": "TOFD",
     "category": "Specific",
     "source": "TOFDSpec-II-A-type(2014)",
-    "question": "Encoder shall be calibrated per manufacture’s recommendations and confirmed by moving a minimum distance of .\n엔코더는 제조사의 권장 사항에 따라 교정되어야 하고 최소 몇 mm를 이동하여 확인하여야 하나?",
+    "question": "Encoder shall be calibrated per manufacture’s recommendations and confirmed by moving a minimum distance of ______.\n엔코더는 제조사의 권장 사항에 따라 교정되어야 하고 최소 몇 mm를 이동하여 확인하여야 하나?",
     "options": [
       "150mm",
       "400mm",

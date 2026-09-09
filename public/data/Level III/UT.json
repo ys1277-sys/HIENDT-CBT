@@ -1419,7 +1419,7 @@
     "method": "UT",
     "category": "Method",
     "source": "UTM-III.HWP",
-    "question": "Ultrasonic examination of welds per ASME B31.3 shall be in accordance with ______ .\nASME B31.3에 따른 용접부 초음파 검사는 무엇에 따라야 하는가?",
+    "question": "Ultrasonic examination of welds per ASME B31.3 shall be in accordance with ______.\nASME B31.3에 따른 용접부 초음파 검사는 무엇에 따라야 하는가?",
     "options": [
       "ASME Section Ⅲ",
       "ASME Section Ⅴ",
@@ -1486,7 +1486,7 @@
     "method": "UT",
     "category": "Method",
     "source": "UTM-III.HWP",
-    "question": "An indication, whose response is 20 percent of the reference level, with a length of 1/2 inch was found in a one inch butt weld . In accordance with ASME SectionⅢ, Div. 1 Subsection NE, this indication is unacceptable. True : ___________________ False : ___________________\n1인치 맞대기 용접부에서 기준레벨의 20% 응답에 길이 1/2인치인 지시가 발견되었다. ASME Section Ⅲ, Div.1 Subsection NE에 따르면 이 지시는 불합격이다.",
+    "question": "An indication, whose response is 20 percent of the reference level, with a length of 1/2 inch was found in a one inch butt weld. In accordance with ASME SectionⅢ, Div. 1 Subsection NE, this indication is unacceptable. True : ___________________ False : ___________________\n1인치 맞대기 용접부에서 기준레벨의 20% 응답에 길이 1/2인치인 지시가 발견되었다. ASME Section Ⅲ, Div.1 Subsection NE에 따르면 이 지시는 불합격이다.",
     "options": [
       "True\n맞다",
       "False\n틀리다",

@@ -486,7 +486,7 @@
     "method": "TOFD",
     "category": "General",
     "source": "TOFD General - A 20200317",
-    "question": "Encoder shall be calibrated per manufacturer’s recommendations and confirmed by moving a minimum distance of .\n엔코더는 제조사의 권장 사항에 따라 교정되어야 하고 최소 몇 mm를 움직여 확인해야 하는가?",
+    "question": "Encoder shall be calibrated per manufacturer’s recommendations and confirmed by moving a minimum distance of ______.\n엔코더는 제조사의 권장 사항에 따라 교정되어야 하고 최소 몇 mm를 움직여 확인해야 하는가?",
     "options": [
       "150mm",
       "400mm",

@@ -987,7 +987,7 @@
       "curie\n퀴리",
       "roentgen\n뢴트겐",
       "half-life\n반감기",
-      "kilo-electron volts (KV) or millions or electron volts (mev)\n킬로전자볼트(keV) 또는 메가전자볼트(MeV)"
+      "kilo-electron volts (KV) or millions of electron volts (MeV)\n킬로전자볼트(keV) 또는 메가전자볼트(MeV)"
     ],
     "answer": 3,
     "part": "a"
@@ -1562,7 +1562,7 @@
     "method": "RT",
     "category": "Method",
     "source": "RTM-III.HWP",
-    "question": "(ASME Section Ⅷ-Div.1) - The rewelded joint, or the weld repaired ares, shall be full radiographically examined at one location in accordance with the foregoing requirements of UW-52.\n(ASME Section Ⅷ-Div.1) 재용접한 이음부 또는 보수용접한 부위는 UW-52의 앞선 요구사항에 따라 한 곳에서 전체 방사선투과검사를 해야 한다.",
+    "question": "(ASME Section Ⅷ-Div.1) - The rewelded joint, or the weld repaired areas, shall be full radiographically examined at one location in accordance with the foregoing requirements of UW-52.\n(ASME Section Ⅷ-Div.1) 재용접한 이음부 또는 보수용접한 부위는 UW-52의 앞선 요구사항에 따라 한 곳에서 전체 방사선투과검사를 해야 한다.",
     "options": [
       "True\n맞다",
       "False\n틀리다",
@@ -1596,7 +1596,7 @@
     "method": "RT",
     "category": "Method",
     "source": "RTM-III.HWP",
-    "question": "(ASME Section Ⅷ-Div.2) - For circumferential joints in the pipe that has 12 mm thickness, how much is the maximum reinforcement thickness ?\n(ASME Section Ⅷ-Div.2) 두께 12mm 배관의 원주 이음부에서 최대 덧살 두께는 얼마인가?",
+    "question": "(ASME Section Ⅷ-Div.2) - For circumferential joints in the pipe that has 12 mm thickness, how much is the maximum reinforcement thickness?\n(ASME Section Ⅷ-Div.2) 두께 12mm 배관의 원주 이음부에서 최대 덧살 두께는 얼마인가?",
     "options": [
       "1.5 mm",
       "2.5 mm",

@@ -236,7 +236,7 @@
       "A straight line scan.\n스캔의 직선형",
       "A scan using a fixed focal law but incrementing different groups of elements.\n고정된 초점법을 이용한 스캔이지만 진동자의 다른 그룹을 증가시킨다.",
       "A scan using the whole array to produce an electronic rastering scan.\n전체 어레이를 사용하여 전자 래스팅 스캔을 생성한다.",
-      "A scan that inspects with a range a angles to cover a linear volume of material.\n재료의 선형 체적을 커버하는 각도의 범위로 검사하는 스캔."
+      "A scan that inspects with a range of angles to cover a linear volume of material.\n재료의 선형 체적을 커버하는 각도의 범위로 검사하는 스캔."
     ],
     "answer": 1
   },
@@ -321,9 +321,9 @@
     "method": "PAUT",
     "category": "General",
     "source": "PAUT General - A 20200317",
-    "question": "What is the correct definition to describe a Phased Array transducer ?\nPA 탐촉자를 설명하는 올바른 정의는 무엇인가?",
+    "question": "What is the correct definition to describe a Phased Array transducer?\nPA 탐촉자를 설명하는 올바른 정의는 무엇인가?",
     "options": [
-      "A ultrasonic probe with natural focusing and scanning abilities.\n초음파 탐촉자는 고유 집속력과 주사력을 가지고 있다.",
+      "An ultrasonic probe with natural focusing and scanning abilities.\n초음파 탐촉자는 고유 집속력과 주사력을 가지고 있다.",
       "An ultrasonic probe that generates its own pulses\n자체 펄스를 생성하는 초음파 프로브",
       "Numerous separate ultrasonic probes that can be individually pulsed to offer electronic\nscanning, focused beams and angled inspections\n펄스 탐침, 초점 빔 및 각도 검사를 제공하기 위해 개별적으로 펄스가 발생할 수 있는 다수의 별도의 초음파 프로브",
       "An ultrasonic crystal diced into elements that can be individually pulsed to offer\nelectronic scanning, focused beams and angled inspections\n초음파 결정체는 전자적으로 주사되어 전자적 주사, 빔, 각도를 제공할 수 있는 요소로 되어 있다."
@@ -531,7 +531,7 @@
     "method": "PAUT",
     "category": "General",
     "source": "PAUT General - A 20200317",
-    "question": "What is the purpose of sensitivity compensation when using a phases-array probe mounted on a wedge?\n웨지에 탑재된 PA 프로브를 사용할 때 감도 보상의 목적은 무엇인가?",
+    "question": "What is the purpose of sensitivity compensation when using a phased-array probe mounted on a wedge?\n웨지에 탑재된 PA 프로브를 사용할 때 감도 보상의 목적은 무엇인가?",
     "options": [
       "To correct for echo-transmittance\n에코 전송을 보정하기 위해",
       "To correct for the varying times in the wedge\n웨지의 다양한 시간을 보정하기 위해",
