@@ -81,7 +81,7 @@
     "method": "UT",
     "category": "General",
     "source": "UTG-II(A)",
-    "question": "Of the following sound wave modes, which one has multiple or varying wave velocities?\n다음 중 음파 중에서 복합적이거나 속도가 변하는 것을 하나 고르시오",
+    "question": "Of the following sound wave modes, which one has multiple or varying wave velocities?\n다음 음파 가운데 여러 가지 속도를 갖는 것은?",
     "options": [
       "Longitudinal\n종파",
       "Shear wave\n전단파",
@@ -96,10 +96,10 @@
     "method": "UT",
     "category": "General",
     "source": "UTG-II(A)",
-    "question": "Which of the following would be considered application (s) of ultrasonic technique?\n초음파 검사 시 숙고할 기술적 사항은?",
+    "question": "Which of the following would be considered application (s) of ultrasonic technique?\n초음파 기법을 쓰는 일이라 할 수 있는 것은?",
     "options": [
       "Determination of material's modulus\n재료의 탄성계수 측정",
-      "Study of a material's metallurgical structure\n재료의 금속 조직의 지식",
+      "Study of a material's metallurgical structure\n재료의 금속 조직 살피기",
       "Measurement of a material's thickness\n재료 두께 측정",
       "All of the above\n위 모두"
     ],
@@ -143,7 +143,7 @@
     "source": "UTG-II(A)",
     "question": "When angle beam contact testing a test piece, increasing the incident angle until the second critical angle is reached result in:\n사각빔 탐상에서 입사각이 커져서 2차 임계 각도까지 가면 어떤 결과에 도달하는가?",
     "options": [
-      "total reflection of a surface wave\n표면파의 전부 반사",
+      "total reflection of a surface wave\n표면파의 전반사",
       "total reflection of a shear wave\n횡파의 전반사",
       "production of a surface wave\n표면파를 만든다.",
       "none of the above\n정답 없음"
@@ -156,7 +156,7 @@
     "method": "UT",
     "category": "General",
     "source": "UTG-II(A)",
-    "question": "As the radius of curvature of a curved lens in increased, the focal length of the lens will:\n굽은 모양의 렌즈의 곡률 반경이 증가하면 렌즈의 초점거리는 어떻게 되나?",
+    "question": "As the radius of curvature of a curved lens in increased, the focal length of the lens will:\n곡면 렌즈의 곡률 반지름이 커지면 렌즈의 초점거리는 어떻게 되나?",
     "options": [
       "increase\n증가",
       "decrease\n감소",
@@ -189,9 +189,9 @@
     "question": "If a contact angle beam transducer produces a 45° shear wave in steel, the angle produced by the same transducer in an aluminum specimen would be: (Vs steel=0.323 cm/μsec : Vs AL=0.310 cm/μsec)\n(접촉 사각빔 탐상 시 “철”에서는 45도 각도를 만드는 탐촉자라면 “알루미늄”시편에서는 어떻게 될까?)\n단 Vs steel=0.323 cm/μsec : Vs AL=0.310 cm/μsec",
     "options": [
       "Less than 45°\n45° 미만",
-      "Greater than 45°\n45° 보다 크다",
+      "Greater than 45°\n45°보다 크다",
       "45°",
-      "Dual crystal\n많은 조건이 필요하다."
+      "Dual crystal\n2진동자(dual crystal)"
     ],
     "answer": 0
   },
@@ -276,11 +276,11 @@
     "method": "UT",
     "category": "General",
     "source": "UTG-II(A)",
-    "question": "Where does beam divergence occur?\n어디서 빔의 분리가 일어나나?",
+    "question": "Where does beam divergence occur?\n빔 퍼짐은 어디서 일어나는가?",
     "options": [
-      "Near field\n근 거리 음장",
+      "Near field\n근거리 음장",
       "At the crystal\n진동자에서",
-      "Far field\n원 거리 음장",
+      "Far field\n원거리 음장",
       "None of the above\n정답 없음"
     ],
     "answer": 2
@@ -291,7 +291,7 @@
     "method": "UT",
     "category": "General",
     "source": "UTG-II(A)",
-    "question": "As frequency increase in ultrasonic testing, the angle of beam divergence of a given diameter crystal:\n초음파 탐상 시 주파수가 증가하면 주어진 진동자의 사각빔의 확산은 어떻게 변화되나?",
+    "question": "As frequency increase in ultrasonic testing, the angle of beam divergence of a given diameter crystal:\n초음파 탐상 시 주파수가 증가하면 지름이 정해진 진동자의 빔 퍼짐은 어떻게 되나?",
     "options": [
       "decreases\n감소한다",
       "remains unchanged\n변하지 않음",
@@ -381,7 +381,7 @@
     "method": "UT",
     "category": "General",
     "source": "UTG-II(A)",
-    "question": "In an automatic scanning immersion unit, the bridge or carriage serves to :\n수침 자동 탐상기의 다리 또는 이동자는 어떤 역할을 하는가?",
+    "question": "In an automatic scanning immersion unit, the bridge or carriage serves to :\n수침 자동 탐상 장비의 브리지나 캐리지는 어떤 역할을 하는가?",
     "options": [
       "support the manipulator and scanner tube and to move it about transversely and longitudinally.\n매니퓰레이터와 주사 튜브를 지지하고 종횡으로 움직인다.",
       "control the angular and transverse positioning of the scanner tube\n주사튜브의 각도와 횡방향의 위치를 조절",
@@ -426,7 +426,7 @@
     "method": "UT",
     "category": "General",
     "source": "UTG-II(A)",
-    "question": "During straight beam testing, test specimens with non-parallel front and back surfaces can cause:\n수직빔 탐상 시 전면과 후면이 평행하지 않는 시험편은 무엇을 초래하는가?",
+    "question": "During straight beam testing, test specimens with non-parallel front and back surfaces can cause:\n수직빔 탐상 시 앞면과 뒷면이 평행하지 않은 시험편은 무엇을 초래하는가?",
     "options": [
       "partial or total loss of back reflection\n저면 반사의 부분 또는 완전 소멸",
       "no loss in back reflection\n저면 반사의 감소는 없다",
@@ -441,7 +441,7 @@
     "method": "UT",
     "category": "General",
     "source": "UTG-II(A)",
-    "question": "Lamb waves can be used to detect:\n“램”파는 무엇을 찾기 위해 사용되는가?",
+    "question": "Lamb waves can be used to detect:\n판파는 무엇을 찾는 데 쓰는가?",
     "options": [
       "laminar-type defects near the surface of a thin material\n얇은 물체의 표면 근처에 있는 얇은 판상 결함",
       "lack of fusion in the center of a thick weldment.\n두꺼운 용접물의 중심에 있는 용융 부족",
@@ -474,9 +474,9 @@
     "question": "The angle at which 90° refraction of a longitudinal sound wave is reached is called:\n종파의 굴절각이 90도가 될 때 입사각을 무엇이라 하는가?",
     "options": [
       "the angle of incidence\n입사각",
-      "the first critical angle\n제1차 임계각",
+      "the first critical angle\n제1 임계각",
       "the angle of maximum reflection\n최대 반사각",
-      "the second critical angle\n제2차 임계각"
+      "the second critical angle\n제2 임계각"
     ],
     "answer": 1
   },
@@ -489,7 +489,7 @@
     "question": "Which of the following controls the voltage supplied to the vertical deflection plates of the CRT in an A-scan UT setup?\nA-scan의 초음파탐상검사에서 CRT의 수직 편향에 전원공급을 통제하는 것은?",
     "options": [
       "sweep generator\n소인 발생기",
-      "Pulser\n펄스",
+      "Pulser\n펄서",
       "Amplifier circuit\n증폭 회로",
       "Clock timer\n시간 기록계"
     ],
@@ -519,8 +519,8 @@
     "question": "When adjusting the flaw locating rule for a shear wave weld inspection, the zero point on the rule must coincide with the:\n횡파에 의한 용접 검사에서 결함 위치를 조정할 때 영점을 어디에 두어야 하나?",
     "options": [
       "sound beam exit point-of the wedge\n음파의 출구점",
-      "point directly over the flaw\n결함의 바로위",
-      "wheel search unit\n회전 탐상기",
+      "point directly over the flaw\n결함 바로 위",
+      "wheel search unit\n바퀴형 탐촉자",
       "circular scanner\n원형 주사 장치"
     ],
     "answer": 0
@@ -685,7 +685,7 @@
       "longitudinal waves at normal incidence\n수직으로 입사시킨 종파",
       "shear waves at an angle\n비스듬히 입사시킨 횡파",
       "surface (Rayleigh) waves\n표면파(레일리파)",
-      "Lamb waves\n램파"
+      "Lamb waves\n판파"
     ],
     "answer": 1,
     "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : 용접 덧살 때문에 용접부 위에 탐촉자를 놓을 수 없어, 모재에서 비스듬히 쏘아 횡파로 검사한다. 수직 종파는 판재의 라미네이션이나 두께 측정에 쓴다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"

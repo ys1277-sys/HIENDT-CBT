@@ -5,7 +5,7 @@
     "method": "VT",
     "category": "General",
     "source": "VTG-llA(개정판)-2016.10.18",
-    "question": "Which radiation is the shortest wavelength?\n다음 방사선중 가장 짧은 파장은?",
+    "question": "Which radiation is the shortest wavelength?\n다음 방사선 중 가장 짧은 파장은?",
     "options": [
       "radio\n라디오",
       "infrared\n적외선",
@@ -52,7 +52,7 @@
     "method": "VT",
     "category": "General",
     "source": "VTG-llA(개정판)-2016.10.18",
-    "question": "A ______ is a device by which it is possible to view objects that are moving rapidly with a periodic motion and to see them as if they were at rest?\n동일주기로 빠르게 움직이고 있는 물체와 그 물체를 마치 정지하고 있는 것처럼 관찰 할 수 있는 ______ 장치는?",
+    "question": "A ______ is a device by which it is possible to view objects that are moving rapidly with a periodic motion and to see them as if they were at rest?\n동일주기로 빠르게 움직이고 있는 물체와 그 물체를 마치 정지하고 있는 것처럼 관찰할 수 있는 ______ 장치는?",
     "options": [
       "stroboscope\n섬광 촬영장치",
       "telescope\n망원경",
@@ -67,7 +67,7 @@
     "method": "VT",
     "category": "General",
     "source": "VTG-llA(개정판)-2016.10.18",
-    "question": "Which formula is correct to calculate the focal length of the lens?   where a : distance from object to lens,  b : distance from lens to image,  f : focal length of the lens\n다음 계산식중 렌즈의 초점길이를 계산하는 데 올바른 것은? 여기서 a : 사물-렌즈 거리, b : 렌즈-상 거리, f : 렌즈의 초점길이",
+    "question": "Which formula is correct to calculate the focal length of the lens?   where a : distance from object to lens,  b : distance from lens to image,  f : focal length of the lens\n다음 계산식 중 렌즈의 초점길이를 계산하는 데 올바른 것은? 여기서 a : 사물-렌즈 거리, b : 렌즈-상 거리, f : 렌즈의 초점길이",
     "options": [
       "1/a - 1/b = 1/f",
       "1/a + 1/b = 1/f",
@@ -99,7 +99,7 @@
     "method": "VT",
     "category": "General",
     "source": "VTG-llA(개정판)-2016.10.18",
-    "question": "Which color is the longest wavelength?\n다음 색상중 가장 긴 파장은?",
+    "question": "Which color is the longest wavelength?\n다음 색상 중 가장 긴 파장은?",
     "options": [
       "violet\n보라색",
       "yellow\n노랑",
@@ -220,7 +220,7 @@
     "method": "VT",
     "category": "General",
     "source": "VTG-llA(개정판)-2016.10.18",
-    "question": "Frequently, dimensions are permitted to vary within specified limits. These variations are called:\n종종 치수는 규격된 제한 내에서 변화되는게 허용된다. 이러한 변화는 무엇이라 부르나?",
+    "question": "Frequently, dimensions are permitted to vary within specified limits. These variations are called:\n종종 치수는 규정된 한계 안에서 달라지는 것이 허용된다. 이러한 변화는 무엇이라 부르나?",
     "options": [
       "Fudge factors\n퍼지 팩터",
       "Absolute dimensions\n절대 차원",
@@ -241,7 +241,7 @@
       "Identification and sorting of material\n재료를 가려내고 분류하는 일",
       "Identification of material properties\n재료의 성질을 알아내는 일",
       "Assuring absence of faults or defects that could cause a part to fail\n부재를 못 쓰게 만들 수 있는 흠이나 결함이 없음을 확인하는 일",
-      "All of the above\n모두 답이다."
+      "All of the above\n위의 모두"
     ],
     "answer": 3
   },
@@ -301,8 +301,8 @@
     "source": "VTG-llA(개정판)-2016.10.18",
     "question": "Which of the following materials is typically considered when the application only requires high compressive strength?\n높은 압축 강도만 필요할 때 대표적으로 고르는 재료는?",
     "options": [
-      "Low carbon steel\n저 탄소강",
-      "High carbon steel\n고 탄소강",
+      "Low carbon steel\n저탄소강",
+      "High carbon steel\n고탄소강",
       "Cast iron\n주철",
       "Magnesium\n마그네슘"
     ],
@@ -314,11 +314,11 @@
     "method": "VT",
     "category": "General",
     "source": "VTG-llA(개정판)-2016.10.18",
-    "question": "Even at the early stages of product planning, nondestructive testing should be considered because:\n생산계획의 초기에 조차 비파괴시험이 고려 되어야 하는 이유는?",
+    "question": "Even at the early stages of product planning, nondestructive testing should be considered because:\n생산계획의 초기에조차 비파괴검사를 생각해야 하는 이유는?",
     "options": [
       "It may be required by codes and specifications.\n코드와 절차서에 의해서 요구된다.",
       "The design of the part should permit easy access to critical areas for later inspections.\n나중에 검사할 수 있도록, 중요한 자리에 쉽게 다가갈 수 있게 부재를 설계해야 한다",
-      "The materials selected should be compatible with a NDT technique that can accurately evaluate the product.\n선택된 물질은 제품을 정확히 평가할 수 있는 비파괴기술과 호환가능해야 한다.",
+      "The materials selected should be compatible with a NDT technique that can accurately evaluate the product.\n선택된 물질은 제품을 정확히 평가할 수 있는 비파괴 기법과 맞아야 한다.",
       "All of the above are important.\n위의 모두 중요하다."
     ],
     "answer": 3
@@ -361,10 +361,10 @@
     "method": "VT",
     "category": "General",
     "source": "VTG-llA(개정판)-2016.10.18",
-    "question": "Direct hardness tests provide a measure of a material's ability to resist:\n직접경도시험은 저항 능력의 측정을 제공한다.",
+    "question": "Direct hardness tests provide a measure of a material's ability to resist:\n직접 경도시험은 재료가 무엇에 견디는 능력을 재는가?",
     "options": [
       "Bending\n굽힘",
-      "Surface and near-surface penetration\n표면과 표면근처에서 침투력",
+      "Surface and near-surface penetration\n표면과 표면 근처의 압입",
       "Tensile stresses.\n인장 응력",
       "Elongation.\n연신율"
     ],
@@ -489,7 +489,7 @@
     "method": "VT",
     "category": "General",
     "source": "VTG-llA(개정판)-2016.10.18",
-    "question": "Which of the following metals can typically be used in the as-cast state?\n주조상태내에 사용 되어질수 있는 금속은?",
+    "question": "Which of the following metals can typically be used in the as-cast state?\n주조한 상태 그대로 쓸 수 있는 금속은?",
     "options": [
       "Zinc\n아연",
       "Steel\n강",
@@ -520,7 +520,7 @@
     "method": "VT",
     "category": "General",
     "source": "VTG-llA(개정판)-2016.10.18",
-    "question": "What type inspection is most effective in eliminating discontinuities?\n가장 효과적인 결함제거란?",
+    "question": "What type inspection is most effective in eliminating discontinuities?\n불연속을 없애는 데 가장 효과적인 검사는?",
     "options": [
       "In-process inspection before the weld is completed\n용접 완료 전 공정 중 검사",
       "Inspection after the weld is completed\n용접 완료 후 검사",
@@ -538,10 +538,10 @@
     "source": "VTG-llA(개정판)-2016.10.18",
     "question": "Welds and weldments have been known to develop cracks long after cooling but prior to being used in service. What is the principal cause for such cracks?\n용접부가 식은 뒤 한참 지나, 쓰기 전에 균열이 생기는 일이 있다. 그 주된 까닭은?",
     "options": [
-      "Accelerated corrosion at high temperature.\n높은 온도에서 부식증가",
-      "Scattered porosity in the weld.\n용접부에서 기공분산",
+      "Accelerated corrosion at high temperature.\n높은 온도에서 부식 증가",
+      "Scattered porosity in the weld.\n용접부의 기공 분산",
       "Improper selection of base material.\n기초재료의 부적당한 선택",
-      "Excessive residual stresses.\n지나친 잔여응력"
+      "Excessive residual stresses.\n지나친 잔류응력"
     ],
     "answer": 3
   },
@@ -551,7 +551,7 @@
     "method": "VT",
     "category": "General",
     "source": "VTG-llA(개정판)-2016.10.18",
-    "question": "Most steel pipe is produced by forming and:\n대부분 강파이프는 포밍과 무엇에 의해 생산되나?",
+    "question": "Most steel pipe is produced by forming and:\n대부분의 강관은 성형과 무엇으로 만드는가?",
     "options": [
       "Drawing\n늘림",
       "Welding\n용접기술",
@@ -567,7 +567,7 @@
     "method": "VT",
     "category": "General",
     "source": "VTG-llA(개정판)-2016.10.18",
-    "question": "Risers, feeders, or feed heads in casting serve to provide sources of molten metal to compensate for:\n주조시에 riser, feeders,feed heads를 설치하는 것은 용융금속에 무엇을 보상하기 위함인가?",
+    "question": "Risers, feeders, or feed heads in casting serve to provide sources of molten metal to compensate for:\n주조 시에 riser, feeders, feed heads 를 설치하는 것은 용융금속에 무엇을 보상하기 위함인가?",
     "options": [
       "Cold shuts\n콜드 셧",
       "Hot tears\n핫 티어",
@@ -583,7 +583,7 @@
     "method": "VT",
     "category": "General",
     "source": "VTG-llA(개정판)-2016.10.18",
-    "question": "A nondestructive testing technique best-suited to locating discontinuities caused by inclusions rolled into steel plate is:\n강판을 감을 때 일어나는 불연속의 위치를 찾을 때 가장 적합한 비파괴 시험방법은?",
+    "question": "A nondestructive testing technique best-suited to locating discontinuities caused by inclusions rolled into steel plate is:\n압연 강판에서 생기는 불연속의 위치를 찾을 때 가장 적합한 비파괴 시험방법은?",
     "options": [
       "Radiographic inspection\n방사선 검사",
       "Ultrasonic inspection\n초음파 검사",
