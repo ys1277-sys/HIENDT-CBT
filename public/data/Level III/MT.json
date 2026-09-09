@@ -283,9 +283,9 @@
     "topic": "Fluorescent MT",
     "question": "When using the fluorescent magnetic particle, how much of black light intensity?\n형광 자분을 사용할 때 자외선등의 세기는?",
     "options": [
-      "Minimum of 1076 lux\n최소 1,076럭스",
+      "Minimum of 1076 lux\n최소 1,076룩스",
       "Minimum of 1000 μW/cm²\n최소 1,000 μW/cm²",
-      "20 lux\n20럭스",
+      "20 lux\n20룩스",
       "2.4 kAm-1 to 4.8 kAm-1\n2.4 kA/m ~ 4.8 kA/m"
     ],
     "answer": 1,
@@ -333,7 +333,7 @@
     "question": "1.3 mm linear indication was found on weld edge surface by MT yoke method, is it acceptable?\nMT Yoke 방법으로 용접부 끝 표면에서 1.3mm 선형 지시가 발견되었다. 합격인가?",
     "options": [
       "Yes\n예",
-      "No\n아니오",
+      "No\n아니요",
       "It can be judged only after the surface is cleaned and re-examined\n검사 면을 다시 세척하고 재검사해야만 판정할 수 있다",
       "This criterion applies to castings only, so it cannot be judged\n이 기준은 주조품에만 적용되므로 판정할 수 없다"
     ],
@@ -382,7 +382,7 @@
     "question": "2 mm round indication was found on weld edge preparation surface by MT yoke method, is it acceptable?\nMT Yoke 장비로 용접부 끝단 준비면에서 2mm 원형 지시가 발견되었다. 합격인가?",
     "options": [
       "Yes\n예",
-      "No\n아니오",
+      "No\n아니요",
       "The orientation of the indication must be known to judge it\n지시의 방향을 알아야 판정할 수 있다",
       "It shall be ground out and re-examined without evaluation\n평가하지 않고 연마해 없앤 뒤 재검사한다"
     ],
@@ -1395,10 +1395,10 @@
     "source": "MTM-III.HWP",
     "question": "Any indication which is believed to be nonrelevant shall be regarded as ____ unless it is shown by reexamination by the same method or by the use of other nondestructive methods.\n비관련 지시로 판단되는 지시라도, 같은 방법으로 재검사하거나 다른 비파괴검사법으로 확인하기 전까지는 무엇으로 간주해야 하는가?",
     "options": [
-      "an imperfection\n결함",
-      "a defect\n결함",
+      "an imperfection\n불완전부(imperfection)",
+      "a defect\n결함(defect)",
       "a irrelevant indication\n비관련 지시",
-      "a flaw\n결함"
+      "a flaw\n흠(flaw)"
     ],
     "answer": 0,
     "part": "a"
@@ -1685,9 +1685,9 @@
     "question": "When using the yoke, how much spacing of Yoke-pole?\n요크를 사용할 때 극간 간격은 얼마인가?",
     "options": [
       "Minimum 50 to maximum 130 mm\n최소 50 mm 에서 최대 130 mm",
-      "Minimum 25 to maximum 75 mm\n최소 25 mm 에서 최대 75 mm",
-      "Minimum 75 to maximum 200 mm\n최소 75 mm 에서 최대 200 mm",
-      "Minimum 100 to maximum 300 mm\n최소 100 mm 에서 최대 300 mm"
+      "Minimum 25 to maximum 75 mm\n최소 25mm에서 최대 75mm",
+      "Minimum 75 to maximum 200 mm\n최소 75mm에서 최대 200mm",
+      "Minimum 100 to maximum 300 mm\n최소 100mm에서 최대 300mm"
     ],
     "answer": 0,
     "note": "원본이 서술형이라 held/ 로 빼 두었던 문항(원본 7번)이다. 정답은 원본 그대로 두고 오답 셋을 지어 넣어 4지선다로 되돌렸다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1",

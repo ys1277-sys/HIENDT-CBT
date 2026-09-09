@@ -411,7 +411,7 @@
     "options": [
       "Minimum of 1076 lux\n최소 1,076럭스",
       "Minimum of 1000 μW/cm²\n최소 1,000 μW/cm²",
-      "20 lux\n20럭스",
+      "20 lux\n20룩스",
       "220V and 250W\n220V, 250W"
     ],
     "answer": 0,
@@ -669,13 +669,13 @@
     "source": "PTM-III.HWP",
     "question": "Which of the following is not an aid that will help minimize the chances of a good inspector missing a penetrant indication?\n다음 중 숙련된 검사자가 침투 지시를 놓칠 가능성을 줄이는 데 도움이 되지 않는 것은?",
     "options": [
-      "A good white light should be provided when visible dye penetrants are used · When inspecting with a black light and fluorescent penetrant, discontinuity\n염색침투액을 쓸 때는 충분한 백색광을 갖춰야 한다 · indications will be easier to see if the inspector wears yellow sun glasses",
+      "A good white light should be provided when visible dye penetrants are used · When inspecting with a black light and fluorescent penetrant, discontinuity indications will be easier to see if the inspector wears yellow sun glasses\n염색침투액을 쓸 때는 충분한 백색광을 갖춰야 한다 · 자외선등과 형광침투액으로 검사할 때 노란 선글라스를 쓰면 불연속 지시가 더 잘 보인다",
       "A good white light should be provided when visible dye penetrants are used · The inspector should have an assistant to double check each inspection\n염색침투액을 쓸 때는 충분한 백색광을 갖춰야 한다 · 검사자는 매 검사를 재확인할 보조자를 두어야 한다",
-      "When inspecting with a black light and fluorescent penetrant, discontinuity · A suitably darkened booth should be provided when nonfluorescent penetrants\nindications will be easier to see if the inspector wears yellow sun glasses · are used",
-      "A good white light should be provided when visible dye penetrants are used · A suitably darkened booth should be provided when nonfluorescent penetrants\n염색침투액을 쓸 때는 충분한 백색광을 갖춰야 한다 · are used"
+      "When inspecting with a black light and fluorescent penetrant, discontinuity indications will be easier to see if the inspector wears yellow sun glasses · A suitably darkened booth should be provided when nonfluorescent penetrants are used\n자외선등과 형광침투액으로 검사할 때 노란 선글라스를 쓰면 불연속 지시가 더 잘 보인다 · 비형광 침투액을 쓸 때는 알맞게 어둡게 한 부스를 갖춰야 한다",
+      "A good white light should be provided when visible dye penetrants are used · A suitably darkened booth should be provided when nonfluorescent penetrants are used\n염색침투액을 쓸 때는 충분한 백색광을 갖춰야 한다 · 비형광 침투액을 쓸 때는 알맞게 어둡게 한 부스를 갖춰야 한다"
     ],
     "answer": 2,
-    "note": "넷 가운데 2개가 정답인 복수정답 문항이라 찍어도 맞을 확률이 높았다. 항목을 묶어 조합형 단일정답으로 바꿨다. 정답 조합은 원본 정답 그대로다. ★ 오답 조합은 해당 종목 NDE Level Ⅲ 의 확인이 필요하다 (HIE-QP-E02 6.1.2, 6.3.1).",
+    "note": "넷 가운데 2개가 정답인 복수정답 문항이라 찍어도 맞을 확률이 높았다. 항목을 묶어 조합형 단일정답으로 바꿨다. 정답 조합은 원본 정답 그대로다. ★ 오답 조합은 해당 종목 NDE Level Ⅲ 의 확인이 필요하다 (HIE-QP-E02 6.1.2, 6.3.1). 2026-09-09 : 원본에서 영문이 줄바꿈된 뒷조각이 우리말 줄로 흘러들어 보기 넷이 뒤엉켜 있었다. 3번 보기는 우리말 줄이 통째로 영문 조각이었다. 조합(A·B / A·C / B·D / A·D)과 정답은 그대로 두고 우리말만 제자리에 넣었다.",
     "part": "a"
   },
   {
