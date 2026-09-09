@@ -283,9 +283,9 @@
     "topic": "Fluorescent MT",
     "question": "When using the fluorescent magnetic particle, how much of black light intensity?\n형광 자분을 사용할 때 자외선등의 세기는?",
     "options": [
-      "Minimum of 1076 lux\n최소 1,076룩스",
+      "Minimum of 1076 lux\n최소 1,076 룩스",
       "Minimum of 1000 μW/cm²\n최소 1,000 μW/cm²",
-      "20 lux\n20룩스",
+      "20 lux\n20 룩스",
       "2.4 kAm-1 to 4.8 kAm-1\n2.4 kA/m ~ 4.8 kA/m"
     ],
     "answer": 1,
@@ -1201,7 +1201,7 @@
     "method": "MT",
     "category": "Method",
     "source": "MTM-III.HWP",
-    "question": "Prior to magnetic particle examination, the surface to be examined and all adjacent areas within at least ____ in. shall be dry and free of all dirt, grease, lint, scale, welding flux and spatter, oil, or other extraneous matter that could interfere with the examination.(ASME Sec. V)\n자분탐상 전에 검사면과 그 인접부 최소 몇 인치 이내는 건조하고, 검사를 방해할 수 있는 흙, 그리스, 보풀, 스케일, 용접 플럭스와 스패터, 기름 등 이물질이 없어야 하는가? (ASME Sec. V)",
+    "question": "Prior to magnetic particle examination, the surface to be examined and all adjacent areas within at least ____ in. shall be dry and free of all dirt, grease, lint, scale, welding flux and spatter, oil, or other extraneous matter that could interfere with the examination.(ASME Sec. V)\n자분탐상 전에 검사면과 그 인접부 최소 몇 인치 이내는 건조하고, 검사를 방해할 수 있는 흙, 그리스, 보풀, 스케일, 용접 플룩스와 스패터, 기름 등 이물질이 없어야 하는가? (ASME Sec. V)",
     "options": [
       "1 in.\n1인치",
       "1.5 in.\n1.5인치",

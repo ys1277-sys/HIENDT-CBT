@@ -409,9 +409,9 @@
     "category": "Method",
     "question": "What is the light intensity at the penetrant testing surface?\n침투탐상시험 면에서의 빛의 세기는?",
     "options": [
-      "Minimum of 1076 lux\n최소 1,076럭스",
+      "Minimum of 1076 lux\n최소 1,076 룩스",
       "Minimum of 1000 μW/cm²\n최소 1,000 μW/cm²",
-      "20 lux\n20룩스",
+      "20 lux\n20 룩스",
       "220V and 250W\n220V, 250W"
     ],
     "answer": 0,

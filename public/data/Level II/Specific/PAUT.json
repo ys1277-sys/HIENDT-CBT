@@ -394,7 +394,7 @@
     "method": "PAUT",
     "category": "Specific",
     "source": "PAUTSpec-II-A-type(2014)",
-    "question": "For a 7Mhz, 16element probe focused at 25mm what would be the effect on the ultrasonic beam of an increase in element pitch from 0.5mm to 0.7mm?\n7 MHz · 진동자 16개 · 25mm 집속 탐촉자에서 진동자 간격을 0.5mm에서 0.7mm로 늘리면 초음파 빔에 어떤 영향이 있는가?",
+    "question": "For a 7MHz, 16element probe focused at 25mm what would be the effect on the ultrasonic beam of an increase in element pitch from 0.5mm to 0.7mm?\n7 MHz · 진동자 16개 · 25mm 집속 탐촉자에서 진동자 간격을 0.5mm에서 0.7mm로 늘리면 초음파 빔에 어떤 영향이 있는가?",
     "options": [
       "The near field will decrease\n근거리 음장이 줄어든다.",
       "The focal spot size will increase\n초점 크기가 증가한다.",
@@ -458,7 +458,7 @@
     "method": "PAUT",
     "category": "Specific",
     "source": "PAUTSpec-II-A-type(2014)",
-    "question": "Phased array probes mounted on angled wedges\n사각 웻지에 장착된 PA 프로브는",
+    "question": "Phased array probes mounted on angled wedges\n사각 웨지에 장착된 PA 프로브는",
     "options": [
       "Use transverse wave propagation\n횡파 전달에 사용한다.",
       "Use longitudinal wave propagation\n종파 전달에 사용한다.",
@@ -476,7 +476,7 @@
     "source": "PAUTSpec-II-A-type(2014)",
     "question": "In PA terminology ‘Pitch’ refers to\nPA 용어에서 ‘Pitch’ 의미는?",
     "options": [
-      "The angle a wedge is machined to.\n사각 웻지로 가공된 것.",
+      "The angle a wedge is machined to.\n사각 웨지로 가공된 것.",
       "The protective coating on the face of a transducer.\n탐촉자의 전면에 보호 코팅",
       "The distance between adjacent elements centres.\n인접한 소자 중심 사이의 거리",
       "The distance between adjacent elements.\n인접한 소자 사이의 거리"
@@ -492,7 +492,7 @@
     "source": "PAUTSpec-II-A-type(2014)",
     "question": "Phased array inspection effectively steers ultrasonic beams by\nPA 검사 무엇에 의해 초음파빔을 효율적으로 조정하는가?",
     "options": [
-      "Novel design of wedge shape and material\n웻지 모양과 재료의 신규 설계",
+      "Novel design of wedge shape and material\n웨지 모양과 재료의 신규 설계",
       "Pulsing adjacent elements to bend beams to the required direction\n요구되는 방향으로 빔을 구부려 인접한 소자를 펄싱",
       "Utilising constructive interference to sum and concentrate energy in the required direction.\n요구된 방향으로 에너지는 더하고 집중하는 보강 간섭을 활용",
       "By using the piezo-electric effect to mechanically alter the direction of propagation.\n기계적으로 전파의 방향을 변경하는 압전효과를 사용"

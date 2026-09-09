@@ -5,7 +5,7 @@
     "method": "VT",
     "category": "Method",
     "topic": "BPVC Section V",
-    "question": "For direct visual examination, the eye should be placed within:\n직접 육안 검사 시 시험체와 눈사이의 간격은 얼마 이내이어야 하는가?",
+    "question": "For direct visual examination, the eye should be placed within:\n직접 육안 검사 시 시험체와 눈 사이의 간격은 얼마 이내이어야 하는가?",
     "options": [
       "36 inches",
       "12 inches",
@@ -22,7 +22,7 @@
     "method": "VT",
     "category": "Method",
     "topic": "BPVC Section V",
-    "question": "For direct visual examination, the angle of vision from the surface being examined should not be less than:\n직접 육안 검사 시 표면에서부터의 관찰 각도는 몇도 이상이어야 하는가?",
+    "question": "For direct visual examination, the angle of vision from the surface being examined should not be less than:\n직접 육안 검사 시 표면에서부터의 관찰 각도는 몇 도 이상이어야 하는가?",
     "options": [
       "90 degrees",
       "20 degrees",
@@ -823,7 +823,7 @@
     "level": "Level III",
     "method": "VT",
     "category": "Method",
-    "question": "Under ASME B31.1, surface undercut is unacceptable when it exceeds :\nASME B31.1 에 따르면 표면 언더컷은 얼마를 넘으면 불합격인가?",
+    "question": "Under ASME B31.1, surface undercut is unacceptable when it exceeds :\nASME B31.1에 따르면 표면 언더컷은 얼마를 넘으면 불합격인가?",
     "options": [
       "1/64 in. (0.4 mm)\n1/64 in.(0.4 mm)",
       "1/8 in. (3.0 mm)\n1/8 in.(3.0 mm)",
@@ -839,7 +839,7 @@
     "level": "Level III",
     "method": "VT",
     "category": "Method",
-    "question": "Under ASME B31.1, a linear indication on the weld surface is unacceptable when its length exceeds :\nASME B31.1 에 따르면 용접부 표면의 선형 지시는 길이가 얼마를 넘으면 불합격인가?",
+    "question": "Under ASME B31.1, a linear indication on the weld surface is unacceptable when its length exceeds :\nASME B31.1에 따르면 용접부 표면의 선형 지시는 길이가 얼마를 넘으면 불합격인가?",
     "options": [
       "3/16 in. (5.0 mm)\n3/16 in.(5.0 mm)",
       "1/8 in. (3.0 mm)\n1/8 in.(3.0 mm)",
@@ -855,7 +855,7 @@
     "level": "Level III",
     "method": "VT",
     "category": "Method",
-    "question": "Under ASME B31.1, surface porosity is unacceptable when four or more rounded indications are separated by :\nASME B31.1 에 따르면 표면 기공은 구형지시 네 개 이상이 얼마 이하 간격으로 있을 때 불합격인가?",
+    "question": "Under ASME B31.1, surface porosity is unacceptable when four or more rounded indications are separated by :\nASME B31.1에 따르면 표면 기공은 구형지시 네 개 이상이 얼마 이하 간격으로 있을 때 불합격인가?",
     "options": [
       "1/32 in. (0.8 mm) or less\n1/32 in.(0.8 mm) 이하",
       "1/16 in. (1.5 mm) or less\n1/16 in.(1.5 mm) 이하",
@@ -871,7 +871,7 @@
     "level": "Level III",
     "method": "VT",
     "category": "Method",
-    "question": "Under ASME B31.1, a rounded indication is one whose length is :\nASME B31.1 에서 구형지시란 길이가 폭의 몇 배 이하인 것인가?",
+    "question": "Under ASME B31.1, a rounded indication is one whose length is :\nASME B31.1에서 구형지시란 길이가 폭의 몇 배 이하인 것인가?",
     "options": [
       "2 times its width or less\n폭의 2배 이하",
       "5 times its width or less\n폭의 5배 이하",
@@ -887,7 +887,7 @@
     "level": "Level III",
     "method": "VT",
     "category": "Method",
-    "question": "Under ASME B31.1, incomplete penetration is evaluated by visual examination :\nASME B31.1 에 따르면 용입부족은 어떤 때에 육안검사로 평가하는가?",
+    "question": "Under ASME B31.1, incomplete penetration is evaluated by visual examination :\nASME B31.1에 따르면 용입부족은 어떤 때에 육안검사로 평가하는가?",
     "options": [
       "in every case\n언제나",
       "never\n결코 안 한다",
@@ -1047,7 +1047,7 @@
     "level": "Level III",
     "method": "VT",
     "category": "Method",
-    "question": "Under ASME B31.1, when evaluating undercut the examiner shall also consider :\nASME B31.1 에 따라 언더컷을 판정할 때 함께 따져야 하는 것은?",
+    "question": "Under ASME B31.1, when evaluating undercut the examiner shall also consider :\nASME B31.1에 따라 언더컷을 판정할 때 함께 따져야 하는 것은?",
     "options": [
       "the colour of the weld metal\n용접금속의 색",
       "whether the remaining section is less than the minimum required thickness\n남은 단면이 최소 요구 두께보다 얇아지지 않았는지",

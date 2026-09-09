@@ -4,7 +4,7 @@
     "level": "Level III",
     "method": "RT",
     "category": "Method",
-    "question": "You are radiographing a 1/2\" thick specimen using a 24\" SFD, 200KVP, 10mA, 1.2 minute, with an X-Ray tube with a 4mm focal spot. What is the Ug?\n시편두께가 1/2인치이고 24인치 SFD, 200KVP, 10mA, 1.2분, 초점 크기가 4mm일 때 기하학적 불선명도(Ug)는?",
+    "question": "You are radiographing a 1/2\" thick specimen using a 24\" SFD, 200KVP, 10mA, 1.2 minute, with an X-Ray tube with a 4mm focal spot. What is the Ug?\n시편 두께가 1/2인치이고 24인치 SFD, 200KVP, 10mA, 1.2분, 초점 크기가 4mm일 때 기하학적 불선명도(Ug)는?",
     "options": [
       "Ug = 0.084 mm",
       "Ug = 0.042 mm",
@@ -428,7 +428,7 @@
     "method": "RT",
     "category": "Method",
     "source": "RTM-III.HWP",
-    "question": "Which group lists items that affect subject contrast?\n피사체대비에 영향을 주는 것끼리 묶은 것은?",
+    "question": "Which group lists items that affect subject contrast?\n피사체 대비에 영향을 주는 것끼리 묶은 것은?",
     "options": [
       "thickness differences in specimen · radiation energy level · density variations in specimen\n시험체의 두께 차이 · 방사선 에너지 준위 · 시험체의 밀도 변화",
       "thickness differences in specimen · scattered radiation · type of film used\n시험체의 두께 차이 · 산란 방사선 · 사용한 필름의 종류",
@@ -462,7 +462,7 @@
     "method": "RT",
     "category": "Method",
     "source": "RTM-III.HWP",
-    "question": "An unshielded 15 curie radioisotope source is being used 20 feet from a barrier warning against unauthorized entry. The source intensity is 5.9 r/hr/c at 1 ft. What dose rate could be received by personnel at the barrier?\n차폐되지 않은 15퀴리 방사성동위원소 선원을 무단출입 경고 방벽에서 20피트 떨어져 사용하고 있다. 선원 강도는 1피트에서 5.9 R/hr/Ci이다. 방벽에 있는 인원이 받을 수 있는 선량률은?",
+    "question": "An unshielded 15 curie radioisotope source is being used 20 feet from a barrier warning against unauthorized entry. The source intensity is 5.9 r/hr/c at 1 ft. What dose rate could be received by personnel at the barrier?\n차폐되지 않은 15퀴리 방사성 동위원소 선원을 무단출입 경고 방벽에서 20피트 떨어져 사용하고 있다. 선원 강도는 1피트에서 5.9 R/hr/Ci이다. 방벽에 있는 인원이 받을 수 있는 선량률은?",
     "options": [
       "88.5 mR/hr",
       "221 mR/hr",

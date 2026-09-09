@@ -20,7 +20,7 @@
     "method": "RT",
     "category": "General",
     "source": "RTG-II(A)",
-    "question": "A good cobalt-60 radiograph is made on a 3 inch steel casting using an exposure time of 10 minutes and a source to film distance of 36 inches. If it is necessary to change the source to film distance to 24 inches, what exposure time would produce a similar radiograph if all other conditions remain the same?\nCo 60 선원으로 노출시간 10분, 선원-필름간 거리 36인치로, 3인치 주조품을 촬영하여 좋은 사진을 얻었다. 이때 같은 조건에서 선원-필름간의 거리를 24인치로 했을 때 노출 시간은 얼마로 해야 하는가?",
+    "question": "A good cobalt-60 radiograph is made on a 3 inch steel casting using an exposure time of 10 minutes and a source to film distance of 36 inches. If it is necessary to change the source to film distance to 24 inches, what exposure time would produce a similar radiograph if all other conditions remain the same?\nCo 60 선원으로 노출시간 10분, 선원-필름 간 거리 36인치로, 3인치 주조품을 촬영하여 좋은 사진을 얻었다. 이때 같은 조건에서 선원-필름 간의 거리를 24인치로 했을 때 노출 시간은 얼마로 해야 하는가?",
     "options": [
       "1.6 minutes\n1.6분",
       "4.4 minutes\n4.4분",
@@ -112,7 +112,7 @@
     "source": "RTG-II(A)",
     "question": "Besides servings as a filter, screens of high atomic number such as lead and lead antimony, also:\n납과 같은 높은 원자 번호의 스크린은 필터로서 기능을 하며 또한 무엇을 하는가?",
     "options": [
-      "decrease the source to-film distance needed for a proper radiography\n적당한 방사선 사진을 위해서 필요한 선원과 필름간의 거리를 감소시킨다.",
+      "decrease the source to-film distance needed for a proper radiography\n적당한 방사선 사진을 위해서 필요한 선원과 필름 간의 거리를 감소시킨다.",
       "provide some image intensifying action\n상을 어느 정도 증감시킨다",
       "permit the use of higher speed film\n보다 빠른 속도의 필름을 사용할 수 있도록 한다.",
       "decrease the graininess in a radiograph\n방사선 사진의 입도를 감소시킨다."

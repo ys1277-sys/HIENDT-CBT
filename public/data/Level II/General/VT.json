@@ -663,7 +663,7 @@
     "question": "The principal purpose of pre-heat treatment and post heat treatment in welds is to:\n전 열처리와 후 열처리의 근본적 목적은?",
     "options": [
       "Reduce the probability of formation of porosity in the weld.\n용접부내에 기공의 형성의 확율감소",
-      "Neutralize residual stresses and geometric distortion.\n기하학적 뒤틀림과 잔여응력을 중화시킨다.",
+      "Neutralize residual stresses and geometric distortion.\n기하학적 뒤틀림과 잔류응력을 중화시킨다.",
       "Create grains in the weld that are the same as those in the base metal.\n용접부내에 모재와 동일한 결정을 만든다.",
       "Cause the weld ripple and reinforcement to blend into the base metal.\n용접 물결무늬와 덧살이 모재에 매끄럽게 이어지게 한다"
     ],

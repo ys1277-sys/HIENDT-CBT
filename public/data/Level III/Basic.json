@@ -408,7 +408,7 @@
     "question": "For welding purposes, how are protective oxide layers removed from stainless steel, aluminum, and magnesium?\n용접 시 스테인리스강, 알루미늄, 마그네슘의 산화층 제거 방법은?",
     "options": [
       "Grinding the surface before welding\n용접 전에 표면을 연삭한다",
-      "Flux chemically removes the layer during the welding process\n용접 중에 플럭스가 그 층을 화학적으로 제거한다",
+      "Flux chemically removes the layer during the welding process\n용접 중에 플룩스가 그 층을 화학적으로 제거한다",
       "Applying acid before welding\n용접 전에 산을 바른다",
       "Heating the surface\n표면을 가열한다"
     ],
@@ -697,7 +697,7 @@
     "question": "What provides the shielding in a submerged arc welding process?\n서브머지드 아크 용접에서 차폐 역할을 하는 것은?",
     "options": [
       "Gases\n가스",
-      "Granular flux that completely surrounds the arc\n아크를 완전히 덮는 입상 플럭스",
+      "Granular flux that completely surrounds the arc\n아크를 완전히 덮는 입상 플룩스",
       "Flux-coated welding rod\n피복 아크 용접봉",
       "Shielding gas\n보호 가스"
     ],
