@@ -24,8 +24,8 @@
     "options": [
       "It depends on the wedge interface shape.\n웨지 계면 형상에 따라 달라진다.",
       "At the end of the nearfield\n근거리음장의 끝부분",
-      "It varies with frequency, crystal size and excitation voltage.\n주파수, 결정 크기와 구동 전압에 따라 달라진다.",
-      "At 3 times the crystal diameter.\n결정 직경의 3배"
+      "It varies with frequency, crystal size and excitation voltage.\n주파수, 진동자 크기, 구동 전압에 따라 달라진다.",
+      "At 3 times the crystal diameter.\n진동자 지름의 3배"
     ],
     "answer": 1
   },
@@ -37,10 +37,10 @@
     "source": "PAUTSpec-II-A-type(2014)",
     "question": "The near limit for a PA inspection is\nPA 검사에서 근거리 제한은?",
     "options": [
-      "The Dead Zone of the elements\n소자의 Dead Zone",
+      "The Dead Zone of the elements\n진동자의 불감대(dead zone)",
       "Approximately 10% of the near field\n근거리 음장의 약 10%",
       "There is no practical near limit\n실제로 근거리 제한은 없다.",
-      "The near limit can be adjusted by focusing the probe.\n프로브 focusing에 의한 근거리 제한은 조정될 수 있다."
+      "The near limit can be adjusted by focusing the probe.\n탐촉자 집속으로 근거리 한계를 조절할 수 있다."
     ],
     "answer": 1
   },
@@ -53,7 +53,7 @@
     "question": "Electronic scanning is\n전자 주사는?",
     "options": [
       "Using a robot to automatically scan an component\n구성 요소를 자동으로 주사하는 로봇을 사용",
-      "Utilising a linear scan with a defined aperture to increment along an array and scan a component with no mechanical movement.\n배열에 따라 증가하고 기계적 이동 없이 구성요소를 주사하는 것을 정의되는 조리개로 선형 주사를 구성",
+      "Utilising a linear scan with a defined aperture to increment along an array and scan a component with no mechanical movement.\n정해진 구경을 배열을 따라 옮겨 가며, 기계적 움직임 없이 부재를 훑는 선형 주사",
       "Is the PA term that equates to PRF in conventional UT\n기존 UT에서 PRF에 상응하는 PA용어이다.",
       "Is the process of digitising an analogue signal.\n아날로그 신호를 디지털화하는 과정이다."
     ],
@@ -68,7 +68,7 @@
     "question": "A phased array linear scan is .\n선형 주사PA는 무엇인가?",
     "options": [
       "A straight line scan.\n직선 주사",
-      "A scan using a fixed focal law but incrementing different groups of elements.\n고정된 집속법칙을 사용하지만 다른 소자의 그룹 증가하는 주사",
+      "A scan using a fixed focal law but incrementing different groups of elements.\n집속 법칙은 그대로 두고 활성 진동자 무리만 옮겨 가는 주사",
       "A scan using the whole array to produce an electronic rastering scan.\n전자 래스터링 주사를 생성하는 전체 배열을 사용하는 주사",
       "A scan that inspects with a range a angles to cover a linear volume of material.\n재료의 선형 볼륨을 커버하는 다양한 각도로 검사하는 주사"
     ],
@@ -85,7 +85,7 @@
       "Sectorial\n부채꼴형",
       "Linear\n선형",
       "Arc\n원호",
-      "Dynamic depth focusing\n동적깊이초점"
+      "Dynamic depth focusing\n동적 깊이 초점"
     ],
     "answer": 0
   },
@@ -112,8 +112,8 @@
     "source": "PAUTSpec-II-A-type(2014)",
     "question": "Dynamic Depth Focusing is ______.\n동적 깊이 집속(Dynamic Depth Focusing)은 무엇인가?",
     "options": [
-      "The ability of equipment to focus a varying depths\n다양한 깊이를 초점을 맞추기 위한 장비의 성능",
-      "The multi processing of returned signals to focus at varying depths\n다양한 깊이를 초점을 맞추기 위한 반환된 신호의 다중 처리",
+      "The ability of equipment to focus a varying depths\n다양한 깊이에 초점을 맞추는 장비의 성능",
+      "The multi processing of returned signals to focus at varying depths\n다양한 깊이에 초점을 맞춘 반환 신호의 다중 처리",
       "The ability to move the focal point by changing the shape of the transducer using the Piezo electric properties of the elements.\n소자의 압전 특성을 이용한 탐촉자의 모양을 변화시킴으로써 초점 위치를 이동할 수 있는 능력",
       "In the PA context it is equivalent to Time Corrected Gain in conventional UT.\nPA에서 그것은 기존 UT의 TCG와 동일하다."
     ],
@@ -125,7 +125,7 @@
     "method": "PAUT",
     "category": "Specific",
     "source": "PAUTSpec-II-A-type(2014) / PAUTSpec-II-B-type(2014)",
-    "question": "What is the active aperture it will provide when 32elements are activated in a single focal law? (Element width : 0.5mm, Gap width : 0.1mm)\n32개 소자가 하나의 집속 법칙으로 활성될 때, PA가 제공하는 활성 조리개는 얼마인가?(소자 넓이: 0.5mm, 갭 넓이: 0.1mm)",
+    "question": "What is the active aperture it will provide when 32elements are activated in a single focal law? (Element width : 0.5mm, Gap width : 0.1mm)\n진동자 32개를 한 집속 법칙으로 활성화할 때, PA가 제공하는 활성 조리개는 얼마인가?(소자 넓이: 0.5mm, 갭 넓이: 0.1mm)",
     "options": [
       "19.0",
       "19.2",
@@ -160,7 +160,7 @@
     "options": [
       "For material thickness greater than 8in.(200mm), the ultrasonic examination area shall include the volume of the weld, plus 3in.(75mm) on each side of the weld\n200mm보다 두께가 큰 재료에서, 초음파 검사 영역은 용접부 부피와 용접부 각 측면에 75mm를 더한 영역을 포함하여야 한다.",
       "For material thickness 8in.(200mm) or less, the ultrasonic examination area shall include the volume of the weld, plus the lesser of 1in.(25mm) or t on each side of the weld.\n200mm보다 두께가 큰 재료에서, 초음파 검사 영역은 용접부 부피와 용접부 각 측면에 25mm를 더한 영역을 포함하여야 한다.",
-      "examination volume may be reduced to include the actual heat affected zone (HAZ) plus 1⁄4in.(6mm) of base material beyond the heat affected zone on each side of the weld\n검사 체적은 용접 양쪽 열영향부 영역을 이상으로 실제 열영향부에 6mm를 더한 실제 열영향부를 포함하도록 감소 될 수 있다.",
+      "examination volume may be reduced to include the actual heat affected zone (HAZ) plus 1⁄4in.(6mm) of base material beyond the heat affected zone on each side of the weld\n검사 체적은 실제 열영향부에 6mm를 더한 만큼으로 줄일 수 있다.",
       "10times the examination frequency\n검사 주파수의 10배"
     ],
     "answer": 0,
@@ -191,7 +191,7 @@
     "question": "When performing PAUT for weld according to Mandatory Appendix 5 of ASME Sec. V. Art 4, which of the following is not a minimum requirement of examination coverage?\nASME Sec.V Art.4 Mandatory Appendix 5에 따라 PAUT를 수행할 때, 검사 범위의 최소 요구조건이 아닌 것은?",
     "options": [
       "The search unit shall be maintained at a fixed distance from the weld axis by a fixed guide or mechanical means.\n탐촉자는 고정 가이드 또는 기계적 수단에 의해 용접 축으로부터 고정된 거리가 유지되어야 한다.",
-      "Scanning speed shall be such that data drop-out is less than 2 data lines per inch (25mm) of the linear scan length and that there are no adjacent data line skips\n주사속도는 데이터 누락이 선형주사 길이의 25mm 마다 2 데이터 라인보다 적고 인접한 데이터 라인을 건너뛰는 것이 없도록 해야 한다.",
+      "Scanning speed shall be such that data drop-out is less than 2 data lines per inch (25mm) of the linear scan length and that there are no adjacent data line skips\n주사속도는 데이터 누락이 선형주사 길이 25mm마다 2 데이터 라인보다 적고 인접한 데이터 라인을 건너뛰는 것이 없도록 해야 한다.",
       "For E-scan techniques, overlap between adjacent active apertures (i.e., aperture incremental change) shall be a minimum of 50% of the effective aperture height\nE-scan 기술에서, 인접한 활성 조리개 사이(즉, 조리개 점진적 변화)의 겹침은 유효 조리개 높이의 최소 50%이어야 한다.",
       "For S-scan techniques, the angular sweep incremental change shall be a maximum of 2 deg. or sufficient to assure 50% beam overlap.\nS-scan 기법에서, 각도 스윕의 점진적 변화는 최대 2도 또는 빔 50%는 충분히 겹쳐야만 한다."
     ],
@@ -204,7 +204,7 @@
     "method": "PAUT",
     "category": "Specific",
     "source": "PAUTSpec-II-A-type(2014)",
-    "question": "Encoder shall be calibrated per manufacture’s recommendations at following intervals.\n엔코더는 제조사의 권장 사항에 따라 교정되어야 하는 주기는?",
+    "question": "Encoder shall be calibrated per manufacture’s recommendations at following intervals.\n엔코더는 제조사의 권장 사항에 따라 얼마마다 교정해야 하는가?",
     "options": [
       "Not to exceed three month or prior to first use thereafter\n처음 사용하기 전 혹은 그 후에 3달을 초과하지 않는 기간",
       "Not to exceed one year or prior to first use thereafter\n처음 사용하기 전 혹은 그 후에 1년을 초과하지 않는 기간",
@@ -332,7 +332,7 @@
     "method": "PAUT",
     "category": "Specific",
     "source": "PAUTSpec-II-A-type(2014)",
-    "question": "ASME Code Case 2235-10 and Sec. Ⅷ Div.1&2 describes that a qualification block must be used to qualify the PAUT written procedure for weld inspection as a minimum the block shall contain .\nASME Code Case 2235-10과 ASME Sec. Ⅷ Div.1&2에서 인정시험편이 용접부 검사에 대해 작성된 PAUT 절차서를 인증하는데, 인정 시험편은 최소한 무엇을 포함하게 언급되나?",
+    "question": "ASME Code Case 2235-10 and Sec. Ⅷ Div.1&2 describes that a qualification block must be used to qualify the PAUT written procedure for weld inspection as a minimum the block shall contain .\nASME Code Case 2235-10과 ASME Sec. Ⅷ Div.1&2에서 용접부 검사용 PAUT 절차서를 인정하려면 인정 시험편을 써야 한다고 규정한다. 시험편이 최소한 담아야 하는 것은?",
     "options": [
       "2 flaws on the OD or ID surface and 1 subsurface flaw if access to both sides of the block.\n시험편 양쪽에 접근하는 경우 OD 또는 ID 표면의 2개 결함과 1개의 표면하 결함",
       "2 flaws on the OD surface and 1 flaw on the ID surface\nOD 표면의 2개 결함과 ID 표면의 1개 결함",
@@ -394,9 +394,9 @@
     "method": "PAUT",
     "category": "Specific",
     "source": "PAUTSpec-II-A-type(2014)",
-    "question": "For a 7Mhz, 16element probe focused at 25mm what would be the effect on the ultrasonic beam of an increase in element pitch from 0.5mm to 0.7mm?\n7Mhz, 16 element 25mm 집속 프로브 사용에서 0.5mm에서 0.7mm로 소자 간격을 증가에 따른 초음파 빔의 영향은 무엇인가?",
+    "question": "For a 7Mhz, 16element probe focused at 25mm what would be the effect on the ultrasonic beam of an increase in element pitch from 0.5mm to 0.7mm?\n7 MHz · 진동자 16개 · 25mm 집속 탐촉자에서 진동자 간격을 0.5mm에서 0.7mm로 늘리면 초음파 빔에 어떤 영향이 있는가?",
     "options": [
-      "The near field will decrease\n근거리 음장을 감소한다.",
+      "The near field will decrease\n근거리 음장이 줄어든다.",
       "The focal spot size will increase\n초점 크기가 증가한다.",
       "The focal spot size will decrease\n초점 크기가 감소한다.",
       "Grating lobes will be induced\n격자 로브가 유도된다."
@@ -410,11 +410,11 @@
     "method": "PAUT",
     "category": "Specific",
     "source": "PAUTSpec-II-A-type(2014)",
-    "question": "A 1D transducer has elements\n1 방향 탐촉자가 가진 소자는?",
+    "question": "A 1D transducer has elements\n1D 탐촉자의 진동자 배열은 어떠한가?",
     "options": [
-      "Has only one crystal, typical of conventional UT\n단지 1개 결정을 가진 전형적인 기존의 UT",
+      "Has only one crystal, typical of conventional UT\n진동자가 하나뿐인 보통의 UT 탐촉자",
       "Has an array of elements in the shape of a capital D to give a degree of natural focusing.\n일반적인 포커싱 정도를 주는 D의 형상으로 소자의 배열을 가지고 있다.",
-      "Has multiple elements in one axis and one element in the perpendicular axis.\n하나 축에 여러 개의 소자가 있고 수직축으로 한 개의 소자가 있다.",
+      "Has multiple elements in one axis and one element in the perpendicular axis.\n한 축에 진동자가 여럿 있고, 그와 수직인 축에는 하나가 있다.",
       "All the elements are one dimension to eliminate the likelihood of grating lobes\n모든 소자가 격자 로브의 가능성을 제거하기 위해 하나의 차원에 있다."
     ],
     "answer": 2,
@@ -430,8 +430,8 @@
     "options": [
       "A basic ultrasonic phenomenon such as Snell’s Law.\n스넬의 법칙과 같은 기본적인 초음파 현상",
       "A rule of thumb used by experienced UT operators\n숙련된 UT 검사자에 의해 사용된 경험에 근거한 규칙",
-      "A law that states which elements to excite, when they are excited, how long for; and which will receive ultrasonic echoes.\n소자를 활성화 할 때, 소자 활성화 상태, 걸리는 시간, 그리고 초음파를 받는 것에 대한 법칙",
-      "A law that governs the physics of probe design.\n프로브 설계의 물리적으로 제어하는 법칙."
+      "A law that states which elements to excite, when they are excited, how long for; and which will receive ultrasonic echoes.\n진동자를 활성화할 때, 소자 활성화 상태, 걸리는 시간, 그리고 초음파를 받는 것에 대한 법칙",
+      "A law that governs the physics of probe design.\n탐촉자 설계를 지배하는 물리 법칙"
     ],
     "answer": 2,
     "note": "원본 5번. 2단으로 짠 보기를 읽지 못해 옮길 때 빠져 있던 것을 되살렸다. 정답은 원본 답지 c 그대로다."

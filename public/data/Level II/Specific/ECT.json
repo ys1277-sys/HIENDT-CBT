@@ -5,7 +5,7 @@
     "method": "ECT",
     "category": "Specific",
     "source": "ECTS-II.hwp",
-    "question": "Nonmetallic solid material entrapped in weld metal or between weld metal and base metal is called\n용접금속이나 용접금속과 모재금속 사이에 비금속 고체 물질이 갇혀있는 것을 무엇이라 하는가?",
+    "question": "Nonmetallic solid material entrapped in weld metal or between weld metal and base metal is called\n용접금속이나 용접금속과 모재금속 사이에 비금속 고체 물질이 갇혀 있는 것을 무엇이라 하는가?",
     "options": [
       "Slag\n슬래그",
       "Porosity\n기공",
@@ -21,7 +21,7 @@
     "method": "ECT",
     "category": "Specific",
     "source": "ECTS-II.hwp",
-    "question": "Large porosity, pipe and nonmetallic inclusions in slabs or billets are flattened and spread out during the rolling and forging processes. This discontinuity is called\n긴 기포로, 압연이나 단조 공정 중에 철판이나 빌렛 속에서 파이프와 비금속 개재물이 평평해지고 넓혀지게 된 것, 이 불연속을 무엇이라 하는가?",
+    "question": "Large porosity, pipe and nonmetallic inclusions in slabs or billets are flattened and spread out during the rolling and forging processes. This discontinuity is called\n슬래브나 빌릿 속의 큰 기공·파이프·비금속 개재물이 압연이나 단조를 거치며 납작하게 퍼진 것을 무엇이라 하는가?",
     "options": [
       "Slag inclusion\n슬래그 개재물",
       "Lamination\n라미네이션",
@@ -85,7 +85,7 @@
     "method": "ECT",
     "category": "Specific",
     "source": "ECTS-II.hwp",
-    "question": "Who shall be evaluation of \"continuing satisfactory performances record\"?\n\"연속적인 만족스런 수행 기록\"의 평가는 누가 하는가?",
+    "question": "Who shall be evaluation of \"continuing satisfactory performances record\"?\n\"연속적인 만족스러운 수행 기록\"의 평가는 누가 하는가?",
     "options": [
       "Level Ⅰ\nLevel Ⅰ 자격자",
       "Level Ⅱ\nLevel Ⅱ 자격자",
@@ -117,7 +117,7 @@
     "method": "ECT",
     "category": "Specific",
     "source": "ECTS-II.hwp",
-    "question": "All level personnel and candidate shall be vision examination by ;\n모든 level 요원과 응시자는 누구에 의해 시력 검사해야 하는가?",
+    "question": "All level personnel and candidate shall be vision examination by ;\n모든 등급의 요원과 응시자는 누가 시력검사를 해야 하는가?",
     "options": [
       "Level Ⅰ\nLevel Ⅰ 자격자",
       "Level Ⅱ\nLevel Ⅱ 자격자",
@@ -231,7 +231,7 @@
     "method": "ECT",
     "category": "Specific",
     "source": "ECTS-II.hwp",
-    "question": "Adjust the ET instrument for a basis frequency chosen so that the phase angle of a signal from the (____) is between (__) deg. and (__) deg. rotated clockwise from the signal of the through-the-wall hole.\n와류 탐상장치를 선정한 기본주파수로 맞추어 (____)으로부터 신호의 위상각이 벽 관통구멍의 신호로부터 시계방향으로 (__)에서 (__) 사이가 되도록 조절한다.",
+    "question": "Adjust the ET instrument for a basis frequency chosen so that the phase angle of a signal from the (____) is between (__) deg. and (__) deg. rotated clockwise from the signal of the through-the-wall hole.\n와전류 탐상장치를 선정한 기본주파수로 맞추어 (____)으로부터 신호의 위상각이 벽 관통구멍의 신호로부터 시계방향으로 (__)에서 (__) 사이가 되도록 조절한다.",
     "options": [
       "four 20% flat bottom holes, 50°, 120°\n20% 평저공 4개, 50°, 120°",
       "four through-wall drilled holes, 30°, 90°\n관통 구멍 4개, 30°, 90°",
@@ -448,7 +448,7 @@
     "category": "Specific",
     "question": "Under procedure HIE-NDT-ET-P11, the results of the examination may be evaluated by :\n절차서 HIE-NDT-ET-P11에 따르면 검사 결과를 평가할 수 있는 사람은?",
     "options": [
-      "an examiner qualified as ET Level II or Level III\nET Level Ⅱ 또는 Level Ⅲ 로 자격부여된 검사원",
+      "an examiner qualified as ET Level II or Level III\nET Level Ⅱ 또는 Level Ⅲ로 자격을 받은 검사원",
       "any examiner who performed the scan\n주사를 한 검사자면 누구든",
       "the equipment manufacturer\n장비 제조업체",
       "the purchaser only\n발주자만"
