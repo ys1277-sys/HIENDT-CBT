@@ -29,7 +29,7 @@
       "2000 lux"
     ],
     "answer": 2,
-    "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-MT-P11(Rev.2) for magnetic particle examination of pressure vessels fabricated in accordance with ASME Code Section Ⅷ, 2023 Edition.\n문제는 HIE 절차서에 언급되었다. 즉 ASME 규격 Sec.Ⅷ(2023 Edition)에 따른 압력용기 제작의 자분탐상검사에 대한 절차서(HIE-NDT-MT-P11.Rev.2)",
+    "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-MT-P11(Rev.2) for magnetic particle examination of pressure vessels fabricated in accordance with ASME Code Section Ⅷ, 2023 Edition.\n다음 문제는 ASME 규격 Sec.Ⅷ(2023 Edition)에 따른 압력용기 제작의 자분탐상검사 절차서(HIE-NDT-MT-P11, Rev.2)에 관한 것이다.",
     "part": "a"
   },
   {
@@ -79,7 +79,7 @@
       "3/64 in"
     ],
     "answer": 2,
-    "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-MT-P11(Rev.2) for magnetic particle examination of pressure vessels fabricated in accordance with ASME Code Section Ⅷ, 2023 Edition.\n문제는 HIE 절차서에 언급되었다. 즉 ASME 규격 Sec.Ⅷ(2023 Edition)에 따른 압력용기 제작의 자분탐상검사에 대한 절차서(HIE-NDT-MT-P11.Rev.2)",
+    "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-MT-P11(Rev.2) for magnetic particle examination of pressure vessels fabricated in accordance with ASME Code Section Ⅷ, 2023 Edition.\n다음 문제는 ASME 규격 Sec.Ⅷ(2023 Edition)에 따른 압력용기 제작의 자분탐상검사 절차서(HIE-NDT-MT-P11, Rev.2)에 관한 것이다.",
     "part": "a"
   },
   {
@@ -368,7 +368,7 @@
       "Volumetric test\n체적검사",
       "Volumetric test and either RT or UT\n체적검사와 RT 또는 UT 중 하나",
       "Volumetric test and either PT or MT\n체적검사와 PT 또는 MT 중 하나",
-      "PT or MT"
+      "PT or MT\nPT 또는 MT"
     ],
     "answer": 2,
     "part": "c"
