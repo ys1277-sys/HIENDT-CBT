@@ -1,688 +1,688 @@
 [
-  {
-    "id": 1,
-    "level": "Level II",
-    "method": "TOFD",
-    "category": "Specific",
-    "source": "TOFDSpec-II-A-type(2014)",
-    "question": "When available for TOFD, what is amplitude equalization used on?\nTOFD에서 사용 가능한 경우, 진폭 균등화(amplitude equalization)는 무엇에 적용되는가?",
-    "options": [
-      "The lateral wave signal\nlateral wave 신호",
-      "The backwall signal\nbackwall 신호",
-      "The amplitude response from side drilled holes at two different depths\n두 개의 다른 깊이의 측면 공으로부터의 진폭 응답",
-      "The ID and OD Vee notch diffractor signals\nID와 OD Vee 노치 회절 신호"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 2,
-    "level": "Level II",
-    "method": "TOFD",
-    "category": "Specific",
-    "source": "TOFDSpec-II-A-type(2014)",
-    "question": "What is used to establish sensitivity when performing a TOFD inspection?\nTOFD를 수행할 때, 감도를 설정하는 데 무엇이 사용되는가?",
-    "options": [
-      "Machined targets\n가공된 타겟",
-      "Reference signals such as the lateral wave or backwall\nlateral wave 또는 backwall과 같은 대비 신호",
-      "Grain noise\n입자 잡음",
-      "Any of the above may be used if suitable\n상기의 어떤 것도 적절한 경우 사용될 수 있다."
-    ],
-    "answer": 3
-  },
-  {
-    "id": 3,
-    "level": "Level II",
-    "method": "TOFD",
-    "category": "Specific",
-    "source": "TOFDSpec-II-A-type(2014)",
-    "question": "The basic setup for a TOFD configuration uses how many probes?\nTOFD 구성에 대한 기본 설정은 몇 개의 프로브를 사용하나?",
-    "options": [
-      "1\n1개",
-      "2\n2개",
-      "3\n3개",
-      "4\n4개"
-    ],
-    "answer": 1
-  },
-  {
-    "id": 4,
-    "level": "Level II",
-    "method": "TOFD",
-    "category": "Specific",
-    "source": "TOFDSpec-II-A-type(2014)",
-    "question": "A shift of the backwall arrival time to an earlier arrival would be indicative of ______.\nbackwall 도착 시간이 앞당겨졌다면 어떤 결함을 뜻하는가?",
-    "options": [
-      "Root erosion\n루트 부식",
-      "IP\n용입불량",
-      "Concave root\n오목 루트",
-      "Any of the above\n상기 모두"
-    ],
-    "answer": 3
-  },
-  {
-    "id": 5,
-    "level": "Level II",
-    "method": "TOFD",
-    "category": "Specific",
-    "source": "TOFDSpec-II-A-type(2014)",
-    "question": "In order that the user can assess flaw depth in a TOFD output what is used?\nTOFD에서 사용자가 결함 깊이를 평가할 수 있게 사용되는 출력은?",
-    "options": [
-      "Linearised cursors\n선형화된 커서",
-      "Linearised data displays\n선형화된 데이터 표시",
-      "Either 1 or 2\n1번 또는 2번 중 하나",
-      "None of the above\n위의 어느 것도 아님"
-    ],
-    "answer": 2
-  },
-  {
-    "id": 6,
-    "level": "Level II",
-    "method": "TOFD",
-    "category": "Specific",
-    "source": "TOFDSpec-II-A-type(2014)",
-    "question": "TOFD is always quoted as having accurate flaw vertical sizing as an advantage. When is this not true?\nTOFD는 장점으로 항상 정확한 결함의 수직 크기를 갖는 것으로 인용된다. 이것이 사실이 아닐 때는?",
-    "options": [
-      "When the flaw is IP\n결함이 IP인 경우",
-      "When the flaw is LF\n결함이 LF인 경우",
-      "When the upper and lower tip signals are not resolved\n위·아래 끝단 신호가 분해되지 않을 때",
-      "Never, TOFD is always the best option for sizing\n없다, TOFD는 항상 크기 측정에 최고의 옵션이다."
-    ],
-    "answer": 2
-  },
-  {
-    "id": 7,
-    "level": "Level II",
-    "method": "TOFD",
-    "category": "Specific",
-    "source": "TOFDSpec-II-A-type(2014)",
-    "question": "When viewing a TOFD image from a single zone TOFD setup, what would cause the backwall signal to be smaller than the lateral wave?\n하나의 zone TOFD 설정에서 TOFD 이미지를 볼 때, backwall 신호가 lateral wave보다 더 작은 원인은 무엇인가?",
-    "options": [
-      "Use of a beam with refracted angle less than 60°\n굴절각이 60°보다 작은 빔 사용",
-      "PCS too small\nPCS가 너무 작음",
-      "PCS too large\nPCS가 너무 큼",
-      "both 1 and 2\n1번과 2번 둘 다"
-    ],
-    "answer": 1
-  },
-  {
-    "id": 8,
-    "level": "Level II",
-    "method": "TOFD",
-    "category": "Specific",
-    "source": "TOFDSpec-II-A-type(2014) / TOFDSpec-II-B-type(2014)",
-    "question": "When inspecting on a 80mm thick steel butt weld, The focal depth is 5/6T. The wedge thickness is 6mm at the center axis. Calculate the approximate arrival time of lateral wave to appear in time(μs) if visible? (Vwedge = 2370m/s, Vsteel=5900m/s, refracted angle=60°)\n80mm 두께의 강철 맞대기 용접부를 검사할 때, 초점 깊이는 5/6t이다. 웨지의 두께는 중심축에서 6mm이다. lateral wave가 가시적으로 나타내는 때(μs)의 도착시간을 계산하여라.\n웨지 속도 = 2370m/s, 철 속도 = 5900m/s, refracted angle=60°",
-    "options": [
-      "33.20μs",
-      "44.23μs",
-      "48.26μs",
-      "50.30μs"
-    ],
-    "answer": 1
-  },
-  {
-    "id": 9,
-    "level": "Level II",
-    "method": "TOFD",
-    "category": "Specific",
-    "source": "TOFDSpec-II-A-type(2014)",
-    "question": "Calculate the PCS spacing required for a 60° TOFD probe to inspect a 39mm thick plate, if we focus at 2/3t.\n포커스가 2/3t인 경우, 60° TOFD 프로브로 39mm 두께의 평판을 검사한다면 요구되는 PCS를 계산하시오.",
-    "options": [
-      "80mm",
-      "90mm",
-      "95mm",
-      "104mm"
-    ],
-    "answer": 1
-  },
-  {
-    "id": 10,
-    "level": "Level II",
-    "method": "TOFD",
-    "category": "Specific",
-    "source": "TOFDSpec-II-A-type(2014)",
-    "question": "What aspect of TOFD incorrect setup would cause the Backwall signal to be distorted?\nTOFD 어느 부분의 잘못된 설정은 backwall 신호 왜곡의 원인이 되는가?",
-    "options": [
-      "Use of a beam with refracted angle less than 60°\n굴절각이 60°보다 작은 빔 사용",
-      "PCS too small\nPCS가 너무 작음",
-      "PCS too large\nPCS가 너무 큼",
-      "Testing at temperature of 80℃\n80℃의 검사 온도"
-    ],
-    "answer": 2
-  },
-  {
-    "id": 11,
-    "level": "Level II",
-    "method": "TOFD",
-    "category": "Specific",
-    "source": "TOFDSpec-II-A-type(2014)",
-    "question": "When performing a TOFD inspection on the long seam of cylindrical vessel with the probes positioned either side of the weld on the ID surface, what correction for depth is required if a flaw is detected?\n원통형 용기의 롱심 부분을 ID 표면의 용접부 양 쪽에 프로브를 배치하여 TOFD 검사를 수행할 때, 결함이 검출된다면, 깊이에 대한 어떤 보정이 요구되나?",
-    "options": [
-      "The flaw relative to the vessel surface must be decreased by the probe elevations\n프로브 높이에 의해 용기 표면에서 결함은 상대적으로 감소되어야 한다.",
-      "The flaw relative to the vessel surface must be increased by the probe elevations\n프로브 높이에 의해 용기 표면에서 결함은 상대적으로 증가되어야 한다.",
-      "The flaw depth calculated is not affected by the geometry\n계산된 결함 깊이는 형상에 영향을 받지 않는다.",
-      "It is not possible to correct for this geometric effect\n형상의 영향에 대한 보정은 가능하지 않다."
-    ],
-    "answer": 0,
-    "note": "2026-09-01 : 답을 2번(증가)에서 1번(감소)으로 바로잡았다. ID(오목) 면에 탐촉자를 놓으면 두 탐촉자를 잇는 선이 용접부 가운데 표면보다 안쪽에 놓인다. TOFD 가 그 선을 기준으로 재므로 실제 표면에서의 깊이는 그보다 얕다. 일반/TOFD 24번이 같은 문항인데 답이 1번이라 서로 엇갈려 있었다. 같은 은행 23번(OD 면)의 답이 「증가」인 것과도 짝이 맞는다."
-  },
-  {
-    "id": 12,
-    "level": "Level II",
-    "method": "TOFD",
-    "category": "Specific",
-    "source": "TOFDSpec-II-A-type(2014)",
-    "question": "What aspect of instrument linearity is carried out on ultrasonic systems used for TOFD?\nTOFD에서 사용되는 초음파 시스템에서 직선성은 장비의 어떤 면에서 나타나는가?",
-    "options": [
-      "Amplitude control\n진폭 조정",
-      "Screen height\n화면 높이",
-      "Timebase\n시간축",
-      "All of the above\n상기 모두"
-    ],
-    "answer": 3
-  },
-  {
-    "id": 13,
-    "level": "Level II",
-    "method": "TOFD",
-    "category": "Specific",
-    "source": "TOFDSpec-II-A-type(2014)",
-    "question": "“Offset” scans are required for what reason?\n“Offset\" 스캔이 요구되는 이유는 무엇인가?",
-    "options": [
-      "Inadequate beam divergence to address the HAZ on the far surface\n먼 쪽 표면의 HAZ를 담기에 빔 발산이 부족함",
-      "Inadequate beam divergence on the near surface\n가까운 쪽 표면에서 빔 발산이 부족함",
-      "Both 1 and 2\n1번과 2번 둘 다",
-      "None of the above, offset scans are not required in TOFD\n위 모두 아님. TOFD에서 offset 스캔은 요구되지 않는다"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 14,
-    "level": "Level II",
-    "method": "TOFD",
-    "category": "Specific",
-    "source": "TOFDSpec-II-A-type(2014)",
-    "question": "Uncertainties in timing, PCS and sound velocity provide uncertainties in TOFD determination of( ).\ntiming, PCS 그리고 음파 속도의 불확실성은 TOFD 판독의 어떤 불확실성을 제공하나?",
-    "options": [
-      "Indication depth\n지시 깊이",
-      "Indication amplitude\n지시 진폭",
-      "Indication phase\n지시의 위상",
-      "Refracted angle\n굴절각"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 15,
-    "level": "Level II",
-    "method": "TOFD",
-    "category": "Specific",
-    "source": "TOFDSpec-II-A-type(2014)",
-    "question": "When a Lateral wave is suddenly shifted later in time and the backwall is unperturbed. What is likely origin of the signal change?\nlateral wave가 시간축에서 갑자기 뒤로 밀리는데 backwall은 교란되지 않을 때, 신호 변화의 원인은 무엇인가?",
-    "options": [
-      "IP\n용입불량",
-      "Misalignment\n정렬불량",
-      "Surface breaking flaw\n표면개구 결함",
-      "Porosity\n기공"
-    ],
-    "answer": 2
-  },
-  {
-    "id": 16,
-    "level": "Level II",
-    "method": "TOFD",
-    "category": "Specific",
-    "source": "TOFDSpec-II-A-type(2014)",
-    "question": "What is the risk of testing a thick weld section with a single zone?\n하나의 zone으로 두꺼운 용접부를 검사할 때의 위험성은 무엇인가?",
-    "options": [
-      "Multiple imaging of a flaw\n결함의 다중 이미지",
-      "Missed flaw due to pronounced dead zones\ndead zone으로 알려진 것에 의한 결함 누락",
-      "Missed flaw due to poor divergence\n부족한 퍼짐으로 인한 결함 누락",
-      "All of the above\n상기 모두"
-    ],
-    "answer": 3
-  },
-  {
-    "id": 17,
-    "level": "Level II",
-    "method": "TOFD",
-    "category": "Specific",
-    "source": "TOFDSpec-II-A-type(2014)",
-    "question": "What is not an advantage of TOFD?\nTOFD의 이점이 아닌 것은?",
-    "options": [
-      "Easy discrimination of defects and geometry\n결함 형상의 쉬운 구별",
-      "Less sensitive to defect orientation\n결함의 방향에 덜 민감함",
-      "Coupling status\n접촉(커플링) 상태",
-      "Near surface resolution\n표면 근처의 분해능"
-    ],
-    "answer": 3
-  },
-  {
-    "id": 18,
-    "level": "Level II",
-    "method": "TOFD",
-    "category": "Specific",
-    "source": "TOFDSpec-II-A-type(2014)",
-    "question": "When inspecting a heavywall (100mm thick) section by TOFD, the lateral wave may not be visible on all TOFD scans. Why not?\nTOFD로 heavywall(100mm 두께) 부분을 검사할 때, lateral wave는 모든 TOFD 스캔에서 보이지 않을 수 있다. 왜 안 나타나는가?",
-    "options": [
-      "Deeper zones are scanned using smaller angles (e.g. 45°)\n깊은 zone은 더 작은 각도(예: 45°)로 주사한다",
-      "Deeper zones are scanned using larger PCSs\n깊은 zone은 더 큰 PCS로 주사한다",
-      "Both 1 and 2 can account for this\n1번과 2번 모두 이 경우의 이유가 된다",
-      "None of the above, lateral waves are always seen\n위 모두 아님. lateral wave는 항상 보인다"
-    ],
-    "answer": 2
-  },
-  {
-    "id": 19,
-    "level": "Level II",
-    "method": "TOFD",
-    "category": "Specific",
-    "source": "TOFDSpec-II-A-type(2014)",
-    "question": "How to setup the reference sensitivity for TOFD testing in accordance with in HIE-NDT-TOFD-U09 and ASME Sec. V art. 4?\n이 절차서와 ASME Sec. V art. 4에 따라 TOFD 검사를 위한 기준감도 설정방법은?",
-    "options": [
-      "Set the TOFD probes on the surface to be utilized for calibration and set the gain control so that the lateral wave amplitude is from 40% to 90% of the full screen height (FSH)\n교정을 위해 이용될 표면에 TOFD 프로브를 위치시키고 lateral wave 진폭이 전체 스크린 높이(FSH)의 40 ~ 90%가 되도록 게인 값을 조절한다.",
-      "The noise (grass) level is less than 5–10% FSH.\n잡음은 5~10% FSH보다 적게 한다.",
-      "For multiple zone examinations when the lateral wave is not displayed, or barely discernible, set the gain control based solely on the noise (grass) level.\n다중 zone 검사에서 lateral wave가 보이지 않거나 겨우 식별할 수 있을 때, 단지 잡음을 기초로 하여 게인 값을 조절한다.",
-      "All of above are correct\n상기 모두 맞다."
-    ],
-    "answer": 3,
-    "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-TOFD-U09 Rev.2, which reflects ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, and ASME Code Case 2235-9/10.\n다음 문제는 ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, ASME Code Case 2235-9/10을 반영한 TOFD 절차서(HIE-NDT-TOFD-U09 Rev.2)에 관한 것이다."
-  },
-  {
-    "id": 20,
-    "level": "Level II",
-    "method": "TOFD",
-    "category": "Specific",
-    "source": "TOFDSpec-II-A-type(2014)",
-    "question": "What reference is used for personnel qualification and certification in HIE-NDT-TOFD-U09 and ASME Code Case 2235-10?\nHIE-NDT-TOFD-U09와 ASME Code Case 2235-10에서 인원 자격 및 인증에 사용되는 기준은 무엇인가?",
-    "options": [
-      "EN 473",
-      "ISO 9712",
-      "EN 583-6",
-      "SNT-TC-1A"
-    ],
-    "answer": 3,
-    "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-TOFD-U09 Rev.2, which reflects ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, and ASME Code Case 2235-9/10.\n다음 문제는 ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, ASME Code Case 2235-9/10을 반영한 TOFD 절차서(HIE-NDT-TOFD-U09 Rev.2)에 관한 것이다."
-  },
-  {
-    "id": 21,
-    "level": "Level II",
-    "method": "TOFD",
-    "category": "Specific",
-    "source": "TOFDSpec-II-A-type(2014)",
-    "question": "For non amplitude-based technique, the location and extent of all image that have an indicated length greater than the limits in below, as applicable, shall be investigated. Which of the following is not a true?\n진폭 기준 기법이 사용되지 않는다면, 한계 이하보다 큰 길이를 갖는 결함에 대한 모든 이미지의 위치와 범위는 적용가능하다면 조사되어야 한다. 다음 중 사실이 아닌 것은?",
-    "options": [
-      "For welds in material equal to or less than 1-1⁄2in.(38mm) thick at the weld, images with indicated lengths greater than 0.150in.(3.8mm) shall be investigated.\n38mm 두께 이하인 재료의 용접부에서, 3.8mm 보다 큰 길이를 갖는 결함 이미지는 조사되어야 한다.",
-      "For welds in material greater than 1-1⁄2in.(38mm) thick but less than 4in.(100 mm) thick at the weld, images with indicated lengths greater than 0.300in.(7.67 mm) shall be investigated.\n38mm 초과 100mm 미만인 재료의 용접부에서, 7.67mm 보다 큰 길이를 갖는 결함 이미지는 조사되어야 한다.",
-      "For welds in material greater than 4in.(100mm) thick at the weld, images with indicated lengths greater than 0.05t or 0.75in.(19mm), whichever is smaller, shall be investigated\n100mm 초과인 재료의 용접부에서, 0.05t 또는 19mm 둘 중 작은 쪽보다 큰 길이를 갖는 결함 이미지는 조사되어야 한다.",
-      "All of the above.\n상기 모두"
-    ],
-    "answer": 1,
-    "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-TOFD-U09 Rev.2, which reflects ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, and ASME Code Case 2235-9/10.\n다음 문제는 ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, ASME Code Case 2235-9/10을 반영한 TOFD 절차서(HIE-NDT-TOFD-U09 Rev.2)에 관한 것이다."
-  },
-  {
-    "id": 22,
-    "level": "Level II",
-    "method": "TOFD",
-    "category": "Specific",
-    "source": "TOFDSpec-II-A-type(2014)",
-    "question": "A scan parallel to the weld axis in which the beam intersection point is not on the weld center-line is?\n빔 교차점이 용접 중심선에 있지 않는, 용접축에 평행한 검사는 무엇인가?",
-    "options": [
-      "Not required in this procedure\n이 절차서에서는 요구되지 않는다",
-      "Only required in ASME Code Case 2235-10\n오직 ASME Code Case 2235-10에서만 요구된다",
-      "An off-set scan\n오프셋 주사",
-      "A substitute for a parallel scan\n평행 주사를 대신하는 것"
-    ],
-    "answer": 2,
-    "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-TOFD-U09 Rev.2, which reflects ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, and ASME Code Case 2235-9/10.\n다음 문제는 ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, ASME Code Case 2235-9/10을 반영한 TOFD 절차서(HIE-NDT-TOFD-U09 Rev.2)에 관한 것이다."
-  },
-  {
-    "id": 23,
-    "level": "Level II",
-    "method": "TOFD",
-    "category": "Specific",
-    "source": "TOFDSpec-II-A-type(2014)",
-    "question": "When inspecting according to ASME Code Case 2235-10, on wall thickness 24mm, what is the maximum size of a subsurface notch that can be used for a qualification block?\nASME Code Case 2235-10에 따라 두께 24mm를 검사할 때, 인정시험편에서 사용될 수 있는 표면하 노치의 최대 크기는?",
-    "options": [
-      "0.143mm high x 6.4mm long\n높이 0.143mm × 길이 6.4mm",
-      "1.72mm high x 6.4mm long\n높이 1.72mm × 길이 6.4mm",
-      "3.43mm high x 6.4mm long\n높이 3.43mm × 길이 6.4mm",
-      "6.86mm high x 6.4mm long\n높이 6.86mm × 길이 6.4mm"
-    ],
-    "answer": 3,
-    "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-TOFD-U09 Rev.2, which reflects ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, and ASME Code Case 2235-9/10.\n다음 문제는 ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, ASME Code Case 2235-9/10을 반영한 TOFD 절차서(HIE-NDT-TOFD-U09 Rev.2)에 관한 것이다."
-  },
-  {
-    "id": 24,
-    "level": "Level II",
-    "method": "TOFD",
-    "category": "Specific",
-    "source": "TOFDSpec-II-A-type(2014)",
-    "question": "Which is the maximum TOFD data sample spacing in accordance with ASME Sec.V. Art 4. for thickness under 2in.(50mm)? ASME Sec.V.\nArt 4.에 따라 50mm 미만 두께에서 최대 TOFD 데이터 샘플 간격은?",
-    "options": [
-      "0.5mm",
-      "1mm",
-      "2mm",
-      "4mm"
-    ],
-    "answer": 1,
-    "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-TOFD-U09 Rev.2, which reflects ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, and ASME Code Case 2235-9/10.\n다음 문제는 ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, ASME Code Case 2235-9/10을 반영한 TOFD 절차서(HIE-NDT-TOFD-U09 Rev.2)에 관한 것이다."
-  },
-  {
-    "id": 25,
-    "level": "Level II",
-    "method": "TOFD",
-    "category": "Specific",
-    "source": "TOFDSpec-II-A-type(2014)",
-    "question": "When inspecting according to ASME B 31.3 Code Case 181, on wall thickness 24mm, what is the maximum size of a surface notch that can be used for a qualification block?\nASME B 31.3과 Code Case 181에 따라 두께 24mm를 검사할 때, 인정시험편에서 사용될 수 있는 표면 노치의 최대 크기는?",
-    "options": [
-      "0.087mm high x 6.4mm long\n높이 0.087mm × 길이 6.4mm",
-      "1.04mm high x 6.4mm long\n높이 1.04mm × 길이 6.4mm",
-      "2.09mm high x 6.4mm long\n높이 2.09mm × 길이 6.4mm",
-      "4.18mm high x 6.4mm long\n높이 4.18mm × 길이 6.4mm"
-    ],
-    "answer": 2,
-    "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-TOFD-U09 Rev.2, which reflects ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, and ASME Code Case 2235-9/10.\n다음 문제는 ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, ASME Code Case 2235-9/10을 반영한 TOFD 절차서(HIE-NDT-TOFD-U09 Rev.2)에 관한 것이다."
-  },
-  {
-    "id": 26,
-    "level": "Level II",
-    "method": "TOFD",
-    "category": "Specific",
-    "source": "TOFDSpec-II-A-type(2014)",
-    "question": "ASME Code Case 2235-10 describes that a qualification block must be used to qualify the TOFD written procedure for weld inspection as a minimum the block shall contain ______.\nASME Code Case 2235-10에서 용접부 검사용 TOFD 절차서를 인정하려면 인정 시험편을 써야 한다고 규정한다. 시험편이 최소한 담아야 하는 것은?",
-    "options": [
-      "2 flaws on the OD or ID surface and 1 subsurface flaw if access to both sides of the block.\n시험편 양쪽에 접근하는 경우 OD 또는 ID 표면의 2개 결함과 1개의 표면하 결함",
-      "2 flaws on the OD surface and 1 flaw on the ID surface\nOD 표면의 2개 결함과 ID 표면의 1개 결함",
-      "No qualification block is needed as long as the equipment is correctly calibrated.\n인정 시험편은 장비의 정확한 교정이 필요하지 않다.",
-      "1 flaw on the OD surface, 1 flaw on the ID surface and 1 sub surface flaw\nOD 표면의 1개 결함, ID 표면의 1개 결함과 1개의 표면하 결함"
-    ],
-    "answer": 3,
-    "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-TOFD-U09 Rev.2, which reflects ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, and ASME Code Case 2235-9/10.\n다음 문제는 ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, ASME Code Case 2235-9/10을 반영한 TOFD 절차서(HIE-NDT-TOFD-U09 Rev.2)에 관한 것이다."
-  },
-  {
-    "id": 27,
-    "level": "Level II",
-    "method": "TOFD",
-    "category": "Specific",
-    "source": "TOFDSpec-II-A-type(2014)",
-    "question": "Encoder shall be calibrated per manufacture’s recommendations and confirmed by moving a minimum distance of ______.\n엔코더는 제조사의 권장 사항에 따라 교정되어야 하고 최소 몇 mm를 이동하여 확인하여야 하나?",
-    "options": [
-      "150mm",
-      "400mm",
-      "500mm",
-      "600mm"
-    ],
-    "answer": 2,
-    "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-TOFD-U09 Rev.2, which reflects ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, and ASME Code Case 2235-9/10.\n다음 문제는 ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, ASME Code Case 2235-9/10을 반영한 TOFD 절차서(HIE-NDT-TOFD-U09 Rev.2)에 관한 것이다."
-  },
-  {
-    "id": 31,
-    "level": "Level II",
-    "method": "TOFD",
-    "category": "Specific",
-    "question": "ASME Code Case 2235-9 describes that a qualification block must be used to qualify the TOFD written procedure for weld inspection. As a minimum, the block shall contain:\nASME Code Case 2235-9는 용접부 검사용 TOFD 절차서 인증에 인정시험편을 쓰도록 규정한다. 시험편이 최소한 포함해야 하는 것은?",
-    "options": [
-      "2 flaws on the OD or ID surface and 1 subsurface flaw if access to both sides of the block\n시험편 양쪽에서 접근 가능한 경우 OD 또는 ID 표면의 결함 2개와 표면하 결함 1개",
-      "2 flaws on the OD surface and 1 flaw on the ID surface\nOD 표면의 결함 2개와 ID 표면의 결함 1개",
-      "No qualification block is needed as long as the equipment is correctly calibrated\n장비가 정확히 교정되어 있으면 인정시험편은 필요 없다",
-      "1 flaw on the OD surface, 1 flaw on the ID surface and 1 subsurface flaw\nOD 표면의 결함 1개, ID 표면의 결함 1개, 표면하 결함 1개"
-    ],
-    "answer": 3,
-    "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-TOFD-U09 Rev.2, which reflects ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, and ASME Code Case 2235-9/10.\n다음 문제는 ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, ASME Code Case 2235-9/10을 반영한 TOFD 절차서(HIE-NDT-TOFD-U09 Rev.2)에 관한 것이다."
-  },
-  {
-    "id": 32,
-    "level": "Level II",
-    "method": "TOFD",
-    "category": "Specific",
-    "question": "When inspecting according to ASME Code Case 2235-9 on a wall thickness of 24 mm, what is the maximum size of a subsurface notch that can be used for a qualification block?\nASME Code Case 2235-9에 따라 두께 24mm를 검사할 때, 인정시험편에 쓸 수 있는 표면하 노치의 최대 크기는?",
-    "options": [
-      "0.143 mm high × 6.4 mm long\n높이 0.143mm × 길이 6.4mm",
-      "1.72 mm high × 6.4 mm long\n높이 1.72mm × 길이 6.4mm",
-      "3.43 mm high × 6.4 mm long\n높이 3.43mm × 길이 6.4mm",
-      "6.86 mm high × 6.4 mm long\n높이 6.86mm × 길이 6.4mm"
-    ],
-    "answer": 3,
-    "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-TOFD-U09 Rev.2, which reflects ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, and ASME Code Case 2235-9/10.\n다음 문제는 ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, ASME Code Case 2235-9/10을 반영한 TOFD 절차서(HIE-NDT-TOFD-U09 Rev.2)에 관한 것이다."
-  },
-  {
-    "id": 33,
-    "level": "Level II",
-    "method": "TOFD",
-    "category": "Specific",
-    "source": "TOFDSpec-II-A-type(2014)",
-    "question": "What is NOT a recommended requirement of probes used for TOFD?\nTOFD에 사용되는 프로브의 권장 요구 사항이 아닌 것은?",
-    "options": [
-      "Matched size/frequency (and usually angle) for Tx/Rx\n송수신 탐촉자의 크기/주파수(각도)가 일치해야 한다.",
-      "Wide divergence\n넓은 빔 퍼짐",
-      "highly damped (broadband)\n댐핑이 큰 것(광대역)",
-      "Built-in electrical impedance matching circuits\n내장된 전기 임피던스 정합회로"
-    ],
-    "answer": 3,
-    "note": "원본 14번. 2단으로 짠 보기를 읽지 못해 옮길 때 빠져 있던 것을 되살렸다. 정답은 원본 답지 d 그대로다."
-  },
-  {
-    "id": 34,
-    "level": "Level II",
-    "method": "TOFD",
-    "category": "Specific",
-    "question": "Under procedure HIE-NDT-TOFD-U09, this procedure applies to fusion welds in metallic materials of thickness :\n절차서 HIE-NDT-TOFD-U09는 두께 얼마 이상인 금속 재료의 용융 용접부에 적용하는가?",
-    "options": [
-      "1/2 in. (13 mm) and over\n1/2 in.(13 mm) 이상",
-      "1/4 in. (6 mm) and over\n1/4 in.(6 mm) 이상",
-      "1 in. (25 mm) and over\n1 in.(25 mm) 이상",
-      "2 in. (50 mm) and over\n2 in.(50 mm) 이상"
-    ],
-    "answer": 0,
-    "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : HIE-NDT-TOFD-U09 1.0. 두께 1/2 in.(13 mm) 이상인 용융 용접부에 반자동 또는 전자동으로 적용한다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
-  },
-  {
-    "id": 35,
-    "level": "Level II",
-    "method": "TOFD",
-    "category": "Specific",
-    "question": "Under procedure HIE-NDT-TOFD-U09, the examination shall cover the weld and the adjacent base metal for at least :\n절차서 HIE-NDT-TOFD-U09에 따르면 용접부 양쪽 모재를 얼마까지 검사하는가?",
-    "options": [
-      "1/4 in. (6 mm) each side\n양쪽 각각 1/4 in.(6 mm)",
-      "1/2 in. (13 mm) each side\n양쪽 각각 1/2 in.(13 mm)",
-      "1 in. (25 mm) each side\n양쪽 각각 1 in.(25 mm)",
-      "the weld only, no base metal\n용접부만, 모재는 안 한다"
-    ],
-    "answer": 1,
-    "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : HIE-NDT-TOFD-U09 1.0. 용접부와 그 양쪽 모재를 용접부로부터 각각 최소 ½ in.(13 mm)까지 검사한다. 융합불량과 균열이 개선면과 열영향부에서 잘 나기 때문이다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
-  },
-  {
-    "id": 36,
-    "level": "Level II",
-    "method": "TOFD",
-    "category": "Specific",
-    "question": "Under procedure HIE-NDT-TOFD-U09, the linearity of the instrument shall be within :\n절차서 HIE-NDT-TOFD-U09에 따르면 탐상기의 직선성은 전체 눈금의 몇 % 이내여야 하는가?",
-    "options": [
-      "± 1%",
-      "± 2%",
-      "± 5%",
-      "± 10%"
-    ],
-    "answer": 2,
-    "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : HIE-NDT-TOFD-U09 4.1. 표시되는 진폭 또는 시간의 정확도가 실제 전체 눈금의 ±5% 이내여야 한다. 시간이 어긋나면 깊이가 그대로 어긋난다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
-  },
-  {
-    "id": 37,
-    "level": "Level II",
-    "method": "TOFD",
-    "category": "Specific",
-    "question": "Under procedure HIE-NDT-TOFD-U09, the nominal frequency of the TOFD probes shall be between :\n절차서 HIE-NDT-TOFD-U09에 따른 TOFD 탐촉자의 공칭 주파수 범위는?",
-    "options": [
-      "0.5 MHz and 5 MHz\n0.5 MHz ~ 5 MHz",
-      "1 MHz and 10 MHz\n1 MHz ~ 10 MHz",
-      "5 MHz and 20 MHz\n5 MHz ~ 20 MHz",
-      "2 MHz and 15 MHz\n2 MHz ~ 15 MHz"
-    ],
-    "answer": 3,
-    "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : HIE-NDT-TOFD-U09 4.2 ⑦. 2~15 MHz 다. 다만 결정립 조직처럼 투과력이나 분해능 때문에 다른 주파수가 필요하면 벗어날 수 있다. 짝을 이루는 두 탐촉자는 공칭 주파수가 같아야 한다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
-  },
-  {
-    "id": 38,
-    "level": "Level II",
-    "method": "TOFD",
-    "category": "Specific",
-    "question": "Under procedure HIE-NDT-TOFD-U09, the couplant is water supplied automatically at a flow rate of more than :\n절차서 HIE-NDT-TOFD-U09에 따르면 접촉매질인 물의 유량은 분당 얼마를 넘어야 하는가?",
-    "options": [
-      "60 cc per minute\n분당 60 cc",
-      "20 cc per minute\n분당 20 cc",
-      "200 cc per minute\n분당 200 cc",
-      "500 cc per minute\n분당 500 cc"
-    ],
-    "answer": 0,
-    "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : HIE-NDT-TOFD-U09 4.3. 분당 60 cc 를 넘어야 한다. 교정에 쓴 접촉매질은 이어지는 검사와 교정 후 확인에서도 같은 것을 써야 한다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
-  },
-  {
-    "id": 39,
-    "level": "Level II",
-    "method": "TOFD",
-    "category": "Specific",
-    "question": "Under procedure HIE-NDT-TOFD-U09, the reference sensitivity is set so that the lateral wave amplitude is :\n절차서 HIE-NDT-TOFD-U09에 따르면 기준 감도는 측면파가 전체 화면 높이의 얼마가 되도록 맞추는가?",
-    "options": [
-      "20% to 40% FSH\nFSH의 20~40%",
-      "40% to 90% FSH\nFSH의 40~90%",
-      "80% to 100% FSH\nFSH의 80~100%",
-      "exactly 50% FSH\nFSH의 꼭 50%"
-    ],
-    "answer": 1,
-    "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : HIE-NDT-TOFD-U09 5.2. 측면파를 FSH 의 40~90% 로 맞추고, 잡음(풀) 수준은 FSH 의 5~10% 미만이 되게 한다. 이것이 기준 감도 설정이다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
-  },
-  {
-    "id": 40,
-    "level": "Level II",
-    "method": "TOFD",
-    "category": "Specific",
-    "question": "Under procedure HIE-NDT-TOFD-U09, the side-drilled hole response shall be higher than the grain noise by at least :\n절차서 HIE-NDT-TOFD-U09에 따르면 측면 구멍의 응답은 결정립 잡음보다 최소 얼마나 높아야 하는가?",
-    "options": [
-      "3 dB",
-      "12 dB",
-      "6 dB",
-      "20 dB"
-    ],
-    "answer": 2,
-    "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : HIE-NDT-TOFD-U09 5.3. 최소 6 dB 높아야 하며 디지털 회색조 화면에 뚜렷이 나타나야 한다. 6 dB 는 진폭으로 두 배다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
-  },
-  {
-    "id": 41,
-    "level": "Level II",
-    "method": "TOFD",
-    "category": "Specific",
-    "question": "Under procedure HIE-NDT-TOFD-U09, the side-drilled holes in the basic calibration block shall be drilled to a depth of at least :\n절차서 HIE-NDT-TOFD-U09에 따른 기본 교정용 시험편의 측면 구멍은 최소 얼마 깊이로 뚫는가?",
-    "options": [
-      "1 in. (25 mm)\n1 in.(25 mm)",
-      "4 in. (100 mm)\n4 in.(100 mm)",
-      "3 in. (75 mm)\n3 in.(75 mm)",
-      "2 in. (50 mm)\n2 in.(50 mm)"
-    ],
-    "answer": 3,
-    "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : HIE-NDT-TOFD-U09 4.6. 검사면과 주사 방향에 나란하게 최소 2 in.(50 mm) 깊이로 뚫고 리밍한다. 지름 공차는 ±1/32 in.(±0.8 mm)다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
-  },
-  {
-    "id": 42,
-    "level": "Level II",
-    "method": "TOFD",
-    "category": "Specific",
-    "question": "Under procedure HIE-NDT-TOFD-U09, when the weld is divided into zones, each zone shall have side-drilled holes at :\n절차서 HIE-NDT-TOFD-U09에 따르면 용접부를 여러 구역으로 나눌 때 각 구역의 측면 구멍은 어디에 두는가?",
-    "options": [
-      "Tz/4 and Tz3/4\nTz/4 와 Tz3/4",
-      "Tz/2 only\nTz/2 한 곳",
-      "the surface and the backwall\n표면과 저면",
-      "anywhere within the zone\n구역 안이면 어디든"
-    ],
-    "answer": 0,
-    "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : HIE-NDT-TOFD-U09 4.6. 각 구역에 Tz/4 와 Tz3/4 자리에 측면 구멍이 있어야 한다. Tz 는 그 구역의 두께다. 구역마다 구멍이 최소 두 개다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
-  },
-  {
-    "id": 43,
-    "level": "Level II",
-    "method": "TOFD",
-    "category": "Specific",
-    "question": "Under procedure HIE-NDT-TOFD-U09, for a component of nominal thickness 4 in. (100 mm) or less, the calibration block thickness shall be within :\n절차서 HIE-NDT-TOFD-U09에 따르면 공칭 두께 4 in.(100 mm) 이하인 부재의 교정용 시험편 두께 공차는?",
-    "options": [
-      "± 5% of the nominal thickness\n공칭 두께의 ±5%",
-      "± 10% of the nominal thickness\n공칭 두께의 ±10%",
-      "± 20% of the nominal thickness\n공칭 두께의 ±20%",
-      "± 1 in. (25 mm)\n±1 in.(25 mm)"
-    ],
-    "answer": 1,
-    "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : HIE-NDT-TOFD-U09 4.6.2. 4 in. 이하면 ±10% 이내, 4 in. 를 넘으면 ±0.4 in.(10 mm) 이내다. 더 두꺼운 시험편을 쓸 수도 있다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
-  },
-  {
-    "id": 44,
-    "level": "Level II",
-    "method": "TOFD",
-    "category": "Specific",
-    "question": "Under procedure HIE-NDT-TOFD-U09, a curved calibration block is required when the examination surface diameter is :\n절차서 HIE-NDT-TOFD-U09에 따르면 곡면 교정용 시험편을 반드시 써야 하는 것은 검사면 지름이 얼마일 때인가?",
-    "options": [
-      "over 40 in. (1,000 mm)\n40 in.(1,000 mm) 초과",
-      "over 20 in. (500 mm)\n20 in.(500 mm) 초과",
-      "20 in. (500 mm) or less\n20 in.(500 mm) 이하",
-      "any diameter\n지름과 상관없이 늘"
-    ],
-    "answer": 2,
-    "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : HIE-NDT-TOFD-U09 4.6.4. 20 in. 이하면 곡면 시험편을 써야 한다. 20 in. 를 넘으면 곡률이 거의 같은 시험편이나 평판형을 쓸 수 있다. 곡면 시험편 하나로 그 지름의 0.9~1.5배 범위를 덮는다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
-  },
-  {
-    "id": 45,
-    "level": "Level II",
-    "method": "TOFD",
-    "category": "Specific",
-    "question": "Under procedure HIE-NDT-TOFD-U09, the encoder shall be verified by moving it at least :\n절차서 HIE-NDT-TOFD-U09에 따르면 엔코더는 최소 얼마를 움직여 확인하는가?",
-    "options": [
-      "4 in. (100 mm)\n4 in.(100 mm)",
-      "12 in. (300 mm)\n12 in.(300 mm)",
-      "40 in. (1,000 mm)\n40 in.(1,000 mm)",
-      "20 in. (500 mm)\n20 in.(500 mm)"
-    ],
-    "answer": 3,
-    "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : HIE-NDT-TOFD-U09 5.6. 최소 20 in.(500 mm)를 움직여 표시 거리가 실제 움직인 거리의 ±1% 이내인지 확인한다. 확인 주기는 한 달을 넘기지 않는다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
-  },
-  {
-    "id": 46,
-    "level": "Level II",
-    "method": "TOFD",
-    "category": "Specific",
-    "question": "Under procedure HIE-NDT-TOFD-U09, the encoder display shall agree with the actual distance moved within :\n절차서 HIE-NDT-TOFD-U09에 따르면 엔코더가 표시하는 거리는 실제 움직인 거리와 몇 % 이내로 맞아야 하는가?",
-    "options": [
-      "± 1%",
-      "± 2%",
-      "± 5%",
-      "± 10%"
-    ],
-    "answer": 0,
-    "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : HIE-NDT-TOFD-U09 5.6. ±1% 이내다. 엔코더가 어긋나면 결함의 자리와 길이가 모두 틀어진다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
-  },
-  {
-    "id": 47,
-    "level": "Level II",
-    "method": "TOFD",
-    "category": "Specific",
-    "question": "Under procedure HIE-NDT-TOFD-U09, data acquisition shall be performed by :\n절차서 HIE-NDT-TOFD-U09에 따르면 신호 수집은 누가 하는가?",
-    "options": [
-      "any examiner regardless of level\n등급과 상관없이 어느 검사자든",
-      "a qualified UT Level II examiner experienced with TOFD equipment\nTOFD 장비를 다뤄 본 자격 있는 UT Level Ⅱ 요원",
-      "the equipment manufacturer only\n장비 제조업체만",
-      "a UT Level III examiner only\nUT Level Ⅲ 요원만"
-    ],
-    "answer": 1,
-    "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : HIE-NDT-TOFD-U09 3.0 나. 자격인정은 HIE-QP-E01 을 따른다. 자료를 모으는 것은 UT Level Ⅱ 가 하고, 판정은 그 위에서 한다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
-  },
-  {
-    "id": 48,
-    "level": "Level II",
-    "method": "TOFD",
-    "category": "Specific",
-    "question": "Under procedure HIE-NDT-TOFD-U09, if an essential variable falls outside its qualified value or range, the correct action is to :\n절차서 HIE-NDT-TOFD-U09에 따르면 필수 변수가 인정된 값이나 범위를 벗어나면 어떻게 하는가?",
-    "options": [
-      "record the change and continue\n바뀐 것을 기록하고 그대로 이어 간다",
-      "reduce the scanning speed by half\n주사 속도를 절반으로 줄인다",
-      "requalify the written procedure\n문서화된 절차서를 다시 자격인정한다",
-      "change to a nonessential variable\n비필수 변수로 바꾼다"
-    ],
-    "answer": 2,
-    "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : HIE-NDT-TOFD-U09 3.0. 부록 1이 필수 변수를 정해 두었다. 필수 변수가 벗어나면 절차서를 다시 자격인정해야 한다. 비필수 변수가 벗어나면 절차서를 고치기만 하면 된다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
-  }
+ {
+  "id": 1,
+  "level": "Level II",
+  "method": "TOFD",
+  "category": "Specific",
+  "source": "TOFDSpec-II-A-type(2014)",
+  "question": "When available for TOFD, what is amplitude equalization used on?\nTOFD에서 사용 가능한 경우, 진폭 균등화(amplitude equalization)는 무엇에 적용되는가?",
+  "options": [
+   "The lateral wave signal\nlateral wave 신호",
+   "The backwall signal\nbackwall 신호",
+   "The amplitude response from side drilled holes at two different depths\n두 개의 다른 깊이의 측면 공으로부터의 진폭 응답",
+   "The ID and OD Vee notch diffractor signals\nID와 OD Vee 노치 회절 신호"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 2,
+  "level": "Level II",
+  "method": "TOFD",
+  "category": "Specific",
+  "source": "TOFDSpec-II-A-type(2014)",
+  "question": "What is used to establish sensitivity when performing a TOFD inspection?\nTOFD를 수행할 때, 감도를 설정하는 데 무엇이 사용되는가?",
+  "options": [
+   "Machined targets\n가공된 타겟",
+   "Reference signals such as the lateral wave or backwall\nlateral wave 또는 backwall과 같은 대비 신호",
+   "Grain noise\n입자 잡음",
+   "Any of the above may be used if suitable\n상기의 어떤 것도 적절한 경우 사용될 수 있다."
+  ],
+  "answer": 3
+ },
+ {
+  "id": 3,
+  "level": "Level II",
+  "method": "TOFD",
+  "category": "Specific",
+  "source": "TOFDSpec-II-A-type(2014)",
+  "question": "The basic setup for a TOFD configuration uses how many probes?\nTOFD 구성에 대한 기본 설정은 몇 개의 프로브를 사용하나?",
+  "options": [
+   "1\n1개",
+   "2\n2개",
+   "3\n3개",
+   "4\n4개"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 4,
+  "level": "Level II",
+  "method": "TOFD",
+  "category": "Specific",
+  "source": "TOFDSpec-II-A-type(2014)",
+  "question": "A shift of the backwall arrival time to an earlier arrival would be indicative of ______.\nbackwall 도착 시간이 앞당겨졌다면 어떤 결함을 뜻하는가?",
+  "options": [
+   "Root erosion\n루트 부식",
+   "IP\n용입불량",
+   "Concave root\n오목 루트",
+   "Any of the above\n상기 모두"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 5,
+  "level": "Level II",
+  "method": "TOFD",
+  "category": "Specific",
+  "source": "TOFDSpec-II-A-type(2014)",
+  "question": "In order that the user can assess flaw depth in a TOFD output what is used?\nTOFD에서 사용자가 결함 깊이를 평가할 수 있게 사용되는 출력은?",
+  "options": [
+   "Linearised cursors\n선형화된 커서",
+   "Linearised data displays\n선형화된 데이터 표시",
+   "Either 1 or 2\n1번 또는 2번 중 하나",
+   "None of the above\n위의 어느 것도 아님"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 6,
+  "level": "Level II",
+  "method": "TOFD",
+  "category": "Specific",
+  "source": "TOFDSpec-II-A-type(2014)",
+  "question": "TOFD is always quoted as having accurate flaw vertical sizing as an advantage. When is this not true?\nTOFD는 장점으로 항상 정확한 결함의 수직 크기를 갖는 것으로 인용된다. 이것이 사실이 아닐 때는?",
+  "options": [
+   "When the flaw is IP\n결함이 IP인 경우",
+   "When the flaw is LF\n결함이 LF인 경우",
+   "When the upper and lower tip signals are not resolved\n위·아래 끝단 신호가 분해되지 않을 때",
+   "Never, TOFD is always the best option for sizing\n없다, TOFD는 항상 크기 측정에 최고의 옵션이다."
+  ],
+  "answer": 2
+ },
+ {
+  "id": 7,
+  "level": "Level II",
+  "method": "TOFD",
+  "category": "Specific",
+  "source": "TOFDSpec-II-A-type(2014)",
+  "question": "When viewing a TOFD image from a single zone TOFD setup, what would cause the backwall signal to be smaller than the lateral wave?\n하나의 zone TOFD 설정에서 TOFD 이미지를 볼 때, backwall 신호가 lateral wave보다 더 작은 원인은 무엇인가?",
+  "options": [
+   "Use of a beam with refracted angle less than 60°\n굴절각이 60°보다 작은 빔 사용",
+   "PCS too small\nPCS가 너무 작음",
+   "PCS too large\nPCS가 너무 큼",
+   "both 1 and 2\n1번과 2번 둘 다"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 8,
+  "level": "Level II",
+  "method": "TOFD",
+  "category": "Specific",
+  "source": "TOFDSpec-II-A-type(2014) / TOFDSpec-II-B-type(2014)",
+  "question": "When inspecting on a 80mm thick steel butt weld, The focal depth is 5/6T. The wedge thickness is 6mm at the center axis. Calculate the approximate arrival time of lateral wave to appear in time(μs) if visible? (Vwedge = 2370m/s, Vsteel=5900m/s, refracted angle=60°)\n80mm 두께의 강철 맞대기 용접부를 검사할 때, 초점 깊이는 5/6t이다. 웨지의 두께는 중심축에서 6mm이다. lateral wave가 가시적으로 나타내는 때(μs)의 도착시간을 계산하여라.\n웨지 속도 = 2370m/s, 철 속도 = 5900m/s, refracted angle=60°",
+  "options": [
+   "33.20μs",
+   "44.23μs",
+   "48.26μs",
+   "50.30μs"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 9,
+  "level": "Level II",
+  "method": "TOFD",
+  "category": "Specific",
+  "source": "TOFDSpec-II-A-type(2014)",
+  "question": "Calculate the PCS spacing required for a 60° TOFD probe to inspect a 39mm thick plate, if we focus at 2/3t.\n포커스가 2/3t인 경우, 60° TOFD 프로브로 39mm 두께의 평판을 검사한다면 요구되는 PCS를 계산하시오.",
+  "options": [
+   "80mm",
+   "90mm",
+   "95mm",
+   "104mm"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 10,
+  "level": "Level II",
+  "method": "TOFD",
+  "category": "Specific",
+  "source": "TOFDSpec-II-A-type(2014)",
+  "question": "What aspect of TOFD incorrect setup would cause the Backwall signal to be distorted?\nTOFD 어느 부분의 잘못된 설정은 backwall 신호 왜곡의 원인이 되는가?",
+  "options": [
+   "Use of a beam with refracted angle less than 60°\n굴절각이 60°보다 작은 빔 사용",
+   "PCS too small\nPCS가 너무 작음",
+   "PCS too large\nPCS가 너무 큼",
+   "Testing at temperature of 80℃\n80℃의 검사 온도"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 11,
+  "level": "Level II",
+  "method": "TOFD",
+  "category": "Specific",
+  "source": "TOFDSpec-II-A-type(2014)",
+  "question": "When performing a TOFD inspection on the long seam of cylindrical vessel with the probes positioned either side of the weld on the ID surface, what correction for depth is required if a flaw is detected?\n원통형 용기의 롱심 부분을 ID 표면의 용접부 양 쪽에 프로브를 배치하여 TOFD 검사를 수행할 때, 결함이 검출된다면, 깊이에 대한 어떤 보정이 요구되나?",
+  "options": [
+   "The flaw relative to the vessel surface must be decreased by the probe elevations\n프로브 높이에 의해 용기 표면에서 결함은 상대적으로 감소되어야 한다.",
+   "The flaw relative to the vessel surface must be increased by the probe elevations\n프로브 높이에 의해 용기 표면에서 결함은 상대적으로 증가되어야 한다.",
+   "The flaw depth calculated is not affected by the geometry\n계산된 결함 깊이는 형상에 영향을 받지 않는다.",
+   "It is not possible to correct for this geometric effect\n형상의 영향에 대한 보정은 가능하지 않다."
+  ],
+  "answer": 0,
+  "note": "2026-09-01 : 답을 2번(증가)에서 1번(감소)으로 바로잡았다. ID(오목) 면에 탐촉자를 놓으면 두 탐촉자를 잇는 선이 용접부 가운데 표면보다 안쪽에 놓인다. TOFD 가 그 선을 기준으로 재므로 실제 표면에서의 깊이는 그보다 얕다. 일반/TOFD 24번이 같은 문항인데 답이 1번이라 서로 엇갈려 있었다. 같은 은행 23번(OD 면)의 답이 「증가」인 것과도 짝이 맞는다."
+ },
+ {
+  "id": 12,
+  "level": "Level II",
+  "method": "TOFD",
+  "category": "Specific",
+  "source": "TOFDSpec-II-A-type(2014)",
+  "question": "What aspect of instrument linearity is carried out on ultrasonic systems used for TOFD?\nTOFD에서 사용되는 초음파 시스템에서 직선성은 장비의 어떤 면에서 나타나는가?",
+  "options": [
+   "Amplitude control\n진폭 조정",
+   "Screen height\n화면 높이",
+   "Timebase\n시간축",
+   "All of the above\n상기 모두"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 13,
+  "level": "Level II",
+  "method": "TOFD",
+  "category": "Specific",
+  "source": "TOFDSpec-II-A-type(2014)",
+  "question": "“Offset” scans are required for what reason?\n“Offset\" 스캔이 요구되는 이유는 무엇인가?",
+  "options": [
+   "Inadequate beam divergence to address the HAZ on the far surface\n먼 쪽 표면의 HAZ를 담기에 빔 발산이 부족함",
+   "Inadequate beam divergence on the near surface\n가까운 쪽 표면에서 빔 발산이 부족함",
+   "Both 1 and 2\n1번과 2번 둘 다",
+   "None of the above, offset scans are not required in TOFD\n위 모두 아님. TOFD에서 offset 스캔은 요구되지 않는다"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 14,
+  "level": "Level II",
+  "method": "TOFD",
+  "category": "Specific",
+  "source": "TOFDSpec-II-A-type(2014)",
+  "question": "Uncertainties in timing, PCS and sound velocity provide uncertainties in TOFD determination of( ).\ntiming, PCS 그리고 음파 속도의 불확실성은 TOFD 판독의 어떤 불확실성을 제공하나?",
+  "options": [
+   "Indication depth\n지시 깊이",
+   "Indication amplitude\n지시 진폭",
+   "Indication phase\n지시의 위상",
+   "Refracted angle\n굴절각"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 15,
+  "level": "Level II",
+  "method": "TOFD",
+  "category": "Specific",
+  "source": "TOFDSpec-II-A-type(2014)",
+  "question": "When a Lateral wave is suddenly shifted later in time and the backwall is unperturbed. What is likely origin of the signal change?\nlateral wave가 시간축에서 갑자기 뒤로 밀리는데 backwall은 교란되지 않을 때, 신호 변화의 원인은 무엇인가?",
+  "options": [
+   "IP\n용입불량",
+   "Misalignment\n정렬불량",
+   "Surface breaking flaw\n표면개구 결함",
+   "Porosity\n기공"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 16,
+  "level": "Level II",
+  "method": "TOFD",
+  "category": "Specific",
+  "source": "TOFDSpec-II-A-type(2014)",
+  "question": "What is the risk of testing a thick weld section with a single zone?\n하나의 zone으로 두꺼운 용접부를 검사할 때의 위험성은 무엇인가?",
+  "options": [
+   "Multiple imaging of a flaw\n결함의 다중 이미지",
+   "Missed flaw due to pronounced dead zones\ndead zone으로 알려진 것에 의한 결함 누락",
+   "Missed flaw due to poor divergence\n부족한 퍼짐으로 인한 결함 누락",
+   "All of the above\n상기 모두"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 17,
+  "level": "Level II",
+  "method": "TOFD",
+  "category": "Specific",
+  "source": "TOFDSpec-II-A-type(2014)",
+  "question": "What is not an advantage of TOFD?\nTOFD의 이점이 아닌 것은?",
+  "options": [
+   "Easy discrimination of defects and geometry\n결함 형상의 쉬운 구별",
+   "Less sensitive to defect orientation\n결함의 방향에 덜 민감함",
+   "Coupling status\n접촉(커플링) 상태",
+   "Near surface resolution\n표면 근처의 분해능"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 18,
+  "level": "Level II",
+  "method": "TOFD",
+  "category": "Specific",
+  "source": "TOFDSpec-II-A-type(2014)",
+  "question": "When inspecting a heavywall (100mm thick) section by TOFD, the lateral wave may not be visible on all TOFD scans. Why not?\nTOFD로 heavywall(100mm 두께) 부분을 검사할 때, lateral wave는 모든 TOFD 스캔에서 보이지 않을 수 있다. 왜 안 나타나는가?",
+  "options": [
+   "Deeper zones are scanned using smaller angles (e.g. 45°)\n깊은 zone은 더 작은 각도(예: 45°)로 주사한다",
+   "Deeper zones are scanned using larger PCSs\n깊은 zone은 더 큰 PCS로 주사한다",
+   "Both 1 and 2 can account for this\n1번과 2번 모두 이 경우의 이유가 된다",
+   "None of the above, lateral waves are always seen\n위 모두 아님. lateral wave는 항상 보인다"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 19,
+  "level": "Level II",
+  "method": "TOFD",
+  "category": "Specific",
+  "source": "TOFDSpec-II-A-type(2014)",
+  "question": "How to setup the reference sensitivity for TOFD testing in accordance with in HIE-NDT-TOFD-P11 and ASME Sec. V art. 4?\n이 절차서와 ASME Sec. V art. 4에 따라 TOFD 검사를 위한 기준감도 설정방법은?",
+  "options": [
+   "Set the TOFD probes on the surface to be utilized for calibration and set the gain control so that the lateral wave amplitude is from 40% to 90% of the full screen height (FSH)\n교정을 위해 이용될 표면에 TOFD 프로브를 위치시키고 lateral wave 진폭이 전체 스크린 높이(FSH)의 40 ~ 90%가 되도록 게인 값을 조절한다.",
+   "The noise (grass) level is less than 5–10% FSH.\n잡음은 5~10% FSH보다 적게 한다.",
+   "For multiple zone examinations when the lateral wave is not displayed, or barely discernible, set the gain control based solely on the noise (grass) level.\n다중 zone 검사에서 lateral wave가 보이지 않거나 겨우 식별할 수 있을 때, 단지 잡음을 기초로 하여 게인 값을 조절한다.",
+   "All of above are correct\n상기 모두 맞다."
+  ],
+  "answer": 3,
+  "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-TOFD-P11 Rev.2, which reflects ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, and ASME Code Case 2235-9/10.\n다음 문제는 ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, ASME Code Case 2235-9/10을 반영한 TOFD 절차서(HIE-NDT-TOFD-P11 Rev.2)에 관한 것이다."
+ },
+ {
+  "id": 20,
+  "level": "Level II",
+  "method": "TOFD",
+  "category": "Specific",
+  "source": "TOFDSpec-II-A-type(2014)",
+  "question": "What reference is used for personnel qualification and certification in HIE-NDT-TOFD-P11 and ASME Code Case 2235-10?\nHIE-NDT-TOFD-P11와 ASME Code Case 2235-10에서 인원 자격 및 인증에 사용되는 기준은 무엇인가?",
+  "options": [
+   "EN 473",
+   "ISO 9712",
+   "EN 583-6",
+   "SNT-TC-1A"
+  ],
+  "answer": 3,
+  "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-TOFD-P11 Rev.2, which reflects ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, and ASME Code Case 2235-9/10.\n다음 문제는 ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, ASME Code Case 2235-9/10을 반영한 TOFD 절차서(HIE-NDT-TOFD-P11 Rev.2)에 관한 것이다."
+ },
+ {
+  "id": 21,
+  "level": "Level II",
+  "method": "TOFD",
+  "category": "Specific",
+  "source": "TOFDSpec-II-A-type(2014)",
+  "question": "For non amplitude-based technique, the location and extent of all image that have an indicated length greater than the limits in below, as applicable, shall be investigated. Which of the following is not a true?\n진폭 기준 기법이 사용되지 않는다면, 한계 이하보다 큰 길이를 갖는 결함에 대한 모든 이미지의 위치와 범위는 적용가능하다면 조사되어야 한다. 다음 중 사실이 아닌 것은?",
+  "options": [
+   "For welds in material equal to or less than 1-1⁄2in.(38mm) thick at the weld, images with indicated lengths greater than 0.150in.(3.8mm) shall be investigated.\n38mm 두께 이하인 재료의 용접부에서, 3.8mm 보다 큰 길이를 갖는 결함 이미지는 조사되어야 한다.",
+   "For welds in material greater than 1-1⁄2in.(38mm) thick but less than 4in.(100 mm) thick at the weld, images with indicated lengths greater than 0.300in.(7.67 mm) shall be investigated.\n38mm 초과 100mm 미만인 재료의 용접부에서, 7.67mm 보다 큰 길이를 갖는 결함 이미지는 조사되어야 한다.",
+   "For welds in material greater than 4in.(100mm) thick at the weld, images with indicated lengths greater than 0.05t or 0.75in.(19mm), whichever is smaller, shall be investigated\n100mm 초과인 재료의 용접부에서, 0.05t 또는 19mm 둘 중 작은 쪽보다 큰 길이를 갖는 결함 이미지는 조사되어야 한다.",
+   "All of the above.\n상기 모두"
+  ],
+  "answer": 1,
+  "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-TOFD-P11 Rev.2, which reflects ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, and ASME Code Case 2235-9/10.\n다음 문제는 ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, ASME Code Case 2235-9/10을 반영한 TOFD 절차서(HIE-NDT-TOFD-P11 Rev.2)에 관한 것이다."
+ },
+ {
+  "id": 22,
+  "level": "Level II",
+  "method": "TOFD",
+  "category": "Specific",
+  "source": "TOFDSpec-II-A-type(2014)",
+  "question": "A scan parallel to the weld axis in which the beam intersection point is not on the weld center-line is?\n빔 교차점이 용접 중심선에 있지 않는, 용접축에 평행한 검사는 무엇인가?",
+  "options": [
+   "Not required in this procedure\n이 절차서에서는 요구되지 않는다",
+   "Only required in ASME Code Case 2235-10\n오직 ASME Code Case 2235-10에서만 요구된다",
+   "An off-set scan\n오프셋 주사",
+   "A substitute for a parallel scan\n평행 주사를 대신하는 것"
+  ],
+  "answer": 2,
+  "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-TOFD-P11 Rev.2, which reflects ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, and ASME Code Case 2235-9/10.\n다음 문제는 ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, ASME Code Case 2235-9/10을 반영한 TOFD 절차서(HIE-NDT-TOFD-P11 Rev.2)에 관한 것이다."
+ },
+ {
+  "id": 23,
+  "level": "Level II",
+  "method": "TOFD",
+  "category": "Specific",
+  "source": "TOFDSpec-II-A-type(2014)",
+  "question": "When inspecting according to ASME Code Case 2235-10, on wall thickness 24mm, what is the maximum size of a subsurface notch that can be used for a qualification block?\nASME Code Case 2235-10에 따라 두께 24mm를 검사할 때, 인정시험편에서 사용될 수 있는 표면하 노치의 최대 크기는?",
+  "options": [
+   "0.143mm high x 6.4mm long\n높이 0.143mm × 길이 6.4mm",
+   "1.72mm high x 6.4mm long\n높이 1.72mm × 길이 6.4mm",
+   "3.43mm high x 6.4mm long\n높이 3.43mm × 길이 6.4mm",
+   "6.86mm high x 6.4mm long\n높이 6.86mm × 길이 6.4mm"
+  ],
+  "answer": 3,
+  "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-TOFD-P11 Rev.2, which reflects ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, and ASME Code Case 2235-9/10.\n다음 문제는 ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, ASME Code Case 2235-9/10을 반영한 TOFD 절차서(HIE-NDT-TOFD-P11 Rev.2)에 관한 것이다."
+ },
+ {
+  "id": 24,
+  "level": "Level II",
+  "method": "TOFD",
+  "category": "Specific",
+  "source": "TOFDSpec-II-A-type(2014)",
+  "question": "Which is the maximum TOFD data sample spacing in accordance with ASME Sec.V. Art 4. for thickness under 2in.(50mm)? ASME Sec.V.\nArt 4.에 따라 50mm 미만 두께에서 최대 TOFD 데이터 샘플 간격은?",
+  "options": [
+   "0.5mm",
+   "1mm",
+   "2mm",
+   "4mm"
+  ],
+  "answer": 1,
+  "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-TOFD-P11 Rev.2, which reflects ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, and ASME Code Case 2235-9/10.\n다음 문제는 ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, ASME Code Case 2235-9/10을 반영한 TOFD 절차서(HIE-NDT-TOFD-P11 Rev.2)에 관한 것이다."
+ },
+ {
+  "id": 25,
+  "level": "Level II",
+  "method": "TOFD",
+  "category": "Specific",
+  "source": "TOFDSpec-II-A-type(2014)",
+  "question": "When inspecting according to ASME B 31.3 Code Case 181, on wall thickness 24mm, what is the maximum size of a surface notch that can be used for a qualification block?\nASME B 31.3과 Code Case 181에 따라 두께 24mm를 검사할 때, 인정시험편에서 사용될 수 있는 표면 노치의 최대 크기는?",
+  "options": [
+   "0.087mm high x 6.4mm long\n높이 0.087mm × 길이 6.4mm",
+   "1.04mm high x 6.4mm long\n높이 1.04mm × 길이 6.4mm",
+   "2.09mm high x 6.4mm long\n높이 2.09mm × 길이 6.4mm",
+   "4.18mm high x 6.4mm long\n높이 4.18mm × 길이 6.4mm"
+  ],
+  "answer": 2,
+  "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-TOFD-P11 Rev.2, which reflects ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, and ASME Code Case 2235-9/10.\n다음 문제는 ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, ASME Code Case 2235-9/10을 반영한 TOFD 절차서(HIE-NDT-TOFD-P11 Rev.2)에 관한 것이다."
+ },
+ {
+  "id": 26,
+  "level": "Level II",
+  "method": "TOFD",
+  "category": "Specific",
+  "source": "TOFDSpec-II-A-type(2014)",
+  "question": "ASME Code Case 2235-10 describes that a qualification block must be used to qualify the TOFD written procedure for weld inspection as a minimum the block shall contain ______.\nASME Code Case 2235-10에서 용접부 검사용 TOFD 절차서를 인정하려면 인정 시험편을 써야 한다고 규정한다. 시험편이 최소한 담아야 하는 것은?",
+  "options": [
+   "2 flaws on the OD or ID surface and 1 subsurface flaw if access to both sides of the block.\n시험편 양쪽에 접근하는 경우 OD 또는 ID 표면의 2개 결함과 1개의 표면하 결함",
+   "2 flaws on the OD surface and 1 flaw on the ID surface\nOD 표면의 2개 결함과 ID 표면의 1개 결함",
+   "No qualification block is needed as long as the equipment is correctly calibrated.\n인정 시험편은 장비의 정확한 교정이 필요하지 않다.",
+   "1 flaw on the OD surface, 1 flaw on the ID surface and 1 sub surface flaw\nOD 표면의 1개 결함, ID 표면의 1개 결함과 1개의 표면하 결함"
+  ],
+  "answer": 3,
+  "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-TOFD-P11 Rev.2, which reflects ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, and ASME Code Case 2235-9/10.\n다음 문제는 ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, ASME Code Case 2235-9/10을 반영한 TOFD 절차서(HIE-NDT-TOFD-P11 Rev.2)에 관한 것이다."
+ },
+ {
+  "id": 27,
+  "level": "Level II",
+  "method": "TOFD",
+  "category": "Specific",
+  "source": "TOFDSpec-II-A-type(2014)",
+  "question": "Encoder shall be calibrated per manufacture’s recommendations and confirmed by moving a minimum distance of ______.\n엔코더는 제조사의 권장 사항에 따라 교정되어야 하고 최소 몇 mm를 이동하여 확인하여야 하나?",
+  "options": [
+   "150mm",
+   "400mm",
+   "500mm",
+   "600mm"
+  ],
+  "answer": 2,
+  "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-TOFD-P11 Rev.2, which reflects ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, and ASME Code Case 2235-9/10.\n다음 문제는 ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, ASME Code Case 2235-9/10을 반영한 TOFD 절차서(HIE-NDT-TOFD-P11 Rev.2)에 관한 것이다."
+ },
+ {
+  "id": 31,
+  "level": "Level II",
+  "method": "TOFD",
+  "category": "Specific",
+  "question": "ASME Code Case 2235-9 describes that a qualification block must be used to qualify the TOFD written procedure for weld inspection. As a minimum, the block shall contain:\nASME Code Case 2235-9는 용접부 검사용 TOFD 절차서 인증에 인정시험편을 쓰도록 규정한다. 시험편이 최소한 포함해야 하는 것은?",
+  "options": [
+   "2 flaws on the OD or ID surface and 1 subsurface flaw if access to both sides of the block\n시험편 양쪽에서 접근 가능한 경우 OD 또는 ID 표면의 결함 2개와 표면하 결함 1개",
+   "2 flaws on the OD surface and 1 flaw on the ID surface\nOD 표면의 결함 2개와 ID 표면의 결함 1개",
+   "No qualification block is needed as long as the equipment is correctly calibrated\n장비가 정확히 교정되어 있으면 인정시험편은 필요 없다",
+   "1 flaw on the OD surface, 1 flaw on the ID surface and 1 subsurface flaw\nOD 표면의 결함 1개, ID 표면의 결함 1개, 표면하 결함 1개"
+  ],
+  "answer": 3,
+  "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-TOFD-P11 Rev.2, which reflects ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, and ASME Code Case 2235-9/10.\n다음 문제는 ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, ASME Code Case 2235-9/10을 반영한 TOFD 절차서(HIE-NDT-TOFD-P11 Rev.2)에 관한 것이다."
+ },
+ {
+  "id": 32,
+  "level": "Level II",
+  "method": "TOFD",
+  "category": "Specific",
+  "question": "When inspecting according to ASME Code Case 2235-9 on a wall thickness of 24 mm, what is the maximum size of a subsurface notch that can be used for a qualification block?\nASME Code Case 2235-9에 따라 두께 24mm를 검사할 때, 인정시험편에 쓸 수 있는 표면하 노치의 최대 크기는?",
+  "options": [
+   "0.143 mm high × 6.4 mm long\n높이 0.143mm × 길이 6.4mm",
+   "1.72 mm high × 6.4 mm long\n높이 1.72mm × 길이 6.4mm",
+   "3.43 mm high × 6.4 mm long\n높이 3.43mm × 길이 6.4mm",
+   "6.86 mm high × 6.4 mm long\n높이 6.86mm × 길이 6.4mm"
+  ],
+  "answer": 3,
+  "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-TOFD-P11 Rev.2, which reflects ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, and ASME Code Case 2235-9/10.\n다음 문제는 ASME Sec. Ⅴ Art. 4, ASME Sec. Ⅷ Div. 1 & 2, ASME Code Case 2235-9/10을 반영한 TOFD 절차서(HIE-NDT-TOFD-P11 Rev.2)에 관한 것이다."
+ },
+ {
+  "id": 33,
+  "level": "Level II",
+  "method": "TOFD",
+  "category": "Specific",
+  "source": "TOFDSpec-II-A-type(2014)",
+  "question": "What is NOT a recommended requirement of probes used for TOFD?\nTOFD에 사용되는 프로브의 권장 요구 사항이 아닌 것은?",
+  "options": [
+   "Matched size/frequency (and usually angle) for Tx/Rx\n송수신 탐촉자의 크기/주파수(각도)가 일치해야 한다.",
+   "Wide divergence\n넓은 빔 퍼짐",
+   "highly damped (broadband)\n댐핑이 큰 것(광대역)",
+   "Built-in electrical impedance matching circuits\n내장된 전기 임피던스 정합회로"
+  ],
+  "answer": 3,
+  "note": "원본 14번. 2단으로 짠 보기를 읽지 못해 옮길 때 빠져 있던 것을 되살렸다. 정답은 원본 답지 d 그대로다."
+ },
+ {
+  "id": 34,
+  "level": "Level II",
+  "method": "TOFD",
+  "category": "Specific",
+  "question": "Under procedure HIE-NDT-TOFD-P11, this procedure applies to full penetration welded joints of thickness :\n절차서 HIE-NDT-TOFD-P11 은 두께 얼마인 완전용입 용접부에 적용하는가?",
+  "options": [
+   "10 mm to 355 mm\n10 mm ~ 355 mm",
+   "6 mm to 100 mm\n6 mm ~ 100 mm",
+   "13 mm and over, no upper limit\n13 mm 이상, 상한 없음",
+   "25 mm to 200 mm\n25 mm ~ 200 mm"
+  ],
+  "answer": 0,
+  "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 2026-11-30 : 절차서가 HIE-NDT-TOFD-P11(Rev.2, 2012) 에서 HIE-NDT-TOFD-P11(Rev.2, 2026.08.14) 로 바뀌어 옛 판에만 있던 조항이 사라졌다. 그래서 묻는 조항을 새 절차서에 있는 것으로 갈았다. 적용 두께가 「1/2 in.(13 mm) 이상」에서 「10 ~ 355 mm」로 바뀌어 옛 답이 보기에 없어졌다. 근거 : HIE-NDT-TOFD-P11 1.1 — 두께 10 ~ 355 mm 완전용입 용접부 제품에 엔코더를 장착한 TOFD 를 수행하는 데 적용한다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
+ },
+ {
+  "id": 35,
+  "level": "Level II",
+  "method": "TOFD",
+  "category": "Specific",
+  "question": "Under procedure HIE-NDT-TOFD-P11, the minimum overlap between adjacent scans shall be :\n절차서 HIE-NDT-TOFD-P11 에서 인접한 주사 사이의 최소 중첩은 얼마인가?",
+  "options": [
+   "1/2 in. (13 mm)\n1/2 in.(13 mm)",
+   "1 in. (25 mm)\n1 in.(25 mm)",
+   "2 in. (50 mm)\n2 in.(50 mm)",
+   "No overlap is required\n중첩은 필요 없다"
+  ],
+  "answer": 1,
+  "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 2026-11-30 : 절차서가 HIE-NDT-TOFD-P11(Rev.2, 2012) 에서 HIE-NDT-TOFD-P11(Rev.2, 2026.08.14) 로 바뀌어 옛 판에만 있던 조항이 사라졌다. 그래서 묻는 조항을 새 절차서에 있는 것으로 갈았다. 「용접부 양쪽 모재를 최소 1/2 in. 까지 검사」 조항이 새 절차서에 없다. 6.7 중첩 조항으로 갈았다. 근거 : HIE-NDT-TOFD-P11 6.7 — 인접한 주사 사이의 최소 오버랩은 1 in.(25 mm) 이어야 한다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
+ },
+ {
+  "id": 36,
+  "level": "Level II",
+  "method": "TOFD",
+  "category": "Specific",
+  "question": "Under procedure HIE-NDT-TOFD-P11, the linearity of the instrument shall be within :\n절차서 HIE-NDT-TOFD-P11에 따르면 탐상기의 직선성은 전체 눈금의 몇 % 이내여야 하는가?",
+  "options": [
+   "± 1%",
+   "± 2%",
+   "± 5%",
+   "± 10%"
+  ],
+  "answer": 2,
+  "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : HIE-NDT-TOFD-P11 4.1. 표시되는 진폭 또는 시간의 정확도가 실제 전체 눈금의 ±5% 이내여야 한다. 시간이 어긋나면 깊이가 그대로 어긋난다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
+ },
+ {
+  "id": 37,
+  "level": "Level II",
+  "method": "TOFD",
+  "category": "Specific",
+  "question": "Under procedure HIE-NDT-TOFD-P11, the nominal frequency of the TOFD probes shall be between :\n절차서 HIE-NDT-TOFD-P11에 따른 TOFD 탐촉자의 공칭 주파수 범위는?",
+  "options": [
+   "0.5 MHz and 5 MHz\n0.5 MHz ~ 5 MHz",
+   "1 MHz and 10 MHz\n1 MHz ~ 10 MHz",
+   "5 MHz and 20 MHz\n5 MHz ~ 20 MHz",
+   "2 MHz and 15 MHz\n2 MHz ~ 15 MHz"
+  ],
+  "answer": 3,
+  "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : HIE-NDT-TOFD-P11 4.2 ⑦. 2~15 MHz 다. 다만 결정립 조직처럼 투과력이나 분해능 때문에 다른 주파수가 필요하면 벗어날 수 있다. 짝을 이루는 두 탐촉자는 공칭 주파수가 같아야 한다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
+ },
+ {
+  "id": 38,
+  "level": "Level II",
+  "method": "TOFD",
+  "category": "Specific",
+  "question": "Under procedure HIE-NDT-TOFD-P11, missing lines in the display shall not exceed :\n절차서 HIE-NDT-TOFD-P11 에서 화면의 누락 데이터 선은 수집할 주사선의 몇 %를 넘을 수 없는가?",
+  "options": [
+   "2% of the scan lines\n주사선의 2%",
+   "5% of the scan lines, and no adjacent lines shall be missed\n주사선의 5%, 또한 인접한 선은 누락되면 안 된다",
+   "10% of the scan lines\n주사선의 10%",
+   "20% of the scan lines\n주사선의 20%"
+  ],
+  "answer": 1,
+  "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 2026-11-30 : 절차서가 HIE-NDT-TOFD-P11(Rev.2, 2012) 에서 HIE-NDT-TOFD-P11(Rev.2, 2026.08.14) 로 바뀌어 옛 판에만 있던 조항이 사라졌다. 그래서 묻는 조항을 새 절차서에 있는 것으로 갈았다. 「물을 분당 60 cc 이상 자동 공급」 조항이 새 절차서에 없다(4.5 는 접촉매질 종류만 정한다). 6.5 누락 데이터 조항으로 갈았다. 근거 : HIE-NDT-TOFD-P11 6.5 — 누락된 데이터 선은 수집되어야 하는 주사선의 5%를 초과해서는 안 되며, 어떠한 인접한 선도 누락되어서는 안 된다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
+ },
+ {
+  "id": 39,
+  "level": "Level II",
+  "method": "TOFD",
+  "category": "Specific",
+  "question": "Under procedure HIE-NDT-TOFD-P11, the reference sensitivity is set so that the lateral wave amplitude is :\n절차서 HIE-NDT-TOFD-P11에 따르면 기준 감도는 측면파가 전체 화면 높이의 얼마가 되도록 맞추는가?",
+  "options": [
+   "20% to 40% FSH\nFSH의 20~40%",
+   "40% to 90% FSH\nFSH의 40~90%",
+   "80% to 100% FSH\nFSH의 80~100%",
+   "exactly 50% FSH\nFSH의 꼭 50%"
+  ],
+  "answer": 1,
+  "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : HIE-NDT-TOFD-P11 5.2. 측면파를 FSH 의 40~90% 로 맞추고, 잡음(풀) 수준은 FSH 의 5~10% 미만이 되게 한다. 이것이 기준 감도 설정이다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
+ },
+ {
+  "id": 40,
+  "level": "Level II",
+  "method": "TOFD",
+  "category": "Specific",
+  "question": "Under procedure HIE-NDT-TOFD-P11, the side-drilled hole response shall be higher than the grain noise by at least :\n절차서 HIE-NDT-TOFD-P11에 따르면 측면 구멍의 응답은 결정립 잡음보다 최소 얼마나 높아야 하는가?",
+  "options": [
+   "3 dB",
+   "12 dB",
+   "6 dB",
+   "20 dB"
+  ],
+  "answer": 2,
+  "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : HIE-NDT-TOFD-P11 5.3. 최소 6 dB 높아야 하며 디지털 회색조 화면에 뚜렷이 나타나야 한다. 6 dB 는 진폭으로 두 배다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
+ },
+ {
+  "id": 41,
+  "level": "Level II",
+  "method": "TOFD",
+  "category": "Specific",
+  "question": "Under procedure HIE-NDT-TOFD-P11, the side-drilled holes in the basic calibration block shall be drilled to a depth of at least :\n절차서 HIE-NDT-TOFD-P11에 따른 기본 교정용 시험편의 측면 구멍은 최소 얼마 깊이로 뚫는가?",
+  "options": [
+   "1 in. (25 mm)\n1 in.(25 mm)",
+   "4 in. (100 mm)\n4 in.(100 mm)",
+   "3 in. (75 mm)\n3 in.(75 mm)",
+   "2 in. (50 mm)\n2 in.(50 mm)"
+  ],
+  "answer": 3,
+  "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : HIE-NDT-TOFD-P11 4.6. 검사면과 주사 방향에 나란하게 최소 2 in.(50 mm) 깊이로 뚫고 리밍한다. 지름 공차는 ±1/32 in.(±0.8 mm)다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
+ },
+ {
+  "id": 42,
+  "level": "Level II",
+  "method": "TOFD",
+  "category": "Specific",
+  "question": "Under procedure HIE-NDT-TOFD-P11, when the weld is divided into zones, each zone shall have side-drilled holes at :\n절차서 HIE-NDT-TOFD-P11에 따르면 용접부를 여러 구역으로 나눌 때 각 구역의 측면 구멍은 어디에 두는가?",
+  "options": [
+   "Tz/4 and Tz3/4\nTz/4 와 Tz3/4",
+   "Tz/2 only\nTz/2 한 곳",
+   "the surface and the backwall\n표면과 저면",
+   "anywhere within the zone\n구역 안이면 어디든"
+  ],
+  "answer": 0,
+  "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : HIE-NDT-TOFD-P11 4.6. 각 구역에 Tz/4 와 Tz3/4 자리에 측면 구멍이 있어야 한다. Tz 는 그 구역의 두께다. 구역마다 구멍이 최소 두 개다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
+ },
+ {
+  "id": 43,
+  "level": "Level II",
+  "method": "TOFD",
+  "category": "Specific",
+  "question": "Under procedure HIE-NDT-TOFD-P11, for a component of nominal thickness 4 in. (100 mm) or less, the calibration block thickness shall be within :\n절차서 HIE-NDT-TOFD-P11에 따르면 공칭 두께 4 in.(100 mm) 이하인 부재의 교정용 시험편 두께 공차는?",
+  "options": [
+   "± 5% of the nominal thickness\n공칭 두께의 ±5%",
+   "± 10% of the nominal thickness\n공칭 두께의 ±10%",
+   "± 20% of the nominal thickness\n공칭 두께의 ±20%",
+   "± 1 in. (25 mm)\n±1 in.(25 mm)"
+  ],
+  "answer": 1,
+  "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : HIE-NDT-TOFD-P11 4.6.2. 4 in. 이하면 ±10% 이내, 4 in. 를 넘으면 ±0.4 in.(10 mm) 이내다. 더 두꺼운 시험편을 쓸 수도 있다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
+ },
+ {
+  "id": 44,
+  "level": "Level II",
+  "method": "TOFD",
+  "category": "Specific",
+  "question": "Under procedure HIE-NDT-TOFD-P11, the distance range calibration shall be corrected if a distance range point has moved on the sweep line by more than :\n절차서 HIE-NDT-TOFD-P11 에서 거리 범위 표시점이 스윕 눈금상에서 얼마를 넘게 움직이면 거리 범위 교정을 다시 해야 하는가?",
+  "options": [
+   "5% of the distance reading or 10% of full sweep, whichever is less\n거리 값의 5% 또는 전 범위의 10% 가운데 작은 값",
+   "2 dB of its amplitude\n진폭의 2 dB",
+   "10% of the distance reading or 5% of full sweep, whichever is greater\n거리 값의 10% 또는 전 시간축 범위의 5% 가운데 큰 값",
+   "20% of the distance reading\n거리 값의 20%"
+  ],
+  "answer": 2,
+  "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 2026-11-30 : 절차서가 HIE-NDT-TOFD-P11(Rev.2, 2012) 에서 HIE-NDT-TOFD-P11(Rev.2, 2026.08.14) 로 바뀌어 옛 판에만 있던 조항이 사라졌다. 그래서 묻는 조항을 새 절차서에 있는 것으로 갈았다. 「시험면 지름 20 in. 이하면 곡면 교정시험편」 조항이 새 절차서에 없다. 5.4.1 재교정 조항으로 갈았다. 근거 : HIE-NDT-TOFD-P11 5.4.1 — 거리 범위 표시점이 거리 범위 값의 10%를 넘게 또는 전 시간 축 범위의 5%를 넘게(이 중 큰 값) 움직였을 경우 거리 범위 교정을 수정한다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
+ },
+ {
+  "id": 45,
+  "level": "Level II",
+  "method": "TOFD",
+  "category": "Specific",
+  "question": "Under procedure HIE-NDT-TOFD-P11, the encoder shall be verified by moving it at least :\n절차서 HIE-NDT-TOFD-P11에 따르면 엔코더는 최소 얼마를 움직여 확인하는가?",
+  "options": [
+   "4 in. (100 mm)\n4 in.(100 mm)",
+   "12 in. (300 mm)\n12 in.(300 mm)",
+   "40 in. (1,000 mm)\n40 in.(1,000 mm)",
+   "20 in. (500 mm)\n20 in.(500 mm)"
+  ],
+  "answer": 3,
+  "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : HIE-NDT-TOFD-P11 5.6. 최소 20 in.(500 mm)를 움직여 표시 거리가 실제 움직인 거리의 ±1% 이내인지 확인한다. 확인 주기는 한 달을 넘기지 않는다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
+ },
+ {
+  "id": 46,
+  "level": "Level II",
+  "method": "TOFD",
+  "category": "Specific",
+  "question": "Under procedure HIE-NDT-TOFD-P11, the encoder display shall agree with the actual distance moved within :\n절차서 HIE-NDT-TOFD-P11에 따르면 엔코더가 표시하는 거리는 실제 움직인 거리와 몇 % 이내로 맞아야 하는가?",
+  "options": [
+   "± 1%",
+   "± 2%",
+   "± 5%",
+   "± 10%"
+  ],
+  "answer": 0,
+  "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : HIE-NDT-TOFD-P11 5.6. ±1% 이내다. 엔코더가 어긋나면 결함의 자리와 길이가 모두 틀어진다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
+ },
+ {
+  "id": 47,
+  "level": "Level II",
+  "method": "TOFD",
+  "category": "Specific",
+  "question": "Under procedure HIE-NDT-TOFD-P11, data acquisition shall be performed by :\n절차서 HIE-NDT-TOFD-P11에 따르면 신호 수집은 누가 하는가?",
+  "options": [
+   "any examiner regardless of level\n등급에 상관없이 아무 검사원이나",
+   "personnel certified to HIE NDT TOFD Level II or III\n(주)한국공업엔지니어링 TOFD Level Ⅱ 또는 Ⅲ 자격자",
+   "the equipment manufacturer only\n장비 제작사만",
+   "a UT Level III examiner only\nUT Level Ⅲ 자격자만"
+  ],
+  "answer": 1,
+  "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 2026-11-30 : 절차서가 HIE-NDT-TOFD-P11(Rev.2, 2012) 에서 HIE-NDT-TOFD-P11(Rev.2, 2026.08.14) 로 바뀌어 옛 판에만 있던 조항이 사라졌다. 그래서 묻는 조항을 새 절차서에 있는 것으로 갈았다. 새 절차서 3.3 은 「TOFD Level Ⅱ 또는 Ⅲ」라고 적는다. 보기 글을 그 말에 맞췄다. 근거 : HIE-NDT-TOFD-P11 3.3 — TOFD 결과는 (주)한국공업엔지니어링의 TOFD Level Ⅱ 또는 Ⅲ 에 의해 평가되어야 한다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
+ },
+ {
+  "id": 48,
+  "level": "Level II",
+  "method": "TOFD",
+  "category": "Specific",
+  "question": "Under procedure HIE-NDT-TOFD-P11, the sensitivity calibration shall be corrected if the sensitivity setting has changed by more than :\n절차서 HIE-NDT-TOFD-P11 에서 감도 설정이 얼마를 넘게 바뀌면 감도 교정을 다시 해야 하는가?",
+  "options": [
+   "5% or 1 dB of its amplitude\n진폭의 5% 또는 1 dB",
+   "20% or 2 dB of its amplitude\n진폭의 20% 또는 2 dB",
+   "10% or 6 dB of its amplitude\n진폭의 10% 또는 6 dB",
+   "50% or 12 dB of its amplitude\n진폭의 50% 또는 12 dB"
+  ],
+  "answer": 1,
+  "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 2026-11-30 : 절차서가 HIE-NDT-TOFD-P11(Rev.2, 2012) 에서 HIE-NDT-TOFD-P11(Rev.2, 2026.08.14) 로 바뀌어 옛 판에만 있던 조항이 사라졌다. 그래서 묻는 조항을 새 절차서에 있는 것으로 갈았다. 「필수변수가 범위를 벗어나면 절차서를 재인증」 조항이 새 절차서에 없다. 5.4.2 감도 재교정 조항으로 갈았다. 근거 : HIE-NDT-TOFD-P11 5.4.2 — 감도 설정이 진폭의 20% 또는 2 dB 를 넘게 바뀌었을 경우 감도 교정을 수정한다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
+ }
 ]

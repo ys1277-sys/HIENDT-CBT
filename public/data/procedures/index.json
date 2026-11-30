@@ -1,50 +1,14 @@
 {
   "_읽어보기": "tools/build-procedures.mjs 가 만든 파일입니다. 손으로 고치지 말고 절차서 hwp 를 고친 뒤 다시 돌리세요.",
   "procedures": {
-    "HIE-NDT-PAUT-P11": {
-      "title": "ULTRASONIC EXAMINATION PROCEDURE",
-      "titleKo": "초음파탐상검사 절차서",
-      "rev": "Rev.1",
-      "date": "2024. 03. 05",
-      "dept": "기술부 TECH Dep't",
-      "pages": "52",
-      "doc": "HIE-NDT-PAUT-P11.json"
-    },
     "HIE-NDT-ET-P11": {
       "title": "EDDY CURRENT EXAMINATION PROCEDURE",
       "titleKo": "와전류탐상검사 절차서",
-      "rev": "Rev.2",
-      "date": "2024.01.02",
+      "rev": "Rev.3",
+      "date": "2025.08.14",
       "dept": "기술부 TECH Dep't",
       "pages": "17",
       "doc": "HIE-NDT-ET-P11.json"
-    },
-    "HIE-NDT-ET-P99": {
-      "title": "REMOTE FIELD TESTING EXAMINATION PROCEDURE",
-      "titleKo": "원격장탐상검사 절차서",
-      "rev": "Rev.1",
-      "date": "2018.01.12",
-      "dept": "기술부 TECH Dep't",
-      "pages": "18",
-      "doc": "HIE-NDT-ET-P99.json"
-    },
-    "HIE-NDT-TOFD-U09": {
-      "title": "ULTRASONIC EXAMINATION (TOFD) PROCEDURE",
-      "titleKo": "초음파탐상검사(TOFD) 절차서",
-      "rev": "Rev.2",
-      "date": "2012. 8. 16",
-      "dept": "기술부 TECH Dep't",
-      "pages": "35",
-      "doc": "HIE-NDT-TOFD-U09.json"
-    },
-    "HIE-NDT-P11": {
-      "title": "ULTRASONIC EXAMINATION (TOFD) PROCEDURE",
-      "titleKo": "초음파탐상검사(TOFD) 절차서",
-      "rev": "Rev.2",
-      "date": "2012. 8. 16",
-      "dept": "기술부 TECH Dep't",
-      "pages": "35",
-      "doc": "HIE-NDT-TOFD-U09.json"
     },
     "HIE-NDT-MT-P11": {
       "title": "MAGNETIC PARTICLE EXAMINATION PROCEDURE",
@@ -55,6 +19,15 @@
       "pages": "19",
       "doc": "HIE-NDT-MT-P11.json"
     },
+    "HIE-NDT-PAUT-P11": {
+      "title": "ULTRASONIC EXAMINATION PROCEDURE",
+      "titleKo": "초음파탐상검사 절차서",
+      "rev": "Rev.2",
+      "date": "2026.08.14",
+      "dept": "기술부 TECH Dep't",
+      "pages": "63",
+      "doc": "HIE-NDT-PAUT-P11.json"
+    },
     "HIE-NDT-PT-P11": {
       "title": "LIQUID PENETRANT EXAMINATION PROCEDURE",
       "titleKo": "액체침투탐상검사 절차서",
@@ -64,6 +37,15 @@
       "pages": "22",
       "doc": "HIE-NDT-PT-P11.json"
     },
+    "HIE-NDT-RFT-P11": {
+      "title": "REMOTE FIELD TESTING EXAMINATION PROCEDURE",
+      "titleKo": "RFT 검사 절차서",
+      "rev": "Rev.3",
+      "date": "2026.08.14",
+      "dept": "기술부 TECH Dep't",
+      "pages": "18",
+      "doc": "HIE-NDT-RFT-P11.json"
+    },
     "HIE-NDT-RT-P11": {
       "title": "RADIOGRAPHIC EXAMINATION PROCEDURE",
       "titleKo": "방사선투과검사 절차서",
@@ -72,6 +54,24 @@
       "dept": "기술부 TECH Dep't",
       "pages": "42",
       "doc": "HIE-NDT-RT-P11.json"
+    },
+    "HIE-NDT-TOFD-P11": {
+      "title": "ULTRASONIC EXAMINATION PROCEDURE",
+      "titleKo": "초음파탐상검사 절차서",
+      "rev": "Rev.2",
+      "date": "2026. 08. 14",
+      "dept": "기술부 TECH Dep't",
+      "pages": "44",
+      "doc": "HIE-NDT-TOFD-P11.json"
+    },
+    "HIE-NDT-P11": {
+      "title": "ULTRASONIC EXAMINATION PROCEDURE",
+      "titleKo": "초음파탐상검사 절차서",
+      "rev": "Rev.2",
+      "date": "2026. 08. 14",
+      "dept": "기술부 TECH Dep't",
+      "pages": "44",
+      "doc": "HIE-NDT-TOFD-P11.json"
     },
     "HIE-NDT-UT-P11": {
       "title": "ULTRASONIC EXAMINATION PROCEDURE",

@@ -1,418 +1,419 @@
 [
-  {
-    "id": 1,
-    "level": "Level II",
-    "method": "PT",
-    "category": "Specific",
-    "source": "PTS-II(2020)(A)",
-    "question": "This procedure describes the Liquid penetrant testing for ______.\n본 절차서는 ______을 위한 침투 탐상방법을 기술한다.",
-    "options": [
-      "pressure vessel welding\n압력용기 용접",
-      "Forging\n단조품",
-      "Tubular Product\n관 제품",
-      "Casting\n주조품"
-    ],
-    "answer": 2,
-    "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-PT-N21 (Rev.1) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec Ⅲ. 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 액체침투탐상검사 절차서(HIE-NDT-PT-N21, Rev.1)에 관한 것이다."
-  },
-  {
-    "id": 2,
-    "level": "Level II",
-    "method": "PT",
-    "category": "Specific",
-    "source": "PTS-II(2020)(A)",
-    "question": "Acceptance standard shall be used ______.\n합격기준은 무엇을 따르는가?",
-    "options": [
-      "ASME Sec Ⅲ. NB 2500",
-      "ASME Sec Ⅲ. NB 5000",
-      "ASME Sec Ⅴ. Art.5",
-      "ASME Sec Ⅷ. Div.1"
-    ],
-    "answer": 0,
-    "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-PT-N21 (Rev.1) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec Ⅲ. 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 액체침투탐상검사 절차서(HIE-NDT-PT-N21, Rev.1)에 관한 것이다."
-  },
-  {
-    "id": 3,
-    "level": "Level II",
-    "method": "PT",
-    "category": "Specific",
-    "source": "PTS-II(2020)(A)",
-    "question": "Visible light at the surface of the part should be minimum ______.\n제품 표면에서 빛의 세기는 최소 ______ 이다.",
-    "options": [
-      "800 Lux",
-      "1076 Lux",
-      "1,500 Lux",
-      "2,000 Lux"
-    ],
-    "answer": 1,
-    "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-PT-N21 (Rev.1) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec Ⅲ. 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 액체침투탐상검사 절차서(HIE-NDT-PT-N21, Rev.1)에 관한 것이다."
-  },
-  {
-    "id": 4,
-    "level": "Level II",
-    "method": "PT",
-    "category": "Specific",
-    "source": "PTS-II(2020)(A)",
-    "question": "The surface to be examined and all adjacent areas within at least ______\" shall be dry and free of all scale, grease, etc.\n시험할 표면과 인접 지역은 최소 ______까지 스케일, 그리스 등이 없어야 하고, 건조되어야 한다.",
-    "options": [
-      "0 inch",
-      "1 inch",
-      "1.5 inch",
-      "2inch"
-    ],
-    "answer": 1,
-    "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-PT-N21 (Rev.1) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec Ⅲ. 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 액체침투탐상검사 절차서(HIE-NDT-PT-N21, Rev.1)에 관한 것이다."
-  },
-  {
-    "id": 5,
-    "level": "Level II",
-    "method": "PT",
-    "category": "Specific",
-    "source": "PTS-II(2020)(A)",
-    "question": "The minimum penetration time shall be ______ for temperature range 10～50℃\n온도 범위 10~50℃일 때 최소 침투시간은?",
-    "options": [
-      "1 min\n1분",
-      "5 min\n5분",
-      "10 min\n10분",
-      "20 min\n20분"
-    ],
-    "answer": 2,
-    "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-PT-N21 (Rev.1) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec Ⅲ. 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 액체침투탐상검사 절차서(HIE-NDT-PT-N21, Rev.1)에 관한 것이다."
-  },
-  {
-    "id": 6,
-    "level": "Level II",
-    "method": "PT",
-    "category": "Specific",
-    "source": "PTS-II(2020)(A)",
-    "question": "The following rounded indications are in the weld ; (3ea) 1/16in. indications ; (3ea) 7/64in. indications and (4ea) 1/8in. indications. All are separated by 1/16in. from each other. Is the weld acceptable?\n용접부에 원형 지시가 다음과 같이 나타났다. 1/16인치 3개, 7/64인치 3개, 1/8인치 4개의 지시가 서로 1/16인치 떨어져 있다. 이 용접부는 합격인가?",
-    "options": [
-      "Accept\n합격",
-      "Reject\n불합격",
-      "It shall be ground out and re-examined without evaluation\n평가하지 않고 연마해 없앤 뒤 재검사한다",
-      "A single indication is not evaluated\n지시가 하나뿐이면 평가하지 않는다"
-    ],
-    "answer": 1,
-    "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-PT-N21 (Rev.1) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec Ⅲ. 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 액체침투탐상검사 절차서(HIE-NDT-PT-N21, Rev.1)에 관한 것이다.",
-    "note": "원본 시험지에 보기가 2개(합격·불합격)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
-  },
-  {
-    "id": 7,
-    "level": "Level II",
-    "method": "PT",
-    "category": "Specific",
-    "source": "PTS-II(2020)(A)",
-    "question": "A length 1/8in.(3mm) rounded indication is; This indication acceptable?\n길이 1/8인치(3mm)의 원형 지시는? 이 지시는 합격인가?",
-    "options": [
-      "Accept\n합격",
-      "Reject\n불합격",
-      "The indication shall be recorded but not evaluated\n지시를 기록만 하고 평가하지는 않는다",
-      "It shall be re-examined by another method before judging\n판정하기 전에 다른 검사법으로 재검사해야 한다"
-    ],
-    "answer": 0,
-    "groupNote": "* The following questions refer to ASME Code Sec.I\n다음 문제는 ASME Sec. I 에 관한 것이다.",
-    "note": "원본 시험지에 보기가 2개(합격·불합격)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
-  },
-  {
-    "id": 8,
-    "level": "Level II",
-    "method": "PT",
-    "category": "Specific",
-    "source": "PTS-II(2020)(A)",
-    "question": "In Fig. 1, A is acceptable.(Ref. : Sect.Ⅲ subsect.NB)\n그림 1에서 결함 A는 합격이다",
-    "options": [
-      "True\n맞다",
-      "False\n틀리다",
-      "It depends on the edition of the referencing code\n적용 규격의 판(edition)에 따라 달라진다",
-      "It depends on the surface condition of the part\n부재의 표면 상태에 따라 달라진다"
-    ],
-    "answer": 1,
-    "image": "PT_SPECIFIC_Q8_FIG1.svg",
-    "note": "보기 2번에 그림 속 글자가 딸려 들어와 있던 것을 덜어냈다 (2026-08-27)\n원본 시험지에 보기가 2개(참·거짓)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
-  },
-  {
-    "id": 9,
-    "level": "Level II",
-    "method": "PT",
-    "category": "Specific",
-    "source": "PTS-II(2020)(A)",
-    "question": "Which of the following discontinuities could be classified as a servicing discontinuity?\n다음의 불연속 중에서 가동 중의 결함으로 분류할 수 있는 것은?",
-    "options": [
-      "Fatigue crack\n피로균열",
-      "Porosity\n기공",
-      "Machining tear\n기계가공 터짐",
-      "Lap\n랩"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 10,
-    "level": "Level II",
-    "method": "PT",
-    "category": "Specific",
-    "source": "PTS-II(2020)(A)",
-    "question": "For precleaning, this procedure states ;\n전처리에 대해 설명한 것이다. 맞는 것은?",
-    "options": [
-      "acetone shall be used\n아세톤이 사용돼야 한다.",
-      "1 in. adjacent to the area to be examined, shall be clean\n시험 부위 둘레 1인치를 전처리해야 한다.",
-      "1/2 inch, adjacent to the area to be examined, shall be clean.\n시험 부위 둘레 1/2인치를 전처리해야 한다.",
-      "a light coating of oil on the test surface, that is compatible with the penetrant, is acceptable\n표면상의 얇은 오일코팅은 허용된다."
-    ],
-    "answer": 1
-  },
-  {
-    "id": 11,
-    "level": "Level II",
-    "method": "PT",
-    "category": "Specific",
-    "source": "PTS-II(2020)(A)",
-    "question": "A minimum period of time shall be established to ensure that the cleaning solution has evaporated prior to application of the penetrant. What is the minimum time for drying time of solvent cleaning?\n침투액을 적용하기 전에 세척액이 증발했음을 확인할 수 있도록 최소 건조시간을 정해야 한다. 솔벤트 세척의 건조시간은 최소 얼마인가?",
-    "options": [
-      "Not required\n요구되지 않음",
-      "10 sec\n10초",
-      "30 sec\n30초",
-      "60 sec\n60초"
-    ],
-    "answer": 3,
-    "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-PT-P11 (Rev.2) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME Code Section Ⅷ, 2021 Edition.\n다음 문제는 ASME 규격 Sec.Ⅷ(2021 Edition)에 따른 압력용기 제작의 침투탐상시험 절차서(HIE-NDT-PT-P11, Rev.2)에 관한 것이다.",
-    "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-PT-P11 Rev.1 에서 Rev.2 로 맞췄다. CBT 에 실린 HIE-NDT-PT-P11 가 Rev.2 인데 지문만 Rev.1 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1"
-  },
-  {
-    "id": 12,
-    "level": "Level II",
-    "method": "PT",
-    "category": "Specific",
-    "source": "PTS-II(2020)(A)",
-    "question": "What is the minimum and maximum time permitted for development prior to making your final interpretation of the examination results?\n검사 결과를 판정하기 전에 두는 현상시간은 최소 얼마에서 최대 얼마인가?",
-    "options": [
-      "10-30 min",
-      "7-30 min",
-      "10-60 min",
-      "5-20 min"
-    ],
-    "answer": 2,
-    "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-PT-P11 (Rev.2) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME Code Section Ⅷ, 2021 Edition.\n다음 문제는 ASME 규격 Sec.Ⅷ(2021 Edition)에 따른 압력용기 제작의 침투탐상시험 절차서(HIE-NDT-PT-P11, Rev.2)에 관한 것이다.",
-    "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-PT-P11 Rev.1 에서 Rev.2 로 맞췄다. CBT 에 실린 HIE-NDT-PT-P11 가 Rev.2 인데 지문만 Rev.1 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1"
-  },
-  {
-    "id": 13,
-    "level": "Level II",
-    "method": "PT",
-    "category": "Specific",
-    "source": "PTS-II(2020)(A)",
-    "question": "A 18mm linear indication was found during inspection of a 50mm thick casting. What is the pass/fail decision?\n50mm 두께의 주조품 검사 시 선형 결함(Linear Indication) 18mm가 발견되었다. 합격인가 불합격인가?",
-    "options": [
-      "Accept\n합격",
-      "Reject\n불합격",
-      "It can be judged only after stress-relief heat treatment\n응력제거 열처리를 한 뒤에만 판정할 수 있다",
-      "Adjacent indications shall be merged and re-measured first\n인접한 지시를 하나로 합쳐 다시 재야 한다"
-    ],
-    "answer": 1,
-    "groupNote": "* The following questions refer to ASME B16.34\nASME B16.34에 따라 물음에 답하시오.",
-    "note": "원본 시험지에 보기가 2개(합격·불합격)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
-  },
-  {
-    "id": 14,
-    "level": "Level II",
-    "method": "PT",
-    "category": "Specific",
-    "source": "PTS-II(2020)(A)",
-    "question": "A 15mm linear indication was found during inspection of a 30mm thick forging. What is the pass/fail decision?\n30mm 두께의 단조품을 검사하다 15mm 선형 지시(Linear Indication)를 찾았다. 합격인가 불합격인가?",
-    "options": [
-      "Accept\n합격",
-      "Reject\n불합격",
-      "It shall be evaluated as a linear indication regardless of its shape\n모양과 상관없이 선형 지시로 평가한다",
-      "A single indication is not evaluated\n지시가 하나뿐이면 평가하지 않는다"
-    ],
-    "answer": 1,
-    "groupNote": "* The following questions refer to ASME B16.34\nASME B16.34에 따라 물음에 답하시오.",
-    "note": "원본 시험지에 보기가 2개(합격·불합격)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
-  },
-  {
-    "id": 15,
-    "level": "Level II",
-    "method": "PT",
-    "category": "Specific",
-    "source": "PTS-II(2020)(A)",
-    "question": "A 2in. thick. weld with 2mm outside reinforcement is to be examined by liquid penetrant method in accordance with ASME Sec. Ⅲ. NB-5000, which of the following is acceptable indication?\n두께가 2인치이고 2mm의 바깥쪽 용접덧살이 있는 용접부를 ASME Sec. Ⅲ NB-5000 에 따라 침투탐상검사법으로 검사할 때, 다음 중 합격 가능한 지시는 어떤 것인가?",
-    "options": [
-      "1/32in. long - crack.\n길이 1/32인치 — 균열",
-      "1/4in. dimension - rounded indication.\n치수 1/4인치 — 원형 지시",
-      "2/16in. dimension - four rounded indications in a line separated by 1/16in.\n치수 2/16인치 — 1/16인치 간격으로 일렬인 원형 지시 4개",
-      "1/32in. dimension - ten rounded indications in a line separated by 1/16in.\n치수 1/32인치 — 1/16인치 간격으로 일렬인 원형 지시 10개"
-    ],
-    "answer": 3
-  },
-  {
-    "id": 16,
-    "level": "Level II",
-    "method": "PT",
-    "category": "Specific",
-    "source": "PTS-II(2020)(A)",
-    "question": "Which of the following types of discontinuities would not be detectable by liquid penetrant examination?\n다음 중 침투탐상검사로 검출해 낼 수 없는 불연속의 종류는?",
-    "options": [
-      "Forging lap\n단조겹침",
-      "Seam\n심",
-      "Surface crack\n표면균열",
-      "Subsurface porosity\n표면하 기공"
-    ],
-    "answer": 3
-  },
-  {
-    "id": 17,
-    "level": "Level II",
-    "method": "PT",
-    "category": "Specific",
-    "source": "PTS-II(2020)(A)",
-    "question": "Black light with a proper functioning filter in place used for fluorescent penetrant inspection can cause permanent damage to :\n형광침투탐상검사에 사용되는 알맞은 기능의 필터가 부착된 자외선등(black light)이 야기할 수 있는 손상은 다음 중 어느 것인가?",
-    "options": [
-      "human tissues\n조직 손상",
-      "human eyes\n눈의 손상",
-      "human blood cells\n혈구의 손상",
-      "none of the above\n해당 없음"
-    ],
-    "answer": 1
-  },
-  {
-    "id": 18,
-    "level": "Level II",
-    "method": "PT",
-    "category": "Specific",
-    "source": "PTS-II(2020)(A)",
-    "question": "The surface of the quality grade PSL2 is inspected by PT. A round indication of 1/4in.(6mm) appeared. Is it acceptable?\n품질등급 PSL2 제품의 표면을 PT 검사할 때 1/4인치(6mm) 원형 지시가 나타났다. 합격인가?",
-    "options": [
-      "Accept\n합격",
-      "Reject\n불합격",
-      "The edition of the referencing code must be known to judge it\n적용 규격의 판(edition)을 알아야 판정할 수 있다",
-      "It shall be re-examined by another method before judging\n판정하기 전에 다른 검사법으로 재검사해야 한다"
-    ],
-    "answer": 1,
-    "groupNote": "* Refer to HIE-NDT-PT-P6A(SKB) written in accordance with API 6A and answer question.\n(API 6A에 따라 작성된 HIE-NDT-PT-P6A(SKB)를 참고하여 물음에 답하시오.)",
-    "note": "원본 시험지에 보기가 2개(합격·불합격)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
-  },
-  {
-    "id": 19,
-    "level": "Level II",
-    "method": "PT",
-    "category": "Specific",
-    "source": "PTS-II(2020)(A)",
-    "question": "When inspecting quality grade PSL2 products with a weld depth of 3/4 in.(19 mm) by PT, a round indication of 1/4in.(6mm) appeared. Is it acceptable?\n용접부 깊이가 3/4인치(19mm)인 품질등급 PSL2 제품을 PT 검사할 때 1/4인치(6mm) 원형 지시가 나타났다. 합격인가?",
-    "options": [
-      "Accept\n합격",
-      "Reject\n불합격",
-      "It can be judged only after the surface is prepared again\n표면을 다시 처리한 뒤에만 판정할 수 있다",
-      "Acceptance is decided by the examined area, not by the indication\n지시가 아니라 검사한 면적으로 합부를 정한다"
-    ],
-    "answer": 1,
-    "groupNote": "* Refer to HIE-NDT-PT-P6A(SKB) written in accordance with API 6A and answer question.\n(API 6A에 따라 작성된 HIE-NDT-PT-P6A(SKB)를 참고하여 물음에 답하시오.)",
-    "note": "원본 시험지에 보기가 2개(합격·불합격)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
-  },
-  {
-    "id": 21,
-    "level": "Level II",
-    "method": "PT",
-    "category": "Specific",
-    "source": "보류분 객관식화",
-    "question": "Only 5/32\" rounded indication was found on forgings of which thickness is 1\". Is it acceptable? (Ref. : Sec.Ⅲ subsec. NB)\n1인치 두께의 단조물에서 5/32인치의 원형 지시가 발견되었다. 이것은 합격인가?",
-    "options": [
-      "Accept\n합격",
-      "Reject\n불합격",
-      "Adjacent indications shall be merged and re-measured first\n인접한 지시를 하나로 합쳐 다시 재야 한다",
-      "Judgment is deferred until the next scheduled examination\n다음 정기검사 때까지 판정을 미룬다"
-    ],
-    "answer": 0,
-    "note": "원본 시험지에 보기가 2개(합격·불합격)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
-  },
-  {
-    "id": 22,
-    "level": "Level II",
-    "method": "PT",
-    "category": "Specific",
-    "source": "보류분 객관식화",
-    "question": "When doing liquid penetrant examination on weld edge preparation, 3/4\" laminar type discontinuities are found. Is this acceptable? (Ref. : Sec.Ⅲ subsec. NB)\n용접 개선 부위에 침투탐상검사를 하여 3/4인치의 라미나 형태 불연속이 발견되었다. 합격인가?",
-    "options": [
-      "Accept\n합격",
-      "Reject\n불합격",
-      "Judgment is deferred until the next scheduled examination\n다음 정기검사 때까지 판정을 미룬다",
-      "A single indication is not evaluated\n지시가 하나뿐이면 평가하지 않는다"
-    ],
-    "answer": 0,
-    "note": "원본 시험지에 보기가 2개(합격·불합격)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
-  },
-  {
-    "id": 23,
-    "level": "Level II",
-    "method": "PT",
-    "category": "Specific",
-    "source": "보류분 객관식화",
-    "question": "Surface preparation before liquid penetrant examination : shot or sand blasting can be used.\n침투탐상검사 전 표면처리로 숏 또는 샌드 블라스팅을 사용할 수 있다.",
-    "options": [
-      "True\n맞다",
-      "False\n틀리다",
-      "True only if the referencing code section permits it\n적용 규격이 허용할 때만 맞다",
-      "It depends on the edition of the referencing code\n적용 규격의 판(edition)에 따라 달라진다"
-    ],
-    "answer": 1,
-    "note": "원본 시험지에 보기가 2개(참·거짓)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
-  },
-  {
-    "id": 24,
-    "level": "Level II",
-    "method": "PT",
-    "category": "Specific",
-    "source": "보류분 객관식화",
-    "question": "How is the penetrant applied?\n침투액의 적용 방법은?",
-    "options": [
-      "Brushing, spraying or dipping\n솔질, 분무 또는 침적",
-      "Brushing only\n솔질만",
-      "Spraying only\n분무만",
-      "Wiping with cloth only\n천으로 닦기만"
-    ],
-    "answer": 0,
-    "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-PT-P11 (Rev.2) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME Code Section Ⅷ, 2023 Edition.\n다음 문제는 ASME 규격 Sec.Ⅷ(2023 Edition)에 따른 압력용기 제작의 침투탐상시험 절차서(HIE-NDT-PT-P11, Rev.2)에 관한 것이다."
-  },
-  {
-    "id": 25,
-    "level": "Level II",
-    "method": "PT",
-    "category": "Specific",
-    "question": "What is the minimum lighting on the part surface when PT is conducted under white light?\n백색광 아래에서 침투탐상을 수행할 때 시험면의 최소 조도는?",
-    "options": [
-      "350 Lux",
-      "1,076 Lux",
-      "200 Lux",
-      "150 Lux"
-    ],
-    "answer": 1
-  },
-  {
-    "id": 26,
-    "level": "Level II",
-    "method": "PT",
-    "category": "Specific",
-    "question": "A 5/16 in. rounded indication was found on a weld. Is this acceptable? (Ref.: ASME Sec. Ⅷ Div. 2)\n용접부에서 5/16인치 원형 지시가 발견되었다. 합격인가? (ASME Sec. Ⅷ Div. 2 기준)",
-    "options": [
-      "Acceptable\n합격",
-      "Unacceptable\n불합격",
-      "The orientation of the indication must be known to judge it\n지시의 방향을 알아야 판정할 수 있다",
-      "Acceptance is decided by the examined area, not by the indication\n지시가 아니라 검사한 면적으로 합부를 정한다"
-    ],
-    "answer": 1,
-    "note": "원본 시험지에 보기가 2개(합격·불합격)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
-  },
-  {
-    "id": 27,
-    "level": "Level II",
-    "method": "PT",
-    "category": "Specific",
-    "question": "When using solvent removable penetrants, flushing the surface with solvent to remove excess penetrant is prohibited. Why?\n용제제거성 침투액을 쓸 때 잉여 침투액 제거를 위해 표면에 용제를 뿌려 씻어내는 것이 금지되는 이유는?",
-    "options": [
-      "It washes the penetrant out of the discontinuities, so indications are lost\n불연속 안의 침투액까지 씻겨나가 지시가 사라지기 때문",
-      "It leaves a residue that fluoresces under black light\n자외선등 아래에서 형광을 내는 잔류물이 남기 때문",
-      "The solvent evaporates too slowly to allow development\n용제가 너무 늦게 증발해 현상이 되지 않기 때문",
-      "It raises the surface temperature above the allowable range\n표면 온도를 허용 범위 위로 올리기 때문"
-    ],
-    "answer": 0,
-    "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-PT-P11 (Rev.2) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME Code Section Ⅷ, 2023 Edition.\n다음 문제는 ASME 규격 Sec.Ⅷ(2023 Edition)에 따른 압력용기 제작의 침투탐상시험 절차서(HIE-NDT-PT-P11, Rev.2)에 관한 것이다."
-  }
+ {
+  "id": 1,
+  "level": "Level II",
+  "method": "PT",
+  "category": "Specific",
+  "source": "PTS-II(2020)(A)",
+  "question": "This procedure describes the Liquid penetrant testing for ______.\n본 절차서는 ______을 위한 침투 탐상방법을 기술한다.",
+  "options": [
+   "pressure vessel welding\n압력용기 용접",
+   "Forging\n단조품",
+   "Tubular Product\n관 제품",
+   "Casting\n주조품"
+  ],
+  "answer": 2,
+  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-PT-N21 (Rev.1) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec Ⅲ. 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 액체침투탐상검사 절차서(HIE-NDT-PT-N21, Rev.1)에 관한 것이다."
+ },
+ {
+  "id": 2,
+  "level": "Level II",
+  "method": "PT",
+  "category": "Specific",
+  "source": "PTS-II(2020)(A)",
+  "question": "Acceptance standard shall be used ______.\n합격기준은 무엇을 따르는가?",
+  "options": [
+   "ASME Sec Ⅲ. NB 2500",
+   "ASME Sec Ⅲ. NB 5000",
+   "ASME Sec Ⅴ. Art.5",
+   "ASME Sec Ⅷ. Div.1"
+  ],
+  "answer": 0,
+  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-PT-N21 (Rev.1) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec Ⅲ. 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 액체침투탐상검사 절차서(HIE-NDT-PT-N21, Rev.1)에 관한 것이다."
+ },
+ {
+  "id": 3,
+  "level": "Level II",
+  "method": "PT",
+  "category": "Specific",
+  "source": "PTS-II(2020)(A)",
+  "question": "Visible light at the surface of the part should be minimum ______.\n제품 표면에서 빛의 세기는 최소 ______ 이다.",
+  "options": [
+   "800 Lux",
+   "1076 Lux",
+   "1,500 Lux",
+   "2,000 Lux"
+  ],
+  "answer": 1,
+  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-PT-N21 (Rev.1) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec Ⅲ. 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 액체침투탐상검사 절차서(HIE-NDT-PT-N21, Rev.1)에 관한 것이다."
+ },
+ {
+  "id": 4,
+  "level": "Level II",
+  "method": "PT",
+  "category": "Specific",
+  "source": "PTS-II(2020)(A)",
+  "question": "The surface to be examined and all adjacent areas within at least ______\" shall be dry and free of all scale, grease, etc.\n시험할 표면과 인접 지역은 최소 ______까지 스케일, 그리스 등이 없어야 하고, 건조되어야 한다.",
+  "options": [
+   "0 inch",
+   "1 inch",
+   "1.5 inch",
+   "2inch"
+  ],
+  "answer": 1,
+  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-PT-N21 (Rev.1) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec Ⅲ. 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 액체침투탐상검사 절차서(HIE-NDT-PT-N21, Rev.1)에 관한 것이다."
+ },
+ {
+  "id": 5,
+  "level": "Level II",
+  "method": "PT",
+  "category": "Specific",
+  "source": "PTS-II(2020)(A)",
+  "question": "The minimum penetration time shall be ______ for temperature range 10～50℃\n온도 범위 10~50℃일 때 최소 침투시간은?",
+  "options": [
+   "1 min\n1분",
+   "5 min\n5분",
+   "10 min\n10분",
+   "20 min\n20분"
+  ],
+  "answer": 2,
+  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-PT-N21 (Rev.1) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec Ⅲ. 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 액체침투탐상검사 절차서(HIE-NDT-PT-N21, Rev.1)에 관한 것이다."
+ },
+ {
+  "id": 6,
+  "level": "Level II",
+  "method": "PT",
+  "category": "Specific",
+  "source": "PTS-II(2020)(A)",
+  "question": "The following rounded indications are in the weld ; (3ea) 1/16in. indications ; (3ea) 7/64in. indications and (4ea) 1/8in. indications. All are separated by 1/16in. from each other. Is the weld acceptable?\n용접부에 원형 지시가 다음과 같이 나타났다. 1/16인치 3개, 7/64인치 3개, 1/8인치 4개의 지시가 서로 1/16인치 떨어져 있다. 이 용접부는 합격인가?",
+  "options": [
+   "Accept\n합격",
+   "Reject\n불합격",
+   "It shall be ground out and re-examined without evaluation\n평가하지 않고 연마해 없앤 뒤 재검사한다",
+   "A single indication is not evaluated\n지시가 하나뿐이면 평가하지 않는다"
+  ],
+  "answer": 1,
+  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-PT-N21 (Rev.1) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec Ⅲ. 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 액체침투탐상검사 절차서(HIE-NDT-PT-N21, Rev.1)에 관한 것이다.",
+  "note": "원본 시험지에 보기가 2개(합격·불합격)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
+ },
+ {
+  "id": 7,
+  "level": "Level II",
+  "method": "PT",
+  "category": "Specific",
+  "source": "PTS-II(2020)(A)",
+  "question": "A length 1/8in.(3mm) rounded indication is; This indication acceptable?\n길이 1/8인치(3mm)의 원형 지시는? 이 지시는 합격인가?",
+  "options": [
+   "Accept\n합격",
+   "Reject\n불합격",
+   "The indication shall be recorded but not evaluated\n지시를 기록만 하고 평가하지는 않는다",
+   "It shall be re-examined by another method before judging\n판정하기 전에 다른 검사법으로 재검사해야 한다"
+  ],
+  "answer": 0,
+  "groupNote": "* The following questions refer to ASME Code Sec.I\n다음 문제는 ASME Sec. I 에 관한 것이다.",
+  "note": "원본 시험지에 보기가 2개(합격·불합격)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
+ },
+ {
+  "id": 8,
+  "level": "Level II",
+  "method": "PT",
+  "category": "Specific",
+  "source": "PTS-II(2020)(A)",
+  "question": "In Fig. 1, A is acceptable.(Ref. : Sect.Ⅲ subsect.NB)\n그림 1에서 결함 A는 합격이다",
+  "options": [
+   "True\n맞다",
+   "False\n틀리다",
+   "It depends on the edition of the referencing code\n적용 규격의 판(edition)에 따라 달라진다",
+   "It depends on the surface condition of the part\n부재의 표면 상태에 따라 달라진다"
+  ],
+  "answer": 1,
+  "image": "PT_SPECIFIC_Q8_FIG1.svg",
+  "note": "보기 2번에 그림 속 글자가 딸려 들어와 있던 것을 덜어냈다 (2026-08-27)\n원본 시험지에 보기가 2개(참·거짓)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
+ },
+ {
+  "id": 9,
+  "level": "Level II",
+  "method": "PT",
+  "category": "Specific",
+  "source": "PTS-II(2020)(A)",
+  "question": "Which of the following discontinuities could be classified as a servicing discontinuity?\n다음의 불연속 중에서 가동 중의 결함으로 분류할 수 있는 것은?",
+  "options": [
+   "Fatigue crack\n피로균열",
+   "Porosity\n기공",
+   "Machining tear\n기계가공 터짐",
+   "Lap\n랩"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 10,
+  "level": "Level II",
+  "method": "PT",
+  "category": "Specific",
+  "source": "PTS-II(2020)(A)",
+  "question": "For precleaning, this procedure states ;\n전처리에 대해 설명한 것이다. 맞는 것은?",
+  "options": [
+   "acetone shall be used\n아세톤이 사용돼야 한다.",
+   "1 in. adjacent to the area to be examined, shall be clean\n시험 부위 둘레 1인치를 전처리해야 한다.",
+   "1/2 inch, adjacent to the area to be examined, shall be clean.\n시험 부위 둘레 1/2인치를 전처리해야 한다.",
+   "a light coating of oil on the test surface, that is compatible with the penetrant, is acceptable\n표면상의 얇은 오일코팅은 허용된다."
+  ],
+  "answer": 1
+ },
+ {
+  "id": 11,
+  "level": "Level II",
+  "method": "PT",
+  "category": "Specific",
+  "source": "PTS-II(2020)(A)",
+  "question": "A minimum period of time shall be established to ensure that the cleaning solution has evaporated prior to application of the penetrant. What is the minimum time for drying time of solvent cleaning?\n침투액을 적용하기 전에 세척액이 증발했음을 확인할 수 있도록 최소 건조시간을 정해야 한다. 솔벤트 세척의 건조시간은 최소 얼마인가?",
+  "options": [
+   "Not required\n요구되지 않음",
+   "10 sec\n10초",
+   "30 sec\n30초",
+   "60 sec\n60초"
+  ],
+  "answer": 3,
+  "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-PT-P11 (Rev.3) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME Code Section Ⅷ, 2021 Edition.\n다음 문제는 ASME 규격 Sec.Ⅷ(2021 Edition)에 따른 압력용기 제작의 침투탐상시험 절차서(HIE-NDT-PT-P11, Rev.3)에 관한 것이다.",
+  "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-PT-P11 Rev.1 에서 Rev.2 로 맞췄다. CBT 에 실린 HIE-NDT-PT-P11 가 Rev.2 인데 지문만 Rev.1 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1"
+ },
+ {
+  "id": 12,
+  "level": "Level II",
+  "method": "PT",
+  "category": "Specific",
+  "source": "PTS-II(2020)(A)",
+  "question": "What is the minimum and maximum time permitted for development prior to making your final interpretation of the examination results?\n검사 결과를 판정하기 전에 두는 현상시간은 최소 얼마에서 최대 얼마인가?",
+  "options": [
+   "10-30 min",
+   "7-30 min",
+   "10-60 min",
+   "5-20 min"
+  ],
+  "answer": 2,
+  "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-PT-P11 (Rev.3) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME Code Section Ⅷ, 2021 Edition.\n다음 문제는 ASME 규격 Sec.Ⅷ(2021 Edition)에 따른 압력용기 제작의 침투탐상시험 절차서(HIE-NDT-PT-P11, Rev.3)에 관한 것이다.",
+  "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-PT-P11 Rev.1 에서 Rev.2 로 맞췄다. CBT 에 실린 HIE-NDT-PT-P11 가 Rev.2 인데 지문만 Rev.1 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1"
+ },
+ {
+  "id": 13,
+  "level": "Level II",
+  "method": "PT",
+  "category": "Specific",
+  "source": "PTS-II(2020)(A)",
+  "question": "A 18mm linear indication was found during inspection of a 50mm thick casting. What is the pass/fail decision?\n50mm 두께의 주조품 검사 시 선형 결함(Linear Indication) 18mm가 발견되었다. 합격인가 불합격인가?",
+  "options": [
+   "Accept\n합격",
+   "Reject\n불합격",
+   "It can be judged only after stress-relief heat treatment\n응력제거 열처리를 한 뒤에만 판정할 수 있다",
+   "Adjacent indications shall be merged and re-measured first\n인접한 지시를 하나로 합쳐 다시 재야 한다"
+  ],
+  "answer": 1,
+  "groupNote": "* The following questions refer to ASME B16.34\nASME B16.34에 따라 물음에 답하시오.",
+  "note": "원본 시험지에 보기가 2개(합격·불합격)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
+ },
+ {
+  "id": 14,
+  "level": "Level II",
+  "method": "PT",
+  "category": "Specific",
+  "source": "PTS-II(2020)(A)",
+  "question": "A 15mm linear indication was found during inspection of a 30mm thick forging. What is the pass/fail decision?\n30mm 두께의 단조품을 검사하다 15mm 선형 지시(Linear Indication)를 찾았다. 합격인가 불합격인가?",
+  "options": [
+   "Accept\n합격",
+   "Reject\n불합격",
+   "It shall be evaluated as a linear indication regardless of its shape\n모양과 상관없이 선형 지시로 평가한다",
+   "A single indication is not evaluated\n지시가 하나뿐이면 평가하지 않는다"
+  ],
+  "answer": 1,
+  "groupNote": "* The following questions refer to ASME B16.34\nASME B16.34에 따라 물음에 답하시오.",
+  "note": "원본 시험지에 보기가 2개(합격·불합격)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
+ },
+ {
+  "id": 15,
+  "level": "Level II",
+  "method": "PT",
+  "category": "Specific",
+  "source": "PTS-II(2020)(A)",
+  "question": "A 2in. thick. weld with 2mm outside reinforcement is to be examined by liquid penetrant method in accordance with ASME Sec. Ⅲ. NB-5000, which of the following is acceptable indication?\n두께가 2인치이고 2mm의 바깥쪽 용접덧살이 있는 용접부를 ASME Sec. Ⅲ NB-5000 에 따라 침투탐상검사법으로 검사할 때, 다음 중 합격 가능한 지시는 어떤 것인가?",
+  "options": [
+   "1/32in. long - crack.\n길이 1/32인치 — 균열",
+   "1/4in. dimension - rounded indication.\n치수 1/4인치 — 원형 지시",
+   "2/16in. dimension - four rounded indications in a line separated by 1/16in.\n치수 2/16인치 — 1/16인치 간격으로 일렬인 원형 지시 4개",
+   "1/32in. dimension - ten rounded indications in a line separated by 1/16in.\n치수 1/32인치 — 1/16인치 간격으로 일렬인 원형 지시 10개"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 16,
+  "level": "Level II",
+  "method": "PT",
+  "category": "Specific",
+  "source": "PTS-II(2020)(A)",
+  "question": "Which of the following types of discontinuities would not be detectable by liquid penetrant examination?\n다음 중 침투탐상검사로 검출해 낼 수 없는 불연속의 종류는?",
+  "options": [
+   "Forging lap\n단조겹침",
+   "Seam\n심",
+   "Surface crack\n표면균열",
+   "Subsurface porosity\n표면하 기공"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 17,
+  "level": "Level II",
+  "method": "PT",
+  "category": "Specific",
+  "source": "PTS-II(2020)(A)",
+  "question": "Black light with a proper functioning filter in place used for fluorescent penetrant inspection can cause permanent damage to :\n형광침투탐상검사에 사용되는 알맞은 기능의 필터가 부착된 자외선등(black light)이 야기할 수 있는 손상은 다음 중 어느 것인가?",
+  "options": [
+   "human tissues\n조직 손상",
+   "human eyes\n눈의 손상",
+   "human blood cells\n혈구의 손상",
+   "none of the above\n해당 없음"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 18,
+  "level": "Level II",
+  "method": "PT",
+  "category": "Specific",
+  "source": "PTS-II(2020)(A)",
+  "question": "The surface of the quality grade PSL2 is inspected by PT. A round indication of 1/4in.(6mm) appeared. Is it acceptable?\n품질등급 PSL2 제품의 표면을 PT 검사할 때 1/4인치(6mm) 원형 지시가 나타났다. 합격인가?",
+  "options": [
+   "Accept\n합격",
+   "Reject\n불합격",
+   "The edition of the referencing code must be known to judge it\n적용 규격의 판(edition)을 알아야 판정할 수 있다",
+   "It shall be re-examined by another method before judging\n판정하기 전에 다른 검사법으로 재검사해야 한다"
+  ],
+  "answer": 1,
+  "groupNote": "* Refer to HIE-NDT-PT-P6A(SKB) written in accordance with API 6A and answer question.\n(API 6A에 따라 작성된 HIE-NDT-PT-P6A(SKB)를 참고하여 물음에 답하시오.)",
+  "note": "원본 시험지에 보기가 2개(합격·불합격)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
+ },
+ {
+  "id": 19,
+  "level": "Level II",
+  "method": "PT",
+  "category": "Specific",
+  "source": "PTS-II(2020)(A)",
+  "question": "When inspecting quality grade PSL2 products with a weld depth of 3/4 in.(19 mm) by PT, a round indication of 1/4in.(6mm) appeared. Is it acceptable?\n용접부 깊이가 3/4인치(19mm)인 품질등급 PSL2 제품을 PT 검사할 때 1/4인치(6mm) 원형 지시가 나타났다. 합격인가?",
+  "options": [
+   "Accept\n합격",
+   "Reject\n불합격",
+   "It can be judged only after the surface is prepared again\n표면을 다시 처리한 뒤에만 판정할 수 있다",
+   "Acceptance is decided by the examined area, not by the indication\n지시가 아니라 검사한 면적으로 합부를 정한다"
+  ],
+  "answer": 1,
+  "groupNote": "* Refer to HIE-NDT-PT-P6A(SKB) written in accordance with API 6A and answer question.\n(API 6A에 따라 작성된 HIE-NDT-PT-P6A(SKB)를 참고하여 물음에 답하시오.)",
+  "note": "원본 시험지에 보기가 2개(합격·불합격)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
+ },
+ {
+  "id": 21,
+  "level": "Level II",
+  "method": "PT",
+  "category": "Specific",
+  "source": "보류분 객관식화",
+  "question": "Only 5/32\" rounded indication was found on forgings of which thickness is 1\". Is it acceptable? (Ref. : Sec.Ⅲ subsec. NB)\n1인치 두께의 단조물에서 5/32인치의 원형 지시가 발견되었다. 이것은 합격인가?",
+  "options": [
+   "Accept\n합격",
+   "Reject\n불합격",
+   "Adjacent indications shall be merged and re-measured first\n인접한 지시를 하나로 합쳐 다시 재야 한다",
+   "Judgment is deferred until the next scheduled examination\n다음 정기검사 때까지 판정을 미룬다"
+  ],
+  "answer": 0,
+  "note": "원본 시험지에 보기가 2개(합격·불합격)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
+ },
+ {
+  "id": 22,
+  "level": "Level II",
+  "method": "PT",
+  "category": "Specific",
+  "source": "보류분 객관식화",
+  "question": "When doing liquid penetrant examination on weld edge preparation, 3/4\" laminar type discontinuities are found. Is this acceptable? (Ref. : Sec.Ⅲ subsec. NB)\n용접 개선 부위에 침투탐상검사를 하여 3/4인치의 라미나 형태 불연속이 발견되었다. 합격인가?",
+  "options": [
+   "Accept\n합격",
+   "Reject\n불합격",
+   "Judgment is deferred until the next scheduled examination\n다음 정기검사 때까지 판정을 미룬다",
+   "A single indication is not evaluated\n지시가 하나뿐이면 평가하지 않는다"
+  ],
+  "answer": 0,
+  "note": "원본 시험지에 보기가 2개(합격·불합격)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
+ },
+ {
+  "id": 23,
+  "level": "Level II",
+  "method": "PT",
+  "category": "Specific",
+  "source": "보류분 객관식화",
+  "question": "Surface preparation before liquid penetrant examination : shot or sand blasting can be used.\n침투탐상검사 전 표면처리로 숏 또는 샌드 블라스팅을 사용할 수 있다.",
+  "options": [
+   "True\n맞다",
+   "False\n틀리다",
+   "True only if the referencing code section permits it\n적용 규격이 허용할 때만 맞다",
+   "It depends on the edition of the referencing code\n적용 규격의 판(edition)에 따라 달라진다"
+  ],
+  "answer": 1,
+  "note": "원본 시험지에 보기가 2개(참·거짓)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
+ },
+ {
+  "id": 24,
+  "level": "Level II",
+  "method": "PT",
+  "category": "Specific",
+  "source": "보류분 객관식화",
+  "question": "Under procedure HIE-NDT-PT-P11(Rev.3), how shall the penetrant be applied?\n절차서 HIE-NDT-PT-P11(Rev.3) 에서 침투제는 어떻게 적용하는가?",
+  "options": [
+   "By spraying and/or brushing\n분무 또는 붓칠로",
+   "By dipping only\n침적만으로",
+   "By wiping with a solvent-moistened cloth\n용제를 묻힌 걸레로 닦아서",
+   "By pouring and then draining for 10 minutes\n부어 넣은 뒤 10분 동안 흘려 내려서"
+  ],
+  "answer": 0,
+  "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-PT-P11 (Rev.3) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME Code Section Ⅷ, 2023 Edition.\n다음 문제는 ASME 규격 Sec.Ⅷ(2023 Edition)에 따른 압력용기 제작의 침투탐상시험 절차서(HIE-NDT-PT-P11, Rev.3)에 관한 것이다.",
+  "note": "2026-11-30 : 절차서가 HIE-NDT-PT-P11 Rev.3 에서 Rev.3(2026.08.14) 으로 바뀌어 침투제 적용법이 「솔질·분무·침적」에서 「분무 또는 붓칠」로 좁아져 옛 답에 든 침적(dipping)이 근거를 잃었다. 보기를 새 조항에 맞췄다. 근거 : HIE-NDT-PT-P11(Rev.3) 6.1 — 침투제는 분무 또는 붓칠 방법에 의해 적용한다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
+ },
+ {
+  "id": 25,
+  "level": "Level II",
+  "method": "PT",
+  "category": "Specific",
+  "question": "What is the minimum lighting on the part surface when PT is conducted under white light?\n백색광 아래에서 침투탐상을 수행할 때 시험면의 최소 조도는?",
+  "options": [
+   "350 Lux",
+   "1,076 Lux",
+   "200 Lux",
+   "150 Lux"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 26,
+  "level": "Level II",
+  "method": "PT",
+  "category": "Specific",
+  "question": "A 5/16 in. rounded indication was found on a weld. Is this acceptable? (Ref.: ASME Sec. Ⅷ Div. 2)\n용접부에서 5/16인치 원형 지시가 발견되었다. 합격인가? (ASME Sec. Ⅷ Div. 2 기준)",
+  "options": [
+   "Acceptable\n합격",
+   "Unacceptable\n불합격",
+   "The orientation of the indication must be known to judge it\n지시의 방향을 알아야 판정할 수 있다",
+   "Acceptance is decided by the examined area, not by the indication\n지시가 아니라 검사한 면적으로 합부를 정한다"
+  ],
+  "answer": 1,
+  "note": "원본 시험지에 보기가 2개(합격·불합격)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
+ },
+ {
+  "id": 27,
+  "level": "Level II",
+  "method": "PT",
+  "category": "Specific",
+  "question": "When using solvent removable penetrants, flushing the surface with solvent to remove excess penetrant is prohibited. Why?\n용제제거성 침투액을 쓸 때 잉여 침투액 제거를 위해 표면에 용제를 뿌려 씻어내는 것이 금지되는 이유는?",
+  "options": [
+   "It washes the penetrant out of the discontinuities, so indications are lost\n불연속 안의 침투액까지 씻겨나가 지시가 사라지기 때문",
+   "It leaves a residue that fluoresces under black light\n자외선등 아래에서 형광을 내는 잔류물이 남기 때문",
+   "The solvent evaporates too slowly to allow development\n용제가 너무 늦게 증발해 현상이 되지 않기 때문",
+   "It raises the surface temperature above the allowable range\n표면 온도를 허용 범위 위로 올리기 때문"
+  ],
+  "answer": 0,
+  "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-PT-P11 (Rev.3) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME Code Section Ⅷ, 2023 Edition.\n다음 문제는 ASME 규격 Sec.Ⅷ(2023 Edition)에 따른 압력용기 제작의 침투탐상시험 절차서(HIE-NDT-PT-P11, Rev.3)에 관한 것이다."
+ }
 ]

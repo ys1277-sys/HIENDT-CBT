@@ -1,404 +1,404 @@
 [
-  {
-    "id": 1,
-    "level": "Level II",
-    "method": "RT",
-    "category": "Specific",
-    "source": "RTS-II(2020)(A)",
-    "question": "The welds that is shown by radiography to have 1/3 inch elongated indication is acceptable, if the thickness of thinner portion of the welds is 2 inch. (Ref.: ASME Sec.Ⅷ Div.1 UW-51,\nSec.Ⅷ Div.2) (2인치 두께의 용접물에서 1/3인치 길이의 길쭉한 지시는 합격이다.)",
-    "options": [
-      "True\n맞음",
-      "False\n틀림",
-      "True if the examination method is changed\n검사 방법을 바꾸면 맞다",
-      "True if the manufacturer and the purchaser agree\n제작자와 발주자가 합의하면 맞다"
-    ],
-    "answer": 0,
-    "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-RT-P11(Rev.2) for radiographic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ, 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ(2021 Edition)에 따른 압력용기 제작의 방사선투과시험 절차서(HIE-NDT-RT-P11, Rev.2)에 관한 것이다.",
-    "note": "원본 시험지에 보기가 2개(참·거짓)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2 2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-RT-P11 Rev.1 에서 Rev.2 로 맞췄다. CBT 에 실린 HIE-NDT-RT-P11 가 Rev.2 인데 지문만 Rev.1 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1"
-  },
-  {
-    "id": 2,
-    "level": "Level II",
-    "method": "RT",
-    "category": "Specific",
-    "source": "RTS-II(2020)(A)",
-    "question": "In this procedure, lead intensifying screen shall be used. The front and back screen shall be used. The front and back screen shall be used ______ inch thick.\n본 절차서에서, 연박 증감지를 이용토록 되어 있다. 전, 후방 증감지의 두께는 ______의 두께를 쓴다",
-    "options": [
-      "0.05",
-      "0.127",
-      "0.005",
-      "1.27"
-    ],
-    "answer": 2,
-    "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-RT-P11(Rev.2) for radiographic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ, 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ(2021 Edition)에 따른 압력용기 제작의 방사선투과시험 절차서(HIE-NDT-RT-P11, Rev.2)에 관한 것이다.",
-    "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-RT-P11 Rev.1 에서 Rev.2 로 맞췄다. CBT 에 실린 HIE-NDT-RT-P11 가 Rev.2 인데 지문만 Rev.1 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1"
-  },
-  {
-    "id": 3,
-    "level": "Level II",
-    "method": "RT",
-    "category": "Specific",
-    "source": "RTS-II(2020)(A)",
-    "question": "A lead symbol \"B\" for checking of back scattered radiation, shall have be minimum dimension of ______ in height and ______ thickness.\n후방산란 확인을 위해 사용되는 납글자 B의 크기는?",
-    "options": [
-      "1/4\", 1/16\"",
-      "1/2\", 1/8\"",
-      "1/4\", 1/8\"",
-      "7/16\", 1/16\""
-    ],
-    "answer": 3,
-    "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-RT-P11(Rev.2) for radiographic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ, 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ(2021 Edition)에 따른 압력용기 제작의 방사선투과시험 절차서(HIE-NDT-RT-P11, Rev.2)에 관한 것이다.",
-    "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-RT-P11 Rev.1 에서 Rev.2 로 맞췄다. CBT 에 실린 HIE-NDT-RT-P11 가 Rev.2 인데 지문만 Rev.1 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1"
-  },
-  {
-    "id": 4,
-    "level": "Level II",
-    "method": "RT",
-    "category": "Specific",
-    "source": "RTS-II(2020)(A)",
-    "question": "In this procedure, radiographs shall bel made using:\n본 절차서에서, 방사선사진은 어떤 필름을 사용해서 만들어야 하나?",
-    "options": [
-      "Industrial radiographic film\n공업용 방사선 필름",
-      "Medical radiographic film\n의료용 방사선 필름",
-      "Computed radiographic film\n컴퓨터 방사선촬영(CR) 필름",
-      "Direct image plate\n직접 이미지 플레이트"
-    ],
-    "answer": 0,
-    "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-RT-P11(Rev.2) for radiographic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ, 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ(2021 Edition)에 따른 압력용기 제작의 방사선투과시험 절차서(HIE-NDT-RT-P11, Rev.2)에 관한 것이다.",
-    "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-RT-P11 Rev.1 에서 Rev.2 로 맞췄다. CBT 에 실린 HIE-NDT-RT-P11 가 Rev.2 인데 지문만 Rev.1 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1"
-  },
-  {
-    "id": 5,
-    "level": "Level II",
-    "method": "RT",
-    "category": "Specific",
-    "source": "RTS-II(2020)(A)",
-    "question": "The transmitted film density through the radiographic image of the body of the appropriate penetrometer and the area of interest shall be ______ minimum for single film viewing for radiographs made with an X-ray source and ______ minimum for radiographs made with a Gamma-ray source.\n적절한 투과도계와 시험지역의 방사선 사진상을 투과한 필름의 농도는 단일 필름보기의 경우에 엑스선, 감마선으로 촬영했을 때 각각 최소는 얼마가 되어야 하는가?",
-    "options": [
-      "2.0, 2.0 HD",
-      "1.8, 1.8 HD",
-      "2.0, 1.8 HD",
-      "1.8, 2.0 HD"
-    ],
-    "answer": 3,
-    "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-RT-P11(Rev.2) for radiographic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ, 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ(2021 Edition)에 따른 압력용기 제작의 방사선투과시험 절차서(HIE-NDT-RT-P11, Rev.2)에 관한 것이다.",
-    "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-RT-P11 Rev.1 에서 Rev.2 로 맞췄다. CBT 에 실린 HIE-NDT-RT-P11 가 Rev.2 인데 지문만 Rev.1 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1"
-  },
-  {
-    "id": 6,
-    "level": "Level II",
-    "method": "RT",
-    "category": "Specific",
-    "source": "RTS-II(2020)(A)",
-    "question": "What is the part of the γ-ray machine which is used to move the radiographic isotope to the objects?\n방사성 동위원소를 피사체까지 옮기는 데 쓰는 γ선 장치의 부품은?",
-    "options": [
-      "Front guiding\n전방 가이드 튜브",
-      "Connector\n연결부",
-      "collimator\n콜리메이터",
-      "Pig tail\n피그테일"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 7,
-    "level": "Level II",
-    "method": "RT",
-    "category": "Specific",
-    "source": "RTS-II(2020)(A)",
-    "question": "What is the meaning of D in the following formula: Ug = Ft/D\n공식 Ug = Ft/D에서 D는 무엇을 의미하는가?",
-    "options": [
-      "distance, from source to weld\n선원과 용접부의 거리",
-      "distance, from source to film\n선원과 필름의 거리",
-      "distance, from source to cassette\n선원과 카세트의 거리",
-      "distance, from source side to film side of specimen\n시험편의 선원 측에서 필름 측까지의 거리"
-    ],
-    "answer": 0,
-    "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-RT-N21(Rev.1) for radiographic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅲ, 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 방사선투과시험 절차서(HIE-NDT-RT-N21, Rev.1)에 관한 것이다."
-  },
-  {
-    "id": 8,
-    "level": "Level II",
-    "method": "RT",
-    "category": "Specific",
-    "source": "RTS-II(2020)(A)",
-    "question": "How about the maximum geometrical unsharpness of radiograph of which specimen thickness is under 2\"?\n2인치 이하의 시험물에 대하여 방사선 기하학적 불선명도는 최대로 얼마인가?",
-    "options": [
-      "0.010\"",
-      "0.015\"",
-      "0.013\"",
-      "0.020\""
-    ],
-    "answer": 3,
-    "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-RT-N21(Rev.1) for radiographic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅲ, 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 방사선투과시험 절차서(HIE-NDT-RT-N21, Rev.1)에 관한 것이다."
-  },
-  {
-    "id": 9,
-    "level": "Level II",
-    "method": "RT",
-    "category": "Specific",
-    "source": "RTS-II(2020)(A)",
-    "question": "What is essential indication of I.Q.I in radiograph?\n방사선 사진에 I.Q.I의 어떤 부분이 근본적으로 나타나야 하나?",
-    "options": [
-      "essential wire of a wire IQI\n선형투과도계의 필수 선",
-      "specified hole\n특정한 구멍",
-      "specified hole and thickness\n특정한 구멍과 두께",
-      "penetrameter image\n투과도계의 상"
-    ],
-    "answer": 0,
-    "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-RT-N21(Rev.1) for radiographic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅲ, 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 방사선투과시험 절차서(HIE-NDT-RT-N21, Rev.1)에 관한 것이다."
-  },
-  {
-    "id": 10,
-    "level": "Level II",
-    "method": "RT",
-    "category": "Specific",
-    "source": "RTS-II(2020)(A)",
-    "question": "Backing rings or strips of weldments are ______ as part of the weld or reinforcement thickness in penetrameter selection.\n용접 시 빽링 (받침쇠)은 투과도계를 선택하는 데 있어서 용접부의 한 부분으로 ______.",
-    "options": [
-      "to be considered\n고려한다.",
-      "not to be considered\n고려하지 않는다.",
-      "both to be considered and not to be\n고려할 때도 있고 안 할 때도 있다.",
-      "all of the above are not correct\n정답 없다."
-    ],
-    "answer": 1,
-    "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-RT-N21(Rev.1) for radiographic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅲ, 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 방사선투과시험 절차서(HIE-NDT-RT-N21, Rev.1)에 관한 것이다."
-  },
-  {
-    "id": 11,
-    "level": "Level II",
-    "method": "RT",
-    "category": "Specific",
-    "source": "RTS-II(2020)(A)",
-    "question": "The density of the radiograph anywhere through the area of interest shall be between minus ______ % or plus ______ % from the density through the body of the penetrameter.\n방사선 사진의 농도 범위는 투과도계상의 농도를 기준으로 마이너스 ______%에서 플러스 ______% 안에 있어야 한다.",
-    "options": [
-      "30,15",
-      "15,30",
-      "15,15",
-      "30,30"
-    ],
-    "answer": 1,
-    "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-RT-N21(Rev.1) for radiographic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅲ, 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 방사선투과시험 절차서(HIE-NDT-RT-N21, Rev.1)에 관한 것이다."
-  },
-  {
-    "id": 12,
-    "level": "Level II",
-    "method": "RT",
-    "category": "Specific",
-    "source": "RTS-II(2020)(A)",
-    "question": "Fill in the blanks in the sentences below.\nFor spherical components where the source is placed at the center of the component for a single exposure, at least ( ) IQIs, spaced approximately ( ) deg apart, are required under the following conditions:\n(a) when the complete circumference is radiographed using one or more film holders, or\n(b) when a section or sections of a circumference, where the length between the ends of the outermost sections span ( ) deg or more, is radiographed using one or more film holders. Additional film locations may be required to obtain necessary IQI spacing.\n아래 문장의 빈칸을 채우시오.\n구형 용기에서 선원을 기기의 중앙에 놓고 한 번의 노출로 촬영할 때, 다음 경우에는 ( )개 이상의 투과도계를 대략 ( )도 간격으로 배치해야 한다.\n(a) 한 개 이상의 필름홀더를 사용하여 전체 원주를 촬영하는 경우\n(b) 한 개 이상의 필름홀더를 사용하여 촬영할 부위가 원주의 ( )도 이상에 걸쳐 있을 경우. 이때는 필요한 투과도계 간격을 유지하기 위해 필름을 추가로 놓을 수 있다.",
-    "options": [
-      "two, 180, 240",
-      "four, 90, 180",
-      "three, 120, 180",
-      "three, 120, 240"
-    ],
-    "answer": 3,
-    "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-RT-N21(Rev.1) for radiographic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅲ, 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 방사선투과시험 절차서(HIE-NDT-RT-N21, Rev.1)에 관한 것이다."
-  },
-  {
-    "id": 13,
-    "level": "Level II",
-    "method": "RT",
-    "category": "Specific",
-    "source": "RTS-II(2020)(A)",
-    "question": "For continuous radiographing with X-ray Apparatus, RF-300EGS3, report the radiographing and OFF intervals at a duty cycle of ______ or more?\n모델 RF-300EGS3으로 연속적으로 방사선 투과검사를 하기 위해 얼마 이상의 Duty Cycle을 유지하여야 하는가?",
-    "options": [
-      "1 : 1",
-      "1 : 2",
-      "1 : 3",
-      "1 : 4"
-    ],
-    "answer": 0,
-    "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-RT-N21(Rev.1) for radiographic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅲ, 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 방사선투과시험 절차서(HIE-NDT-RT-N21, Rev.1)에 관한 것이다."
-  },
-  {
-    "id": 14,
-    "level": "Level II",
-    "method": "RT",
-    "category": "Specific",
-    "source": "RTS-II(2020)(A)",
-    "question": "For materials and for welds in pipe and tubes with a nominal outside diameter greater than ______ in, radiographic examination shall be performed for ______ wall viewing only.\n공칭 외경이 ( )인치보다 큰 파이프나 튜브 자재 및 용접부에 대한 방사선 사진은 ( ) 벽 보기만 행해야 한다.",
-    "options": [
-      "3, double",
-      "3-3/4, double",
-      "3-1/2, double",
-      "3-1/2, single"
-    ],
-    "answer": 3,
-    "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-RT-N21(Rev.1) for radiographic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅲ, 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 방사선투과시험 절차서(HIE-NDT-RT-N21, Rev.1)에 관한 것이다."
-  },
-  {
-    "id": 15,
-    "level": "Level II",
-    "method": "RT",
-    "category": "Specific",
-    "source": "RTS-II(2020)(A)",
-    "question": "Based on the acceptance standards given in the ASME Sec.I, PW-51, which of the following would cause the weldment to be rejected?\nASME Sec.I, PW-51의 판정기준에 따라, 다음 중 불합격인 용접부는?",
-    "options": [
-      "Any group of aligned indications that have an aggregate length less than 1/2t in a length of 12t.\n12t 길이 안에서 같은 선상에 모인 지시의 합계 길이가 1/2t보다 작을 때",
-      "A slag inclusion 1/5inch in length in a weldment with a thickness of 1/2inch.\n두께가 1/2인치인 용접부에서 길이가 1/5인치인 슬래그 개재물",
-      "A slag inclusion 1/2inch in length in a weldment with a thickness of 2inch.\n두께가 2인치인 용접부에서 길이가 1/2인치인 슬래그 개재물",
-      "All of the above are rejectable.\n위 모두 불합격"
-    ],
-    "answer": 2,
-    "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-RT-N21(Rev.1) for radiographic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅲ, 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 방사선투과시험 절차서(HIE-NDT-RT-N21, Rev.1)에 관한 것이다."
-  },
-  {
-    "id": 16,
-    "level": "Level II",
-    "method": "RT",
-    "category": "Specific",
-    "source": "RTS-II(2020)(A)",
-    "question": "What is the minimum equivalent sensitivity when radiographic test for PSL2 welds?\n품질등급 PSL2의 용접부를 방사선투과검사할 때 최소 등가 감도는 얼마인가?",
-    "options": [
-      "minimum equivalent sensitivity of 1 % and a 1-1T quality level.\n최소 등가감도 1%, 상질 1-1T",
-      "minimum equivalent sensitivity of 2 % and a 2-2T quality level.\n최소 등가감도 2%, 상질 2-2T",
-      "minimum equivalent sensitivity of 4 % and a 2-2T quality level.\n최소 등가감도 4%, 상질 2-2T",
-      "minimum equivalent sensitivity of 4 % and a 4-4T quality level.\n최소 등가감도 4%, 상질 4-4T"
-    ],
-    "answer": 1,
-    "groupNote": "* The following questions refer to API 6A\nAPI 6A에 따라 물음에 답하시오."
-  },
-  {
-    "id": 17,
-    "level": "Level II",
-    "method": "RT",
-    "category": "Specific",
-    "source": "RTS-II(2020)(A)",
-    "question": "The surface of the quality grade PSL2 is inspected by RT. A round indication of 1/4in.(6mm) appeared. Is it acceptable?\n품질등급 PSL2 용접부(두께 20mm)를 RT 검사할 때 6mm 슬래그가 나타났다. 합격인가?",
-    "options": [
-      "Accept\n합격",
-      "Reject\n불합격",
-      "It can be judged only after stress-relief heat treatment\n응력제거 열처리를 한 뒤에만 판정할 수 있다",
-      "The orientation of the indication must be known to judge it\n지시의 방향을 알아야 판정할 수 있다"
-    ],
-    "answer": 0,
-    "groupNote": "* The following questions refer to API 6A\nAPI 6A에 따라 물음에 답하시오.",
-    "note": "원본 시험지에 보기가 2개(합격·불합격)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
-  },
-  {
-    "id": 18,
-    "level": "Level II",
-    "method": "RT",
-    "category": "Specific",
-    "source": "RTS-II(2020)(A)",
-    "question": "What is (Ⅰ)?\n(Ⅰ)은 무엇인가?",
-    "options": [
-      "Front guiding\n전방 가이드 튜브",
-      "Connector\n연결부",
-      "Remote controller\n원격 조작기",
-      "Pig tail\n피그테일"
-    ],
-    "answer": 2,
-    "groupNote": "The part of the γ-ray machine that generates the mechanical force to move the radiographic isotope to the object is (Ⅰ), and the part of the γ-ray machine connected to the storage container of the radioactive isotope is (Ⅱ).\n피사체에 방사성 동위원소를 기계적인 힘으로 이동시키는 γ-선 장치의 부품은 (Ⅰ)이고, 방사성 동위원소의 저장용기에 연결되는 γ-선 장치의 부품은 (Ⅱ)이다."
-  },
-  {
-    "id": 19,
-    "level": "Level II",
-    "method": "RT",
-    "category": "Specific",
-    "source": "RTS-II(2020)(A)",
-    "question": "What is checked of the pigtail female?\n피그테일 연결부는 무엇으로 점검하는가?",
-    "options": [
-      "NO-GO gauge\nNO-GO 게이지",
-      "Connector\n연결부",
-      "Pig tail\n피그테일",
-      "Capsule\n캡슐"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 20,
-    "level": "Level II",
-    "method": "RT",
-    "category": "Specific",
-    "source": "RTS-II(2020)(A)",
-    "question": "It is necessary to enclose all radioactive isotopes for ( ) reasons.\n방사성 동위원소를 밀봉하는 까닭은 무엇인가?",
-    "options": [
-      "Safety\n안전",
-      "Moving\n이동",
-      "Working\n작업",
-      "Cure\n치료"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 30,
-    "level": "Level II",
-    "method": "RT",
-    "category": "Specific",
-    "source": "RTS-II(2020)(A)",
-    "question": "The RT film showed a slag inclusion of 2 x 15 mm. Is it acceptable?\n2×15mm 크기의 슬래그가 투과사진에 나타났다. 합격인가?",
-    "options": [
-      "Accept\n합격",
-      "Reject\n불합격",
-      "It shall be evaluated as a linear indication regardless of its shape\n모양과 상관없이 선형 지시로 평가한다",
-      "This criterion applies to castings only, so it cannot be judged\n이 기준은 주조품에만 적용되므로 판정할 수 없다"
-    ],
-    "answer": 1,
-    "groupNote": "* The following questions refer to API 5L\n다음 문제는 API 5L에 관한 것이다.",
-    "note": "원본 시험지에 보기가 2개(합격·불합격)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
-  },
-  {
-    "id": 35,
-    "level": "Level II",
-    "method": "RT",
-    "category": "Specific",
-    "source": "보류분 객관식화",
-    "question": "What is the recommended guide book for establishing NDE personnel qualification program in case of ASME B & PV Code Sec.Ⅷ Div.1 & Div.2?\nASME Code Sec.Ⅷ Div.1 및 Div.2의 경우 NDE 종사원 자격심사 규정 수립에 권장되는 지침서는?",
-    "options": [
-      "SNT-TC-1A",
-      "CP-189",
-      "ISO 9712",
-      "EN 473"
-    ],
-    "answer": 0,
-    "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-RT-P11(Rev.2) for radiographic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ, 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ(2021 Edition)에 따른 압력용기 제작의 방사선투과시험 절차서(HIE-NDT-RT-P11, Rev.2)에 관한 것이다.",
-    "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-RT-P11 Rev.1 에서 Rev.2 로 맞췄다. CBT 에 실린 HIE-NDT-RT-P11 가 Rev.2 인데 지문만 Rev.1 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1"
-  },
-  {
-    "id": 36,
-    "level": "Level II",
-    "method": "RT",
-    "category": "Specific",
-    "question": "What is (Ⅱ)?\n(Ⅱ)은 무엇인가?",
-    "options": [
-      "Front guiding\n전방 가이드 튜브",
-      "Connector\n연결부",
-      "Remote controller\n원격 조작기",
-      "Pig tail\n피그테일"
-    ],
-    "answer": 1,
-    "groupNote": "The part of the γ-ray machine that generates the mechanical force to move the radiographic isotope to the object is (Ⅰ), and the part of the γ-ray machine connected to the storage container of the radioactive isotope is (Ⅱ).\n피사체에 방사성 동위원소를 기계적인 힘으로 이동시키는 γ-선 장치의 부품은 (Ⅰ)이고, 방사성 동위원소의 저장용기에 연결되는 γ-선 장치의 부품은 (Ⅱ)이다."
-  },
-  {
-    "id": 37,
-    "level": "Level II",
-    "method": "RT",
-    "category": "Specific",
-    "question": "The weld that is shown by radiography to have a 5/8 in. elongated indication is acceptable, if the thickness of the thinner portion of the weld is 2¼ in. (Ref.: ASME B31.1)\n용접부의 얇은 쪽 두께가 2¼인치일 때, 방사선투과검사에서 5/8인치 가늘고 긴 지시가 나타난 용접부는 합격이다. (ASME B31.1 기준)",
-    "options": [
-      "True\n맞음",
-      "False\n틀림",
-      "True only if the referencing code section permits it\n적용 규격이 허용할 때만 맞다",
-      "True if the examination method is changed\n검사 방법을 바꾸면 맞다"
-    ],
-    "answer": 0,
-    "note": "원본 시험지에 보기가 2개(참·거짓)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
-  },
-  {
-    "id": 38,
-    "level": "Level II",
-    "method": "RT",
-    "category": "Specific",
-    "question": "The weld that is shown by radiography to have a 1/16 in. crack is acceptable.\n방사선투과검사에서 1/16인치 균열이 나타난 용접부는 합격이다.",
-    "options": [
-      "True\n맞음",
-      "False\n틀림",
-      "Not addressed by the referencing code\n적용 규격에서 다루지 않는다",
-      "It depends on the certification level of the examiner\n검사자의 자격 등급에 따라 달라진다"
-    ],
-    "answer": 1,
-    "note": "원본 시험지에 보기가 2개(참·거짓)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
-  }
+ {
+  "id": 1,
+  "level": "Level II",
+  "method": "RT",
+  "category": "Specific",
+  "source": "RTS-II(2020)(A)",
+  "question": "The welds that is shown by radiography to have 1/3 inch elongated indication is acceptable, if the thickness of thinner portion of the welds is 2 inch. (Ref.: ASME Sec.Ⅷ Div.1 UW-51,\nSec.Ⅷ Div.2) (2인치 두께의 용접물에서 1/3인치 길이의 길쭉한 지시는 합격이다.)",
+  "options": [
+   "True\n맞음",
+   "False\n틀림",
+   "True if the examination method is changed\n검사 방법을 바꾸면 맞다",
+   "True if the manufacturer and the purchaser agree\n제작자와 발주자가 합의하면 맞다"
+  ],
+  "answer": 0,
+  "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-RT-P11(Rev.3) for radiographic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ, 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ(2021 Edition)에 따른 압력용기 제작의 방사선투과시험 절차서(HIE-NDT-RT-P11, Rev.3)에 관한 것이다.",
+  "note": "원본 시험지에 보기가 2개(참·거짓)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2 2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-RT-P11 Rev.1 에서 Rev.2 로 맞췄다. CBT 에 실린 HIE-NDT-RT-P11 가 Rev.2 인데 지문만 Rev.1 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1"
+ },
+ {
+  "id": 2,
+  "level": "Level II",
+  "method": "RT",
+  "category": "Specific",
+  "source": "RTS-II(2020)(A)",
+  "question": "In this procedure, lead intensifying screen shall be used. The front and back screen shall be used. The front and back screen shall be used ______ inch thick.\n본 절차서에서, 연박 증감지를 이용토록 되어 있다. 전, 후방 증감지의 두께는 ______의 두께를 쓴다",
+  "options": [
+   "0.05",
+   "0.127",
+   "0.005",
+   "1.27"
+  ],
+  "answer": 2,
+  "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-RT-P11(Rev.3) for radiographic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ, 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ(2021 Edition)에 따른 압력용기 제작의 방사선투과시험 절차서(HIE-NDT-RT-P11, Rev.3)에 관한 것이다.",
+  "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-RT-P11 Rev.1 에서 Rev.2 로 맞췄다. CBT 에 실린 HIE-NDT-RT-P11 가 Rev.2 인데 지문만 Rev.1 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1"
+ },
+ {
+  "id": 3,
+  "level": "Level II",
+  "method": "RT",
+  "category": "Specific",
+  "source": "RTS-II(2020)(A)",
+  "question": "A lead symbol \"B\" for checking of back scattered radiation, shall have be minimum dimension of ______ in height and ______ thickness.\n후방산란 확인을 위해 사용되는 납글자 B의 크기는?",
+  "options": [
+   "1/4\", 1/16\"",
+   "1/2\", 1/8\"",
+   "1/4\", 1/8\"",
+   "7/16\", 1/16\""
+  ],
+  "answer": 3,
+  "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-RT-P11(Rev.3) for radiographic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ, 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ(2021 Edition)에 따른 압력용기 제작의 방사선투과시험 절차서(HIE-NDT-RT-P11, Rev.3)에 관한 것이다.",
+  "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-RT-P11 Rev.1 에서 Rev.2 로 맞췄다. CBT 에 실린 HIE-NDT-RT-P11 가 Rev.2 인데 지문만 Rev.1 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1"
+ },
+ {
+  "id": 4,
+  "level": "Level II",
+  "method": "RT",
+  "category": "Specific",
+  "source": "RTS-II(2020)(A)",
+  "question": "In this procedure, radiographs shall bel made using:\n본 절차서에서, 방사선사진은 어떤 필름을 사용해서 만들어야 하나?",
+  "options": [
+   "Industrial radiographic film\n공업용 방사선 필름",
+   "Medical radiographic film\n의료용 방사선 필름",
+   "Computed radiographic film\n컴퓨터 방사선촬영(CR) 필름",
+   "Direct image plate\n직접 이미지 플레이트"
+  ],
+  "answer": 0,
+  "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-RT-P11(Rev.3) for radiographic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ, 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ(2021 Edition)에 따른 압력용기 제작의 방사선투과시험 절차서(HIE-NDT-RT-P11, Rev.3)에 관한 것이다.",
+  "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-RT-P11 Rev.1 에서 Rev.2 로 맞췄다. CBT 에 실린 HIE-NDT-RT-P11 가 Rev.2 인데 지문만 Rev.1 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1"
+ },
+ {
+  "id": 5,
+  "level": "Level II",
+  "method": "RT",
+  "category": "Specific",
+  "source": "RTS-II(2020)(A)",
+  "question": "Under procedure HIE-NDT-RT-P11(Rev.3), the transmitted film density through the body of the appropriate IQI and the area of interest shall be ______ minimum for radiographs made with a gamma ray source, and the maximum density shall be ______ for either single or composite viewing.\n절차서 HIE-NDT-RT-P11(Rev.3) 에서 상질계 몸체와 판독범위를 투과한 필름 농도는 감마선원으로 촬영한 경우 최소 얼마이며, 단일·조합 관찰에서 최대 농도는 얼마인가?",
+  "options": [
+   "1.8 minimum, 3.0 maximum\n최소 1.8, 최대 3.0",
+   "2.0 minimum, 4.0 maximum\n최소 2.0, 최대 4.0",
+   "1.3 minimum, 4.0 maximum\n최소 1.3, 최대 4.0",
+   "2.0 minimum, 3.0 maximum\n최소 2.0, 최대 3.0"
+  ],
+  "answer": 1,
+  "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-RT-P11(Rev.3) for radiographic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ, 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ(2021 Edition)에 따른 압력용기 제작의 방사선투과시험 절차서(HIE-NDT-RT-P11, Rev.3)에 관한 것이다.",
+  "note": "2026-11-30 : 절차서가 HIE-NDT-RT-P11 Rev.3 에서 Rev.3(2026.08.14) 으로 바뀌면서 4.7.1 에서 X선 농도 1.8 조항이 빠지고 「γ-선원으로 만든 방사선투과사진은 최소 2.0」 한 줄만 남았다. X선·감마선 두 칸을 채우던 옛 문제는 답을 댈 수 없어, Rev.3 에 실제로 있는 값으로 다시 짰다. 근거 : HIE-NDT-RT-P11(Rev.3) 4.7.1 1) 감마선원 최소 2.0, 3) 단일 또는 조합 관찰의 최대 농도 4.0. 참고 : 같은 Rev.3 의 4.3 증감지 조항이 아직 「Iridium-192 사용 시」로 적혀 있어 선원을 Se-75 로 바꾼 4.1.2 와 어긋난다. 원본 hwp 쪽 문제이므로 손대지 않았다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
+ },
+ {
+  "id": 6,
+  "level": "Level II",
+  "method": "RT",
+  "category": "Specific",
+  "source": "RTS-II(2020)(A)",
+  "question": "What is the part of the γ-ray machine which is used to move the radiographic isotope to the objects?\n방사성 동위원소를 피사체까지 옮기는 데 쓰는 γ선 장치의 부품은?",
+  "options": [
+   "Front guiding\n전방 가이드 튜브",
+   "Connector\n연결부",
+   "collimator\n콜리메이터",
+   "Pig tail\n피그테일"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 7,
+  "level": "Level II",
+  "method": "RT",
+  "category": "Specific",
+  "source": "RTS-II(2020)(A)",
+  "question": "What is the meaning of D in the following formula: Ug = Ft/D\n공식 Ug = Ft/D에서 D는 무엇을 의미하는가?",
+  "options": [
+   "distance, from source to weld\n선원과 용접부의 거리",
+   "distance, from source to film\n선원과 필름의 거리",
+   "distance, from source to cassette\n선원과 카세트의 거리",
+   "distance, from source side to film side of specimen\n시험편의 선원 측에서 필름 측까지의 거리"
+  ],
+  "answer": 0,
+  "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-RT-N21(Rev.1) for radiographic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅲ, 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 방사선투과시험 절차서(HIE-NDT-RT-N21, Rev.1)에 관한 것이다."
+ },
+ {
+  "id": 8,
+  "level": "Level II",
+  "method": "RT",
+  "category": "Specific",
+  "source": "RTS-II(2020)(A)",
+  "question": "How about the maximum geometrical unsharpness of radiograph of which specimen thickness is under 2\"?\n2인치 이하의 시험물에 대하여 방사선 기하학적 불선명도는 최대로 얼마인가?",
+  "options": [
+   "0.010\"",
+   "0.015\"",
+   "0.013\"",
+   "0.020\""
+  ],
+  "answer": 3,
+  "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-RT-N21(Rev.1) for radiographic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅲ, 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 방사선투과시험 절차서(HIE-NDT-RT-N21, Rev.1)에 관한 것이다."
+ },
+ {
+  "id": 9,
+  "level": "Level II",
+  "method": "RT",
+  "category": "Specific",
+  "source": "RTS-II(2020)(A)",
+  "question": "What is essential indication of I.Q.I in radiograph?\n방사선 사진에 I.Q.I의 어떤 부분이 근본적으로 나타나야 하나?",
+  "options": [
+   "essential wire of a wire IQI\n선형투과도계의 필수 선",
+   "specified hole\n특정한 구멍",
+   "specified hole and thickness\n특정한 구멍과 두께",
+   "penetrameter image\n투과도계의 상"
+  ],
+  "answer": 0,
+  "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-RT-N21(Rev.1) for radiographic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅲ, 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 방사선투과시험 절차서(HIE-NDT-RT-N21, Rev.1)에 관한 것이다."
+ },
+ {
+  "id": 10,
+  "level": "Level II",
+  "method": "RT",
+  "category": "Specific",
+  "source": "RTS-II(2020)(A)",
+  "question": "Backing rings or strips of weldments are ______ as part of the weld or reinforcement thickness in penetrameter selection.\n용접 시 빽링 (받침쇠)은 투과도계를 선택하는 데 있어서 용접부의 한 부분으로 ______.",
+  "options": [
+   "to be considered\n고려한다.",
+   "not to be considered\n고려하지 않는다.",
+   "both to be considered and not to be\n고려할 때도 있고 안 할 때도 있다.",
+   "all of the above are not correct\n정답 없다."
+  ],
+  "answer": 1,
+  "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-RT-N21(Rev.1) for radiographic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅲ, 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 방사선투과시험 절차서(HIE-NDT-RT-N21, Rev.1)에 관한 것이다."
+ },
+ {
+  "id": 11,
+  "level": "Level II",
+  "method": "RT",
+  "category": "Specific",
+  "source": "RTS-II(2020)(A)",
+  "question": "The density of the radiograph anywhere through the area of interest shall be between minus ______ % or plus ______ % from the density through the body of the penetrameter.\n방사선 사진의 농도 범위는 투과도계상의 농도를 기준으로 마이너스 ______%에서 플러스 ______% 안에 있어야 한다.",
+  "options": [
+   "30,15",
+   "15,30",
+   "15,15",
+   "30,30"
+  ],
+  "answer": 1,
+  "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-RT-N21(Rev.1) for radiographic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅲ, 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 방사선투과시험 절차서(HIE-NDT-RT-N21, Rev.1)에 관한 것이다."
+ },
+ {
+  "id": 12,
+  "level": "Level II",
+  "method": "RT",
+  "category": "Specific",
+  "source": "RTS-II(2020)(A)",
+  "question": "Fill in the blanks in the sentences below.\nFor spherical components where the source is placed at the center of the component for a single exposure, at least ( ) IQIs, spaced approximately ( ) deg apart, are required under the following conditions:\n(a) when the complete circumference is radiographed using one or more film holders, or\n(b) when a section or sections of a circumference, where the length between the ends of the outermost sections span ( ) deg or more, is radiographed using one or more film holders. Additional film locations may be required to obtain necessary IQI spacing.\n아래 문장의 빈칸을 채우시오.\n구형 용기에서 선원을 기기의 중앙에 놓고 한 번의 노출로 촬영할 때, 다음 경우에는 ( )개 이상의 투과도계를 대략 ( )도 간격으로 배치해야 한다.\n(a) 한 개 이상의 필름홀더를 사용하여 전체 원주를 촬영하는 경우\n(b) 한 개 이상의 필름홀더를 사용하여 촬영할 부위가 원주의 ( )도 이상에 걸쳐 있을 경우. 이때는 필요한 투과도계 간격을 유지하기 위해 필름을 추가로 놓을 수 있다.",
+  "options": [
+   "two, 180, 240",
+   "four, 90, 180",
+   "three, 120, 180",
+   "three, 120, 240"
+  ],
+  "answer": 3,
+  "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-RT-N21(Rev.1) for radiographic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅲ, 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 방사선투과시험 절차서(HIE-NDT-RT-N21, Rev.1)에 관한 것이다."
+ },
+ {
+  "id": 13,
+  "level": "Level II",
+  "method": "RT",
+  "category": "Specific",
+  "source": "RTS-II(2020)(A)",
+  "question": "For continuous radiographing with X-ray Apparatus, RF-300EGS3, report the radiographing and OFF intervals at a duty cycle of ______ or more?\n모델 RF-300EGS3으로 연속적으로 방사선 투과검사를 하기 위해 얼마 이상의 Duty Cycle을 유지하여야 하는가?",
+  "options": [
+   "1 : 1",
+   "1 : 2",
+   "1 : 3",
+   "1 : 4"
+  ],
+  "answer": 0,
+  "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-RT-N21(Rev.1) for radiographic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅲ, 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 방사선투과시험 절차서(HIE-NDT-RT-N21, Rev.1)에 관한 것이다."
+ },
+ {
+  "id": 14,
+  "level": "Level II",
+  "method": "RT",
+  "category": "Specific",
+  "source": "RTS-II(2020)(A)",
+  "question": "For materials and for welds in pipe and tubes with a nominal outside diameter greater than ______ in, radiographic examination shall be performed for ______ wall viewing only.\n공칭 외경이 ( )인치보다 큰 파이프나 튜브 자재 및 용접부에 대한 방사선 사진은 ( ) 벽 보기만 행해야 한다.",
+  "options": [
+   "3, double",
+   "3-3/4, double",
+   "3-1/2, double",
+   "3-1/2, single"
+  ],
+  "answer": 3,
+  "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-RT-N21(Rev.1) for radiographic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅲ, 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 방사선투과시험 절차서(HIE-NDT-RT-N21, Rev.1)에 관한 것이다."
+ },
+ {
+  "id": 15,
+  "level": "Level II",
+  "method": "RT",
+  "category": "Specific",
+  "source": "RTS-II(2020)(A)",
+  "question": "Based on the acceptance standards given in the ASME Sec.I, PW-51, which of the following would cause the weldment to be rejected?\nASME Sec.I, PW-51의 판정기준에 따라, 다음 중 불합격인 용접부는?",
+  "options": [
+   "Any group of aligned indications that have an aggregate length less than 1/2t in a length of 12t.\n12t 길이 안에서 같은 선상에 모인 지시의 합계 길이가 1/2t보다 작을 때",
+   "A slag inclusion 1/5inch in length in a weldment with a thickness of 1/2inch.\n두께가 1/2인치인 용접부에서 길이가 1/5인치인 슬래그 개재물",
+   "A slag inclusion 1/2inch in length in a weldment with a thickness of 2inch.\n두께가 2인치인 용접부에서 길이가 1/2인치인 슬래그 개재물",
+   "All of the above are rejectable.\n위 모두 불합격"
+  ],
+  "answer": 2,
+  "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-RT-N21(Rev.1) for radiographic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅲ, 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 방사선투과시험 절차서(HIE-NDT-RT-N21, Rev.1)에 관한 것이다."
+ },
+ {
+  "id": 16,
+  "level": "Level II",
+  "method": "RT",
+  "category": "Specific",
+  "source": "RTS-II(2020)(A)",
+  "question": "What is the minimum equivalent sensitivity when radiographic test for PSL2 welds?\n품질등급 PSL2의 용접부를 방사선투과검사할 때 최소 등가 감도는 얼마인가?",
+  "options": [
+   "minimum equivalent sensitivity of 1 % and a 1-1T quality level.\n최소 등가감도 1%, 상질 1-1T",
+   "minimum equivalent sensitivity of 2 % and a 2-2T quality level.\n최소 등가감도 2%, 상질 2-2T",
+   "minimum equivalent sensitivity of 4 % and a 2-2T quality level.\n최소 등가감도 4%, 상질 2-2T",
+   "minimum equivalent sensitivity of 4 % and a 4-4T quality level.\n최소 등가감도 4%, 상질 4-4T"
+  ],
+  "answer": 1,
+  "groupNote": "* The following questions refer to API 6A\nAPI 6A에 따라 물음에 답하시오."
+ },
+ {
+  "id": 17,
+  "level": "Level II",
+  "method": "RT",
+  "category": "Specific",
+  "source": "RTS-II(2020)(A)",
+  "question": "The surface of the quality grade PSL2 is inspected by RT. A round indication of 1/4in.(6mm) appeared. Is it acceptable?\n품질등급 PSL2 용접부(두께 20mm)를 RT 검사할 때 6mm 슬래그가 나타났다. 합격인가?",
+  "options": [
+   "Accept\n합격",
+   "Reject\n불합격",
+   "It can be judged only after stress-relief heat treatment\n응력제거 열처리를 한 뒤에만 판정할 수 있다",
+   "The orientation of the indication must be known to judge it\n지시의 방향을 알아야 판정할 수 있다"
+  ],
+  "answer": 0,
+  "groupNote": "* The following questions refer to API 6A\nAPI 6A에 따라 물음에 답하시오.",
+  "note": "원본 시험지에 보기가 2개(합격·불합격)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
+ },
+ {
+  "id": 18,
+  "level": "Level II",
+  "method": "RT",
+  "category": "Specific",
+  "source": "RTS-II(2020)(A)",
+  "question": "What is (Ⅰ)?\n(Ⅰ)은 무엇인가?",
+  "options": [
+   "Front guiding\n전방 가이드 튜브",
+   "Connector\n연결부",
+   "Remote controller\n원격 조작기",
+   "Pig tail\n피그테일"
+  ],
+  "answer": 2,
+  "groupNote": "The part of the γ-ray machine that generates the mechanical force to move the radiographic isotope to the object is (Ⅰ), and the part of the γ-ray machine connected to the storage container of the radioactive isotope is (Ⅱ).\n피사체에 방사성 동위원소를 기계적인 힘으로 이동시키는 γ-선 장치의 부품은 (Ⅰ)이고, 방사성 동위원소의 저장용기에 연결되는 γ-선 장치의 부품은 (Ⅱ)이다."
+ },
+ {
+  "id": 19,
+  "level": "Level II",
+  "method": "RT",
+  "category": "Specific",
+  "source": "RTS-II(2020)(A)",
+  "question": "What is checked of the pigtail female?\n피그테일 연결부는 무엇으로 점검하는가?",
+  "options": [
+   "NO-GO gauge\nNO-GO 게이지",
+   "Connector\n연결부",
+   "Pig tail\n피그테일",
+   "Capsule\n캡슐"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 20,
+  "level": "Level II",
+  "method": "RT",
+  "category": "Specific",
+  "source": "RTS-II(2020)(A)",
+  "question": "It is necessary to enclose all radioactive isotopes for ( ) reasons.\n방사성 동위원소를 밀봉하는 까닭은 무엇인가?",
+  "options": [
+   "Safety\n안전",
+   "Moving\n이동",
+   "Working\n작업",
+   "Cure\n치료"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 30,
+  "level": "Level II",
+  "method": "RT",
+  "category": "Specific",
+  "source": "RTS-II(2020)(A)",
+  "question": "The RT film showed a slag inclusion of 2 x 15 mm. Is it acceptable?\n2×15mm 크기의 슬래그가 투과사진에 나타났다. 합격인가?",
+  "options": [
+   "Accept\n합격",
+   "Reject\n불합격",
+   "It shall be evaluated as a linear indication regardless of its shape\n모양과 상관없이 선형 지시로 평가한다",
+   "This criterion applies to castings only, so it cannot be judged\n이 기준은 주조품에만 적용되므로 판정할 수 없다"
+  ],
+  "answer": 1,
+  "groupNote": "* The following questions refer to API 5L\n다음 문제는 API 5L에 관한 것이다.",
+  "note": "원본 시험지에 보기가 2개(합격·불합격)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
+ },
+ {
+  "id": 35,
+  "level": "Level II",
+  "method": "RT",
+  "category": "Specific",
+  "source": "보류분 객관식화",
+  "question": "What is the recommended guide book for establishing NDE personnel qualification program in case of ASME B & PV Code Sec.Ⅷ Div.1 & Div.2?\nASME Code Sec.Ⅷ Div.1 및 Div.2의 경우 NDE 종사원 자격심사 규정 수립에 권장되는 지침서는?",
+  "options": [
+   "SNT-TC-1A",
+   "CP-189",
+   "ISO 9712",
+   "EN 473"
+  ],
+  "answer": 0,
+  "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-RT-P11(Rev.3) for radiographic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ, 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ(2021 Edition)에 따른 압력용기 제작의 방사선투과시험 절차서(HIE-NDT-RT-P11, Rev.3)에 관한 것이다.",
+  "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-RT-P11 Rev.1 에서 Rev.2 로 맞췄다. CBT 에 실린 HIE-NDT-RT-P11 가 Rev.2 인데 지문만 Rev.1 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1"
+ },
+ {
+  "id": 36,
+  "level": "Level II",
+  "method": "RT",
+  "category": "Specific",
+  "question": "What is (Ⅱ)?\n(Ⅱ)은 무엇인가?",
+  "options": [
+   "Front guiding\n전방 가이드 튜브",
+   "Connector\n연결부",
+   "Remote controller\n원격 조작기",
+   "Pig tail\n피그테일"
+  ],
+  "answer": 1,
+  "groupNote": "The part of the γ-ray machine that generates the mechanical force to move the radiographic isotope to the object is (Ⅰ), and the part of the γ-ray machine connected to the storage container of the radioactive isotope is (Ⅱ).\n피사체에 방사성 동위원소를 기계적인 힘으로 이동시키는 γ-선 장치의 부품은 (Ⅰ)이고, 방사성 동위원소의 저장용기에 연결되는 γ-선 장치의 부품은 (Ⅱ)이다."
+ },
+ {
+  "id": 37,
+  "level": "Level II",
+  "method": "RT",
+  "category": "Specific",
+  "question": "The weld that is shown by radiography to have a 5/8 in. elongated indication is acceptable, if the thickness of the thinner portion of the weld is 2¼ in. (Ref.: ASME B31.1)\n용접부의 얇은 쪽 두께가 2¼인치일 때, 방사선투과검사에서 5/8인치 가늘고 긴 지시가 나타난 용접부는 합격이다. (ASME B31.1 기준)",
+  "options": [
+   "True\n맞음",
+   "False\n틀림",
+   "True only if the referencing code section permits it\n적용 규격이 허용할 때만 맞다",
+   "True if the examination method is changed\n검사 방법을 바꾸면 맞다"
+  ],
+  "answer": 0,
+  "note": "원본 시험지에 보기가 2개(참·거짓)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
+ },
+ {
+  "id": 38,
+  "level": "Level II",
+  "method": "RT",
+  "category": "Specific",
+  "question": "The weld that is shown by radiography to have a 1/16 in. crack is acceptable.\n방사선투과검사에서 1/16인치 균열이 나타난 용접부는 합격이다.",
+  "options": [
+   "True\n맞음",
+   "False\n틀림",
+   "Not addressed by the referencing code\n적용 규격에서 다루지 않는다",
+   "It depends on the certification level of the examiner\n검사자의 자격 등급에 따라 달라진다"
+  ],
+  "answer": 1,
+  "note": "원본 시험지에 보기가 2개(참·거짓)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
+ }
 ]

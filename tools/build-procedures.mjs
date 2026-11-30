@@ -40,7 +40,7 @@ const OUT = "D:/Visual Studio Code/HIENDT-CBT/public/data/procedures";
  * 열린다. 과목만 맞으면 그것을 연다.
  */
 const ALIAS = {
-  "HIE-NDT-TOFD-U09": ["HIE-NDT-P11"],
+  "HIE-NDT-TOFD-P11": ["HIE-NDT-P11"],
 };
 
 /* 브라우저가 그대로 그리는 형식. 나머지는 아래에서 바꿔 싣는다 */
@@ -572,7 +572,20 @@ function readCover(lines) {
 
     if (!out.code && /^Document\s*No\.?$/i.test(l)) {
       const next = lines.slice(i + 1, i + 4).find((s) => /HIE/i.test(s));
-      if (next) out.code = next.replace(/\s*-\s*/g, "-").replace(/\s+/g, "").toUpperCase();
+      /*
+       * 줄표·붙임표 비슷한 글자를 모두 보통 붙임표로 되돌린다.
+       *
+       * 2026-11-30 에 받은 RFT 절차서 표지가 「HIE-NDT-RFT–P11」 이었다.
+       * 가운뎃것이 붙임표(-)가 아니라 줄표(–, U+2013)다. 한글이 자동고침으로
+       * 바꿔 놓은 것으로 보인다. 그대로 두면 src/procedures.js 의
+       * methodOf 가 과목(RFT)을 못 읽어 문항에서 절차서가 안 열린다.
+       */
+      if (next)
+        out.code = next
+          .replace(/[‐-―−﹘﹣－]/g, "-")
+          .replace(/\s*-\s*/g, "-")
+          .replace(/\s+/g, "")
+          .toUpperCase();
     }
     if (!out.rev) {
       const m = l.match(/^Revision\s*No\.?\s*(\d+)/i);

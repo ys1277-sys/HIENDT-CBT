@@ -1,476 +1,476 @@
 [
-  {
-    "id": 1,
-    "level": "Level II",
-    "method": "RFT",
-    "category": "Specific",
-    "source": "RFTS-II.hwp",
-    "question": "Nonmetallic solid material entrapped in weld metal or between weld metal and base metal is called\n용접금속이나 용접금속과 모재금속 사이에 비금속 고체 물질이 갇혀 있는 것을 무엇이라 하는가?",
-    "options": [
-      "Slag\n슬래그",
-      "Porosity\n기공",
-      "Lamination\n라미네이션",
-      "Undercut\n언더컷"
-    ],
-    "answer": 0,
-    "groupNote": "※ Answers to questions for the materials.\n(다음 문제는 재질에 관한 것이다.)"
-  },
-  {
-    "id": 2,
-    "level": "Level II",
-    "method": "RFT",
-    "category": "Specific",
-    "source": "RFTS-II.hwp",
-    "question": "Large porosity, pipe and nonmetallic inclusions in slabs or billets are flattened and spread out during the rolling and forging processes. This discontinuity is called\n슬래브나 빌릿 속의 큰 기공·파이프·비금속 개재물이 압연이나 단조를 거치며 납작하게 퍼진 것을 무엇이라 하는가?",
-    "options": [
-      "Slag inclusion\n슬래그 개재물",
-      "Lamination\n라미네이션",
-      "Cold shut\n냉간 접힘",
-      "Hot tear\n열간 균열"
-    ],
-    "answer": 1,
-    "groupNote": "※ Answers to questions for the materials.\n(다음 문제는 재질에 관한 것이다.)"
-  },
-  {
-    "id": 3,
-    "level": "Level II",
-    "method": "RFT",
-    "category": "Specific",
-    "source": "RFTS-II.hwp",
-    "question": "What kind of corrosion is a form of extremely localized corrosion that leads to the creation of small holes in the metal?\n국부부식의 일종으로 부식이 착공성 또는 소공상태로 진행하는 현상을 무엇이라 하는가?",
-    "options": [
-      "Wear\n마식",
-      "Dent\n찌그러짐",
-      "Pitting\n점부식",
-      "Erosion\n침식"
-    ],
-    "answer": 2,
-    "groupNote": "※ Answers to questions for the materials.\n(다음 문제는 재질에 관한 것이다.)"
-  },
-  {
-    "id": 4,
-    "level": "Level II",
-    "method": "RFT",
-    "category": "Specific",
-    "source": "RFTS-II.hwp",
-    "question": "The critical service-generated defects are :\n가혹한 운전조건에서 생성되는 결함은?",
-    "options": [
-      "Undercuts\n언더컷",
-      "Fatigue cracks\n피로 균열",
-      "Inadequate penetration\n용입 부족",
-      "Forging laps\n단조 겹침"
-    ],
-    "answer": 1,
-    "groupNote": "※ Answers to questions for the materials.\n(다음 문제는 재질에 관한 것이다.)"
-  },
-  {
-    "id": 5,
-    "level": "Level II",
-    "method": "RFT",
-    "category": "Specific",
-    "source": "RFTS-II.hwp",
-    "question": "What kind of Level step is :\nLevel의 단계는?",
-    "options": [
-      "1step\n1단계",
-      "2step\n2단계",
-      "3step\n3단계",
-      "4step\n4단계"
-    ],
-    "answer": 2,
-    "groupNote": "* Answers to questions may use the supplement QM Procedure (HIE-QP-E01)\n(다음 문제는 품질경영 절차서 가운데 HIE-QP-E01에 관한 것이다.)"
-  },
-  {
-    "id": 6,
-    "level": "Level II",
-    "method": "RFT",
-    "category": "Specific",
-    "source": "RFTS-II.hwp",
-    "question": "Who shall be evaluation of \"continuing satisfactory performances record\"?\n\"연속적인 만족스러운 수행 기록\"의 평가는 누가 하는가?",
-    "options": [
-      "Level Ⅰ\nLevel Ⅰ 자격자",
-      "Level Ⅱ\nLevel Ⅱ 자격자",
-      "Level Ⅲ\nLevel Ⅲ 자격자",
-      "The customer\n발주처"
-    ],
-    "answer": 2,
-    "groupNote": "* Answers to questions may use the supplement QM Procedure (HIE-QP-E01)\n(다음 문제는 품질경영 절차서 가운데 HIE-QP-E01에 관한 것이다.)"
-  },
-  {
-    "id": 7,
-    "level": "Level II",
-    "method": "RFT",
-    "category": "Specific",
-    "source": "RFTS-II.hwp",
-    "question": "For RFT Level II, minimum number of questions of general & specific examination is :\nRFT Level II에 대해, 일반 및 전문 시험의 최소 문항 수는?",
-    "options": [
-      "general : 30, specific : 15\n일반 30문항, 전문 15문항",
-      "general : 40, specific : 20\n일반 40문항, 전문 20문항",
-      "general : 40, specific : 30\n일반 40문항, 전문 30문항",
-      "general : 50, specific : 25\n일반 50문항, 전문 25문항"
-    ],
-    "answer": 1,
-    "groupNote": "* Answers to questions may use the supplement QM Procedure (HIE-QP-E01)\n(다음 문제는 품질경영 절차서 가운데 HIE-QP-E01에 관한 것이다.)"
-  },
-  {
-    "id": 8,
-    "level": "Level II",
-    "method": "RFT",
-    "category": "Specific",
-    "source": "RFTS-II.hwp",
-    "question": "What kind of vision test?\n시력 검사의 종류는 무엇인가?",
-    "options": [
-      "Near vision acuity only\n근거리 시력만",
-      "Near vision acuity, Color vision\n근거리 시력, 색맹",
-      "Near vision acuity, Color vision, shade of gray\n근거리 시력, 색맹, 회색음영 구분",
-      "Far vision acuity, Color vision\n원거리 시력, 색맹"
-    ],
-    "answer": 2,
-    "groupNote": "* Answers to questions may use the supplement QM Procedure (HIE-QP-E01)\n(다음 문제는 품질경영 절차서 가운데 HIE-QP-E01에 관한 것이다.)"
-  },
-  {
-    "id": 9,
-    "level": "Level II",
-    "method": "RFT",
-    "category": "Specific",
-    "source": "RFTS-II.hwp",
-    "question": "According to the ASME Sec. V, Art.17, what kinds of items should be included for the installed ferromagnetic heat exchanger tubing RFT written procedure?\nASME Sec. V, Art.17에 의거, 자성체 열교환기 튜브 원격장 시험의 절차서에 기록되어야 하는 항목의 종류는?",
-    "options": [
-      "tube material, size and grade\n튜브 재질, 크기 및 등급",
-      "probe type\n탐촉자 형태",
-      "both 1 and 2 above\n위의 1, 2 모두",
-      "neither 1 nor 2\n위 1, 2 모두 아님"
-    ],
-    "answer": 2,
-    "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-ET-P99(Rev.1) for Remote Field Test of heat exchanger tube in accordance with ASME Sec. V Code, 2023 Edition.\n(다음 문제는 ASME Sec. V 규격 2023 Edition에 따른 열교환기 튜브의 원격장 시험 절차서 HIE-NDT-ET-P99(Rev.1)에 관한 것이다.)"
-  },
-  {
-    "id": 10,
-    "level": "Level II",
-    "method": "RFT",
-    "category": "Specific",
-    "source": "RFTS-II.hwp",
-    "question": "In the ASME Sec. V, Art. 17, what is not a required capability in RFT equipment?\nASME Sec. V, Art.17에서, RFT 장비에 필요한 성능이 아닌 것은?",
-    "options": [
-      "capable of operating in the absolute or differential mode\n절대 모드 또는 차동 모드에서 운용 능력",
-      "a format suitable for evaluation and archival storage\n데이터 평가 및 저장에 적절한 형태로 기록하는 장치",
-      "displaying signals shall be on a Voltage Plane\n신호 표시는 전압 평면으로 해야 한다",
-      "can be set to three or more multi-channel frequency\n3채널 이상의 다중 주파수 설정 가능"
-    ],
-    "answer": 3,
-    "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-ET-P99(Rev.1) for Remote Field Test of heat exchanger tube in accordance with ASME Sec. V Code, 2023 Edition.\n(다음 문제는 ASME Sec. V 규격 2023 Edition에 따른 열교환기 튜브의 원격장 시험 절차서 HIE-NDT-ET-P99(Rev.1)에 관한 것이다.)"
-  },
-  {
-    "id": 11,
-    "level": "Level II",
-    "method": "RFT",
-    "category": "Specific",
-    "source": "RFTS-II.hwp",
-    "question": "In the ASME Sec. V, Art.17, what kind of discontinuities in pit reference tube?\nASME Sec. V, Art.17에서, 대비 시험편 튜브의 불연속 종류는?",
-    "options": [
-      "100% through hole\n100% 관통 구멍",
-      "50% flat bottom hole of tube wall from the OD\n외경으로부터 튜브 두께의 50%에 해당하는 평저공",
-      "20% circumferential groove of tube wall from the OD\n외경으로부터 튜브 두께의 20%의 원주가공 홈",
-      "Both 1 & 2\n1과 2"
-    ],
-    "answer": 3,
-    "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-ET-P99(Rev.1) for Remote Field Test of heat exchanger tube in accordance with ASME Sec. V Code, 2023 Edition.\n(다음 문제는 ASME Sec. V 규격 2023 Edition에 따른 열교환기 튜브의 원격장 시험 절차서 HIE-NDT-ET-P99(Rev.1)에 관한 것이다.)",
-    "note": "보기를 넷으로 맞추면서 「all of the above」을 덜어냈다. 정답 ④ 「Both 1 & 2」가 가리키는 ①·②가 그대로 남아 참조가 살아 있다. ⑤만 덜어냈다."
-  },
-  {
-    "id": 12,
-    "level": "Level II",
-    "method": "RFT",
-    "category": "Specific",
-    "source": "RFTS-II.hwp",
-    "question": "In the ASME Sec. V, Art. 17, how much set the phase angle for through hole of reference tube on system setting and calibration?\n시스템 설정 및 교정 시 대비 시험편의 관통홀에 대한 위상각은 얼마로 설정하는가?",
-    "options": [
-      "40°",
-      "90°",
-      "180°",
-      "0°"
-    ],
-    "answer": 1,
-    "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-ET-P99(Rev.1) for Remote Field Test of heat exchanger tube in accordance with ASME Sec. V Code, 2023 Edition.\n(다음 문제는 ASME Sec. V 규격 2023 Edition에 따른 열교환기 튜브의 원격장 시험 절차서 HIE-NDT-ET-P99(Rev.1)에 관한 것이다.)"
-  },
-  {
-    "id": 13,
-    "level": "Level II",
-    "method": "RFT",
-    "category": "Specific",
-    "source": "RFTS-II.hwp",
-    "question": "How much the minimum fill factor by the procedure HIE-NDT-ET-P99?\n절차서 HIE-NDT-ET-P99에서 최소 충진율은?",
-    "options": [
-      "minimum 65%",
-      "minimum 70%",
-      "minimum 75%",
-      "minimum 80%"
-    ],
-    "answer": 2,
-    "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-ET-P99(Rev.1) for Remote Field Test of heat exchanger tube in accordance with ASME Sec. V Code, 2023 Edition.\n(다음 문제는 ASME Sec. V 규격 2023 Edition에 따른 열교환기 튜브의 원격장 시험 절차서 HIE-NDT-ET-P99(Rev.1)에 관한 것이다.)",
-    "note": "원본 시험지가 절차서 번호를 HIE-NDT-ET-P11(와전류탐상 절차서)로 잘못 적어 두었다. 이 문항은 원격장탐상 전문시험이고 정답도 HIE-NDT-ET-P99(원격장탐상 절차서)의 값이라 번호를 바로잡았다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
-  },
-  {
-    "id": 14,
-    "level": "Level II",
-    "method": "RFT",
-    "category": "Specific",
-    "source": "RFTS-II.hwp",
-    "question": "In accordance with the procedure HIE-NDT-ET-P99, NDE personnel shall be qualified in accordance with :\n절차서 HIE-NDT-ET-P99에 의거 NDE 요원의 요구사항이 기술된 문서는?",
-    "options": [
-      "HIE-QP-E01",
-      "HIE-NDT-ET-P11",
-      "SNT-TC-1A",
-      "ASME Sec. V, Art.17"
-    ],
-    "answer": 0,
-    "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-ET-P99(Rev.1) for Remote Field Test of heat exchanger tube in accordance with ASME Sec. V Code, 2023 Edition.\n(다음 문제는 ASME Sec. V 규격 2023 Edition에 따른 열교환기 튜브의 원격장 시험 절차서 HIE-NDT-ET-P99(Rev.1)에 관한 것이다.)",
-    "question_original": "Describe NDE personnel requirements in accordance with the procedure HIE-NDT-ET-P11.",
-    "note": "원본 시험지가 절차서 번호를 HIE-NDT-ET-P11(와전류탐상 절차서)로 잘못 적어 두었다. 이 문항은 원격장탐상 전문시험이고 정답도 HIE-NDT-ET-P99(원격장탐상 절차서)의 값이라 번호를 바로잡았다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
-  },
-  {
-    "id": 15,
-    "level": "Level II",
-    "method": "RFT",
-    "category": "Specific",
-    "source": "RFTS-II.hwp",
-    "question": "In the procedure HIE-NDT-ET-P99, what is the nominal probe speed during examination?\nHIE-NDT-ET-P99 절차서에서, 일반적으로 시험하는 동안 프로브 속도는?",
-    "options": [
-      "50 ～ 250 mm/sec",
-      "100 ～ 500 mm/sec",
-      "200 ～ 700 mm/sec",
-      "300 ～ 1000 mm/sec"
-    ],
-    "answer": 1,
-    "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-ET-P99(Rev.1) for Remote Field Test of heat exchanger tube in accordance with ASME Sec. V Code, 2023 Edition.\n(다음 문제는 ASME Sec. V 규격 2023 Edition에 따른 열교환기 튜브의 원격장 시험 절차서 HIE-NDT-ET-P99(Rev.1)에 관한 것이다.)",
-    "note": "원본 시험지가 절차서 번호를 HIE-NDT-ET-P11(와전류탐상 절차서)로 잘못 적어 두었다. 이 문항은 원격장탐상 전문시험이고 정답도 HIE-NDT-ET-P99(원격장탐상 절차서)의 값이라 번호를 바로잡았다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
-  },
-  {
-    "id": 16,
-    "level": "Level II",
-    "method": "RFT",
-    "category": "Specific",
-    "source": "RFTS-II.hwp",
-    "question": "In the ASME Sec. V, Art. 17, how much set the phase angle for support plate of reference tube on system setting and calibration?\n시스템 설정 및 교정 시 튜브 지지판에 대한 위상각은 얼마로 설정하는가?",
-    "options": [
-      "40°",
-      "90°",
-      "180°",
-      "0°"
-    ],
-    "answer": 3,
-    "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-ET-P99(Rev.1) for Remote Field Test of heat exchanger tube in accordance with ASME Sec. V Code, 2023 Edition.\n(다음 문제는 ASME Sec. V 규격 2023 Edition에 따른 열교환기 튜브의 원격장 시험 절차서 HIE-NDT-ET-P99(Rev.1)에 관한 것이다.)"
-  },
-  {
-    "id": 17,
-    "level": "Level II",
-    "method": "RFT",
-    "category": "Specific",
-    "source": "RFTS-II.hwp",
-    "question": "In the ASME Sec. V, Art.17, what is not necessarily required to be included in the test report?\n검사 보고서에 반드시 포함되어야 할 사항이 아닌 것은?",
-    "options": [
-      "owner, location, type, serial number, and identification of component examined\n검사 대상 기기의 소유자, 위치, 형태, 일련번호 및 식별정보",
-      "size, wall thickness, material type, and configuration of installed tubes\n튜브의 크기, 두께, 재료형태 및 구성",
-      "tube numbering system\n튜브번호 부여 체계",
-      "certificate level and certificate issue date of inspector\n검사자의 자격 및 자격 취득일"
-    ],
-    "answer": 3,
-    "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-ET-P99(Rev.1) for Remote Field Test of heat exchanger tube in accordance with ASME Sec. V Code, 2023 Edition.\n(다음 문제는 ASME Sec. V 규격 2023 Edition에 따른 열교환기 튜브의 원격장 시험 절차서 HIE-NDT-ET-P99(Rev.1)에 관한 것이다.)"
-  },
-  {
-    "id": 18,
-    "level": "Level II",
-    "method": "RFT",
-    "category": "Specific",
-    "source": "RFTS-II.hwp",
-    "question": "Separate each signal in the following voltage plane display (ASME Sec. V, Art.17, Fig. T-1763.1(b))\n다음 전압 평면 표시에서 각 신호를 구분하시오.",
-    "options": [
-      "① 20% groove  ② through hole  ③ TSP\n① 20% 홈 ② 관통 구멍 ③ 관지지판(TSP)",
-      "① through hole  ② TSP  ③ 20% groove\n① 관통 구멍 ② 관지지판(TSP) ③ 20% 홈",
-      "① TSP  ② 20% groove  ③ through hole\n① 관지지판(TSP) ② 20% 홈 ③ 관통 구멍",
-      "① 20% groove  ② TSP  ③ through hole\n① 20% 홈 ② 관지지판(TSP) ③ 관통 구멍"
-    ],
-    "answer": 0,
-    "image": "RFT_SPECIFIC_Q18.svg"
-  },
-  {
-    "id": 19,
-    "level": "Level II",
-    "method": "RFT",
-    "category": "Specific",
-    "source": "RFTS-II.hwp",
-    "question": "The following figure shows the structure of a typical RFT probe. Fill in the blanks.\n다음 그림은 일반적인 RFT 탐촉자의 구성이다. 빈 칸을 채우시오.",
-    "options": [
-      "a) Exciter coil / b) Detector coil\na) 여자 코일 / b) 검출 코일",
-      "a) Detector coil / b) Exciter coil\na) 검출 코일 / b) 여자 코일",
-      "a) Primary coil / b) Shield coil\na) 1차 코일 / b) 차폐 코일",
-      "a) Drive coil / b) Reference coil\na) 구동 코일 / b) 기준 코일"
-    ],
-    "answer": 0,
-    "image": "RFT_SPECIFIC_Q19.svg"
-  },
-  {
-    "id": 20,
-    "level": "Level II",
-    "method": "RFT",
-    "category": "Specific",
-    "source": "RFTS-II.hwp",
-    "question": "What is the name of the equipment and software used for the RFT in our company?\n우리 회사에서 RFT 검사에 사용되는 장비와 소프트웨어의 이름은 무엇인가?",
-    "options": [
-      "MS-5800-E / Magnifi",
-      "MS-5800-R / Multi-View",
-      "OmniScan MX / TomoView",
-      "Nortec 600 / ES Beam"
-    ],
-    "answer": 1
-  },
-  {
-    "id": 21,
-    "level": "Level II",
-    "method": "RFT",
-    "category": "Specific",
-    "question": "Under procedure HIE-NDT-ET-P99, the depth of a calibration discontinuity shall be within :\n절차서 HIE-NDT-ET-P99에 따르면 교정용 불연속의 깊이는 어느 범위 안에 들어야 하는가?",
-    "options": [
-      "± 20% of the specified depth or ± 0.003 in., whichever is smaller\n지정 깊이의 ±20% 또는 ±0.003 in. 가운데 작은 값",
-      "± 10% of the specified depth or ± 0.005 in., whichever is smaller\n지정 깊이의 ±10% 또는 ±0.005 in. 가운데 작은 값",
-      "± 5% of the specified depth only\n지정 깊이의 ±5% 만",
-      "± 1 mm regardless of depth\n깊이와 상관없이 ±1 mm"
-    ],
-    "answer": 0,
-    "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : HIE-NDT-ET-P99 4.3.2. 깊이는 불연속의 한가운데에서 재며, 지정 깊이의 ±20% 와 ±0.003 in. 가운데 작은 값 안에 들어야 한다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
-  },
-  {
-    "id": 22,
-    "level": "Level II",
-    "method": "RFT",
-    "category": "Specific",
-    "question": "Under procedure HIE-NDT-ET-P99, the flat machined flaw in the calibration tube is made with a milling tool of :\n절차서 HIE-NDT-ET-P99에 따르면 교정 튜브의 평면 가공 결함은 지름 얼마인 밀링 공구로 만드는가?",
-    "options": [
-      "0.125 in.",
-      "0.250 in.",
-      "0.500 in.",
-      "1.000 in."
-    ],
-    "answer": 1,
-    "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : HIE-NDT-ET-P99 4.3.1. 지름 0.250 in. 밀링 공구로 측면 밀링해 모서리를 둥글게 만든다. 깊이는 50%, 축 방향 길이는 튜브 공칭 외경의 절반이다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
-  },
-  {
-    "id": 23,
-    "level": "Level II",
-    "method": "RFT",
-    "category": "Specific",
-    "question": "Under procedure HIE-NDT-ET-P99, the edges of the short circumferential groove in the calibration tube shall be bevelled at :\n절차서 HIE-NDT-ET-P99에 따르면 교정 튜브의 짧은 원주 그루브 가장자리는 몇 도로 기울이는가?",
-    "options": [
-      "45°",
-      "60°",
-      "105°",
-      "90°"
-    ],
-    "answer": 2,
-    "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : HIE-NDT-ET-P99 4.3.1. 105°다. 깊이 20%, 축 방향 길이 0.625 in. 인 짧은 원주 홈이며, 마모 흠과 긴 원주 그루브도 같은 105°로 기울인다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
-  },
-  {
-    "id": 24,
-    "level": "Level II",
-    "method": "RFT",
-    "category": "Specific",
-    "question": "Under procedure HIE-NDT-ET-P99, sensitivity is set so that the artificial flaw signal is :\n절차서 HIE-NDT-ET-P99에 따르면 감도는 인공 결함 지시가 얼마로 나오도록 맞추는가?",
-    "options": [
-      "as high as possible without limit\n한도 없이 될 수 있는 대로 높게",
-      "10% to 30% of screen height\n화면 높이의 10~30%",
-      "exactly 100% of screen height\n화면 높이의 꼭 100%",
-      "40% to 80% of screen height and 1 mm to 20 mm on the strip chart\n화면 높이의 40~80%, 스트립 차트에서 1~20 mm"
-    ],
-    "answer": 3,
-    "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : HIE-NDT-ET-P99 6.0. 너무 낮으면 잡음에 묻히고, 너무 높으면 신호가 잘려 위상을 못 읽는다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
-  },
-  {
-    "id": 25,
-    "level": "Level II",
-    "method": "RFT",
-    "category": "Specific",
-    "question": "Under procedure HIE-NDT-ET-P99, the transfer device shall be able to pull the coil at a constant speed of about :\n절차서 HIE-NDT-ET-P99에 따르면 이송 장치는 코일을 얼마의 일정한 속도로 당길 수 있어야 하는가?",
-    "options": [
-      "0.2 m/s",
-      "0.05 m/s",
-      "1.0 m/s",
-      "2.0 m/s"
-    ],
-    "answer": 0,
-    "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : HIE-NDT-ET-P99 4.4. 0.2 m/s 로 당길 수 있고 그 속도를 조절할 수 있어야 한다. 이송 장치를 쓸 수 없으면 사람이 코일을 일정한 속도로 당긴다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
-  },
-  {
-    "id": 26,
-    "level": "Level II",
-    "method": "RFT",
-    "category": "Specific",
-    "question": "Under procedure HIE-NDT-ET-P99, a calibration standard of a material different from the tubes may be used only if the frequencies used differ by :\n절차서 HIE-NDT-ET-P99에 따르면 검사할 튜브와 재질이 다른 대비 시험편은 쓰는 주파수가 몇 배 이내일 때만 쓸 수 있는가?",
-    "options": [
-      "less than 5 times\n5배 미만",
-      "less than 2 times\n2배 미만",
-      "less than 10 times\n10배 미만",
-      "any difference is acceptable\n차이가 얼마든 상관없다"
-    ],
-    "answer": 1,
-    "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : HIE-NDT-ET-P99 4.3. 2배 이상 차이 나면 그 대비 시험편은 적절하지 않은 것으로 보아, 검사할 재료를 더 정확히 나타내는 재료로 만든 것으로 바꾼다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
-  },
-  {
-    "id": 27,
-    "level": "Level II",
-    "method": "RFT",
-    "category": "Specific",
-    "question": "Under procedure HIE-NDT-ET-P99, if the system goes out of calibration during the examination :\n절차서 HIE-NDT-ET-P99에 따르면 검사 도중 장비가 교정에서 벗어나면 어떻게 하는가?",
-    "options": [
-      "record the fact and continue\n그 사실을 기록하고 그대로 이어 간다",
-      "re-examine only the last tube\n마지막 튜브만 다시 검사한다",
-      "recalibrate, record it, and re-examine all tubes examined since the last valid calibration\n재교정하고 기록한 뒤, 마지막으로 유효했던 교정 뒤에 검사한 튜브를 모두 다시 검사한다",
-      "change the probe and continue without recalibration\n탐촉자만 바꾸고 재교정 없이 이어 간다"
-    ],
-    "answer": 2,
-    "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : HIE-NDT-ET-P99 5.8. 어긋난 뒤에 검사한 것은 믿을 수 없다. 재교정은 5.4항부터 5.7항까지를 되풀이하고 보고서에 남긴다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
-  },
-  {
-    "id": 28,
-    "level": "Level II",
-    "method": "RFT",
-    "category": "Specific",
-    "question": "Under procedure HIE-NDT-ET-P99, the wear scar in the calibration tube is a tapered groove of :\n절차서 HIE-NDT-ET-P99에 따르면 교정 튜브의 마모 흠(wear scar)은 깊이 얼마인 홈인가?",
-    "options": [
-      "20% depth\n깊이 20%",
-      "80% depth\n깊이 80%",
-      "60% depth\n깊이 60%",
-      "40% depth\n깊이 40%"
-    ],
-    "answer": 3,
-    "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : HIE-NDT-ET-P99 4.3.1. 튜브 지지대에서 생기는 마모를 본뜬 것으로, 튜브 원주의 180° 넘게 이어지는 깊이 40%의 홈이다. 홈 바닥에서 잰 축 방향 길이는 0.625 in. 다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
-  },
-  {
-    "id": 29,
-    "level": "Level II",
-    "method": "RFT",
-    "category": "Specific",
-    "question": "Under procedure HIE-NDT-ET-P99, the tapered flaw near the support has a depth of :\n절차서 HIE-NDT-ET-P99에 따르면 지지대 부근 침식을 본뜬 테이퍼형 결함의 깊이는?",
-    "options": [
-      "60%",
-      "40%",
-      "20%",
-      "80%"
-    ],
-    "answer": 0,
-    "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : HIE-NDT-ET-P99 4.3.1. 깊이 60%의 홈이며, 급한 쪽 면은 튜브 축에 대해 65°, 가장 깊은 자리에서의 원주 방향 범위는 90°다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
-  },
-  {
-    "id": 30,
-    "level": "Level II",
-    "method": "RFT",
-    "category": "Specific",
-    "question": "Under procedure HIE-NDT-ET-P99, before eddy current examination the tubes shall be :\n절차서 HIE-NDT-ET-P99에 따르면 검사 전에 튜브는 어떤 상태여야 하는가?",
-    "options": [
-      "magnetically saturated\n자기포화되어 있어야 한다",
-      "clean\n깨끗해야 한다",
-      "filled with couplant\n접촉매질로 채워 두어야 한다",
-      "heated above 50°C\n50℃ 넘게 데워 두어야 한다"
-    ],
-    "answer": 1,
-    "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : HIE-NDT-ET-P99 7.0. 스케일이나 침전물이 있으면 탐촉자가 걸려 속도가 들쭉날쭉해지고, 그 자체가 신호를 만들어 결함을 가린다. 신호를 읽는 데 방해가 될 만한 것은 미리 없애거나 살펴 둔다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
-  }
+ {
+  "id": 1,
+  "level": "Level II",
+  "method": "RFT",
+  "category": "Specific",
+  "source": "RFTS-II.hwp",
+  "question": "Nonmetallic solid material entrapped in weld metal or between weld metal and base metal is called\n용접금속이나 용접금속과 모재금속 사이에 비금속 고체 물질이 갇혀 있는 것을 무엇이라 하는가?",
+  "options": [
+   "Slag\n슬래그",
+   "Porosity\n기공",
+   "Lamination\n라미네이션",
+   "Undercut\n언더컷"
+  ],
+  "answer": 0,
+  "groupNote": "※ Answers to questions for the materials.\n(다음 문제는 재질에 관한 것이다.)"
+ },
+ {
+  "id": 2,
+  "level": "Level II",
+  "method": "RFT",
+  "category": "Specific",
+  "source": "RFTS-II.hwp",
+  "question": "Large porosity, pipe and nonmetallic inclusions in slabs or billets are flattened and spread out during the rolling and forging processes. This discontinuity is called\n슬래브나 빌릿 속의 큰 기공·파이프·비금속 개재물이 압연이나 단조를 거치며 납작하게 퍼진 것을 무엇이라 하는가?",
+  "options": [
+   "Slag inclusion\n슬래그 개재물",
+   "Lamination\n라미네이션",
+   "Cold shut\n냉간 접힘",
+   "Hot tear\n열간 균열"
+  ],
+  "answer": 1,
+  "groupNote": "※ Answers to questions for the materials.\n(다음 문제는 재질에 관한 것이다.)"
+ },
+ {
+  "id": 3,
+  "level": "Level II",
+  "method": "RFT",
+  "category": "Specific",
+  "source": "RFTS-II.hwp",
+  "question": "What kind of corrosion is a form of extremely localized corrosion that leads to the creation of small holes in the metal?\n국부부식의 일종으로 부식이 착공성 또는 소공상태로 진행하는 현상을 무엇이라 하는가?",
+  "options": [
+   "Wear\n마식",
+   "Dent\n찌그러짐",
+   "Pitting\n점부식",
+   "Erosion\n침식"
+  ],
+  "answer": 2,
+  "groupNote": "※ Answers to questions for the materials.\n(다음 문제는 재질에 관한 것이다.)"
+ },
+ {
+  "id": 4,
+  "level": "Level II",
+  "method": "RFT",
+  "category": "Specific",
+  "source": "RFTS-II.hwp",
+  "question": "The critical service-generated defects are :\n가혹한 운전조건에서 생성되는 결함은?",
+  "options": [
+   "Undercuts\n언더컷",
+   "Fatigue cracks\n피로 균열",
+   "Inadequate penetration\n용입 부족",
+   "Forging laps\n단조 겹침"
+  ],
+  "answer": 1,
+  "groupNote": "※ Answers to questions for the materials.\n(다음 문제는 재질에 관한 것이다.)"
+ },
+ {
+  "id": 5,
+  "level": "Level II",
+  "method": "RFT",
+  "category": "Specific",
+  "source": "RFTS-II.hwp",
+  "question": "What kind of Level step is :\nLevel의 단계는?",
+  "options": [
+   "1step\n1단계",
+   "2step\n2단계",
+   "3step\n3단계",
+   "4step\n4단계"
+  ],
+  "answer": 2,
+  "groupNote": "* Answers to questions may use the supplement QM Procedure (HIE-QP-E01)\n(다음 문제는 품질경영 절차서 가운데 HIE-QP-E01에 관한 것이다.)"
+ },
+ {
+  "id": 6,
+  "level": "Level II",
+  "method": "RFT",
+  "category": "Specific",
+  "source": "RFTS-II.hwp",
+  "question": "Who shall be evaluation of \"continuing satisfactory performances record\"?\n\"연속적인 만족스러운 수행 기록\"의 평가는 누가 하는가?",
+  "options": [
+   "Level Ⅰ\nLevel Ⅰ 자격자",
+   "Level Ⅱ\nLevel Ⅱ 자격자",
+   "Level Ⅲ\nLevel Ⅲ 자격자",
+   "The customer\n발주처"
+  ],
+  "answer": 2,
+  "groupNote": "* Answers to questions may use the supplement QM Procedure (HIE-QP-E01)\n(다음 문제는 품질경영 절차서 가운데 HIE-QP-E01에 관한 것이다.)"
+ },
+ {
+  "id": 7,
+  "level": "Level II",
+  "method": "RFT",
+  "category": "Specific",
+  "source": "RFTS-II.hwp",
+  "question": "For RFT Level II, minimum number of questions of general & specific examination is :\nRFT Level II에 대해, 일반 및 전문 시험의 최소 문항 수는?",
+  "options": [
+   "general : 30, specific : 15\n일반 30문항, 전문 15문항",
+   "general : 40, specific : 20\n일반 40문항, 전문 20문항",
+   "general : 40, specific : 30\n일반 40문항, 전문 30문항",
+   "general : 50, specific : 25\n일반 50문항, 전문 25문항"
+  ],
+  "answer": 1,
+  "groupNote": "* Answers to questions may use the supplement QM Procedure (HIE-QP-E01)\n(다음 문제는 품질경영 절차서 가운데 HIE-QP-E01에 관한 것이다.)"
+ },
+ {
+  "id": 8,
+  "level": "Level II",
+  "method": "RFT",
+  "category": "Specific",
+  "source": "RFTS-II.hwp",
+  "question": "What kind of vision test?\n시력 검사의 종류는 무엇인가?",
+  "options": [
+   "Near vision acuity only\n근거리 시력만",
+   "Near vision acuity, Color vision\n근거리 시력, 색맹",
+   "Near vision acuity, Color vision, shade of gray\n근거리 시력, 색맹, 회색음영 구분",
+   "Far vision acuity, Color vision\n원거리 시력, 색맹"
+  ],
+  "answer": 2,
+  "groupNote": "* Answers to questions may use the supplement QM Procedure (HIE-QP-E01)\n(다음 문제는 품질경영 절차서 가운데 HIE-QP-E01에 관한 것이다.)"
+ },
+ {
+  "id": 9,
+  "level": "Level II",
+  "method": "RFT",
+  "category": "Specific",
+  "source": "RFTS-II.hwp",
+  "question": "According to the ASME Sec. V, Art.17, what kinds of items should be included for the installed ferromagnetic heat exchanger tubing RFT written procedure?\nASME Sec. V, Art.17에 의거, 자성체 열교환기 튜브 원격장 시험의 절차서에 기록되어야 하는 항목의 종류는?",
+  "options": [
+   "tube material, size and grade\n튜브 재질, 크기 및 등급",
+   "probe type\n탐촉자 형태",
+   "both 1 and 2 above\n위의 1, 2 모두",
+   "neither 1 nor 2\n위 1, 2 모두 아님"
+  ],
+  "answer": 2,
+  "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-RFT-P11(Rev.3) for Remote Field Test of heat exchanger tube in accordance with ASME Sec. V Code, 2023 Edition.\n(다음 문제는 ASME Sec. V 규격 2023 Edition에 따른 열교환기 튜브의 원격장 시험 절차서 HIE-NDT-RFT-P11(Rev.3)에 관한 것이다.)"
+ },
+ {
+  "id": 10,
+  "level": "Level II",
+  "method": "RFT",
+  "category": "Specific",
+  "source": "RFTS-II.hwp",
+  "question": "In the ASME Sec. V, Art. 17, what is not a required capability in RFT equipment?\nASME Sec. V, Art.17에서, RFT 장비에 필요한 성능이 아닌 것은?",
+  "options": [
+   "capable of operating in the absolute or differential mode\n절대 모드 또는 차동 모드에서 운용 능력",
+   "a format suitable for evaluation and archival storage\n데이터 평가 및 저장에 적절한 형태로 기록하는 장치",
+   "displaying signals shall be on a Voltage Plane\n신호 표시는 전압 평면으로 해야 한다",
+   "can be set to three or more multi-channel frequency\n3채널 이상의 다중 주파수 설정 가능"
+  ],
+  "answer": 3,
+  "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-RFT-P11(Rev.3) for Remote Field Test of heat exchanger tube in accordance with ASME Sec. V Code, 2023 Edition.\n(다음 문제는 ASME Sec. V 규격 2023 Edition에 따른 열교환기 튜브의 원격장 시험 절차서 HIE-NDT-RFT-P11(Rev.3)에 관한 것이다.)"
+ },
+ {
+  "id": 11,
+  "level": "Level II",
+  "method": "RFT",
+  "category": "Specific",
+  "source": "RFTS-II.hwp",
+  "question": "In the ASME Sec. V, Art.17, what kind of discontinuities in pit reference tube?\nASME Sec. V, Art.17에서, 대비 시험편 튜브의 불연속 종류는?",
+  "options": [
+   "100% through hole\n100% 관통 구멍",
+   "50% flat bottom hole of tube wall from the OD\n외경으로부터 튜브 두께의 50%에 해당하는 평저공",
+   "20% circumferential groove of tube wall from the OD\n외경으로부터 튜브 두께의 20%의 원주가공 홈",
+   "Both 1 & 2\n1과 2"
+  ],
+  "answer": 3,
+  "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-RFT-P11(Rev.3) for Remote Field Test of heat exchanger tube in accordance with ASME Sec. V Code, 2023 Edition.\n(다음 문제는 ASME Sec. V 규격 2023 Edition에 따른 열교환기 튜브의 원격장 시험 절차서 HIE-NDT-RFT-P11(Rev.3)에 관한 것이다.)",
+  "note": "보기를 넷으로 맞추면서 「all of the above」을 덜어냈다. 정답 ④ 「Both 1 & 2」가 가리키는 ①·②가 그대로 남아 참조가 살아 있다. ⑤만 덜어냈다."
+ },
+ {
+  "id": 12,
+  "level": "Level II",
+  "method": "RFT",
+  "category": "Specific",
+  "source": "RFTS-II.hwp",
+  "question": "In the ASME Sec. V, Art. 17, how much set the phase angle for through hole of reference tube on system setting and calibration?\n시스템 설정 및 교정 시 대비 시험편의 관통홀에 대한 위상각은 얼마로 설정하는가?",
+  "options": [
+   "40°",
+   "90°",
+   "180°",
+   "0°"
+  ],
+  "answer": 1,
+  "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-RFT-P11(Rev.3) for Remote Field Test of heat exchanger tube in accordance with ASME Sec. V Code, 2023 Edition.\n(다음 문제는 ASME Sec. V 규격 2023 Edition에 따른 열교환기 튜브의 원격장 시험 절차서 HIE-NDT-RFT-P11(Rev.3)에 관한 것이다.)"
+ },
+ {
+  "id": 13,
+  "level": "Level II",
+  "method": "RFT",
+  "category": "Specific",
+  "source": "RFTS-II.hwp",
+  "question": "How much the minimum fill factor by the procedure HIE-NDT-RFT-P11?\n절차서 HIE-NDT-RFT-P11에서 최소 충진율은?",
+  "options": [
+   "minimum 65%",
+   "minimum 70%",
+   "minimum 75%",
+   "minimum 80%"
+  ],
+  "answer": 2,
+  "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-RFT-P11(Rev.3) for Remote Field Test of heat exchanger tube in accordance with ASME Sec. V Code, 2023 Edition.\n(다음 문제는 ASME Sec. V 규격 2023 Edition에 따른 열교환기 튜브의 원격장 시험 절차서 HIE-NDT-RFT-P11(Rev.3)에 관한 것이다.)",
+  "note": "원본 시험지가 절차서 번호를 HIE-NDT-ET-P11(와전류탐상 절차서)로 잘못 적어 두었다. 이 문항은 원격장탐상 전문시험이고 정답도 HIE-NDT-RFT-P11(원격장탐상 절차서)의 값이라 번호를 바로잡았다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
+ },
+ {
+  "id": 14,
+  "level": "Level II",
+  "method": "RFT",
+  "category": "Specific",
+  "source": "RFTS-II.hwp",
+  "question": "In accordance with the procedure HIE-NDT-RFT-P11, NDE personnel shall be qualified in accordance with :\n절차서 HIE-NDT-RFT-P11에 의거 NDE 요원의 요구사항이 기술된 문서는?",
+  "options": [
+   "HIE-QP-E01",
+   "HIE-NDT-ET-P11",
+   "SNT-TC-1A",
+   "ASME Sec. V, Art.17"
+  ],
+  "answer": 0,
+  "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-RFT-P11(Rev.3) for Remote Field Test of heat exchanger tube in accordance with ASME Sec. V Code, 2023 Edition.\n(다음 문제는 ASME Sec. V 규격 2023 Edition에 따른 열교환기 튜브의 원격장 시험 절차서 HIE-NDT-RFT-P11(Rev.3)에 관한 것이다.)",
+  "question_original": "Describe NDE personnel requirements in accordance with the procedure HIE-NDT-ET-P11.",
+  "note": "원본 시험지가 절차서 번호를 HIE-NDT-ET-P11(와전류탐상 절차서)로 잘못 적어 두었다. 이 문항은 원격장탐상 전문시험이고 정답도 HIE-NDT-RFT-P11(원격장탐상 절차서)의 값이라 번호를 바로잡았다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
+ },
+ {
+  "id": 15,
+  "level": "Level II",
+  "method": "RFT",
+  "category": "Specific",
+  "source": "RFTS-II.hwp",
+  "question": "In the procedure HIE-NDT-RFT-P11, what is the nominal probe speed during examination?\nHIE-NDT-RFT-P11 절차서에서, 일반적으로 시험하는 동안 프로브 속도는?",
+  "options": [
+   "50 ～ 250 mm/sec",
+   "100 ～ 500 mm/sec",
+   "200 ～ 700 mm/sec",
+   "300 ～ 1000 mm/sec"
+  ],
+  "answer": 1,
+  "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-RFT-P11(Rev.3) for Remote Field Test of heat exchanger tube in accordance with ASME Sec. V Code, 2023 Edition.\n(다음 문제는 ASME Sec. V 규격 2023 Edition에 따른 열교환기 튜브의 원격장 시험 절차서 HIE-NDT-RFT-P11(Rev.3)에 관한 것이다.)",
+  "note": "원본 시험지가 절차서 번호를 HIE-NDT-ET-P11(와전류탐상 절차서)로 잘못 적어 두었다. 이 문항은 원격장탐상 전문시험이고 정답도 HIE-NDT-RFT-P11(원격장탐상 절차서)의 값이라 번호를 바로잡았다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
+ },
+ {
+  "id": 16,
+  "level": "Level II",
+  "method": "RFT",
+  "category": "Specific",
+  "source": "RFTS-II.hwp",
+  "question": "In the ASME Sec. V, Art. 17, how much set the phase angle for support plate of reference tube on system setting and calibration?\n시스템 설정 및 교정 시 튜브 지지판에 대한 위상각은 얼마로 설정하는가?",
+  "options": [
+   "40°",
+   "90°",
+   "180°",
+   "0°"
+  ],
+  "answer": 3,
+  "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-RFT-P11(Rev.3) for Remote Field Test of heat exchanger tube in accordance with ASME Sec. V Code, 2023 Edition.\n(다음 문제는 ASME Sec. V 규격 2023 Edition에 따른 열교환기 튜브의 원격장 시험 절차서 HIE-NDT-RFT-P11(Rev.3)에 관한 것이다.)"
+ },
+ {
+  "id": 17,
+  "level": "Level II",
+  "method": "RFT",
+  "category": "Specific",
+  "source": "RFTS-II.hwp",
+  "question": "In the ASME Sec. V, Art.17, what is not necessarily required to be included in the test report?\n검사 보고서에 반드시 포함되어야 할 사항이 아닌 것은?",
+  "options": [
+   "owner, location, type, serial number, and identification of component examined\n검사 대상 기기의 소유자, 위치, 형태, 일련번호 및 식별정보",
+   "size, wall thickness, material type, and configuration of installed tubes\n튜브의 크기, 두께, 재료형태 및 구성",
+   "tube numbering system\n튜브번호 부여 체계",
+   "certificate level and certificate issue date of inspector\n검사자의 자격 및 자격 취득일"
+  ],
+  "answer": 3,
+  "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-RFT-P11(Rev.3) for Remote Field Test of heat exchanger tube in accordance with ASME Sec. V Code, 2023 Edition.\n(다음 문제는 ASME Sec. V 규격 2023 Edition에 따른 열교환기 튜브의 원격장 시험 절차서 HIE-NDT-RFT-P11(Rev.3)에 관한 것이다.)"
+ },
+ {
+  "id": 18,
+  "level": "Level II",
+  "method": "RFT",
+  "category": "Specific",
+  "source": "RFTS-II.hwp",
+  "question": "Separate each signal in the following voltage plane display (ASME Sec. V, Art.17, Fig. T-1763.1(b))\n다음 전압 평면 표시에서 각 신호를 구분하시오.",
+  "options": [
+   "① 20% groove  ② through hole  ③ TSP\n① 20% 홈 ② 관통 구멍 ③ 관지지판(TSP)",
+   "① through hole  ② TSP  ③ 20% groove\n① 관통 구멍 ② 관지지판(TSP) ③ 20% 홈",
+   "① TSP  ② 20% groove  ③ through hole\n① 관지지판(TSP) ② 20% 홈 ③ 관통 구멍",
+   "① 20% groove  ② TSP  ③ through hole\n① 20% 홈 ② 관지지판(TSP) ③ 관통 구멍"
+  ],
+  "answer": 0,
+  "image": "RFT_SPECIFIC_Q18.svg"
+ },
+ {
+  "id": 19,
+  "level": "Level II",
+  "method": "RFT",
+  "category": "Specific",
+  "source": "RFTS-II.hwp",
+  "question": "The following figure shows the structure of a typical RFT probe. Fill in the blanks.\n다음 그림은 일반적인 RFT 탐촉자의 구성이다. 빈 칸을 채우시오.",
+  "options": [
+   "a) Exciter coil / b) Detector coil\na) 여자 코일 / b) 검출 코일",
+   "a) Detector coil / b) Exciter coil\na) 검출 코일 / b) 여자 코일",
+   "a) Primary coil / b) Shield coil\na) 1차 코일 / b) 차폐 코일",
+   "a) Drive coil / b) Reference coil\na) 구동 코일 / b) 기준 코일"
+  ],
+  "answer": 0,
+  "image": "RFT_SPECIFIC_Q19.svg"
+ },
+ {
+  "id": 20,
+  "level": "Level II",
+  "method": "RFT",
+  "category": "Specific",
+  "source": "RFTS-II.hwp",
+  "question": "What is the name of the equipment and software used for the RFT in our company?\n우리 회사에서 RFT 검사에 사용되는 장비와 소프트웨어의 이름은 무엇인가?",
+  "options": [
+   "MS-5800-E / Magnifi",
+   "MS-5800-R / Multi-View",
+   "OmniScan MX / TomoView",
+   "Nortec 600 / ES Beam"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 21,
+  "level": "Level II",
+  "method": "RFT",
+  "category": "Specific",
+  "question": "Under procedure HIE-NDT-RFT-P11, the depth of a calibration discontinuity shall be within :\n절차서 HIE-NDT-RFT-P11에 따르면 교정용 불연속의 깊이는 어느 범위 안에 들어야 하는가?",
+  "options": [
+   "± 20% of the specified depth or ± 0.003 in., whichever is smaller\n지정 깊이의 ±20% 또는 ±0.003 in. 가운데 작은 값",
+   "± 10% of the specified depth or ± 0.005 in., whichever is smaller\n지정 깊이의 ±10% 또는 ±0.005 in. 가운데 작은 값",
+   "± 5% of the specified depth only\n지정 깊이의 ±5% 만",
+   "± 1 mm regardless of depth\n깊이와 상관없이 ±1 mm"
+  ],
+  "answer": 0,
+  "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : HIE-NDT-RFT-P11 4.3.2. 깊이는 불연속의 한가운데에서 재며, 지정 깊이의 ±20% 와 ±0.003 in. 가운데 작은 값 안에 들어야 한다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
+ },
+ {
+  "id": 22,
+  "level": "Level II",
+  "method": "RFT",
+  "category": "Specific",
+  "question": "Under procedure HIE-NDT-RFT-P11, the flat machined flaw in the calibration tube is made with a milling tool of :\n절차서 HIE-NDT-RFT-P11에 따르면 교정 튜브의 평면 가공 결함은 지름 얼마인 밀링 공구로 만드는가?",
+  "options": [
+   "0.125 in.",
+   "0.250 in.",
+   "0.500 in.",
+   "1.000 in."
+  ],
+  "answer": 1,
+  "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : HIE-NDT-RFT-P11 4.3.1. 지름 0.250 in. 밀링 공구로 측면 밀링해 모서리를 둥글게 만든다. 깊이는 50%, 축 방향 길이는 튜브 공칭 외경의 절반이다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
+ },
+ {
+  "id": 23,
+  "level": "Level II",
+  "method": "RFT",
+  "category": "Specific",
+  "question": "Under procedure HIE-NDT-RFT-P11, the edges of the short circumferential groove in the calibration tube shall be bevelled at :\n절차서 HIE-NDT-RFT-P11에 따르면 교정 튜브의 짧은 원주 그루브 가장자리는 몇 도로 기울이는가?",
+  "options": [
+   "45°",
+   "60°",
+   "105°",
+   "90°"
+  ],
+  "answer": 2,
+  "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : HIE-NDT-RFT-P11 4.3.1. 105°다. 깊이 20%, 축 방향 길이 0.625 in. 인 짧은 원주 홈이며, 마모 흠과 긴 원주 그루브도 같은 105°로 기울인다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
+ },
+ {
+  "id": 24,
+  "level": "Level II",
+  "method": "RFT",
+  "category": "Specific",
+  "question": "Under procedure HIE-NDT-RFT-P11, sensitivity is set so that the artificial flaw signal is :\n절차서 HIE-NDT-RFT-P11에 따르면 감도는 인공 결함 지시가 얼마로 나오도록 맞추는가?",
+  "options": [
+   "as high as possible without limit\n한도 없이 될 수 있는 대로 높게",
+   "10% to 30% of screen height\n화면 높이의 10~30%",
+   "exactly 100% of screen height\n화면 높이의 꼭 100%",
+   "40% to 80% of screen height and 1 mm to 20 mm on the strip chart\n화면 높이의 40~80%, 스트립 차트에서 1~20 mm"
+  ],
+  "answer": 3,
+  "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : HIE-NDT-RFT-P11 6.0. 너무 낮으면 잡음에 묻히고, 너무 높으면 신호가 잘려 위상을 못 읽는다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
+ },
+ {
+  "id": 25,
+  "level": "Level II",
+  "method": "RFT",
+  "category": "Specific",
+  "question": "Under procedure HIE-NDT-RFT-P11, the transfer device shall be able to pull the coil at a constant speed of about :\n절차서 HIE-NDT-RFT-P11에 따르면 이송 장치는 코일을 얼마의 일정한 속도로 당길 수 있어야 하는가?",
+  "options": [
+   "0.2 m/s",
+   "0.05 m/s",
+   "1.0 m/s",
+   "2.0 m/s"
+  ],
+  "answer": 0,
+  "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : HIE-NDT-RFT-P11 4.4. 0.2 m/s 로 당길 수 있고 그 속도를 조절할 수 있어야 한다. 이송 장치를 쓸 수 없으면 사람이 코일을 일정한 속도로 당긴다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
+ },
+ {
+  "id": 26,
+  "level": "Level II",
+  "method": "RFT",
+  "category": "Specific",
+  "question": "Under procedure HIE-NDT-RFT-P11, a calibration standard of a material different from the tubes may be used only if the frequencies used differ by :\n절차서 HIE-NDT-RFT-P11에 따르면 검사할 튜브와 재질이 다른 대비 시험편은 쓰는 주파수가 몇 배 이내일 때만 쓸 수 있는가?",
+  "options": [
+   "less than 5 times\n5배 미만",
+   "less than 2 times\n2배 미만",
+   "less than 10 times\n10배 미만",
+   "any difference is acceptable\n차이가 얼마든 상관없다"
+  ],
+  "answer": 1,
+  "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : HIE-NDT-RFT-P11 4.3. 2배 이상 차이 나면 그 대비 시험편은 적절하지 않은 것으로 보아, 검사할 재료를 더 정확히 나타내는 재료로 만든 것으로 바꾼다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
+ },
+ {
+  "id": 27,
+  "level": "Level II",
+  "method": "RFT",
+  "category": "Specific",
+  "question": "Under procedure HIE-NDT-RFT-P11, if the system goes out of calibration during the examination :\n절차서 HIE-NDT-RFT-P11에 따르면 검사 도중 장비가 교정에서 벗어나면 어떻게 하는가?",
+  "options": [
+   "record the fact and continue\n그 사실을 기록하고 그대로 이어 간다",
+   "re-examine only the last tube\n마지막 튜브만 다시 검사한다",
+   "recalibrate, record it, and re-examine all tubes examined since the last valid calibration\n재교정하고 기록한 뒤, 마지막으로 유효했던 교정 뒤에 검사한 튜브를 모두 다시 검사한다",
+   "change the probe and continue without recalibration\n탐촉자만 바꾸고 재교정 없이 이어 간다"
+  ],
+  "answer": 2,
+  "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : HIE-NDT-RFT-P11 5.8. 어긋난 뒤에 검사한 것은 믿을 수 없다. 재교정은 5.4항부터 5.7항까지를 되풀이하고 보고서에 남긴다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
+ },
+ {
+  "id": 28,
+  "level": "Level II",
+  "method": "RFT",
+  "category": "Specific",
+  "question": "Under procedure HIE-NDT-RFT-P11, the wear scar in the calibration tube is a tapered groove of :\n절차서 HIE-NDT-RFT-P11에 따르면 교정 튜브의 마모 흠(wear scar)은 깊이 얼마인 홈인가?",
+  "options": [
+   "20% depth\n깊이 20%",
+   "80% depth\n깊이 80%",
+   "60% depth\n깊이 60%",
+   "40% depth\n깊이 40%"
+  ],
+  "answer": 3,
+  "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : HIE-NDT-RFT-P11 4.3.1. 튜브 지지대에서 생기는 마모를 본뜬 것으로, 튜브 원주의 180° 넘게 이어지는 깊이 40%의 홈이다. 홈 바닥에서 잰 축 방향 길이는 0.625 in. 다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
+ },
+ {
+  "id": 29,
+  "level": "Level II",
+  "method": "RFT",
+  "category": "Specific",
+  "question": "Under procedure HIE-NDT-RFT-P11, the tapered flaw near the support has a depth of :\n절차서 HIE-NDT-RFT-P11에 따르면 지지대 부근 침식을 본뜬 테이퍼형 결함의 깊이는?",
+  "options": [
+   "60%",
+   "40%",
+   "20%",
+   "80%"
+  ],
+  "answer": 0,
+  "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : HIE-NDT-RFT-P11 4.3.1. 깊이 60%의 홈이며, 급한 쪽 면은 튜브 축에 대해 65°, 가장 깊은 자리에서의 원주 방향 범위는 90°다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
+ },
+ {
+  "id": 30,
+  "level": "Level II",
+  "method": "RFT",
+  "category": "Specific",
+  "question": "Under procedure HIE-NDT-RFT-P11, before eddy current examination the tubes shall be :\n절차서 HIE-NDT-RFT-P11에 따르면 검사 전에 튜브는 어떤 상태여야 하는가?",
+  "options": [
+   "magnetically saturated\n자기포화되어 있어야 한다",
+   "clean\n깨끗해야 한다",
+   "filled with couplant\n접촉매질로 채워 두어야 한다",
+   "heated above 50°C\n50℃ 넘게 데워 두어야 한다"
+  ],
+  "answer": 1,
+  "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : HIE-NDT-RFT-P11 7.0. 스케일이나 침전물이 있으면 탐촉자가 걸려 속도가 들쭉날쭉해지고, 그 자체가 신호를 만들어 결함을 가린다. 신호를 읽는 데 방해가 될 만한 것은 미리 없애거나 살펴 둔다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
+ }
 ]

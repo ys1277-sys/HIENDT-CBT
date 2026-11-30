@@ -1,437 +1,440 @@
 [
-  {
-    "id": 1,
-    "level": "Level II",
-    "method": "MT",
-    "category": "Specific",
-    "source": "MTS-II(2020)(A)",
-    "question": "The magnetizing current shall be passed through the part or through the auxiliary conductor for a minimum of _________ second.\n자화 전류는 최소 ________ 초간 통전되어야 한다.",
-    "options": [
-      "1",
-      "2",
-      "0.2",
-      "0.5"
-    ],
-    "answer": 2
-  },
-  {
-    "id": 2,
-    "level": "Level II",
-    "method": "MT",
-    "category": "Specific",
-    "source": "MTS-II(2020)(A)",
-    "question": "The prod will be spaced not less than A inches no more than B inches apart for normal operation.\n프로드 간격은 정상 작업 시에는 최소 A 인치에서 최대 B 인치까지이다.",
-    "options": [
-      "A : 2, B : 5",
-      "A : 2, B : 6",
-      "A : 3, B : 9",
-      "A : 3, B : 6"
-    ],
-    "answer": 3
-  },
-  {
-    "id": 3,
-    "level": "Level II",
-    "method": "MT",
-    "category": "Specific",
-    "source": "MTS-II(2020)(A)",
-    "question": "The bar of which outside diameter is 7 inches, will be magnetized by using Head Shot technique. Determine the appropriate magnetizing current.\n7 인치 외경의 봉을 해드-샷법으로 자화하려 한다. 자화 전류의 크기를 결정하라.",
-    "options": [
-      "3500 - 4900 Amp.",
-      "1500 - 2100 Amp.",
-      "4900 - 6300 Amp.",
-      "1400 - 3500 Amp."
-    ],
-    "answer": 0
-  },
-  {
-    "id": 4,
-    "level": "Level II",
-    "method": "MT",
-    "category": "Specific",
-    "source": "MTS-II(2020)(A)",
-    "question": "This procedure describes the Magnetic particle testing for ______.\n본 절차서는 ______을 위한 자분 탐상방법을 기술한다.",
-    "options": [
-      "pressure vessel welding\n압력용기 용접",
-      "Forging\n단조품",
-      "Fitting\n관 이음쇠",
-      "Casting\n주조품"
-    ],
-    "answer": 0,
-    "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-MT-N21 (Rev.2) for magnetic particle examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec Ⅲ. 2023 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2023 Edition)에 따른 압력용기 제작의 자분탐상검사 절차서(HIE-NDT-MT-N21, Rev.2)에 관한 것이다."
-  },
-  {
-    "id": 5,
-    "level": "Level II",
-    "method": "MT",
-    "category": "Specific",
-    "source": "MTS-II(2020)(A)",
-    "question": "Acceptance standard shall be used ______.\n합격기준은 무엇을 따르는가?",
-    "options": [
-      "ASME Sec Ⅲ. NB 2500",
-      "ASME Sec Ⅲ. NB 5000",
-      "ASME Sec Ⅴ. Art.5",
-      "ASME Sec Ⅷ. Div.1"
-    ],
-    "answer": 0,
-    "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-MT-N21 (Rev.2) for magnetic particle examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec Ⅲ. 2023 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2023 Edition)에 따른 압력용기 제작의 자분탐상검사 절차서(HIE-NDT-MT-N21, Rev.2)에 관한 것이다."
-  },
-  {
-    "id": 6,
-    "level": "Level II",
-    "method": "MT",
-    "category": "Specific",
-    "source": "MTS-II(2020)(A)",
-    "question": "Visible light at the surface of the part should be minimum ______.\n제품 표면에서 빛의 세기는 최소 ______ 이다.",
-    "options": [
-      "800 Lux",
-      "1076 Lux",
-      "1,500 Lux",
-      "2,000 Lux"
-    ],
-    "answer": 1,
-    "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-MT-N21 (Rev.2) for magnetic particle examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec Ⅲ. 2023 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2023 Edition)에 따른 압력용기 제작의 자분탐상검사 절차서(HIE-NDT-MT-N21, Rev.2)에 관한 것이다."
-  },
-  {
-    "id": 7,
-    "level": "Level II",
-    "method": "MT",
-    "category": "Specific",
-    "source": "MTS-II(2020)(A)",
-    "question": "The surface to be examined and all adjacent areas within at least ______\" shall be dry and free of all scale, grease, etc.\n시험할 표면과 인접 지역은 최소 ______까지 스케일, 그리스 등이 없어야 하고, 건조되어야 한다.",
-    "options": [
-      "0 inch",
-      "1 inch",
-      "1.5 inch",
-      "2inch"
-    ],
-    "answer": 1,
-    "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-MT-N21 (Rev.2) for magnetic particle examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec Ⅲ. 2023 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2023 Edition)에 따른 압력용기 제작의 자분탐상검사 절차서(HIE-NDT-MT-N21, Rev.2)에 관한 것이다."
-  },
-  {
-    "id": 8,
-    "level": "Level II",
-    "method": "MT",
-    "category": "Specific",
-    "source": "MTS-II(2020)(A) / MTS-II(2020)(B)",
-    "question": "This procedure describes the Magnetic particle testing method of ______.\n본 절차서는 ______을 위한 자분 탐상방법을 기술한다.",
-    "options": [
-      "AC Yoke\nAC 요크",
-      "Prod\n프로드",
-      "Coil\n코일",
-      "Head shot\n축통전법(head shot)"
-    ],
-    "answer": 0,
-    "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-MT-N21 (Rev.2) for magnetic particle examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec Ⅲ. 2023 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2023 Edition)에 따른 압력용기 제작의 자분탐상검사 절차서(HIE-NDT-MT-N21, Rev.2)에 관한 것이다."
-  },
-  {
-    "id": 9,
-    "level": "Level II",
-    "method": "MT",
-    "category": "Specific",
-    "source": "MTS-II(2020)(A)",
-    "question": "Examination of welds or surfaces by the magnetic particle method shall be made over an area extending at least ________inch beyond the area of interest.\n자분 탐상 시험 시 용접부나 표면의 시험은 시험 대상 지역 밖으로 적어도 몇 인치까지 실시해야 하는가?",
-    "options": [
-      "1 inch",
-      "2 inch",
-      "3 inch",
-      "1/2 inch"
-    ],
-    "answer": 3,
-    "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-MT-P11 (Rev.2) for magnetic particle examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1 & Div.2(2023 Edition).\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1 & Div.2(2023 Edition)에 따른 압력용기 제작의 자분탐상검사 절차서(HIE-NDT-MT-P11, Rev.2)에 관한 것이다."
-  },
-  {
-    "id": 10,
-    "level": "Level II",
-    "method": "MT",
-    "category": "Specific",
-    "source": "MTS-II(2020)(A)",
-    "question": "Magnetic dry particle examination shall not be done in the surface of part whose temperature exceeds __________.\n제품 표면 온도가 ______를 넘으면 건식 자분탐상검사를 할 수 없다.",
-    "options": [
-      "500 °F",
-      "550 °F",
-      "600 °F",
-      "650 °F"
-    ],
-    "answer": 2,
-    "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-MT-P11 (Rev.2) for magnetic particle examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1 & Div.2(2023 Edition).\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1 & Div.2(2023 Edition)에 따른 압력용기 제작의 자분탐상검사 절차서(HIE-NDT-MT-P11, Rev.2)에 관한 것이다."
-  },
-  {
-    "id": 11,
-    "level": "Level II",
-    "method": "MT",
-    "category": "Specific",
-    "source": "MTS-II(2020)(A)",
-    "question": "What method is used for fine-finish machined surfaces or after final heat treatment?\n연삭한 표면이나 최종 열처리·최종 기계가공·수압시험 뒤에 쓰는 시험 방법은?",
-    "options": [
-      "Yoke\n요크",
-      "Prod\n프로드",
-      "Coil\n코일",
-      "Central conductor\n중심도체"
-    ],
-    "answer": 0,
-    "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-MT-P11 (Rev.2) for magnetic particle examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1 & Div.2(2023 Edition).\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1 & Div.2(2023 Edition)에 따른 압력용기 제작의 자분탐상검사 절차서(HIE-NDT-MT-P11, Rev.2)에 관한 것이다.",
-    "note": "원본 시험지에 보기가 2개뿐이어서 4지선다로 맞추려고 오답 「Coil」 · 「Central conductor」 을 더했다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
-  },
-  {
-    "id": 12,
-    "level": "Level II",
-    "method": "MT",
-    "category": "Specific",
-    "source": "MTS-II(2020)(A)",
-    "question": "What is the choice of inspection equipment and magnetic particles when inspecting the welded part of the quality class PSL3 for ferromagnetic material?\n품질등급 PSL3의 자성체 재질의 용접부를 MT 검사할 때 검사장비와 자분의 선택은?",
-    "options": [
-      "Yoke with dry magnetic particle\n건식자분을 사용한 요크",
-      "Prod with wet fluorescent magnetic particle\n습식형광자분을 사용한 프로드",
-      "Prod with dry magnetic particle\n건식자분을 사용한 프로드",
-      "Yoke with wet fluorescent magnetic particle\n습식형광자분을 사용한 요크"
-    ],
-    "answer": 3,
-    "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-MT-P11 (Rev.2) for magnetic particle examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1 & Div.2(2023 Edition).\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1 & Div.2(2023 Edition)에 따른 압력용기 제작의 자분탐상검사 절차서(HIE-NDT-MT-P11, Rev.2)에 관한 것이다."
-  },
-  {
-    "id": 13,
-    "level": "Level II",
-    "method": "MT",
-    "category": "Specific",
-    "source": "MTS-II(2020)(A)",
-    "question": "A 20mm-thick steel casting was tested by magnetic particle inspection (MT) according to ASME B16.34, and a linear indication was found on the surface. What is the maximum length that can be considered acceptable?\n20mm 두께의 주강품을 ASME B16.34 기준에 따라 자분탐상검사(MT)를 수행한 결과, 표면에서 선형 결함(Linear Indication)이 발견되었다. 합격으로 볼 수 있는 최대 길이는 얼마인가?",
-    "options": [
-      "13 mm (0.5 in.)",
-      "18 mm (0.7 in.)",
-      "1.5 mm (0.06 in.)",
-      "8 mm (0.3 in.)"
-    ],
-    "answer": 0,
-    "groupNote": "* The following questions refer to ASME B16.34\n다음 문제는 ASME B16.34에 관한 것이다."
-  },
-  {
-    "id": 14,
-    "level": "Level II",
-    "method": "MT",
-    "category": "Specific",
-    "source": "MTS-II(2020)(A)",
-    "question": "A length 1/4in.(6mm) rounded indication is; This indication acceptable?\n길이 1/4인치(6mm)인 원형 지시는? 이 지시는 합격인가?",
-    "options": [
-      "Accept\n합격",
-      "Reject\n불합격",
-      "Adjacent indications shall be merged and re-measured first\n인접한 지시를 하나로 합쳐 다시 재야 한다",
-      "Acceptance is decided by the examined area, not by the indication\n지시가 아니라 검사한 면적으로 합부를 정한다"
-    ],
-    "answer": 1,
-    "groupNote": "* The following questions refer to ASME Code Section I\n다음 문제는 ASME Sec. I 에 관한 것이다.",
-    "note": "원본 시험지에 보기가 2개(합격·불합격)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
-  },
-  {
-    "id": 15,
-    "level": "Level II",
-    "method": "MT",
-    "category": "Specific",
-    "source": "MTS-II(2020)(A)",
-    "question": "Cleaning for magnetic particle examination shall extend at least ________ inch on each side beyond the area to be examined.\n자분탐상을 위한 세척은 시험될 표면의 양쪽으로 적어도 몇 인치까지 실시해야 하는가?",
-    "options": [
-      "1\"",
-      "0.5\"",
-      "2\"",
-      "3\""
-    ],
-    "answer": 0
-  },
-  {
-    "id": 16,
-    "level": "Level II",
-    "method": "MT",
-    "category": "Specific",
-    "source": "MTS-II(2020)(A)",
-    "question": "What is the size of relevant indication in case of magnetic particle examination on welds and surface?\n다음 중 용접물의 MT 검사에서 관련 지시는? (Ref. : Sec.Ⅲ Subsection.NB)",
-    "options": [
-      "1/32in.",
-      "1/64in.",
-      "1/16in.",
-      "3/64in."
-    ],
-    "answer": 2,
-    "note": "원본 시험지의 철자 「exanimation」을 「examination」로 바로잡음 (2026-08-27)"
-  },
-  {
-    "id": 17,
-    "level": "Level II",
-    "method": "MT",
-    "category": "Specific",
-    "source": "MTS-II(2020)(A)",
-    "question": "Prod type equipment which is used by HIE'S, procedure HIE-QP-E08(Rev.5) what kind of electric current are used for output of equipment?\n한국공업엔지니어링에서 사용하고 있는 절차서 번호 HIE-QP-E08(Rev.5)에 의한 자분탐상기는 어떤 종류의 전류를 출력으로 사용하는가?",
-    "options": [
-      "AC",
-      "DC",
-      "HWDC\n반파 정류 직류(HWDC)",
-      "All of current\n위의 전류 모두"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 22,
-    "level": "Level II",
-    "method": "MT",
-    "category": "Specific",
-    "source": "MTS-II(2020)(A)",
-    "question": "What is classified as an acceptable imperfections in the MT inspection of seamless pipes?\n심리스 파이프의 MT 검사 시 허용 가능한 결함으로 분류하는 것은?",
-    "options": [
-      "Imperfections that have a depth ≤ 0.125 t and do not encroach on the minimum permissible wall thickness\n깊이가 0.125 t 이하이고 최소 허용 파이프 두께를 침범하지 않는 결점",
-      "Imperfections that have a depth > 0.125 t and do not encroach on the minimum permissible wall thickness\n깊이가 0.125 t를 초과하고 최소 허용 파이프 두께를 침범하지 않는 결점",
-      "Imperfections that encroach on the minimum permissible wall thickness\n최소 허용 파이프 두께를 침범하는 결점",
-      "All of the above\n위 모두"
-    ],
-    "answer": 0,
-    "groupNote": "* Refer to HIE-NDT-MT-AP5L written in accordance with API 5L and answer questions.\n(다음 문제는 API 5L에 따라 작성된 HIE-NDT-MT-AP5L에 관한 것이다.)"
-  },
-  {
-    "id": 25,
-    "level": "Level II",
-    "method": "MT",
-    "category": "Specific",
-    "source": "MTS-II(2020)(A)",
-    "question": "2mm crack found on welds by MT prod method. Is it acceptable (Ref. : Sect.Ⅷ Div.1)\n2mm 균열이 용접물에서 프로드법 자분탐상으로 발견되었다. 이것은 합격인가?",
-    "options": [
-      "Acceptable\n합격",
-      "Unacceptable\n불합격",
-      "Judgment is deferred until the next scheduled examination\n다음 정기검사 때까지 판정을 미룬다",
-      "Adjacent indications shall be merged and re-measured first\n인접한 지시를 하나로 합쳐 다시 재야 한다"
-    ],
-    "answer": 1,
-    "note": "원본 시험지에 보기가 2개(합격·불합격)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
-  },
-  {
-    "id": 26,
-    "level": "Level II",
-    "method": "MT",
-    "category": "Specific",
-    "source": "MTS-II(2020)(A)",
-    "question": "1/8 in. round indications in a line separated by 1/16\" edge found on welds by MT Yoke method Is it acceptable? (Ref. : ASME B 31.1)\n1/8 in. 크기의 원형 지시가 요크법 자분탐상으로 용접부에서 발견되었다. 이것은 합격인가?",
-    "options": [
-      "Acceptable\n합격",
-      "Unacceptable\n불합격",
-      "It can be judged only after the surface is cleaned and re-examined\n검사 면을 다시 세척하고 재검사해야만 판정할 수 있다",
-      "A single indication is not evaluated\n지시가 하나뿐이면 평가하지 않는다"
-    ],
-    "answer": 0,
-    "note": "원본 시험지에 보기가 2개(합격·불합격)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
-  },
-  {
-    "id": 27,
-    "level": "Level II",
-    "method": "MT",
-    "category": "Specific",
-    "source": "보류분 객관식화",
-    "question": "What kind of current can be used for prod technique?\n프로드법에서는 어떤 종류의 전류를 쓰는가?",
-    "options": [
-      "AC, DC / HWDC\n교류, 직류 / 반파정류직류",
-      "AC only\nAC 만",
-      "DC only\nDC 만",
-      "HWDC only\nHWDC 만"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 28,
-    "level": "Level II",
-    "method": "MT",
-    "category": "Specific",
-    "source": "보류분 객관식화",
-    "question": "What colored magnetic particles may be used as needed to provide contrast? Answer three colors.\n색깔 대조를 좋게 하기 위해 어떤 색깔의 자분을 써도 좋은가? (세 가지)",
-    "options": [
-      "Black, Red, Gray\n흑색, 적색, 회색",
-      "Black, Blue, White\n흑색, 청색, 백색",
-      "Red, Yellow, Green\n적색, 황색, 녹색",
-      "White, Gray, Yellow\n백색, 회색, 황색"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 29,
-    "level": "Level II",
-    "method": "MT",
-    "category": "Specific",
-    "source": "보류분 객관식화",
-    "question": "How is the magnetizing force of AC/DC yoke calibrated?\n교류/직류 요크의 교정 시 자화력의 세기는 얼마인가?",
-    "options": [
-      "AC : 10 lb, DC : 40 lb",
-      "AC : 40 lb, DC : 10 lb",
-      "AC : 10 lb, DC : 10 lb",
-      "AC : 40 lb, DC : 40 lb"
-    ],
-    "answer": 0,
-    "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-MT-P11 (Rev.2) for magnetic particle examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1 & Div.2(2023 Edition).\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1 & Div.2(2023 Edition)에 따른 압력용기 제작의 자분탐상검사 절차서(HIE-NDT-MT-P11, Rev.2)에 관한 것이다."
-  },
-  {
-    "id": 30,
-    "level": "Level II",
-    "method": "MT",
-    "category": "Specific",
-    "source": "보류분 객관식화",
-    "question": "What are a linear indication and a rounded indication?\n선형 지시와 원형 지시를 설명하시오.",
-    "options": [
-      "Linear : length is 3 times the width or more / Rounded : length is less than 3 times the width\n선형 지시 : 길이가 폭의 3배 이상 / 원형 지시 : 길이가 폭의 3배 미만",
-      "Linear : length is 2 times the width or more / Rounded : length is less than 2 times the width\n선형 지시 : 길이가 폭의 2배 이상 / 원형 지시 : 길이가 폭의 2배 미만",
-      "Linear : length is less than 3 times the width / Rounded : length is 3 times the width or more\n선형 지시 : 길이가 폭의 3배 미만 / 원형 지시 : 길이가 폭의 3배 이상",
-      "Linear : length is 5 times the width or more / Rounded : length is less than 5 times the width\n선형 지시 : 길이가 폭의 5배 이상 / 원형 지시 : 길이가 폭의 5배 미만"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 31,
-    "level": "Level II",
-    "method": "MT",
-    "category": "Specific",
-    "question": "What are the minimum and maximum magnetizing currents for use with prods, according to material thickness?\n프로드법에서 재료 두께에 따른 자화전류의 최소·최대값은?",
-    "options": [
-      "Under ¾ in. thick : 90–110 A/in.,  ¾ in. and over : 100–125 A/in.\n두께 ¾in. 미만 : 90~110 A/in., ¾in. 이상 : 100~125 A/in.",
-      "Under ¾ in. thick : 100–125 A/in.,  ¾ in. and over : 90–110 A/in.\n두께 ¾in. 미만 : 100~125 A/in., ¾in. 이상 : 90~110 A/in.",
-      "90–110 A/in. regardless of thickness\n두께와 무관하게 90~110 A/in.",
-      "Under ¾ in. thick : 70–90 A/in.,  ¾ in. and over : 90–110 A/in.\n두께 ¾in. 미만 : 70~90 A/in., ¾in. 이상 : 90~110 A/in."
-    ],
-    "answer": 0
-  },
-  {
-    "id": 32,
-    "level": "Level II",
-    "method": "MT",
-    "category": "Specific",
-    "question": "How is the magnetizing force of an AC/DC yoke calibrated?\nAC/DC 요크의 자화력은 어떻게 교정하는가?",
-    "options": [
-      "Lifting power test — AC yoke 10 lb, DC yoke 40 lb\n들어올림 시험 — AC 요크 10 lb, DC 요크 40 lb",
-      "Lifting power test — AC yoke 40 lb, DC yoke 10 lb\n들어올림 시험 — AC 요크 40 lb, DC 요크 10 lb",
-      "Measure the flux density with a gauss meter\n가우스미터로 자속밀도를 측정한다",
-      "Check with a pie gauge only\n자기장 지시계(pie gauge)로만 확인한다"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 33,
-    "level": "Level II",
-    "method": "MT",
-    "category": "Specific",
-    "question": "How are linear indications and rounded indications defined?\n선형 지시와 원형 지시는 어떻게 정의되는가?",
-    "options": [
-      "Linear: length (L) ≥ 3 × width (D),  Rounded: L < 3 × D\n선형 지시 : 길이(L)가 폭(D)의 3배 이상, 원형 지시 : 길이(L)가 폭(D)의 3배 미만",
-      "Linear: length (L) ≥ 2 × width (D),  Rounded: L < 2 × D\n선형 지시 : 길이(L)가 폭(D)의 2배 이상, 원형 지시 : 길이(L)가 폭(D)의 2배 미만",
-      "Linear: length (L) ≥ 4 × width (D),  Rounded: L < 4 × D\n선형 지시 : 길이(L)가 폭(D)의 4배 이상, 원형 지시 : 길이(L)가 폭(D)의 4배 미만",
-      "Linear: length ≥ 1/16 in.,  Rounded: length < 1/16 in.\n선형 지시 : 길이가 1/16인치 이상, 원형 지시 : 길이가 1/16인치 미만"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 34,
-    "level": "Level II",
-    "method": "MT",
-    "category": "Specific",
-    "question": "Five rounded indications in a line, separated by 1/16 in. edge-to-edge, were found on a weld by the MT yoke technique. Is it acceptable? (Ref.: ASME B31.1)\n요크법 자분탐상에서 원형 지시 5개가 가장자리 간격 1/16인치로 일렬로 발견되었다. 합격인가? (ASME B31.1 기준)",
-    "options": [
-      "Acceptable\n합격",
-      "Unacceptable\n불합격",
-      "The orientation of the indication must be known to judge it\n지시의 방향을 알아야 판정할 수 있다",
-      "It shall be re-examined by another method before judging\n판정하기 전에 다른 검사법으로 재검사해야 한다"
-    ],
-    "answer": 1,
-    "note": "원본 시험지에 보기가 2개(합격·불합격)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
-  }
+ {
+  "id": 1,
+  "level": "Level II",
+  "method": "MT",
+  "category": "Specific",
+  "source": "MTS-II(2020)(A)",
+  "question": "The magnetizing current shall be passed through the part or through the auxiliary conductor for a minimum of _________ second.\n자화 전류는 최소 ________ 초간 통전되어야 한다.",
+  "options": [
+   "1",
+   "2",
+   "0.2",
+   "0.5"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 2,
+  "level": "Level II",
+  "method": "MT",
+  "category": "Specific",
+  "source": "MTS-II(2020)(A)",
+  "question": "The prod will be spaced not less than A inches no more than B inches apart for normal operation.\n프로드 간격은 정상 작업 시에는 최소 A 인치에서 최대 B 인치까지이다.",
+  "options": [
+   "A : 2, B : 5",
+   "A : 2, B : 6",
+   "A : 3, B : 9",
+   "A : 3, B : 6"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 3,
+  "level": "Level II",
+  "method": "MT",
+  "category": "Specific",
+  "source": "MTS-II(2020)(A)",
+  "question": "The bar of which outside diameter is 7 inches, will be magnetized by using Head Shot technique. Determine the appropriate magnetizing current.\n7 인치 외경의 봉을 해드-샷법으로 자화하려 한다. 자화 전류의 크기를 결정하라.",
+  "options": [
+   "3500 - 4900 Amp.",
+   "1500 - 2100 Amp.",
+   "4900 - 6300 Amp.",
+   "1400 - 3500 Amp."
+  ],
+  "answer": 0
+ },
+ {
+  "id": 4,
+  "level": "Level II",
+  "method": "MT",
+  "category": "Specific",
+  "source": "MTS-II(2020)(A)",
+  "question": "This procedure describes the Magnetic particle testing for ______.\n본 절차서는 ______을 위한 자분 탐상방법을 기술한다.",
+  "options": [
+   "pressure vessel welding\n압력용기 용접",
+   "Forging\n단조품",
+   "Fitting\n관 이음쇠",
+   "Casting\n주조품"
+  ],
+  "answer": 0,
+  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-MT-N21 (Rev.2) for magnetic particle examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec Ⅲ. 2023 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2023 Edition)에 따른 압력용기 제작의 자분탐상검사 절차서(HIE-NDT-MT-N21, Rev.2)에 관한 것이다."
+ },
+ {
+  "id": 5,
+  "level": "Level II",
+  "method": "MT",
+  "category": "Specific",
+  "source": "MTS-II(2020)(A)",
+  "question": "Acceptance standard shall be used ______.\n합격기준은 무엇을 따르는가?",
+  "options": [
+   "ASME Sec Ⅲ. NB 2500",
+   "ASME Sec Ⅲ. NB 5000",
+   "ASME Sec Ⅴ. Art.5",
+   "ASME Sec Ⅷ. Div.1"
+  ],
+  "answer": 0,
+  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-MT-N21 (Rev.2) for magnetic particle examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec Ⅲ. 2023 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2023 Edition)에 따른 압력용기 제작의 자분탐상검사 절차서(HIE-NDT-MT-N21, Rev.2)에 관한 것이다."
+ },
+ {
+  "id": 6,
+  "level": "Level II",
+  "method": "MT",
+  "category": "Specific",
+  "source": "MTS-II(2020)(A)",
+  "question": "Visible light at the surface of the part should be minimum ______.\n제품 표면에서 빛의 세기는 최소 ______ 이다.",
+  "options": [
+   "800 Lux",
+   "1076 Lux",
+   "1,500 Lux",
+   "2,000 Lux"
+  ],
+  "answer": 1,
+  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-MT-N21 (Rev.2) for magnetic particle examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec Ⅲ. 2023 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2023 Edition)에 따른 압력용기 제작의 자분탐상검사 절차서(HIE-NDT-MT-N21, Rev.2)에 관한 것이다."
+ },
+ {
+  "id": 7,
+  "level": "Level II",
+  "method": "MT",
+  "category": "Specific",
+  "source": "MTS-II(2020)(A)",
+  "question": "The surface to be examined and all adjacent areas within at least ______\" shall be dry and free of all scale, grease, etc.\n시험할 표면과 인접 지역은 최소 ______까지 스케일, 그리스 등이 없어야 하고, 건조되어야 한다.",
+  "options": [
+   "0 inch",
+   "1 inch",
+   "1.5 inch",
+   "2inch"
+  ],
+  "answer": 1,
+  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-MT-N21 (Rev.2) for magnetic particle examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec Ⅲ. 2023 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2023 Edition)에 따른 압력용기 제작의 자분탐상검사 절차서(HIE-NDT-MT-N21, Rev.2)에 관한 것이다."
+ },
+ {
+  "id": 8,
+  "level": "Level II",
+  "method": "MT",
+  "category": "Specific",
+  "source": "MTS-II(2020)(A) / MTS-II(2020)(B)",
+  "question": "This procedure describes the Magnetic particle testing method of ______.\n본 절차서는 ______을 위한 자분 탐상방법을 기술한다.",
+  "options": [
+   "AC Yoke\nAC 요크",
+   "Prod\n프로드",
+   "Coil\n코일",
+   "Head shot\n축통전법(head shot)"
+  ],
+  "answer": 0,
+  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-MT-N21 (Rev.2) for magnetic particle examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec Ⅲ. 2023 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2023 Edition)에 따른 압력용기 제작의 자분탐상검사 절차서(HIE-NDT-MT-N21, Rev.2)에 관한 것이다."
+ },
+ {
+  "id": 9,
+  "level": "Level II",
+  "method": "MT",
+  "category": "Specific",
+  "source": "MTS-II(2020)(A)",
+  "question": "Under procedure HIE-NDT-MT-P11(Rev.3), who shall perform the examination and who shall perform the interpretation and evaluation?\n절차서 HIE-NDT-MT-P11(Rev.3) 에서 검사를 수행하는 사람과 판독·평가를 하는 사람의 자격은?",
+  "options": [
+   "Examination by an intermediate-grade engineer, interpretation by a beginner-grade engineer\n검사는 중급 기술자가, 판독은 초급 기술자가 한다",
+   "Examination by at least a beginner-grade engineer, interpretation and evaluation by an advanced-grade engineer\n검사는 최소 초급 기술자가, 판독과 평가는 고급 기술자가 한다",
+   "Both by an advanced-grade engineer only\n둘 다 고급 기술자만 할 수 있다",
+   "Both may be done by anyone trained by the manufacturer\n제작자에게 교육받은 사람이면 둘 다 할 수 있다"
+  ],
+  "answer": 1,
+  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-MT-P11 (Rev.3) for magnetic particle examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1 & Div.2(2023 Edition).\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1 & Div.2(2023 Edition)에 따른 압력용기 제작의 자분탐상검사 절차서(HIE-NDT-MT-P11, Rev.3)에 관한 것이다.",
+  "note": "2026-11-30 : 절차서가 HIE-NDT-MT-P11 Rev.3 에서 Rev.3(2026.08.14) 으로 바뀌면서 「용접부에서 최소 1/2 in. 까지 검사」 조항이 없어졌다. 4.4.2 는 「표면에서 25mm 이내를 건조·청결」로 뜻이 달라 쓸 수 없고, 그 조항은 이미 전문/MT 7 과 LⅢ/MT 79 가 묻고 있다. Rev.3 에서 새로 들어온 3.2 자격 조항으로 갈았다. 근거 : HIE-NDT-MT-P11(Rev.3) 3.2 — 비파괴 검사는 최소한 초급 기술자 자격을 갖춘 사람이 수행해야 하며, 판독 및 평가는 고급 기술자 자격을 갖춘 사람이 수행해야 한다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
+ },
+ {
+  "id": 10,
+  "level": "Level II",
+  "method": "MT",
+  "category": "Specific",
+  "source": "MTS-II(2020)(A)",
+  "question": "Under procedure HIE-NDT-MT-P11(Rev.3), when is demagnetization required?\n절차서 HIE-NDT-MT-P11(Rev.3) 에서 탈자는 언제 요구되는가?",
+  "options": [
+   "After every magnetic particle examination without exception\n자분탐상검사를 하면 예외 없이 늘 해야 한다",
+   "Only when the residual field exceeds 3 gauss\n잔류자장이 3 가우스를 넘을 때만",
+   "Only when it is specified in the drawing or the specification\n도면이나 시방서에 규정된 경우에만",
+   "Only before the part is heat treated\n부품을 열처리하기 전에만"
+  ],
+  "answer": 2,
+  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-MT-P11 (Rev.3) for magnetic particle examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1 & Div.2(2023 Edition).\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1 & Div.2(2023 Edition)에 따른 압력용기 제작의 자분탐상검사 절차서(HIE-NDT-MT-P11, Rev.3)에 관한 것이다.",
+  "note": "2026-11-30 : 절차서가 HIE-NDT-MT-P11 Rev.3 에서 Rev.3(2026.08.14) 으로 바뀌면서 「건식 자분은 표면 온도 600 °F 를 넘으면 안 된다」 조항이 없어졌다. 새 판은 습식 자분만 -5~57 ℃ 로 정하는데 그 값은 LⅢ/MT 107 이 이미 묻는다. 7.1 탈자 조항으로 갈았다. 근거 : HIE-NDT-MT-P11(Rev.3) 7.1 — 탈자는 도면, 시방서에 규정된 경우에만 요구된다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
+ },
+ {
+  "id": 11,
+  "level": "Level II",
+  "method": "MT",
+  "category": "Specific",
+  "source": "MTS-II(2020)(A)",
+  "question": "What method is used for fine-finish machined surfaces or after final heat treatment?\n연삭한 표면이나 최종 열처리·최종 기계가공·수압시험 뒤에 쓰는 시험 방법은?",
+  "options": [
+   "Yoke\n요크",
+   "Prod\n프로드",
+   "Coil\n코일",
+   "Central conductor\n중심도체"
+  ],
+  "answer": 0,
+  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-MT-P11 (Rev.3) for magnetic particle examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1 & Div.2(2023 Edition).\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1 & Div.2(2023 Edition)에 따른 압력용기 제작의 자분탐상검사 절차서(HIE-NDT-MT-P11, Rev.3)에 관한 것이다.",
+  "note": "원본 시험지에 보기가 2개뿐이어서 4지선다로 맞추려고 오답 「Coil」 · 「Central conductor」 을 더했다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
+ },
+ {
+  "id": 12,
+  "level": "Level II",
+  "method": "MT",
+  "category": "Specific",
+  "source": "MTS-II(2020)(A)",
+  "question": "What is the choice of inspection equipment and magnetic particles when inspecting the welded part of the quality class PSL3 for ferromagnetic material?\n품질등급 PSL3의 자성체 재질의 용접부를 MT 검사할 때 검사장비와 자분의 선택은?",
+  "options": [
+   "Yoke with dry magnetic particle\n건식자분을 사용한 요크",
+   "Prod with wet fluorescent magnetic particle\n습식형광자분을 사용한 프로드",
+   "Prod with dry magnetic particle\n건식자분을 사용한 프로드",
+   "Yoke with wet fluorescent magnetic particle\n습식형광자분을 사용한 요크"
+  ],
+  "answer": 3,
+  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-MT-P11 (Rev.3) for magnetic particle examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1 & Div.2(2023 Edition).\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1 & Div.2(2023 Edition)에 따른 압력용기 제작의 자분탐상검사 절차서(HIE-NDT-MT-P11, Rev.3)에 관한 것이다."
+ },
+ {
+  "id": 13,
+  "level": "Level II",
+  "method": "MT",
+  "category": "Specific",
+  "source": "MTS-II(2020)(A)",
+  "question": "A 20mm-thick steel casting was tested by magnetic particle inspection (MT) according to ASME B16.34, and a linear indication was found on the surface. What is the maximum length that can be considered acceptable?\n20mm 두께의 주강품을 ASME B16.34 기준에 따라 자분탐상검사(MT)를 수행한 결과, 표면에서 선형 결함(Linear Indication)이 발견되었다. 합격으로 볼 수 있는 최대 길이는 얼마인가?",
+  "options": [
+   "13 mm (0.5 in.)",
+   "18 mm (0.7 in.)",
+   "1.5 mm (0.06 in.)",
+   "8 mm (0.3 in.)"
+  ],
+  "answer": 0,
+  "groupNote": "* The following questions refer to ASME B16.34\n다음 문제는 ASME B16.34에 관한 것이다."
+ },
+ {
+  "id": 14,
+  "level": "Level II",
+  "method": "MT",
+  "category": "Specific",
+  "source": "MTS-II(2020)(A)",
+  "question": "A length 1/4in.(6mm) rounded indication is; This indication acceptable?\n길이 1/4인치(6mm)인 원형 지시는? 이 지시는 합격인가?",
+  "options": [
+   "Accept\n합격",
+   "Reject\n불합격",
+   "Adjacent indications shall be merged and re-measured first\n인접한 지시를 하나로 합쳐 다시 재야 한다",
+   "Acceptance is decided by the examined area, not by the indication\n지시가 아니라 검사한 면적으로 합부를 정한다"
+  ],
+  "answer": 1,
+  "groupNote": "* The following questions refer to ASME Code Section I\n다음 문제는 ASME Sec. I 에 관한 것이다.",
+  "note": "원본 시험지에 보기가 2개(합격·불합격)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
+ },
+ {
+  "id": 15,
+  "level": "Level II",
+  "method": "MT",
+  "category": "Specific",
+  "source": "MTS-II(2020)(A)",
+  "question": "Cleaning for magnetic particle examination shall extend at least ________ inch on each side beyond the area to be examined.\n자분탐상을 위한 세척은 시험될 표면의 양쪽으로 적어도 몇 인치까지 실시해야 하는가?",
+  "options": [
+   "1\"",
+   "0.5\"",
+   "2\"",
+   "3\""
+  ],
+  "answer": 0
+ },
+ {
+  "id": 16,
+  "level": "Level II",
+  "method": "MT",
+  "category": "Specific",
+  "source": "MTS-II(2020)(A)",
+  "question": "What is the size of relevant indication in case of magnetic particle examination on welds and surface?\n다음 중 용접물의 MT 검사에서 관련 지시는? (Ref. : Sec.Ⅲ Subsection.NB)",
+  "options": [
+   "1/32in.",
+   "1/64in.",
+   "1/16in.",
+   "3/64in."
+  ],
+  "answer": 2,
+  "note": "원본 시험지의 철자 「exanimation」을 「examination」로 바로잡음 (2026-08-27)"
+ },
+ {
+  "id": 17,
+  "level": "Level II",
+  "method": "MT",
+  "category": "Specific",
+  "source": "MTS-II(2020)(A)",
+  "question": "Prod type equipment which is used by HIE'S, procedure HIE-QP-E08(Rev.5) what kind of electric current are used for output of equipment?\n한국공업엔지니어링에서 사용하고 있는 절차서 번호 HIE-QP-E08(Rev.5)에 의한 자분탐상기는 어떤 종류의 전류를 출력으로 사용하는가?",
+  "options": [
+   "AC",
+   "DC",
+   "HWDC\n반파 정류 직류(HWDC)",
+   "All of current\n위의 전류 모두"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 22,
+  "level": "Level II",
+  "method": "MT",
+  "category": "Specific",
+  "source": "MTS-II(2020)(A)",
+  "question": "What is classified as an acceptable imperfections in the MT inspection of seamless pipes?\n심리스 파이프의 MT 검사 시 허용 가능한 결함으로 분류하는 것은?",
+  "options": [
+   "Imperfections that have a depth ≤ 0.125 t and do not encroach on the minimum permissible wall thickness\n깊이가 0.125 t 이하이고 최소 허용 파이프 두께를 침범하지 않는 결점",
+   "Imperfections that have a depth > 0.125 t and do not encroach on the minimum permissible wall thickness\n깊이가 0.125 t를 초과하고 최소 허용 파이프 두께를 침범하지 않는 결점",
+   "Imperfections that encroach on the minimum permissible wall thickness\n최소 허용 파이프 두께를 침범하는 결점",
+   "All of the above\n위 모두"
+  ],
+  "answer": 0,
+  "groupNote": "* Refer to HIE-NDT-MT-AP5L written in accordance with API 5L and answer questions.\n(다음 문제는 API 5L에 따라 작성된 HIE-NDT-MT-AP5L에 관한 것이다.)"
+ },
+ {
+  "id": 25,
+  "level": "Level II",
+  "method": "MT",
+  "category": "Specific",
+  "source": "MTS-II(2020)(A)",
+  "question": "2mm crack found on welds by MT prod method. Is it acceptable (Ref. : Sect.Ⅷ Div.1)\n2mm 균열이 용접물에서 프로드법 자분탐상으로 발견되었다. 이것은 합격인가?",
+  "options": [
+   "Acceptable\n합격",
+   "Unacceptable\n불합격",
+   "Judgment is deferred until the next scheduled examination\n다음 정기검사 때까지 판정을 미룬다",
+   "Adjacent indications shall be merged and re-measured first\n인접한 지시를 하나로 합쳐 다시 재야 한다"
+  ],
+  "answer": 1,
+  "note": "원본 시험지에 보기가 2개(합격·불합격)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
+ },
+ {
+  "id": 26,
+  "level": "Level II",
+  "method": "MT",
+  "category": "Specific",
+  "source": "MTS-II(2020)(A)",
+  "question": "1/8 in. round indications in a line separated by 1/16\" edge found on welds by MT Yoke method Is it acceptable? (Ref. : ASME B 31.1)\n1/8 in. 크기의 원형 지시가 요크법 자분탐상으로 용접부에서 발견되었다. 이것은 합격인가?",
+  "options": [
+   "Acceptable\n합격",
+   "Unacceptable\n불합격",
+   "It can be judged only after the surface is cleaned and re-examined\n검사 면을 다시 세척하고 재검사해야만 판정할 수 있다",
+   "A single indication is not evaluated\n지시가 하나뿐이면 평가하지 않는다"
+  ],
+  "answer": 0,
+  "note": "원본 시험지에 보기가 2개(합격·불합격)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
+ },
+ {
+  "id": 27,
+  "level": "Level II",
+  "method": "MT",
+  "category": "Specific",
+  "source": "보류분 객관식화",
+  "question": "What kind of current can be used for prod technique?\n프로드법에서는 어떤 종류의 전류를 쓰는가?",
+  "options": [
+   "AC, DC / HWDC\n교류, 직류 / 반파정류직류",
+   "AC only\nAC 만",
+   "DC only\nDC 만",
+   "HWDC only\nHWDC 만"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 28,
+  "level": "Level II",
+  "method": "MT",
+  "category": "Specific",
+  "source": "보류분 객관식화",
+  "question": "What colored magnetic particles may be used as needed to provide contrast? Answer three colors.\n색깔 대조를 좋게 하기 위해 어떤 색깔의 자분을 써도 좋은가? (세 가지)",
+  "options": [
+   "Black, Red, Gray\n흑색, 적색, 회색",
+   "Black, Blue, White\n흑색, 청색, 백색",
+   "Red, Yellow, Green\n적색, 황색, 녹색",
+   "White, Gray, Yellow\n백색, 회색, 황색"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 29,
+  "level": "Level II",
+  "method": "MT",
+  "category": "Specific",
+  "source": "보류분 객관식화",
+  "question": "Under procedure HIE-NDT-MT-P11(Rev.3), how may demagnetization be performed when the alternating current yoke technique has been used?\n절차서 HIE-NDT-MT-P11(Rev.3) 에서 교류 요크법으로 자화했을 때 탈자는 어떻게 할 수 있는가?",
+  "options": [
+   "Place the yoke on the surface, move it around the examination area while energized, and slowly withdraw it\n요크를 표면에 놓고 자장을 일으킨 채 검사범위 주위로 움직이다가 천천히 떼어 낸다",
+   "Heat the part above its Curie point and cool it slowly\n부품을 퀴리점 위로 가열한 뒤 천천히 식힌다",
+   "Apply a direct current of reversing polarity at a fixed amplitude\n크기를 고정한 채 극성만 바꾸는 직류를 흘린다",
+   "Strike the part repeatedly while it is in the earth's field\n지자기 안에서 부품을 거듭 두드린다"
+  ],
+  "answer": 0,
+  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-MT-P11 (Rev.3) for magnetic particle examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1 & Div.2(2023 Edition).\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1 & Div.2(2023 Edition)에 따른 압력용기 제작의 자분탐상검사 절차서(HIE-NDT-MT-P11, Rev.3)에 관한 것이다.",
+  "note": "2026-11-30 : 절차서가 HIE-NDT-MT-P11 Rev.3 에서 Rev.3(2026.08.14) 으로 바뀌면서 「AC 요크 10 lb, DC 요크 40 lb」를 묻는데 새 판은 교류 요크법만 다루어 직류 조항이 통째로 빠졌다. 같은 것을 묻는 전문/MT 32 가 따로 있어 그쪽에 ASME 일반 지식으로 남겨 두고, 이 자리는 7.2 탈자 방법으로 갈았다. 근거 : HIE-NDT-MT-P11(Rev.3) 7.2 — 교류전류를 사용한 요크법으로 자화기법이 적용된 경우, 표면에 요크를 놓고 검사범위 주위에 이동시켜 요크에 자장을 일으키면서 천천히 요크를 떨어뜨리는 방식으로 탈자를 할 수 있다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
+ },
+ {
+  "id": 30,
+  "level": "Level II",
+  "method": "MT",
+  "category": "Specific",
+  "source": "보류분 객관식화",
+  "question": "What are a linear indication and a rounded indication?\n선형 지시와 원형 지시를 설명하시오.",
+  "options": [
+   "Linear : length is 3 times the width or more / Rounded : length is less than 3 times the width\n선형 지시 : 길이가 폭의 3배 이상 / 원형 지시 : 길이가 폭의 3배 미만",
+   "Linear : length is 2 times the width or more / Rounded : length is less than 2 times the width\n선형 지시 : 길이가 폭의 2배 이상 / 원형 지시 : 길이가 폭의 2배 미만",
+   "Linear : length is less than 3 times the width / Rounded : length is 3 times the width or more\n선형 지시 : 길이가 폭의 3배 미만 / 원형 지시 : 길이가 폭의 3배 이상",
+   "Linear : length is 5 times the width or more / Rounded : length is less than 5 times the width\n선형 지시 : 길이가 폭의 5배 이상 / 원형 지시 : 길이가 폭의 5배 미만"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 31,
+  "level": "Level II",
+  "method": "MT",
+  "category": "Specific",
+  "question": "What are the minimum and maximum magnetizing currents for use with prods, according to material thickness?\n프로드법에서 재료 두께에 따른 자화전류의 최소·최대값은?",
+  "options": [
+   "Under ¾ in. thick : 90–110 A/in.,  ¾ in. and over : 100–125 A/in.\n두께 ¾in. 미만 : 90~110 A/in., ¾in. 이상 : 100~125 A/in.",
+   "Under ¾ in. thick : 100–125 A/in.,  ¾ in. and over : 90–110 A/in.\n두께 ¾in. 미만 : 100~125 A/in., ¾in. 이상 : 90~110 A/in.",
+   "90–110 A/in. regardless of thickness\n두께와 무관하게 90~110 A/in.",
+   "Under ¾ in. thick : 70–90 A/in.,  ¾ in. and over : 90–110 A/in.\n두께 ¾in. 미만 : 70~90 A/in., ¾in. 이상 : 90~110 A/in."
+  ],
+  "answer": 0
+ },
+ {
+  "id": 32,
+  "level": "Level II",
+  "method": "MT",
+  "category": "Specific",
+  "question": "How is the magnetizing force of an AC/DC yoke calibrated?\nAC/DC 요크의 자화력은 어떻게 교정하는가?",
+  "options": [
+   "Lifting power test — AC yoke 10 lb, DC yoke 40 lb\n들어올림 시험 — AC 요크 10 lb, DC 요크 40 lb",
+   "Lifting power test — AC yoke 40 lb, DC yoke 10 lb\n들어올림 시험 — AC 요크 40 lb, DC 요크 10 lb",
+   "Measure the flux density with a gauss meter\n가우스미터로 자속밀도를 측정한다",
+   "Check with a pie gauge only\n자기장 지시계(pie gauge)로만 확인한다"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 33,
+  "level": "Level II",
+  "method": "MT",
+  "category": "Specific",
+  "question": "How are linear indications and rounded indications defined?\n선형 지시와 원형 지시는 어떻게 정의되는가?",
+  "options": [
+   "Linear: length (L) ≥ 3 × width (D),  Rounded: L < 3 × D\n선형 지시 : 길이(L)가 폭(D)의 3배 이상, 원형 지시 : 길이(L)가 폭(D)의 3배 미만",
+   "Linear: length (L) ≥ 2 × width (D),  Rounded: L < 2 × D\n선형 지시 : 길이(L)가 폭(D)의 2배 이상, 원형 지시 : 길이(L)가 폭(D)의 2배 미만",
+   "Linear: length (L) ≥ 4 × width (D),  Rounded: L < 4 × D\n선형 지시 : 길이(L)가 폭(D)의 4배 이상, 원형 지시 : 길이(L)가 폭(D)의 4배 미만",
+   "Linear: length ≥ 1/16 in.,  Rounded: length < 1/16 in.\n선형 지시 : 길이가 1/16인치 이상, 원형 지시 : 길이가 1/16인치 미만"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 34,
+  "level": "Level II",
+  "method": "MT",
+  "category": "Specific",
+  "question": "Five rounded indications in a line, separated by 1/16 in. edge-to-edge, were found on a weld by the MT yoke technique. Is it acceptable? (Ref.: ASME B31.1)\n요크법 자분탐상에서 원형 지시 5개가 가장자리 간격 1/16인치로 일렬로 발견되었다. 합격인가? (ASME B31.1 기준)",
+  "options": [
+   "Acceptable\n합격",
+   "Unacceptable\n불합격",
+   "The orientation of the indication must be known to judge it\n지시의 방향을 알아야 판정할 수 있다",
+   "It shall be re-examined by another method before judging\n판정하기 전에 다른 검사법으로 재검사해야 한다"
+  ],
+  "answer": 1,
+  "note": "원본 시험지에 보기가 2개(합격·불합격)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
+ }
 ]

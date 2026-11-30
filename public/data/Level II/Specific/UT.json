@@ -1,431 +1,431 @@
 [
-  {
-    "id": 1,
-    "level": "Level II",
-    "method": "UT",
-    "category": "Specific",
-    "source": "UTS-II(2020)(A)",
-    "question": "This procedure describes the ultrasonic method for ______.\n본 절차서는 ______을 위한 초음파 탐상방법을 기술한다.",
-    "options": [
-      "pressure vessel welding\n압력용기 용접",
-      "Forging\n단조품",
-      "Fitting\n관 이음쇠",
-      "Casting\n주조품"
-    ],
-    "answer": 2,
-    "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-UT-N21 (Rev.1) for ultrasonic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec Ⅲ. 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 초음파탐상검사 절차서(HIE-NDT-UT-N21, Rev.1)에 관한 것이다."
-  },
-  {
-    "id": 2,
-    "level": "Level II",
-    "method": "UT",
-    "category": "Specific",
-    "source": "UTS-II(2020)(A)",
-    "question": "Acceptance standard shall be used ______.\n합격기준은 무엇을 따르는가?",
-    "options": [
-      "ASME Sec Ⅲ. NB 2500",
-      "ASME Sec Ⅲ. NB 5000",
-      "ASME Sec Ⅴ. Art.5",
-      "ASME Sec Ⅷ. Div.1"
-    ],
-    "answer": 0,
-    "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-UT-N21 (Rev.1) for ultrasonic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec Ⅲ. 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 초음파탐상검사 절차서(HIE-NDT-UT-N21, Rev.1)에 관한 것이다."
-  },
-  {
-    "id": 3,
-    "level": "Level II",
-    "method": "UT",
-    "category": "Specific",
-    "source": "UTS-II(2020)(A) / UTS-II(2020)(B)",
-    "question": "Search unit shall be ______ angle beam probe.\n탐촉자는 ______ 도 사각 탐촉자를 사용해야 한다.",
-    "options": [
-      "0°",
-      "45°",
-      "60°",
-      "70°"
-    ],
-    "answer": 1,
-    "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-UT-N21 (Rev.1) for ultrasonic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec Ⅲ. 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 초음파탐상검사 절차서(HIE-NDT-UT-N21, Rev.1)에 관한 것이다."
-  },
-  {
-    "id": 4,
-    "level": "Level II",
-    "method": "UT",
-    "category": "Specific",
-    "source": "UTS-II(2020)(A)",
-    "question": "Calibration reflector for steel plate with angle beam probe, shall be used ______.\n강판 검사를 위한 교정반사체는 ______?",
-    "options": [
-      "side drill hole\n측면 구멍(SDH)",
-      "Flat bottom hole\n평저공(FBH)",
-      "Notch\n노치",
-      "STB-A3"
-    ],
-    "answer": 2,
-    "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-UT-N21 (Rev.1) for ultrasonic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec Ⅲ. 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 초음파탐상검사 절차서(HIE-NDT-UT-N21, Rev.1)에 관한 것이다."
-  },
-  {
-    "id": 5,
-    "level": "Level II",
-    "method": "UT",
-    "category": "Specific",
-    "source": "UTS-II(2020)(A)",
-    "question": "The rate of search unit movement for examination shall not exceed ______.\n검사 시 탐촉자의 이동 속도는 얼마를 넘어서는 안 되는가?",
-    "options": [
-      "150 mm/s",
-      "200mm/s",
-      "10 in/s",
-      "15 in/s"
-    ],
-    "answer": 0,
-    "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-UT-N21 (Rev.1) for ultrasonic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec Ⅲ. 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 초음파탐상검사 절차서(HIE-NDT-UT-N21, Rev.1)에 관한 것이다."
-  },
-  {
-    "id": 6,
-    "level": "Level II",
-    "method": "UT",
-    "category": "Specific",
-    "source": "UTS-II(2020)(A)",
-    "question": "For both manual and automated examination, recording of indications shall be carried out with gain setting at ______ level.\n수동이나 자동탐상 시 지시를 기록할 때 이득은 ______ 수준에 맞추어야 한다.",
-    "options": [
-      "reference\n참고",
-      "scanning\n탐상",
-      "all of above\n위 모두",
-      "none of above\n해당 없음"
-    ],
-    "answer": 0,
-    "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-UT-P11 (Rev.2) for ultrasonic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1(2021 Edition)에 따른 압력용기 제작의 초음파탐상검사 절차서(HIE-NDT-UT-P11, Rev.2)에 관한 것이다.",
-    "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-UT-P11 Rev.1 에서 Rev.2 로 맞췄다. CBT 에 실린 HIE-NDT-UT-P11 가 Rev.2 인데 지문만 Rev.1 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1"
-  },
-  {
-    "id": 7,
-    "level": "Level II",
-    "method": "UT",
-    "category": "Specific",
-    "source": "UTS-II(2020)(A)",
-    "question": "Straight beam shall be performed using a longitudinal wave search unit having a ceramic transducer with a nominal frequency of A MHz and a size of B mm.\n수직빔 탐상 시 공칭주파수는 A 이고 직경이 B mm와 C mm 사이의 것을 이용해야만 한다.",
-    "options": [
-      "A:2 or 4 B:8×9 or 20×22",
-      "A:2.5 or 5 B:10×10 or 22×24",
-      "A:4 B:3.5X10",
-      "A:2 or 4 B:φ10 or φ24"
-    ],
-    "answer": 3,
-    "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-UT-P11 (Rev.2) for ultrasonic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1(2021 Edition)에 따른 압력용기 제작의 초음파탐상검사 절차서(HIE-NDT-UT-P11, Rev.2)에 관한 것이다.",
-    "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-UT-P11 Rev.1 에서 Rev.2 로 맞췄다. CBT 에 실린 HIE-NDT-UT-P11 가 Rev.2 인데 지문만 Rev.1 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1"
-  },
-  {
-    "id": 8,
-    "level": "Level II",
-    "method": "UT",
-    "category": "Specific",
-    "source": "UTS-II(2020)(A)",
-    "question": "What is the calibration block used to adjust the distance range calibration?\n측정범위 조정을 위해 사용하는 교정 블록은 무엇인가?",
-    "options": [
-      "IIW Block\nIIW 시험편",
-      "RB-4",
-      "STB-A2",
-      "10% Notch Block\n10% 노치 시험편"
-    ],
-    "answer": 0,
-    "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-UT-P11 (Rev.2) for ultrasonic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1(2021 Edition)에 따른 압력용기 제작의 초음파탐상검사 절차서(HIE-NDT-UT-P11, Rev.2)에 관한 것이다.",
-    "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-UT-P11 Rev.1 에서 Rev.2 로 맞췄다. CBT 에 실린 HIE-NDT-UT-P11 가 Rev.2 인데 지문만 Rev.1 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1"
-  },
-  {
-    "id": 9,
-    "level": "Level II",
-    "method": "UT",
-    "category": "Specific",
-    "source": "UTS-II(2020)(A)",
-    "question": "Ultrasonic indication show on the screen with echo dynamic pattern as follow(weldment thickness:20mm). Indication length is 6mm and echo height is 1/2 DAC. Is this indication acceptable?\n20mm 두께의 용접부를 UT 탐상하였더니 다음과 같은 에코 패턴이 나타났다. 지시의 길이는 6mm이고, 에코의 높이는 1/2 DAC선에 위치하였다. 합격인가?",
-    "options": [
-      "Retest indication\n재검사 지시",
-      "Accept\n합격",
-      "Reject\n불합격",
-      "Non-relevant indication\n비관련 지시"
-    ],
-    "answer": 2,
-    "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-UT-P11 (Rev.2) for ultrasonic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1(2021 Edition)에 따른 압력용기 제작의 초음파탐상검사 절차서(HIE-NDT-UT-P11, Rev.2)에 관한 것이다.",
-    "image": "UT_SPECIFIC_B_Q5.jpg",
-    "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-UT-P11 Rev.1 에서 Rev.2 로 맞췄다. CBT 에 실린 HIE-NDT-UT-P11 가 Rev.2 인데 지문만 Rev.1 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1"
-  },
-  {
-    "id": 10,
-    "level": "Level II",
-    "method": "UT",
-    "category": "Specific",
-    "source": "UTS-II(2020)(A)",
-    "question": "Where the component material is clad, the calibration block shall be clad by ______.\n만약 제품이 크래드 되어 있으면 교정 블록은 어떻게 Clad 되어야 하는가?",
-    "options": [
-      "the same welding procedure as the production part.\n제품 크래드 시 이용한 것과 동일한 방법",
-      "the different welding procedure as the production part.\n제품 크래드 시 이용한 것과 다른 방법",
-      "SMAW Procedure\nSMAW 방법",
-      "all of the above\n위 1, 2, 3 모두"
-    ],
-    "answer": 0,
-    "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-UT-P11 (Rev.2) for ultrasonic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1(2021 Edition)에 따른 압력용기 제작의 초음파탐상검사 절차서(HIE-NDT-UT-P11, Rev.2)에 관한 것이다.",
-    "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-UT-P11 Rev.1 에서 Rev.2 로 맞췄다. CBT 에 실린 HIE-NDT-UT-P11 가 Rev.2 인데 지문만 Rev.1 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1"
-  },
-  {
-    "id": 11,
-    "level": "Level II",
-    "method": "UT",
-    "category": "Specific",
-    "source": "UTS-II(2020)(A)",
-    "question": "What kind of hole in calibration block shall be used to verify the soundness of screen height linearity in instruments?\n장비의 화면 높이 직선성을 확인하는 데 쓰는 구멍은 어떤 것인가?",
-    "options": [
-      "1/2T, 3/4T, Side drilled hole\n1/2T, 3/4T, 측면 구멍",
-      "1/2T, 1/4T, Side drilled hole\n1/2T, 1/4T, 측면 구멍",
-      "1/4T, 3/4T, Side drilled hole\n1/4T, 3/4T, 측면 구멍",
-      "1/4T, 1/8T, Side drilled hole\n1/4T, 1/8T, 측면 구멍"
-    ],
-    "answer": 0,
-    "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-UT-P11 (Rev.2) for ultrasonic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1(2021 Edition)에 따른 압력용기 제작의 초음파탐상검사 절차서(HIE-NDT-UT-P11, Rev.2)에 관한 것이다.",
-    "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-UT-P11 Rev.1 에서 Rev.2 로 맞췄다. CBT 에 실린 HIE-NDT-UT-P11 가 Rev.2 인데 지문만 Rev.1 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1"
-  },
-  {
-    "id": 12,
-    "level": "Level II",
-    "method": "UT",
-    "category": "Specific",
-    "source": "UTS-II(2020)(A)",
-    "question": "What is the maximum allowed length of indication in a 3in. thick weld? (This indication is not interpreted to be a crack, lack of fusion and incomplete penetration.)\n두께 3인치 맞대기 용접부에서의 최대 허용 지시 길이는? 이 지시는 균열, 용입부족 및 융합불량으로 판정되지 않는다.",
-    "options": [
-      "1/4in.",
-      "2/4in.",
-      "3/4in.",
-      "1/3in"
-    ],
-    "answer": 2
-  },
-  {
-    "id": 13,
-    "level": "Level II",
-    "method": "UT",
-    "category": "Specific",
-    "source": "UTS-II(2020)(A)",
-    "question": "When performing ultrasonic testing (UT) on special-grade valve castings according to ASME B16.34, which of the following is the correct standard notch depth for the calibration block?\nASME B16.34에 따라 특수 등급(Special Class) 밸브 주강품에 대해 초음파탐상검사(UT)를 수행할 때, 보정용 시험편(Calibration Block)에 가공하는 표준 노치(Notch)의 깊이 기준으로 옳은 것은?",
-    "options": [
-      "1.6 mm, regardless of wall thickness.\n벽 두께와 상관없이 일괄적으로 1.6mm",
-      "3% of the wall thickness.\n벽 두께의 3%",
-      "5% of the wall thickness\n벽 두께의 5%",
-      "10% of the wall thickness\n벽 두께의 10%"
-    ],
-    "answer": 2
-  },
-  {
-    "id": 14,
-    "level": "Level II",
-    "method": "UT",
-    "category": "Specific",
-    "source": "UTS-II(2020)(A)",
-    "question": "During inspection of the PSL3 weld, a single indication of 5mm in length exceeded the reference distance amplitude curve. Is it acceptable?\nPSL3 용접부를 검사하는 동안, 기준 거리진폭곡선을 초과하는 5mm 길이의 단일 지시가 나타났다. 합격인가?",
-    "options": [
-      "Accept\n합격",
-      "Reject\n불합격",
-      "This criterion applies to castings only, so it cannot be judged\n이 기준은 주조품에만 적용되므로 판정할 수 없다",
-      "Another examiner shall re-examine the same area before judging\n다른 검사자가 같은 부위를 다시 검사해야 판정할 수 있다"
-    ],
-    "answer": 1,
-    "groupNote": "* The following questions refer to API 6A\nAPI 6A를 참조하여 물음에 답하시오.",
-    "note": "원본 시험지에 보기가 2개(합격·불합격)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
-  },
-  {
-    "id": 15,
-    "level": "Level II",
-    "method": "UT",
-    "category": "Specific",
-    "source": "UTS-II(2020)(A)",
-    "question": "During inspection of a 25mm thickness PSL2 weld, a 6mm length of slag inclusion exceeded the reference distance amplitude curve. Is it acceptable?\n25mm 두께의 PSL2 용접부를 검사하는 동안, 6mm 길이의 슬래그가 기준 거리진폭곡선을 초과하여 나타났다. 합격인가?",
-    "options": [
-      "Accept\n합격",
-      "Reject\n불합격",
-      "The indication shall be counted, not measured\n지시를 재지 않고 개수만 센다",
-      "It is a nonrelevant indication and need not be evaluated\n비관련 지시이므로 평가하지 않는다"
-    ],
-    "answer": 0,
-    "groupNote": "* The following questions refer to API 6A\nAPI 6A를 참조하여 물음에 답하시오.",
-    "note": "원본 시험지에 보기가 2개(합격·불합격)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
-  },
-  {
-    "id": 16,
-    "level": "Level II",
-    "method": "UT",
-    "category": "Specific",
-    "source": "UTS-II(2020)(A)",
-    "question": "In order to examine ultrasonically for the specimen in Fig. 1. Which is proper thickness of reference calibration block?\n그림 #1의 시편을 초음파탐상 시험하기 위한 적당한 교정시편의 두께는?",
-    "options": [
-      "1 1/2 in",
-      "3\"",
-      "1\"",
-      "none of the above\n위의 어느 것도 아님"
-    ],
-    "answer": 0,
-    "image": "UT_SPECIFIC_VQ23.png"
-  },
-  {
-    "id": 17,
-    "level": "Level II",
-    "method": "UT",
-    "category": "Specific",
-    "source": "UTS-II(2020)(A)",
-    "question": "Which of the following is (are) ultrasonic instrument calibration?\n다음 중 어느 것이 초음파탐상 장비의 교정을 의미하는 것인가?",
-    "options": [
-      "screen height linearity\n수직 방향 직선성",
-      "amplitude control linearity\n증폭 조절 직선성",
-      "beam spread measurement\n빔 확산 측정",
-      "all of the above\n위의 모두"
-    ],
-    "answer": 3,
-    "note": "보기를 넷으로 맞추면서 오답 「none of the above」을 덜어냈다. 정답과 묻는 내용은 그대로다."
-  },
-  {
-    "id": 19,
-    "level": "Level II",
-    "method": "UT",
-    "category": "Specific",
-    "source": "UTS-II(2020)(B) / UTS-II(2020)(A)",
-    "question": "The ultrasonic instrument shall utilize an amplitude control, accurate over its useful range to ______ % of the nominal amplitude ratio, to allow measurement of indications beyond the linear range of vertical display on the screen.\n초음파 탐상장비는 평균 증폭비의 ______ % 범위 이내로 증폭 조절 직선성을 지니고 있어야 스크린 수직방향 지시측정이 가능하다.",
-    "options": [
-      "10%",
-      "5%",
-      "20%",
-      "none of the above\n위에 해당 사항 없음"
-    ],
-    "answer": 2,
-    "note": "보기를 넷으로 맞추면서 오답 「all of the above」을 덜어냈다. 정답과 묻는 내용은 그대로다."
-  },
-  {
-    "id": 23,
-    "level": "Level II",
-    "method": "UT",
-    "category": "Specific",
-    "source": "UTS-II(2020)(A)",
-    "question": "When ultrasonic testing EW seam welds, use a notch as a reference indicators. What is the depth of the notch?\nEW seam 용접부를 UT 검사할 때, 대비 반사체로 노치를 쓴다. 노치의 깊이는 얼마인가?",
-    "options": [
-      "12.5% of thickness",
-      "5% of thickness",
-      "10% of thickness",
-      "2% of thickness"
-    ],
-    "answer": 2,
-    "groupNote": "* The following questions refer to ASME B16.34\n다음 문제는 ASME B16.34에 관한 것이다."
-  },
-  {
-    "id": 25,
-    "level": "Level II",
-    "method": "UT",
-    "category": "Specific",
-    "source": "UTS-II(2020)(A)",
-    "question": "Discontinuity A is interpreted as slag inclusion with 3mm in height, 6mm in length, 50 reference level in amplitude. Is it acceptable(ref : ASME B31.1)?\n불연속 A는 길이 6mm 높이 3mm 증폭 감도 수준이 제 1차 감도 수준의 50%인 슬래그로 판정되었다. 이것은 합격인가?",
-    "options": [
-      "Acceptable\n합격",
-      "Unacceptable\n불합격",
-      "It shall be re-examined by another method before judging\n판정하기 전에 다른 검사법으로 재검사해야 한다",
-      "The edition of the referencing code must be known to judge it\n적용 규격의 판(edition)을 알아야 판정할 수 있다"
-    ],
-    "answer": 0,
-    "note": "원본 시험지에 보기가 2개(합격·불합격)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
-  },
-  {
-    "id": 26,
-    "level": "Level II",
-    "method": "UT",
-    "category": "Specific",
-    "source": "보류분 객관식화",
-    "question": "A ______ hole shall be used as a calibration reflector to establish a primary reference response of the equipment.\n______ 구멍이 제1차 표준 감도 설정을 위해 이용되어야 한다.",
-    "options": [
-      "¼T",
-      "½T",
-      "¾T",
-      "1T"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 27,
-    "level": "Level II",
-    "method": "UT",
-    "category": "Specific",
-    "source": "보류분 객관식화",
-    "question": "In a water immersion test, ultrasonic energy is transmitted into steel at an incident angle of 14°. What is the angle of the refracted shear wave within the material?\n수침법에서 입사각 14°로 강에 초음파가 입사되었다. 재료 내 굴절 횡파의 각도는?",
-    "options": [
-      "28°",
-      "31°",
-      "45°",
-      "60°"
-    ],
-    "answer": 1
-  },
-  {
-    "id": 28,
-    "level": "Level II",
-    "method": "UT",
-    "category": "Specific",
-    "question": "Angle beam examination shall be performed using a search unit with a nominal frequency of A MHz and a size of B mm. What are A and B?\n사각탐상은 공칭 주파수 A MHz, 크기 B mm인 탐촉자로 수행해야 한다. A와 B는?",
-    "options": [
-      "A: 2 or 4,  B: 8×9 or 20×22",
-      "A: 2.5 or 5,  B: 10×10 or 22×24",
-      "A: 4,  B: 3.5×10",
-      "A: 2 or 4,  B: φ10 or φ24"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 29,
-    "level": "Level II",
-    "method": "UT",
-    "category": "Specific",
-    "question": "A side-drilled hole shall be used as a calibration reflector to establish the primary reference response of the equipment. At what depth shall the hole be located?\n장비의 1차 기준감도를 설정하기 위한 대비 반사체로 측면 구멍을 사용한다. 이 구멍의 깊이 위치는?",
-    "options": [
-      "¼T",
-      "½T",
-      "¾T",
-      "T"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 30,
-    "level": "Level II",
-    "method": "UT",
-    "category": "Specific",
-    "question": "Discontinuity \"A\" is interpreted as lack of fusion with 1 mm in width, 3 mm in height, 4 mm in length, and 25% of reference level in amplitude. Is it acceptable? (Ref.: ASME B31.1)\n불연속 \"A\"는 폭 1mm, 높이 3mm, 길이 4mm, 진폭은 기준 레벨의 25%인 융합불량으로 판정되었다. 합격인가? (ASME B31.1 기준)",
-    "options": [
-      "Acceptable\n합격",
-      "Unacceptable\n불합격",
-      "The referencing code gives no acceptance criterion for this\n적용 규격에는 이 경우에 대한 합격 기준이 없다",
-      "The orientation of the indication must be known to judge it\n지시의 방향을 알아야 판정할 수 있다"
-    ],
-    "answer": 1,
-    "note": "원본 시험지에 보기가 2개(합격·불합격)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
-  },
-  {
-    "id": 31,
-    "level": "Level II",
-    "method": "UT",
-    "category": "Specific",
-    "question": "What kind of document is the recommended practice for establishing the HIE NDE qualification program HIE-QP-E01?\nHIE의 비파괴검사 자격 프로그램 HIE-QP-E01을 수립하는 근거가 되는 권장 지침 문서는?",
-    "options": [
-      "SNT-TC-1A",
-      "ASME Section Ⅴ",
-      "ISO 9712",
-      "ASTM E1316"
-    ],
-    "answer": 0
-  },
-  {
-    "id": 32,
-    "level": "Level II",
-    "method": "UT",
-    "category": "Specific",
-    "question": "Calculate the depth (x) of discontinuity \"A\" in the figure. (Metal path : 100 mm)\n그림에서 불연속 \"A\"의 깊이 x를 계산하시오. (빔 진행거리 100mm)",
-    "options": [
-      "9.3 mm",
-      "19.3 mm",
-      "29.3 mm",
-      "70.7 mm"
-    ],
-    "answer": 0,
-    "image": "UT_SPECIFIC_B_Q16.png"
-  }
+ {
+  "id": 1,
+  "level": "Level II",
+  "method": "UT",
+  "category": "Specific",
+  "source": "UTS-II(2020)(A)",
+  "question": "This procedure describes the ultrasonic method for ______.\n본 절차서는 ______을 위한 초음파 탐상방법을 기술한다.",
+  "options": [
+   "pressure vessel welding\n압력용기 용접",
+   "Forging\n단조품",
+   "Fitting\n관 이음쇠",
+   "Casting\n주조품"
+  ],
+  "answer": 2,
+  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-UT-N21 (Rev.1) for ultrasonic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec Ⅲ. 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 초음파탐상검사 절차서(HIE-NDT-UT-N21, Rev.1)에 관한 것이다."
+ },
+ {
+  "id": 2,
+  "level": "Level II",
+  "method": "UT",
+  "category": "Specific",
+  "source": "UTS-II(2020)(A)",
+  "question": "Acceptance standard shall be used ______.\n합격기준은 무엇을 따르는가?",
+  "options": [
+   "ASME Sec Ⅲ. NB 2500",
+   "ASME Sec Ⅲ. NB 5000",
+   "ASME Sec Ⅴ. Art.5",
+   "ASME Sec Ⅷ. Div.1"
+  ],
+  "answer": 0,
+  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-UT-N21 (Rev.1) for ultrasonic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec Ⅲ. 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 초음파탐상검사 절차서(HIE-NDT-UT-N21, Rev.1)에 관한 것이다."
+ },
+ {
+  "id": 3,
+  "level": "Level II",
+  "method": "UT",
+  "category": "Specific",
+  "source": "UTS-II(2020)(A) / UTS-II(2020)(B)",
+  "question": "Search unit shall be ______ angle beam probe.\n탐촉자는 ______ 도 사각 탐촉자를 사용해야 한다.",
+  "options": [
+   "0°",
+   "45°",
+   "60°",
+   "70°"
+  ],
+  "answer": 1,
+  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-UT-N21 (Rev.1) for ultrasonic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec Ⅲ. 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 초음파탐상검사 절차서(HIE-NDT-UT-N21, Rev.1)에 관한 것이다."
+ },
+ {
+  "id": 4,
+  "level": "Level II",
+  "method": "UT",
+  "category": "Specific",
+  "source": "UTS-II(2020)(A)",
+  "question": "Calibration reflector for steel plate with angle beam probe, shall be used ______.\n강판 검사를 위한 교정반사체는 ______?",
+  "options": [
+   "side drill hole\n측면 구멍(SDH)",
+   "Flat bottom hole\n평저공(FBH)",
+   "Notch\n노치",
+   "STB-A3"
+  ],
+  "answer": 2,
+  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-UT-N21 (Rev.1) for ultrasonic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec Ⅲ. 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 초음파탐상검사 절차서(HIE-NDT-UT-N21, Rev.1)에 관한 것이다."
+ },
+ {
+  "id": 5,
+  "level": "Level II",
+  "method": "UT",
+  "category": "Specific",
+  "source": "UTS-II(2020)(A)",
+  "question": "The rate of search unit movement for examination shall not exceed ______.\n검사 시 탐촉자의 이동 속도는 얼마를 넘어서는 안 되는가?",
+  "options": [
+   "150 mm/s",
+   "200mm/s",
+   "10 in/s",
+   "15 in/s"
+  ],
+  "answer": 0,
+  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-UT-N21 (Rev.1) for ultrasonic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec Ⅲ. 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 초음파탐상검사 절차서(HIE-NDT-UT-N21, Rev.1)에 관한 것이다."
+ },
+ {
+  "id": 6,
+  "level": "Level II",
+  "method": "UT",
+  "category": "Specific",
+  "source": "UTS-II(2020)(A)",
+  "question": "For both manual and automated examination, recording of indications shall be carried out with gain setting at ______ level.\n수동이나 자동탐상 시 지시를 기록할 때 이득은 ______ 수준에 맞추어야 한다.",
+  "options": [
+   "reference\n참고",
+   "scanning\n탐상",
+   "all of above\n위 모두",
+   "none of above\n해당 없음"
+  ],
+  "answer": 0,
+  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-UT-P11 (Rev.3) for ultrasonic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1(2021 Edition)에 따른 압력용기 제작의 초음파탐상검사 절차서(HIE-NDT-UT-P11, Rev.3)에 관한 것이다.",
+  "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-UT-P11 Rev.1 에서 Rev.2 로 맞췄다. CBT 에 실린 HIE-NDT-UT-P11 가 Rev.2 인데 지문만 Rev.1 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1"
+ },
+ {
+  "id": 7,
+  "level": "Level II",
+  "method": "UT",
+  "category": "Specific",
+  "source": "UTS-II(2020)(A)",
+  "question": "Under procedure HIE-NDT-UT-P11(Rev.3), the nominal frequency of the search unit shall be ______, unless variables such as production material grain structure require other frequencies.\n절차서 HIE-NDT-UT-P11(Rev.3) 에서 탐촉자의 공칭주파수는 얼마로 하는가? (재질 입자구조 같은 변수로 다른 주파수가 요구되는 경우는 뺀다)",
+  "options": [
+   "from 0.5 MHz to 2 MHz\n0.5 MHz ~ 2 MHz",
+   "from 1 MHz to 5 MHz\n1 MHz ~ 5 MHz",
+   "from 2 MHz to 15 MHz\n2 MHz ~ 15 MHz",
+   "5 MHz only\n5 MHz 하나로 고정"
+  ],
+  "answer": 1,
+  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-UT-P11 (Rev.3) for ultrasonic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1(2021 Edition)에 따른 압력용기 제작의 초음파탐상검사 절차서(HIE-NDT-UT-P11, Rev.3)에 관한 것이다.",
+  "note": "2026-11-30 : 절차서가 HIE-NDT-UT-P11 Rev.3 에서 Rev.3(2026.08.14) 으로 바뀌어 수직탐촉자를 「2 또는 4 MHz, φ10 또는 φ24」로 못 박던 제원표가 없어졌다. Rev.3 5.4.1 은 공칭주파수를 범위로만 정하므로 그 조항을 묻는 꼴로 바꿨다. 근거 : HIE-NDT-UT-P11(Rev.3) 5.4.1 — 검사대상체 재질의 입자구조와 같은 변수로 인해 다른 주파수의 사용이 요구되지 않는 한, 공칭주파수는 1MHz~5MHz 범위로 한다. 장치도 최소한 1MHz~5MHz 범위에서 작동할 수 있어야 한다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
+ },
+ {
+  "id": 8,
+  "level": "Level II",
+  "method": "UT",
+  "category": "Specific",
+  "source": "UTS-II(2020)(A)",
+  "question": "What is the calibration block used to adjust the distance range calibration?\n측정범위 조정을 위해 사용하는 교정 블록은 무엇인가?",
+  "options": [
+   "IIW Block\nIIW 시험편",
+   "RB-4",
+   "STB-A2",
+   "10% Notch Block\n10% 노치 시험편"
+  ],
+  "answer": 0,
+  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-UT-P11 (Rev.3) for ultrasonic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1(2021 Edition)에 따른 압력용기 제작의 초음파탐상검사 절차서(HIE-NDT-UT-P11, Rev.3)에 관한 것이다.",
+  "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-UT-P11 Rev.1 에서 Rev.2 로 맞췄다. CBT 에 실린 HIE-NDT-UT-P11 가 Rev.2 인데 지문만 Rev.1 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1"
+ },
+ {
+  "id": 9,
+  "level": "Level II",
+  "method": "UT",
+  "category": "Specific",
+  "source": "UTS-II(2020)(A)",
+  "question": "Ultrasonic indication show on the screen with echo dynamic pattern as follow(weldment thickness:20mm). Indication length is 6mm and echo height is 1/2 DAC. Is this indication acceptable?\n20mm 두께의 용접부를 UT 탐상하였더니 다음과 같은 에코 패턴이 나타났다. 지시의 길이는 6mm이고, 에코의 높이는 1/2 DAC선에 위치하였다. 합격인가?",
+  "options": [
+   "Retest indication\n재검사 지시",
+   "Accept\n합격",
+   "Reject\n불합격",
+   "Non-relevant indication\n비관련 지시"
+  ],
+  "answer": 2,
+  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-UT-P11 (Rev.3) for ultrasonic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1(2021 Edition)에 따른 압력용기 제작의 초음파탐상검사 절차서(HIE-NDT-UT-P11, Rev.3)에 관한 것이다.",
+  "image": "UT_SPECIFIC_B_Q5.jpg",
+  "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-UT-P11 Rev.1 에서 Rev.2 로 맞췄다. CBT 에 실린 HIE-NDT-UT-P11 가 Rev.2 인데 지문만 Rev.1 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1"
+ },
+ {
+  "id": 10,
+  "level": "Level II",
+  "method": "UT",
+  "category": "Specific",
+  "source": "UTS-II(2020)(A)",
+  "question": "Where the component material is clad, the calibration block shall be clad by ______.\n만약 제품이 크래드 되어 있으면 교정 블록은 어떻게 Clad 되어야 하는가?",
+  "options": [
+   "the same welding procedure as the production part.\n제품 크래드 시 이용한 것과 동일한 방법",
+   "the different welding procedure as the production part.\n제품 크래드 시 이용한 것과 다른 방법",
+   "SMAW Procedure\nSMAW 방법",
+   "all of the above\n위 1, 2, 3 모두"
+  ],
+  "answer": 0,
+  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-UT-P11 (Rev.3) for ultrasonic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1(2021 Edition)에 따른 압력용기 제작의 초음파탐상검사 절차서(HIE-NDT-UT-P11, Rev.3)에 관한 것이다.",
+  "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-UT-P11 Rev.1 에서 Rev.2 로 맞췄다. CBT 에 실린 HIE-NDT-UT-P11 가 Rev.2 인데 지문만 Rev.1 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1"
+ },
+ {
+  "id": 11,
+  "level": "Level II",
+  "method": "UT",
+  "category": "Specific",
+  "source": "UTS-II(2020)(A)",
+  "question": "What kind of hole in calibration block shall be used to verify the soundness of screen height linearity in instruments?\n장비의 화면 높이 직선성을 확인하는 데 쓰는 구멍은 어떤 것인가?",
+  "options": [
+   "1/2T, 3/4T, Side drilled hole\n1/2T, 3/4T, 측면 구멍",
+   "1/2T, 1/4T, Side drilled hole\n1/2T, 1/4T, 측면 구멍",
+   "1/4T, 3/4T, Side drilled hole\n1/4T, 3/4T, 측면 구멍",
+   "1/4T, 1/8T, Side drilled hole\n1/4T, 1/8T, 측면 구멍"
+  ],
+  "answer": 0,
+  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-UT-P11 (Rev.3) for ultrasonic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1(2021 Edition)에 따른 압력용기 제작의 초음파탐상검사 절차서(HIE-NDT-UT-P11, Rev.3)에 관한 것이다.",
+  "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-UT-P11 Rev.1 에서 Rev.2 로 맞췄다. CBT 에 실린 HIE-NDT-UT-P11 가 Rev.2 인데 지문만 Rev.1 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1"
+ },
+ {
+  "id": 12,
+  "level": "Level II",
+  "method": "UT",
+  "category": "Specific",
+  "source": "UTS-II(2020)(A)",
+  "question": "What is the maximum allowed length of indication in a 3in. thick weld? (This indication is not interpreted to be a crack, lack of fusion and incomplete penetration.)\n두께 3인치 맞대기 용접부에서의 최대 허용 지시 길이는? 이 지시는 균열, 용입부족 및 융합불량으로 판정되지 않는다.",
+  "options": [
+   "1/4in.",
+   "2/4in.",
+   "3/4in.",
+   "1/3in"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 13,
+  "level": "Level II",
+  "method": "UT",
+  "category": "Specific",
+  "source": "UTS-II(2020)(A)",
+  "question": "When performing ultrasonic testing (UT) on special-grade valve castings according to ASME B16.34, which of the following is the correct standard notch depth for the calibration block?\nASME B16.34에 따라 특수 등급(Special Class) 밸브 주강품에 대해 초음파탐상검사(UT)를 수행할 때, 보정용 시험편(Calibration Block)에 가공하는 표준 노치(Notch)의 깊이 기준으로 옳은 것은?",
+  "options": [
+   "1.6 mm, regardless of wall thickness.\n벽 두께와 상관없이 일괄적으로 1.6mm",
+   "3% of the wall thickness.\n벽 두께의 3%",
+   "5% of the wall thickness\n벽 두께의 5%",
+   "10% of the wall thickness\n벽 두께의 10%"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 14,
+  "level": "Level II",
+  "method": "UT",
+  "category": "Specific",
+  "source": "UTS-II(2020)(A)",
+  "question": "During inspection of the PSL3 weld, a single indication of 5mm in length exceeded the reference distance amplitude curve. Is it acceptable?\nPSL3 용접부를 검사하는 동안, 기준 거리진폭곡선을 초과하는 5mm 길이의 단일 지시가 나타났다. 합격인가?",
+  "options": [
+   "Accept\n합격",
+   "Reject\n불합격",
+   "This criterion applies to castings only, so it cannot be judged\n이 기준은 주조품에만 적용되므로 판정할 수 없다",
+   "Another examiner shall re-examine the same area before judging\n다른 검사자가 같은 부위를 다시 검사해야 판정할 수 있다"
+  ],
+  "answer": 1,
+  "groupNote": "* The following questions refer to API 6A\nAPI 6A를 참조하여 물음에 답하시오.",
+  "note": "원본 시험지에 보기가 2개(합격·불합격)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
+ },
+ {
+  "id": 15,
+  "level": "Level II",
+  "method": "UT",
+  "category": "Specific",
+  "source": "UTS-II(2020)(A)",
+  "question": "During inspection of a 25mm thickness PSL2 weld, a 6mm length of slag inclusion exceeded the reference distance amplitude curve. Is it acceptable?\n25mm 두께의 PSL2 용접부를 검사하는 동안, 6mm 길이의 슬래그가 기준 거리진폭곡선을 초과하여 나타났다. 합격인가?",
+  "options": [
+   "Accept\n합격",
+   "Reject\n불합격",
+   "The indication shall be counted, not measured\n지시를 재지 않고 개수만 센다",
+   "It is a nonrelevant indication and need not be evaluated\n비관련 지시이므로 평가하지 않는다"
+  ],
+  "answer": 0,
+  "groupNote": "* The following questions refer to API 6A\nAPI 6A를 참조하여 물음에 답하시오.",
+  "note": "원본 시험지에 보기가 2개(합격·불합격)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
+ },
+ {
+  "id": 16,
+  "level": "Level II",
+  "method": "UT",
+  "category": "Specific",
+  "source": "UTS-II(2020)(A)",
+  "question": "In order to examine ultrasonically for the specimen in Fig. 1. Which is proper thickness of reference calibration block?\n그림 #1의 시편을 초음파탐상 시험하기 위한 적당한 교정시편의 두께는?",
+  "options": [
+   "1 1/2 in",
+   "3\"",
+   "1\"",
+   "none of the above\n위의 어느 것도 아님"
+  ],
+  "answer": 0,
+  "image": "UT_SPECIFIC_VQ23.png"
+ },
+ {
+  "id": 17,
+  "level": "Level II",
+  "method": "UT",
+  "category": "Specific",
+  "source": "UTS-II(2020)(A)",
+  "question": "Which of the following is (are) ultrasonic instrument calibration?\n다음 중 어느 것이 초음파탐상 장비의 교정을 의미하는 것인가?",
+  "options": [
+   "screen height linearity\n수직 방향 직선성",
+   "amplitude control linearity\n증폭 조절 직선성",
+   "beam spread measurement\n빔 확산 측정",
+   "all of the above\n위의 모두"
+  ],
+  "answer": 3,
+  "note": "보기를 넷으로 맞추면서 오답 「none of the above」을 덜어냈다. 정답과 묻는 내용은 그대로다."
+ },
+ {
+  "id": 19,
+  "level": "Level II",
+  "method": "UT",
+  "category": "Specific",
+  "source": "UTS-II(2020)(B) / UTS-II(2020)(A)",
+  "question": "The ultrasonic instrument shall utilize an amplitude control, accurate over its useful range to ______ % of the nominal amplitude ratio, to allow measurement of indications beyond the linear range of vertical display on the screen.\n초음파 탐상장비는 평균 증폭비의 ______ % 범위 이내로 증폭 조절 직선성을 지니고 있어야 스크린 수직방향 지시측정이 가능하다.",
+  "options": [
+   "10%",
+   "5%",
+   "20%",
+   "none of the above\n위에 해당 사항 없음"
+  ],
+  "answer": 2,
+  "note": "보기를 넷으로 맞추면서 오답 「all of the above」을 덜어냈다. 정답과 묻는 내용은 그대로다."
+ },
+ {
+  "id": 23,
+  "level": "Level II",
+  "method": "UT",
+  "category": "Specific",
+  "source": "UTS-II(2020)(A)",
+  "question": "When ultrasonic testing EW seam welds, use a notch as a reference indicators. What is the depth of the notch?\nEW seam 용접부를 UT 검사할 때, 대비 반사체로 노치를 쓴다. 노치의 깊이는 얼마인가?",
+  "options": [
+   "12.5% of thickness",
+   "5% of thickness",
+   "10% of thickness",
+   "2% of thickness"
+  ],
+  "answer": 2,
+  "groupNote": "* The following questions refer to ASME B16.34\n다음 문제는 ASME B16.34에 관한 것이다."
+ },
+ {
+  "id": 25,
+  "level": "Level II",
+  "method": "UT",
+  "category": "Specific",
+  "source": "UTS-II(2020)(A)",
+  "question": "Discontinuity A is interpreted as slag inclusion with 3mm in height, 6mm in length, 50 reference level in amplitude. Is it acceptable(ref : ASME B31.1)?\n불연속 A는 길이 6mm 높이 3mm 증폭 감도 수준이 제 1차 감도 수준의 50%인 슬래그로 판정되었다. 이것은 합격인가?",
+  "options": [
+   "Acceptable\n합격",
+   "Unacceptable\n불합격",
+   "It shall be re-examined by another method before judging\n판정하기 전에 다른 검사법으로 재검사해야 한다",
+   "The edition of the referencing code must be known to judge it\n적용 규격의 판(edition)을 알아야 판정할 수 있다"
+  ],
+  "answer": 0,
+  "note": "원본 시험지에 보기가 2개(합격·불합격)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
+ },
+ {
+  "id": 26,
+  "level": "Level II",
+  "method": "UT",
+  "category": "Specific",
+  "source": "보류분 객관식화",
+  "question": "A ______ hole shall be used as a calibration reflector to establish a primary reference response of the equipment.\n______ 구멍이 제1차 표준 감도 설정을 위해 이용되어야 한다.",
+  "options": [
+   "¼T",
+   "½T",
+   "¾T",
+   "1T"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 27,
+  "level": "Level II",
+  "method": "UT",
+  "category": "Specific",
+  "source": "보류분 객관식화",
+  "question": "In a water immersion test, ultrasonic energy is transmitted into steel at an incident angle of 14°. What is the angle of the refracted shear wave within the material?\n수침법에서 입사각 14°로 강에 초음파가 입사되었다. 재료 내 굴절 횡파의 각도는?",
+  "options": [
+   "28°",
+   "31°",
+   "45°",
+   "60°"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 28,
+  "level": "Level II",
+  "method": "UT",
+  "category": "Specific",
+  "question": "Angle beam examination shall be performed using a search unit with a nominal frequency of A MHz and a size of B mm. What are A and B?\n사각탐상은 공칭 주파수 A MHz, 크기 B mm인 탐촉자로 수행해야 한다. A와 B는?",
+  "options": [
+   "A: 2 or 4,  B: 8×9 or 20×22",
+   "A: 2.5 or 5,  B: 10×10 or 22×24",
+   "A: 4,  B: 3.5×10",
+   "A: 2 or 4,  B: φ10 or φ24"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 29,
+  "level": "Level II",
+  "method": "UT",
+  "category": "Specific",
+  "question": "A side-drilled hole shall be used as a calibration reflector to establish the primary reference response of the equipment. At what depth shall the hole be located?\n장비의 1차 기준감도를 설정하기 위한 대비 반사체로 측면 구멍을 사용한다. 이 구멍의 깊이 위치는?",
+  "options": [
+   "¼T",
+   "½T",
+   "¾T",
+   "T"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 30,
+  "level": "Level II",
+  "method": "UT",
+  "category": "Specific",
+  "question": "Discontinuity \"A\" is interpreted as lack of fusion with 1 mm in width, 3 mm in height, 4 mm in length, and 25% of reference level in amplitude. Is it acceptable? (Ref.: ASME B31.1)\n불연속 \"A\"는 폭 1mm, 높이 3mm, 길이 4mm, 진폭은 기준 레벨의 25%인 융합불량으로 판정되었다. 합격인가? (ASME B31.1 기준)",
+  "options": [
+   "Acceptable\n합격",
+   "Unacceptable\n불합격",
+   "The referencing code gives no acceptance criterion for this\n적용 규격에는 이 경우에 대한 합격 기준이 없다",
+   "The orientation of the indication must be known to judge it\n지시의 방향을 알아야 판정할 수 있다"
+  ],
+  "answer": 1,
+  "note": "원본 시험지에 보기가 2개(합격·불합격)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
+ },
+ {
+  "id": 31,
+  "level": "Level II",
+  "method": "UT",
+  "category": "Specific",
+  "question": "What kind of document is the recommended practice for establishing the HIE NDE qualification program HIE-QP-E01?\nHIE의 비파괴검사 자격 프로그램 HIE-QP-E01을 수립하는 근거가 되는 권장 지침 문서는?",
+  "options": [
+   "SNT-TC-1A",
+   "ASME Section Ⅴ",
+   "ISO 9712",
+   "ASTM E1316"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 32,
+  "level": "Level II",
+  "method": "UT",
+  "category": "Specific",
+  "question": "Calculate the depth (x) of discontinuity \"A\" in the figure. (Metal path : 100 mm)\n그림에서 불연속 \"A\"의 깊이 x를 계산하시오. (빔 진행거리 100mm)",
+  "options": [
+   "9.3 mm",
+   "19.3 mm",
+   "29.3 mm",
+   "70.7 mm"
+  ],
+  "answer": 0,
+  "image": "UT_SPECIFIC_B_Q16.png"
+ }
 ]
