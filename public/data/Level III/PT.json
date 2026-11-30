@@ -387,7 +387,7 @@
    "The orientation of the indication must be known to judge it\n지시의 방향을 알아야 판정할 수 있다"
   ],
   "answer": 0,
-  "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-PT-N21(Rev.3) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME Code Section Ⅲ, 2023 Edition.\n다음 문제는 ASME 규격 Sec.Ⅲ(2023 Edition)에 따른 압력용기 제작의 침투탐상검사 절차서(HIE-NDT-PT-N21, Rev.3)에 관한 것이다.",
+  "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-PT-P11(Rev.3) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1 에 따른 압력용기 제작의 액체침투탐상검사 절차서(HIE-NDT-PT-P11, Rev.3)에 관한 것이다.",
   "note": "원본 시험지에 보기가 2개(합격·불합격)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2",
   "part": "c"
  },
@@ -404,7 +404,7 @@
    "This criterion applies to castings only, so it cannot be judged\n이 기준은 주조품에만 적용되므로 판정할 수 없다"
   ],
   "answer": 0,
-  "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-PT-N21(Rev.3) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME Code Section Ⅲ, 2023 Edition.\n다음 문제는 ASME 규격 Sec.Ⅲ(2023 Edition)에 따른 압력용기 제작의 침투탐상검사 절차서(HIE-NDT-PT-N21, Rev.3)에 관한 것이다.",
+  "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-PT-P11(Rev.3) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1 에 따른 압력용기 제작의 액체침투탐상검사 절차서(HIE-NDT-PT-P11, Rev.3)에 관한 것이다.",
   "note": "원본 시험지에 보기가 2개(합격·불합격)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2",
   "part": "c"
  },
@@ -421,7 +421,7 @@
    "220V and 250W\n220V, 250W"
   ],
   "answer": 0,
-  "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-PT-N21(Rev.3) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME Code Section Ⅲ, 2023 Edition.\n다음 문제는 ASME 규격 Sec.Ⅲ(2023 Edition)에 따른 압력용기 제작의 침투탐상검사 절차서(HIE-NDT-PT-N21, Rev.3)에 관한 것이다.",
+  "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-PT-P11(Rev.3) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1 에 따른 압력용기 제작의 액체침투탐상검사 절차서(HIE-NDT-PT-P11, Rev.3)에 관한 것이다.",
   "part": "a"
  },
  {
@@ -429,16 +429,16 @@
   "level": "Level III",
   "method": "PT",
   "category": "Method",
-  "question": "How long time until the developer applied after the removal of excess penetrant?\n과잉 침투액 제거 후 현상제 적용까지의 시간은?",
+  "question": "Under procedure HIE-NDT-PT-P11(Rev.3), the final interpretation shall be made not less than ______ and not more than ______ after the developing time requirement is met.\n절차서 HIE-NDT-PT-P11(Rev.3) 에서 최종 판독은 현상시간 요건을 채운 뒤 얼마 이상 얼마 이내에 끝내야 하는가?",
   "options": [
-   "Within 20 min\n20분 이내",
-   "As soon as possible after penetrant removal\n침투액 제거 후 가능한 한 빨리",
-   "All of the above\n위의 모두",
-   "A and C\n1번과 3번"
+   "5 min, 30 min\n5분 이상 30분 이내",
+   "10 min, 60 min\n10분 이상 60분 이내",
+   "15 min, 45 min\n15분 이상 45분 이내",
+   "20 min, 90 min\n20분 이상 90분 이내"
   ],
-  "answer": 3,
-  "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-PT-N21(Rev.3) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME Code Section Ⅲ, 2023 Edition.\n다음 문제는 ASME 규격 Sec.Ⅲ(2023 Edition)에 따른 압력용기 제작의 침투탐상검사 절차서(HIE-NDT-PT-N21, Rev.3)에 관한 것이다.",
-  "note": "보기를 넷으로 맞추면서 오답 「Within 15 min」을 덜어냈다. 정답과 묻는 내용은 그대로다.",
+  "answer": 1,
+  "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-PT-P11(Rev.3) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1 에 따른 압력용기 제작의 액체침투탐상검사 절차서(HIE-NDT-PT-P11, Rev.3)에 관한 것이다.",
+  "note": "2026-11-30 : 이 묶음은 CBT 에 없는 절차서(ASME Sec.Ⅲ 용 N21 / API 6A 용 P6A)를 부르고 있어 응시자가 절차서를 열 수 없었다. 우리가 가진 HIE-NDT-PT-P11(Rev.3) 기준으로 옮겼다. 보기가 1·2·3 인데 답이 「A and C」라 보기 글과 맞지 않았다. 우리 절차서 8.6 현상시간으로 다시 짰다. 근거 : HIE-NDT-PT-P11(Rev.3) 8.6 — 현상시간은 최소 10분이다. 최종 판독은 ASME Sec.Ⅴ Article 6 T-653 에 따라 달리 규정되지 않는 한 8.5항이 만족된 후 10분 이상 또는 60분 이내에 종료되어야 한다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1",
   "part": "a"
  },
  {
@@ -448,14 +448,15 @@
   "category": "Method",
   "question": "Which of the following statements is wrong about applying penetrant after the precleaning for testing surface?\n표면 전처리 후 침투액 적용에 대한 설명 중 틀린 것은?",
   "options": [
-   "After cleaning, drying shall be accomplished only by hot air blowing\n세척 후 건조는 열풍 송풍으로만 해야 한다",
-   "Minimum drying time shall be established before penetrant application\n침투액 적용 전에 최소 건조시간을 정해야 한다",
-   "Cleaning solvent drying time shall be minimum 1 min\n세척용제 건조시간은 최소 1분이어야 한다",
-   "Penetrant may be applied by spraying, brushing, or dipping\n침투액은 분무, 붓칠 또는 침적으로 적용할 수 있다"
+   "After cleaning, drying shall be accomplished only by hot air blowing\n세척 후 건조는 온풍 송풍으로만 해야 한다",
+   "Minimum drying time shall be established before penetrant application\n침투제 적용 전에 최소 건조시간을 정해야 한다",
+   "Cleaning solvent drying time shall be minimum 1 min\n솔벤트 세척방법의 건조시간은 최소 1분이다",
+   "The penetrant may be applied by spraying and/or brushing\n침투제는 분무 또는 붓칠로 적용할 수 있다"
   ],
   "answer": 0,
-  "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-PT-N21(Rev.3) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME Code Section Ⅲ, 2023 Edition.\n다음 문제는 ASME 규격 Sec.Ⅲ(2023 Edition)에 따른 압력용기 제작의 침투탐상검사 절차서(HIE-NDT-PT-N21, Rev.3)에 관한 것이다.",
-  "part": "a"
+  "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-PT-P11(Rev.3) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1 에 따른 압력용기 제작의 액체침투탐상검사 절차서(HIE-NDT-PT-P11, Rev.3)에 관한 것이다.",
+  "part": "a",
+  "note": "2026-11-30 : 이 묶음은 CBT 에 없는 절차서(ASME Sec.Ⅲ 용 N21 / API 6A 용 P6A)를 부르고 있어 응시자가 절차서를 열 수 없었다. 우리가 가진 HIE-NDT-PT-P11(Rev.3) 기준으로 옮겼다. 틀린 보기를 하나만 고르는 문제인데, 침투제 적용이 「분무 또는 붓칠」로 좁아져 보기 ④(분무·솔질·침적)도 틀리게 되어 답이 둘이 됐다. 보기 ④ 를 새 조항에 맞췄다. 근거 : HIE-NDT-PT-P11(Rev.3) 5.5 — 세척 후 건조는 자연증발, 온풍강제순환 또는 냉풍 강제순환으로 실시한다(온풍만이 아니다). 솔벤트 세척방법의 건조시간은 최소 1분. 6.1 — 침투제는 분무 또는 붓칠 방법에 의해 적용한다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
  },
  {
   "id": 29,

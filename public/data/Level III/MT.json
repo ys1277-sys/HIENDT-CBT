@@ -88,16 +88,17 @@
   "method": "MT",
   "category": "Method",
   "topic": "API 6A / HIE-NDT-MT-P6A",
-  "question": "What is the choice of inspection equipment and magnetic particles when inspecting the welded part of the quality class PSL3 for ferromagnetic material?\nPSL3 품질등급 자성체 용접부 MT 검사 시 장비와 자분 선택은?",
+  "question": "Under procedure HIE-NDT-MT-P11(Rev.3), what magnetizing equipment and what magnetic particles are used?\n절차서 HIE-NDT-MT-P11(Rev.3) 에서 쓰는 자화 장비와 자분은?",
   "options": [
-   "Yoke with dry magnetic particle\n요크 + 건식 자분",
-   "Prod with wet fluorescent magnetic particle\n프로드 + 습식 형광 자분",
-   "Prod with dry magnetic particle\n프로드 + 건식 자분",
-   "Yoke with wet fluorescent magnetic particle\n요크 + 습식 형광 자분"
+   "Prod with dry magnetic particle\n프로드와 건식 자분",
+   "Coil with dry magnetic particle\n코일과 건식 자분",
+   "Central conductor with wet magnetic particle\n중심도체와 습식 자분",
+   "AC yoke with wet fluorescent or non-fluorescent magnetic particle\n교류 요크와 습식 형광 또는 비형광 자분"
   ],
   "answer": 3,
-  "groupNote": "* Refer to HIE-NDT-MT-P6A(SKB) written in accordance with API 6A and answer questions.\n(다음 문제는 API 6A에 따라 작성된 HIE-NDT-MT-P6A(SKB)에 관한 것이다.)",
-  "part": "a"
+  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-MT-P11 (Rev.3) for magnetic particle examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1 에 따른 압력용기 제작의 자분탐상검사 절차서(HIE-NDT-MT-P11, Rev.3)에 관한 것이다.",
+  "part": "a",
+  "note": "2026-11-30 : CBT 에 없는 절차서를 부르고 있어 응시자가 절차서를 열 수 없었다. 우리가 가진 절차서 기준으로 옮겼다. API 6A PSL3 를 묻는데 우리 절차서에는 그 규격이 없다. 묻는 말에서 PSL3 를 빼고 우리 절차서가 정하는 장비·자분으로 바꿨다. 근거 : HIE-NDT-MT-P11(Rev.3) 1.1 — 형광 또는 비형광 자분으로 연속 AC-yoke 법으로 자분탐상 검사한다. 4.2 는 습식 자분을 정한다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
  },
  {
   "id": 10,
@@ -289,7 +290,7 @@
    "2.4 kAm-1 to 4.8 kAm-1\n2.4 kA/m ~ 4.8 kA/m"
   ],
   "answer": 1,
-  "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-MT-N21 (Rev.2) for magnetic particle examination of pressure vessels fabricated in accordance with ASME Code Section Ⅲ, 2023 Edition.\n다음 문제는 ASME 규격 Sec.Ⅲ(2023 Edition)에 따른 압력용기 제작의 자분탐상검사 절차서(HIE-NDT-MT-N21, Rev.2)에 관한 것이다.",
+  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-MT-P11 (Rev.3) for magnetic particle examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1 에 따른 압력용기 제작의 자분탐상검사 절차서(HIE-NDT-MT-P11, Rev.3)에 관한 것이다.",
   "part": "a"
  },
  {

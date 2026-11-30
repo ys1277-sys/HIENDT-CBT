@@ -5,15 +5,16 @@
   "method": "UT",
   "category": "Specific",
   "source": "UTS-II(2020)(A)",
-  "question": "This procedure describes the ultrasonic method for ______.\n본 절차서는 ______을 위한 초음파 탐상방법을 기술한다.",
+  "question": "Under procedure HIE-NDT-UT-P11(Rev.3), this procedure describes the ultrasonic method for :\n절차서 HIE-NDT-UT-P11(Rev.3) 은 무엇에 대한 초음파탐상검사를 다루는가?",
   "options": [
-   "pressure vessel welding\n압력용기 용접",
-   "Forging\n단조품",
-   "Fitting\n관 이음쇠",
-   "Casting\n주조품"
+   "Angle beam and straight beam examination of materials and welds by manual direct contact\n재료 및 용접부의 수동 직접 접촉방법에 의한 경사각 및 수직빔 탐상",
+   "Immersion examination of fittings only\n이음쇠의 수침 탐상만",
+   "Automated examination of castings only\n주조품의 자동 탐상만",
+   "Thickness measurement of forgings only\n단조품의 두께 측정만"
   ],
-  "answer": 2,
-  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-UT-N21 (Rev.1) for ultrasonic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec Ⅲ. 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 초음파탐상검사 절차서(HIE-NDT-UT-N21, Rev.1)에 관한 것이다."
+  "answer": 0,
+  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-UT-P11 (Rev.3) for ultrasonic examination of materials and welds fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1 에 따른 재료 및 용접부의 초음파탐상검사 절차서(HIE-NDT-UT-P11, Rev.3)에 관한 것이다.",
+  "note": "2026-11-30 : 이 묶음은 CBT 에 없는 절차서(ASME Sec.Ⅲ 용 N21 / API 6A 용 P6A)를 부르고 있어 응시자가 절차서를 열 수 없었다. 우리가 가진 HIE-NDT-UT-P11(Rev.3) 기준으로 옮겼다. 적용 대상이 「Fitting」이 아니라 「재료 및 용접부」다. 근거 : HIE-NDT-UT-P11(Rev.3) 1.1 — 본 절차서는 재료 및 용접부의 수동 직접 접촉방법에 의한 경사각 및 수직빔 초음파 탐상검사 기법에 대해 제공한다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
  },
  {
   "id": 2,
@@ -21,15 +22,16 @@
   "method": "UT",
   "category": "Specific",
   "source": "UTS-II(2020)(A)",
-  "question": "Acceptance standard shall be used ______.\n합격기준은 무엇을 따르는가?",
+  "question": "Under procedure HIE-NDT-UT-P11(Rev.3), what is the applicable thickness range of the procedure?\n절차서 HIE-NDT-UT-P11(Rev.3) 의 적용 두께 범위는?",
   "options": [
-   "ASME Sec Ⅲ. NB 2500",
-   "ASME Sec Ⅲ. NB 5000",
-   "ASME Sec Ⅴ. Art.5",
-   "ASME Sec Ⅷ. Div.1"
+   "3 mm to 25 mm\n3 mm ~ 25 mm",
+   "8 mm to 50 mm, for examination surface diameter 20 in. (500 mm) and over\n8 mm ~ 50 mm, 시험표면 직경 20 in.(500 mm) 이상",
+   "13 mm and over, no upper limit\n13 mm 이상, 상한 없음",
+   "50 mm to 200 mm\n50 mm ~ 200 mm"
   ],
-  "answer": 0,
-  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-UT-N21 (Rev.1) for ultrasonic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec Ⅲ. 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 초음파탐상검사 절차서(HIE-NDT-UT-N21, Rev.1)에 관한 것이다."
+  "answer": 1,
+  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-UT-P11 (Rev.3) for ultrasonic examination of materials and welds fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1 에 따른 재료 및 용접부의 초음파탐상검사 절차서(HIE-NDT-UT-P11, Rev.3)에 관한 것이다.",
+  "note": "2026-11-30 : 이 묶음은 CBT 에 없는 절차서(ASME Sec.Ⅲ 용 N21 / API 6A 용 P6A)를 부르고 있어 응시자가 절차서를 열 수 없었다. 우리가 가진 HIE-NDT-UT-P11(Rev.3) 기준으로 옮겼다. 합격기준이 ASME Sec.Ⅲ NB 2500 에서 우리 절차서가 정하는 것으로 바뀐다. 근거 : HIE-NDT-UT-P11(Rev.3) 1.2 — 본 절차서는 시험표면 직경이 20in.(500mm) 이상인 재료 및 판재에 사용되며, 두께범위 8mm 이상 50mm 까지에 적용한다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
  },
  {
   "id": 3,
@@ -37,15 +39,16 @@
   "method": "UT",
   "category": "Specific",
   "source": "UTS-II(2020)(A) / UTS-II(2020)(B)",
-  "question": "Search unit shall be ______ angle beam probe.\n탐촉자는 ______ 도 사각 탐촉자를 사용해야 한다.",
+  "question": "Under procedure HIE-NDT-UT-P11(Rev.3), which nominal refracted angles are used for angle beam search units?\n절차서 HIE-NDT-UT-P11(Rev.3) 에서 경사각 탐촉자의 공칭 굴절각은?",
   "options": [
-   "0°",
-   "45°",
-   "60°",
-   "70°"
+   "45° only\n45° 하나",
+   "45°, 60° or 70°\n45°, 60° 또는 70°",
+   "0° and 45° only\n0° 와 45° 만",
+   "30° and 45° only\n30° 와 45° 만"
   ],
   "answer": 1,
-  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-UT-N21 (Rev.1) for ultrasonic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec Ⅲ. 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 초음파탐상검사 절차서(HIE-NDT-UT-N21, Rev.1)에 관한 것이다."
+  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-UT-P11 (Rev.3) for ultrasonic examination of materials and welds fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1 에 따른 재료 및 용접부의 초음파탐상검사 절차서(HIE-NDT-UT-P11, Rev.3)에 관한 것이다.",
+  "note": "2026-11-30 : 이 묶음은 CBT 에 없는 절차서(ASME Sec.Ⅲ 용 N21 / API 6A 용 P6A)를 부르고 있어 응시자가 절차서를 열 수 없었다. 우리가 가진 HIE-NDT-UT-P11(Rev.3) 기준으로 옮겼다. 「45° 탐촉자」라고 못 박았는데 우리 절차서는 45°·60°·70° 를 다 쓴다. 근거 : HIE-NDT-UT-P11(Rev.3) — 공칭 굴절각은 45°, 60°, 70° 를 쓴다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
  },
  {
   "id": 4,
@@ -53,15 +56,16 @@
   "method": "UT",
   "category": "Specific",
   "source": "UTS-II(2020)(A)",
-  "question": "Calibration reflector for steel plate with angle beam probe, shall be used ______.\n강판 검사를 위한 교정반사체는 ______?",
+  "question": "Under procedure HIE-NDT-UT-P11(Rev.3), the response from a single side-drilled hole shall be calibrated to what percentage of full screen height, and what is this called?\n절차서 HIE-NDT-UT-P11(Rev.3) 에서 단일 측면공의 반응은 전 스크린 높이의 몇 %로 교정하며, 이것을 무엇이라 하는가?",
   "options": [
-   "side drill hole\n측면 구멍(SDH)",
-   "Flat bottom hole\n평저공(FBH)",
-   "Notch\n노치",
-   "STB-A3"
+   "50% ± 5%, the scanning level\n50% ± 5%, 주사 수준",
+   "80% ± 5%, the primary reference level\n80% ± 5%, 주 기준 응답(주대비수준)",
+   "100%, the maximum level\n100%, 최대 수준",
+   "20% ± 5%, the evaluation level\n20% ± 5%, 평가 수준"
   ],
-  "answer": 2,
-  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-UT-N21 (Rev.1) for ultrasonic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec Ⅲ. 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 초음파탐상검사 절차서(HIE-NDT-UT-N21, Rev.1)에 관한 것이다."
+  "answer": 1,
+  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-UT-P11 (Rev.3) for ultrasonic examination of materials and welds fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1 에 따른 재료 및 용접부의 초음파탐상검사 절차서(HIE-NDT-UT-P11, Rev.3)에 관한 것이다.",
+  "note": "2026-11-30 : 이 묶음은 CBT 에 없는 절차서(ASME Sec.Ⅲ 용 N21 / API 6A 용 P6A)를 부르고 있어 응시자가 절차서를 열 수 없었다. 우리가 가진 HIE-NDT-UT-P11(Rev.3) 기준으로 옮겼다. 판재 교정 반사체를 「노치」로 못 박았는데 우리 절차서는 측면공(SDH)을 기본 반사체로 쓴다. 근거 : HIE-NDT-UT-P11(Rev.3) 6.4.1 — 단일 측면공으로부터의 반응은 스크린상에서 80% ±5% 로 교정해야 한다. 이것이 주 기준 응답이다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
  },
  {
   "id": 5,
@@ -77,7 +81,7 @@
    "15 in/s"
   ],
   "answer": 0,
-  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-UT-N21 (Rev.1) for ultrasonic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec Ⅲ. 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 초음파탐상검사 절차서(HIE-NDT-UT-N21, Rev.1)에 관한 것이다."
+  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-UT-P11 (Rev.3) for ultrasonic examination of materials and welds fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1 에 따른 재료 및 용접부의 초음파탐상검사 절차서(HIE-NDT-UT-P11, Rev.3)에 관한 것이다."
  },
  {
   "id": 6,

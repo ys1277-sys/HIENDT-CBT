@@ -5,15 +5,16 @@
   "method": "PT",
   "category": "Specific",
   "source": "PTS-II(2020)(A)",
-  "question": "This procedure describes the Liquid penetrant testing for ______.\n본 절차서는 ______을 위한 침투 탐상방법을 기술한다.",
+  "question": "Under procedure HIE-NDT-PT-P11(Rev.3), this procedure describes the liquid penetrant testing for :\n절차서 HIE-NDT-PT-P11(Rev.3) 은 무엇에 대한 액체침투탐상검사를 다루는가?",
   "options": [
-   "pressure vessel welding\n압력용기 용접",
-   "Forging\n단조품",
-   "Tubular Product\n관 제품",
-   "Casting\n주조품"
+   "Tubular products only\n관 제품만",
+   "Castings only\n주조품만",
+   "Materials and their welds fabricated to the ASME Boiler & Pressure Vessel Code\nASME 보일러 및 압력용기 코드에 따라 제작되는 재료 및 그의 용접부",
+   "Forgings only\n단조품만"
   ],
   "answer": 2,
-  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-PT-N21 (Rev.1) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec Ⅲ. 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 액체침투탐상검사 절차서(HIE-NDT-PT-N21, Rev.1)에 관한 것이다."
+  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-PT-P11 (Rev.3) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1 에 따른 압력용기 제작의 액체침투탐상검사 절차서(HIE-NDT-PT-P11, Rev.3)에 관한 것이다.",
+  "note": "2026-11-30 : 이 묶음은 CBT 에 없는 절차서(ASME Sec.Ⅲ 용 N21 / API 6A 용 P6A)를 부르고 있어 응시자가 절차서를 열 수 없었다. 우리가 가진 HIE-NDT-PT-P11(Rev.3) 기준으로 옮겼다. 적용 대상이 「Tubular Product」가 아니라 「재료 및 그의 용접부」다. 근거 : HIE-NDT-PT-P11(Rev.3) 1.1 — ASME 보일러 및 압력용기 코드 및 관련 시방에 따라 제작되는 재료 및 그의 용접부를 염색침투탐상법(용제제거성 및 수세성)으로 검사하는 요구사항을 따른다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
  },
  {
   "id": 2,
@@ -21,15 +22,16 @@
   "method": "PT",
   "category": "Specific",
   "source": "PTS-II(2020)(A)",
-  "question": "Acceptance standard shall be used ______.\n합격기준은 무엇을 따르는가?",
+  "question": "Under procedure HIE-NDT-PT-P11(Rev.3), the acceptance standard shall be :\n절차서 HIE-NDT-PT-P11(Rev.3) 에서 합격기준은 무엇에 따르는가?",
   "options": [
-   "ASME Sec Ⅲ. NB 2500",
-   "ASME Sec Ⅲ. NB 5000",
-   "ASME Sec Ⅴ. Art.5",
-   "ASME Sec Ⅷ. Div.1"
+   "ASME Sec.Ⅷ Div.1 Appendix 8 and ASME Sec.Ⅰ A-270.4\nASME Sec.Ⅷ Div.1 Appendix 8 및 ASME Sec.Ⅰ A-270.4",
+   "ASME Sec.Ⅲ NB 2500\nASME Sec.Ⅲ NB 2500",
+   "ASME Sec.Ⅴ Art.6 only\nASME Sec.Ⅴ Art.6 만",
+   "ASME Sec.Ⅷ Div.1 Appendix 6\nASME Sec.Ⅷ Div.1 Appendix 6"
   ],
   "answer": 0,
-  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-PT-N21 (Rev.1) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec Ⅲ. 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 액체침투탐상검사 절차서(HIE-NDT-PT-N21, Rev.1)에 관한 것이다."
+  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-PT-P11 (Rev.3) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1 에 따른 압력용기 제작의 액체침투탐상검사 절차서(HIE-NDT-PT-P11, Rev.3)에 관한 것이다.",
+  "note": "2026-11-30 : 이 묶음은 CBT 에 없는 절차서(ASME Sec.Ⅲ 용 N21 / API 6A 용 P6A)를 부르고 있어 응시자가 절차서를 열 수 없었다. 우리가 가진 HIE-NDT-PT-P11(Rev.3) 기준으로 옮겼다. 합격기준이 ASME Sec.Ⅲ NB 2500 에서 우리 절차서의 Sec.Ⅷ Div.1 Appendix 8 로 바뀐다. 근거 : HIE-NDT-PT-P11(Rev.3) 11.1 — ASME Section VIII. Div.1 Appendix 8, ASME Section Ⅰ A-270.4 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
  },
  {
   "id": 3,
@@ -45,7 +47,7 @@
    "2,000 Lux"
   ],
   "answer": 1,
-  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-PT-N21 (Rev.1) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec Ⅲ. 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 액체침투탐상검사 절차서(HIE-NDT-PT-N21, Rev.1)에 관한 것이다."
+  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-PT-P11 (Rev.3) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1 에 따른 압력용기 제작의 액체침투탐상검사 절차서(HIE-NDT-PT-P11, Rev.3)에 관한 것이다."
  },
  {
   "id": 4,
@@ -61,7 +63,7 @@
    "2inch"
   ],
   "answer": 1,
-  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-PT-N21 (Rev.1) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec Ⅲ. 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 액체침투탐상검사 절차서(HIE-NDT-PT-N21, Rev.1)에 관한 것이다."
+  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-PT-P11 (Rev.3) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1 에 따른 압력용기 제작의 액체침투탐상검사 절차서(HIE-NDT-PT-P11, Rev.3)에 관한 것이다."
  },
  {
   "id": 5,
@@ -77,7 +79,7 @@
    "20 min\n20분"
   ],
   "answer": 2,
-  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-PT-N21 (Rev.1) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec Ⅲ. 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 액체침투탐상검사 절차서(HIE-NDT-PT-N21, Rev.1)에 관한 것이다."
+  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-PT-P11 (Rev.3) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1 에 따른 압력용기 제작의 액체침투탐상검사 절차서(HIE-NDT-PT-P11, Rev.3)에 관한 것이다."
  },
  {
   "id": 6,
@@ -93,7 +95,7 @@
    "A single indication is not evaluated\n지시가 하나뿐이면 평가하지 않는다"
   ],
   "answer": 1,
-  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-PT-N21 (Rev.1) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec Ⅲ. 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 액체침투탐상검사 절차서(HIE-NDT-PT-N21, Rev.1)에 관한 것이다.",
+  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-PT-P11 (Rev.3) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1 에 따른 압력용기 제작의 액체침투탐상검사 절차서(HIE-NDT-PT-P11, Rev.3)에 관한 것이다.",
   "note": "원본 시험지에 보기가 2개(합격·불합격)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
  },
  {
@@ -279,16 +281,16 @@
   "method": "PT",
   "category": "Specific",
   "source": "PTS-II(2020)(A)",
-  "question": "The surface of the quality grade PSL2 is inspected by PT. A round indication of 1/4in.(6mm) appeared. Is it acceptable?\n품질등급 PSL2 제품의 표면을 PT 검사할 때 1/4인치(6mm) 원형 지시가 나타났다. 합격인가?",
+  "question": "Under procedure HIE-NDT-PT-P11(Rev.3), a single rounded indication of 1/4 in. (6 mm) appeared on the examined surface. Is it acceptable?\n절차서 HIE-NDT-PT-P11(Rev.3) 에서 검사면에 지름 1/4 in.(6 mm) 인 원형지시 하나가 나타났다. 합격인가?",
   "options": [
    "Accept\n합격",
-   "Reject\n불합격",
-   "The edition of the referencing code must be known to judge it\n적용 규격의 판(edition)을 알아야 판정할 수 있다",
-   "It shall be re-examined by another method before judging\n판정하기 전에 다른 검사법으로 재검사해야 한다"
+   "Reject — a relevant rounded indication greater than 3/16 in. (5 mm) is unacceptable\n불합격 — 3/16 in.(5 mm) 를 넘는 관련 원형지시는 불합격이다",
+   "It cannot be judged until the surface is prepared again\n표면을 다시 처리해야만 판정할 수 있다",
+   "Acceptance is decided by the examined area, not by the indication\n지시가 아니라 검사 면적으로 합부를 정한다"
   ],
   "answer": 1,
-  "groupNote": "* Refer to HIE-NDT-PT-P6A(SKB) written in accordance with API 6A and answer question.\n(API 6A에 따라 작성된 HIE-NDT-PT-P6A(SKB)를 참고하여 물음에 답하시오.)",
-  "note": "원본 시험지에 보기가 2개(합격·불합격)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
+  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-PT-P11 (Rev.3) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1 에 따른 압력용기 제작의 액체침투탐상검사 절차서(HIE-NDT-PT-P11, Rev.3)에 관한 것이다.",
+  "note": "2026-11-30 : CBT 에 없는 절차서를 부르고 있어 응시자가 절차서를 열 수 없었다. 우리가 가진 절차서 기준으로 옮겼다. API 6A PSL2 를 묻는데 우리 절차서에는 그 규격이 없다. 합격기준을 PT-P11 11.1(ASME Sec.Ⅷ Div.1 Appendix 8) 로 옮겼다. 1/4in.(6mm) 는 3/16in.(5mm) 를 넘어 여전히 불합격이다. 근거 : HIE-NDT-PT-P11(Rev.3) 11.1 — ASME Sec.Ⅷ Div.1 Appendix 8. 「5mm(3/16인치) 이상의 원형 관련지시」는 불합격. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
  },
  {
   "id": 19,
@@ -296,16 +298,16 @@
   "method": "PT",
   "category": "Specific",
   "source": "PTS-II(2020)(A)",
-  "question": "When inspecting quality grade PSL2 products with a weld depth of 3/4 in.(19 mm) by PT, a round indication of 1/4in.(6mm) appeared. Is it acceptable?\n용접부 깊이가 3/4인치(19mm)인 품질등급 PSL2 제품을 PT 검사할 때 1/4인치(6mm) 원형 지시가 나타났다. 합격인가?",
+  "question": "Under procedure HIE-NDT-PT-P11(Rev.3), which of the following relevant indications is unacceptable?\n절차서 HIE-NDT-PT-P11(Rev.3) 에서 다음 중 불합격인 관련지시는?",
   "options": [
-   "Accept\n합격",
-   "Reject\n불합격",
-   "It can be judged only after the surface is prepared again\n표면을 다시 처리한 뒤에만 판정할 수 있다",
-   "Acceptance is decided by the examined area, not by the indication\n지시가 아니라 검사한 면적으로 합부를 정한다"
+   "A rounded indication of 1/8 in. (3 mm)\n지름 1/8 in.(3 mm) 인 원형지시",
+   "Three rounded indications in a line separated by 1/8 in. edge to edge\n1/8 in. 간격으로 한 줄에 늘어선 원형지시 세 개",
+   "Four or more relevant rounded indications in a line separated by 1/16 in. (1.5 mm) or less, edge to edge\n가장자리 간격 1/16 in.(1.5 mm) 이하로 동일선상에 늘어선 관련 원형지시 네 개 이상",
+   "An indication whose largest dimension is 1/32 in. (0.8 mm)\n가장 긴 치수가 1/32 in.(0.8 mm) 인 지시"
   ],
-  "answer": 1,
-  "groupNote": "* Refer to HIE-NDT-PT-P6A(SKB) written in accordance with API 6A and answer question.\n(API 6A에 따라 작성된 HIE-NDT-PT-P6A(SKB)를 참고하여 물음에 답하시오.)",
-  "note": "원본 시험지에 보기가 2개(합격·불합격)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
+  "answer": 2,
+  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-PT-P11 (Rev.3) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1 에 따른 압력용기 제작의 액체침투탐상검사 절차서(HIE-NDT-PT-P11, Rev.3)에 관한 것이다.",
+  "note": "2026-11-30 : CBT 에 없는 절차서를 부르고 있어 응시자가 절차서를 열 수 없었다. 우리가 가진 절차서 기준으로 옮겼다. API 6A PSL2 를 묻는데 우리 절차서에는 그 규격이 없다. 동일선상 원형지시 조항으로 옮겼다. 근거 : HIE-NDT-PT-P11(Rev.3) 11.1 — 동일선상에 가장자리와 가장자리의 간격이 1/16 in.(1.5 mm) 이하로 분리된 4개 이상의 관련 원형지시는 불합격. 10.5 — 1/16in.(1.5mm) 를 넘는 지시만 관련지시로 본다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
  },
  {
   "id": 21,

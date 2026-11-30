@@ -58,7 +58,7 @@
    "Casting\n주조품"
   ],
   "answer": 0,
-  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-MT-N21 (Rev.2) for magnetic particle examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec Ⅲ. 2023 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2023 Edition)에 따른 압력용기 제작의 자분탐상검사 절차서(HIE-NDT-MT-N21, Rev.2)에 관한 것이다."
+  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-MT-P11 (Rev.3) for magnetic particle examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1 에 따른 압력용기 제작의 자분탐상검사 절차서(HIE-NDT-MT-P11, Rev.3)에 관한 것이다."
  },
  {
   "id": 5,
@@ -66,15 +66,16 @@
   "method": "MT",
   "category": "Specific",
   "source": "MTS-II(2020)(A)",
-  "question": "Acceptance standard shall be used ______.\n합격기준은 무엇을 따르는가?",
+  "question": "Under procedure HIE-NDT-MT-P11(Rev.3), the acceptance standard shall be :\n절차서 HIE-NDT-MT-P11(Rev.3) 에서 합격기준은 무엇에 따르는가?",
   "options": [
-   "ASME Sec Ⅲ. NB 2500",
-   "ASME Sec Ⅲ. NB 5000",
-   "ASME Sec Ⅴ. Art.5",
-   "ASME Sec Ⅷ. Div.1"
+   "ASME Sec.Ⅲ NB 2500\nASME Sec.Ⅲ NB 2500",
+   "ASME Sec.Ⅷ Div.1 Appendix 6 and ASME Sec.Ⅰ A-260.4\nASME Sec.Ⅷ Div.1 Appendix 6 및 ASME Sec.Ⅰ A-260.4",
+   "ASME Sec.Ⅴ Art.7 only\nASME Sec.Ⅴ Art.7 만",
+   "ASME Sec.Ⅸ QW-191\nASME Sec.Ⅸ QW-191"
   ],
-  "answer": 0,
-  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-MT-N21 (Rev.2) for magnetic particle examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec Ⅲ. 2023 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2023 Edition)에 따른 압력용기 제작의 자분탐상검사 절차서(HIE-NDT-MT-N21, Rev.2)에 관한 것이다."
+  "answer": 1,
+  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-MT-P11 (Rev.3) for magnetic particle examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1 에 따른 압력용기 제작의 자분탐상검사 절차서(HIE-NDT-MT-P11, Rev.3)에 관한 것이다.",
+  "note": "2026-11-30 : 이 묶음은 CBT 에 없는 절차서(ASME Sec.Ⅲ 용 N21 / API 6A 용 P6A)를 부르고 있어 응시자가 절차서를 열 수 없었다. 우리가 가진 HIE-NDT-MT-P11(Rev.3) 기준으로 옮겼다. 합격기준이 ASME Sec.Ⅲ NB 2500 에서 우리 절차서의 Sec.Ⅷ Div.1 Appendix 6 으로 바뀐다. 근거 : HIE-NDT-MT-P11(Rev.3) 10.1 — ASME Section VIII. Division 1 Appendix 6, ASME Section Ⅰ A-260.4 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
  },
  {
   "id": 6,
@@ -90,7 +91,7 @@
    "2,000 Lux"
   ],
   "answer": 1,
-  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-MT-N21 (Rev.2) for magnetic particle examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec Ⅲ. 2023 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2023 Edition)에 따른 압력용기 제작의 자분탐상검사 절차서(HIE-NDT-MT-N21, Rev.2)에 관한 것이다."
+  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-MT-P11 (Rev.3) for magnetic particle examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1 에 따른 압력용기 제작의 자분탐상검사 절차서(HIE-NDT-MT-P11, Rev.3)에 관한 것이다."
  },
  {
   "id": 7,
@@ -106,7 +107,7 @@
    "2inch"
   ],
   "answer": 1,
-  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-MT-N21 (Rev.2) for magnetic particle examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec Ⅲ. 2023 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2023 Edition)에 따른 압력용기 제작의 자분탐상검사 절차서(HIE-NDT-MT-N21, Rev.2)에 관한 것이다."
+  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-MT-P11 (Rev.3) for magnetic particle examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1 에 따른 압력용기 제작의 자분탐상검사 절차서(HIE-NDT-MT-P11, Rev.3)에 관한 것이다."
  },
  {
   "id": 8,
@@ -122,7 +123,7 @@
    "Head shot\n축통전법(head shot)"
   ],
   "answer": 0,
-  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-MT-N21 (Rev.2) for magnetic particle examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec Ⅲ. 2023 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2023 Edition)에 따른 압력용기 제작의 자분탐상검사 절차서(HIE-NDT-MT-N21, Rev.2)에 관한 것이다."
+  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-MT-P11 (Rev.3) for magnetic particle examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1 에 따른 압력용기 제작의 자분탐상검사 절차서(HIE-NDT-MT-P11, Rev.3)에 관한 것이다."
  },
  {
   "id": 9,
@@ -276,15 +277,16 @@
   "method": "MT",
   "category": "Specific",
   "source": "MTS-II(2020)(A)",
-  "question": "What is classified as an acceptable imperfections in the MT inspection of seamless pipes?\n심리스 파이프의 MT 검사 시 허용 가능한 결함으로 분류하는 것은?",
+  "question": "Under procedure HIE-NDT-MT-P11(Rev.3), which indications shall be considered relevant?\n절차서 HIE-NDT-MT-P11(Rev.3) 에서 관련지시로 보는 것은?",
   "options": [
-   "Imperfections that have a depth ≤ 0.125 t and do not encroach on the minimum permissible wall thickness\n깊이가 0.125 t 이하이고 최소 허용 파이프 두께를 침범하지 않는 결점",
-   "Imperfections that have a depth > 0.125 t and do not encroach on the minimum permissible wall thickness\n깊이가 0.125 t를 초과하고 최소 허용 파이프 두께를 침범하지 않는 결점",
-   "Imperfections that encroach on the minimum permissible wall thickness\n최소 허용 파이프 두께를 침범하는 결점",
-   "All of the above\n위 모두"
+   "Only indications with any dimension greater than 1/16 in. (1.5 mm)\n임의의 치수가 1/16 in.(1.5 mm) 를 넘는 지시만",
+   "All indications regardless of size\n크기에 상관없이 모든 지시",
+   "Only indications longer than 1/4 in. (6 mm)\n길이가 1/4 in.(6 mm) 를 넘는 지시만",
+   "Only indications detected with fluorescent particles\n형광 자분으로 검출된 지시만"
   ],
   "answer": 0,
-  "groupNote": "* Refer to HIE-NDT-MT-AP5L written in accordance with API 5L and answer questions.\n(다음 문제는 API 5L에 따라 작성된 HIE-NDT-MT-AP5L에 관한 것이다.)"
+  "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-MT-P11 (Rev.3) for magnetic particle examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1 에 따른 압력용기 제작의 자분탐상검사 절차서(HIE-NDT-MT-P11, Rev.3)에 관한 것이다.",
+  "note": "2026-11-30 : CBT 에 없는 절차서를 부르고 있어 응시자가 절차서를 열 수 없었다. 우리가 가진 절차서 기준으로 옮겼다. API 5L 이음매 없는 관의 합격기준을 묻는데 우리 절차서에는 그 규격이 없다. MT-P11 9.4 관련지시 조항으로 다시 짰다. 근거 : HIE-NDT-MT-P11(Rev.3) 9.4 — 불완전부의 지시는 원인이 되는 불완전부보다 크게 나타날 수 있다. 그러나 지시의 크기는 합격평가의 기준이 된다. 임의의 치수가 1/16in.(1.5mm) 를 초과하는 지시만을 관련지시로 간주하여야 한다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
  },
  {
   "id": 25,

@@ -113,7 +113,7 @@
    "distance, from source side to film side of specimen\n시험편의 선원 측에서 필름 측까지의 거리"
   ],
   "answer": 0,
-  "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-RT-N21(Rev.1) for radiographic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅲ, 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 방사선투과시험 절차서(HIE-NDT-RT-N21, Rev.1)에 관한 것이다."
+  "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-RT-P11(Rev.3) for radiographic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1 에 따른 압력용기 제작의 방사선투과검사 절차서(HIE-NDT-RT-P11, Rev.3)에 관한 것이다."
  },
  {
   "id": 8,
@@ -129,7 +129,7 @@
    "0.020\""
   ],
   "answer": 3,
-  "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-RT-N21(Rev.1) for radiographic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅲ, 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 방사선투과시험 절차서(HIE-NDT-RT-N21, Rev.1)에 관한 것이다."
+  "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-RT-P11(Rev.3) for radiographic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1 에 따른 압력용기 제작의 방사선투과검사 절차서(HIE-NDT-RT-P11, Rev.3)에 관한 것이다."
  },
  {
   "id": 9,
@@ -145,7 +145,7 @@
    "penetrameter image\n투과도계의 상"
   ],
   "answer": 0,
-  "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-RT-N21(Rev.1) for radiographic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅲ, 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 방사선투과시험 절차서(HIE-NDT-RT-N21, Rev.1)에 관한 것이다."
+  "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-RT-P11(Rev.3) for radiographic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1 에 따른 압력용기 제작의 방사선투과검사 절차서(HIE-NDT-RT-P11, Rev.3)에 관한 것이다."
  },
  {
   "id": 10,
@@ -153,15 +153,16 @@
   "method": "RT",
   "category": "Specific",
   "source": "RTS-II(2020)(A)",
-  "question": "Backing rings or strips of weldments are ______ as part of the weld or reinforcement thickness in penetrameter selection.\n용접 시 빽링 (받침쇠)은 투과도계를 선택하는 데 있어서 용접부의 한 부분으로 ______.",
+  "question": "Under procedure HIE-NDT-RT-P11(Rev.3), a lead symbol “B” shall be attached to the back of each film holder or cassette in order to :\n절차서 HIE-NDT-RT-P11(Rev.3) 에서 각 필름 홀더 또는 카세트 뒷면에 납 글자 “B” 를 붙이는 까닭은?",
   "options": [
-   "to be considered\n고려한다.",
-   "not to be considered\n고려하지 않는다.",
-   "both to be considered and not to be\n고려할 때도 있고 안 할 때도 있다.",
-   "all of the above are not correct\n정답 없다."
+   "To identify the film batch number\n필름 묶음 번호를 밝히려고",
+   "To check whether back scattered radiation is exposing the film\n후방 산란방사선이 필름에 노출되는지 확인하려고",
+   "To mark the source side of the object\n시험체의 선원 쪽을 표시하려고",
+   "To measure the geometric unsharpness\n기하학적 불선명도를 재려고"
   ],
   "answer": 1,
-  "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-RT-N21(Rev.1) for radiographic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅲ, 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 방사선투과시험 절차서(HIE-NDT-RT-N21, Rev.1)에 관한 것이다."
+  "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-RT-P11(Rev.3) for radiographic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1 에 따른 압력용기 제작의 방사선투과검사 절차서(HIE-NDT-RT-P11, Rev.3)에 관한 것이다.",
+  "note": "2026-11-30 : 이 묶음은 CBT 에 없는 절차서(ASME Sec.Ⅲ 용 N21 / API 6A 용 P6A)를 부르고 있어 응시자가 절차서를 열 수 없었다. 우리가 가진 HIE-NDT-RT-P11(Rev.3) 기준으로 옮겼다. 백킹링 조항이 우리 절차서에 없다. 4.4.2 후방산란 확인 조항으로 갈았다. 근거 : HIE-NDT-RT-P11(Rev.3) 4.4.2 — 후방 산란방사선이 필름에 노출되는 것을 확인하기 위해 최소치수가 길이 11mm, 두께 1.5mm 인 납 글자 “B” 를 촬영할 때마다 각 필름 홀더 또는 카세트 뒷면에 직접 부착해야 한다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
  },
  {
   "id": 11,
@@ -177,7 +178,7 @@
    "30,30"
   ],
   "answer": 1,
-  "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-RT-N21(Rev.1) for radiographic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅲ, 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 방사선투과시험 절차서(HIE-NDT-RT-N21, Rev.1)에 관한 것이다."
+  "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-RT-P11(Rev.3) for radiographic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1 에 따른 압력용기 제작의 방사선투과검사 절차서(HIE-NDT-RT-P11, Rev.3)에 관한 것이다."
  },
  {
   "id": 12,
@@ -193,7 +194,7 @@
    "three, 120, 240"
   ],
   "answer": 3,
-  "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-RT-N21(Rev.1) for radiographic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅲ, 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 방사선투과시험 절차서(HIE-NDT-RT-N21, Rev.1)에 관한 것이다."
+  "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-RT-P11(Rev.3) for radiographic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1 에 따른 압력용기 제작의 방사선투과검사 절차서(HIE-NDT-RT-P11, Rev.3)에 관한 것이다."
  },
  {
   "id": 13,
@@ -201,15 +202,16 @@
   "method": "RT",
   "category": "Specific",
   "source": "RTS-II(2020)(A)",
-  "question": "For continuous radiographing with X-ray Apparatus, RF-300EGS3, report the radiographing and OFF intervals at a duty cycle of ______ or more?\n모델 RF-300EGS3으로 연속적으로 방사선 투과검사를 하기 위해 얼마 이상의 Duty Cycle을 유지하여야 하는가?",
+  "question": "Under procedure HIE-NDT-RT-P11(Rev.3), which gamma ray source is used, and what is its nominal maximum strength?\n절차서 HIE-NDT-RT-P11(Rev.3) 에서 쓰는 감마선원과 그 최대 강도는?",
   "options": [
-   "1 : 1",
-   "1 : 2",
-   "1 : 3",
-   "1 : 4"
+   "Se-75, maximum 100 curies\nSe-75, 최대 100 Ci",
+   "Iridium-192, maximum 100 curies\nIridium-192, 최대 100 Ci",
+   "Cobalt-60, maximum 50 curies\nCobalt-60, 최대 50 Ci",
+   "Cesium-137, maximum 20 curies\nCesium-137, 최대 20 Ci"
   ],
   "answer": 0,
-  "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-RT-N21(Rev.1) for radiographic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅲ, 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 방사선투과시험 절차서(HIE-NDT-RT-N21, Rev.1)에 관한 것이다."
+  "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-RT-P11(Rev.3) for radiographic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1 에 따른 압력용기 제작의 방사선투과검사 절차서(HIE-NDT-RT-P11, Rev.3)에 관한 것이다.",
+  "note": "2026-11-30 : 이 묶음은 CBT 에 없는 절차서(ASME Sec.Ⅲ 용 N21 / API 6A 용 P6A)를 부르고 있어 응시자가 절차서를 열 수 없었다. 우리가 가진 HIE-NDT-RT-P11(Rev.3) 기준으로 옮겼다. 장비 RF-300EGS3 의 duty cycle 조항이 우리 절차서에 없다. 4.1.2 선원 조항으로 갈았다. 근거 : HIE-NDT-RT-P11(Rev.3) 4.1.2 — Se-75 최대 100 Ci, 최대 초점 크기 3.0×3.0 ㎜ 를 포함한 AMERSHAM Gamma Ray Projector 를 사용한다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
  },
  {
   "id": 14,
@@ -217,15 +219,16 @@
   "method": "RT",
   "category": "Specific",
   "source": "RTS-II(2020)(A)",
-  "question": "For materials and for welds in pipe and tubes with a nominal outside diameter greater than ______ in, radiographic examination shall be performed for ______ wall viewing only.\n공칭 외경이 ( )인치보다 큰 파이프나 튜브 자재 및 용접부에 대한 방사선 사진은 ( ) 벽 보기만 행해야 한다.",
+  "question": "Under procedure HIE-NDT-RT-P11(Rev.3), what is the maximum geometric unsharpness for material thickness of 2 through 3 in. (50 through 75 mm)?\n절차서 HIE-NDT-RT-P11(Rev.3) 에서 재료 두께 2~3 in.(50~75 mm) 의 기하학적 불선명도 최대값은?",
   "options": [
-   "3, double",
-   "3-3/4, double",
-   "3-1/2, double",
-   "3-1/2, single"
+   "0.020 in. (0.51 mm)\n0.020 in.(0.51 mm)",
+   "0.030 in. (0.76 mm)\n0.030 in.(0.76 mm)",
+   "0.040 in. (1.02 mm)\n0.040 in.(1.02 mm)",
+   "0.070 in. (1.78 mm)\n0.070 in.(1.78 mm)"
   ],
-  "answer": 3,
-  "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-RT-N21(Rev.1) for radiographic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅲ, 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 방사선투과시험 절차서(HIE-NDT-RT-N21, Rev.1)에 관한 것이다."
+  "answer": 1,
+  "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-RT-P11(Rev.3) for radiographic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1 에 따른 압력용기 제작의 방사선투과검사 절차서(HIE-NDT-RT-P11, Rev.3)에 관한 것이다.",
+  "note": "2026-11-30 : 이 묶음은 CBT 에 없는 절차서(ASME Sec.Ⅲ 용 N21 / API 6A 용 P6A)를 부르고 있어 응시자가 절차서를 열 수 없었다. 우리가 가진 HIE-NDT-RT-P11(Rev.3) 기준으로 옮겼다. 「외경 3-1/2 in. 초과면 단일벽 촬영」 조항이 우리 절차서에 없다. 4.8.1 기하학적 불선명도 표로 갈았다. 근거 : HIE-NDT-RT-P11(Rev.3) 4.8.1 — 2in. 미만 0.020, 2~3in. 0.030, 3~4in. 0.040, 4in. 초과 0.070 (in.) 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
  },
  {
   "id": 15,
@@ -233,15 +236,16 @@
   "method": "RT",
   "category": "Specific",
   "source": "RTS-II(2020)(A)",
-  "question": "Based on the acceptance standards given in the ASME Sec.I, PW-51, which of the following would cause the weldment to be rejected?\nASME Sec.I, PW-51의 판정기준에 따라, 다음 중 불합격인 용접부는?",
+  "question": "Under procedure HIE-NDT-RT-P11(Rev.3), the acceptance standard for full radiography of welds shall be :\n절차서 HIE-NDT-RT-P11(Rev.3) 에서 용접부 전면 방사선투과검사의 합격기준은 무엇에 따르는가?",
   "options": [
-   "Any group of aligned indications that have an aggregate length less than 1/2t in a length of 12t.\n12t 길이 안에서 같은 선상에 모인 지시의 합계 길이가 1/2t보다 작을 때",
-   "A slag inclusion 1/5inch in length in a weldment with a thickness of 1/2inch.\n두께가 1/2인치인 용접부에서 길이가 1/5인치인 슬래그 개재물",
-   "A slag inclusion 1/2inch in length in a weldment with a thickness of 2inch.\n두께가 2인치인 용접부에서 길이가 1/2인치인 슬래그 개재물",
-   "All of the above are rejectable.\n위 모두 불합격"
+   "ASME Sec.Ⅰ PW-51\nASME Sec.Ⅰ PW-51",
+   "ASME Sec.Ⅲ NB 5300\nASME Sec.Ⅲ NB 5300",
+   "ASME Sec.Ⅷ Div.1 Part UW-51(b)\nASME Sec.Ⅷ Div.1 UW-51(b)",
+   "ASME Sec.Ⅴ Art.2\nASME Sec.Ⅴ Art.2"
   ],
   "answer": 2,
-  "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-RT-N21(Rev.1) for radiographic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅲ, 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅲ(2021 Edition)에 따른 압력용기 제작의 방사선투과시험 절차서(HIE-NDT-RT-N21, Rev.1)에 관한 것이다."
+  "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-RT-P11(Rev.3) for radiographic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1 에 따른 압력용기 제작의 방사선투과검사 절차서(HIE-NDT-RT-P11, Rev.3)에 관한 것이다.",
+  "note": "2026-11-30 : 이 묶음은 CBT 에 없는 절차서(ASME Sec.Ⅲ 용 N21 / API 6A 용 P6A)를 부르고 있어 응시자가 절차서를 열 수 없었다. 우리가 가진 HIE-NDT-RT-P11(Rev.3) 기준으로 옮겼다. ASME Sec.Ⅰ PW-51 합격기준을 묻는데 우리 절차서는 Sec.Ⅷ Div.1 UW-51(b) 를 쓴다. 근거 : HIE-NDT-RT-P11(Rev.3) 8.1 — ASME Section VIII, Div.1, Part UW-51(b). 8.2 는 부분 방사선투과검사(UW-52(C)) 를 따로 정한다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
  },
  {
   "id": 16,
