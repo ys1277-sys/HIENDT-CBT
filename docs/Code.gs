@@ -365,14 +365,54 @@ function sync(body) {
    주기
    ───────────────────────────────────────────── */
 
+/*
+ * 기록을 바꾸는 주소에 거는 자물쇠.
+ *
+ * clear·migrate·tidy 는 쌓인 기록을 지우거나 옮긴다. 주소만 알면
+ * 누구나 부를 수 있어서는 안 된다 (E02 7.10.1 퇴사 후 5년 보존,
+ * 7.10.4 폐기는 대표 NDE Level Ⅲ 승인).
+ *
+ * 열쇠는 코드에 적지 않는다. Apps Script 편집기에서
+ *   프로젝트 설정 → 스크립트 속성 → 속성 ADMIN_KEY, 값은 아무도 모르는 긴 글자
+ * 로 넣어 두고, 부를 때 &key=<그 값> 을 붙인다.
+ *
+ * ★ 속성을 안 넣으면 잠근 채로 막는다(fail closed). 빈 열쇠로 열리면
+ *   자물쇠가 없는 것과 같다.
+ */
+function keyGate(e) {
+  var want = PropertiesService.getScriptProperties().getProperty("ADMIN_KEY");
+  if (!want) {
+    return {
+      ok: false,
+      message:
+        "스크립트 속성 ADMIN_KEY 가 비어 있어 이 주소를 잠가 두었습니다. " +
+        "Apps Script 편집기 → 프로젝트 설정 → 스크립트 속성에 ADMIN_KEY 를 " +
+        "넣은 뒤 &key=<값> 을 붙여 다시 부르세요.",
+    };
+  }
+  var got = (e && e.parameter && e.parameter.key) || "";
+  /* 길이가 달라도 같은 시간이 걸리게 비교한다 */
+  var a = String(want), b = String(got), diff = a.length ^ b.length;
+  for (var i = 0; i < a.length; i++) diff |= a.charCodeAt(i) ^ (b.charCodeAt(i) || 0);
+  if (diff !== 0) return { ok: false, message: "열쇠가 맞지 않습니다." };
+  return null;
+}
+
 function doGet(e) {
   var todo = (e && e.parameter && e.parameter.do) || "";
 
-  /* 시트를 실수로 지웠거나 머리행을 바꿨을 때 다시 훑는다 */
+  /* 시트를 실수로 지웠거나 머리행을 바꿨을 때 다시 훑는다.
+     setup 은 없는 것을 만들기만 하고 지우지 않으므로 잠그지 않는다. */
   if (todo === "setup") return json({ ok: true, message: setup() });
-  if (todo === "migrate") return json(migrate(e.parameter.from));
-  if (todo === "clear") return json(clearExams(e.parameter.confirm));
-  if (todo === "tidy") return json(tidyAll());
+
+  /* 아래 셋은 기록을 바꾼다. 열쇠가 있어야 한다. */
+  if (todo === "migrate" || todo === "clear" || todo === "tidy") {
+    var 막힘 = keyGate(e);
+    if (막힘) return json(막힘);
+    if (todo === "migrate") return json(migrate(e.parameter.from));
+    if (todo === "clear") return json(clearExams(e.parameter.confirm));
+    if (todo === "tidy") return json(tidyAll());
+  }
 
   ensureAll(false);
 
@@ -537,7 +577,8 @@ function tidyAll() {
  *
  * 기록은 임의로 폐기하지 않는 것이 원칙이다 (E02 7.10.4). 그래서
  * 그냥 부르면 무엇을 지울지 세어만 주고 멈춘다. 정말 지우려면
- * ?do=clear&confirm=yes 로 뜻을 밝혀야 한다.
+ * ?do=clear&confirm=yes&key=<ADMIN_KEY> 로 뜻을 밝혀야 한다.
+ * 열쇠는 doGet 의 keyGate 가 먼저 본다.
  *
  * 머리행은 남긴다. 다시 만들 필요 없이 바로 쓸 수 있어야 한다.
  * 요원 명부와 사람이 채우는 서식 시트는 건드리지 않는다.
@@ -566,7 +607,7 @@ function clearExams(confirm) {
         (found.length
           ? found.map(function (f) { return f.name + " " + f.rows + "줄"; }).join(", ")
           : "없습니다") +
-        ". 정말 지우려면 ?do=clear&confirm=yes 로 다시 부르세요. " +
+        ". 정말 지우려면 ?do=clear&confirm=yes&key=<ADMIN_KEY> 로 다시 부르세요. " +
         "요원 명부와 사람이 채우는 서식 시트는 건드리지 않습니다.",
     };
   }

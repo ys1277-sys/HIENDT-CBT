@@ -33,7 +33,7 @@ import { shuffle, shuffleOptions } from "./optionShuffle.js";
  *
  * ★ 검토가 끝나면 false 로 되돌린다.
  */
-export const DRAW_IN_ORDER = true;
+export const DRAW_IN_ORDER = false;
 
 /*
  * 시험시간(분).
