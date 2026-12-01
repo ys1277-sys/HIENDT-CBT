@@ -1,0 +1,750 @@
+<title>HIE-QP-E01 에 CBT 를 반영하는 방안</title>
+
+<style>
+  :root {
+    --paper:      #fbfbf9;
+    --card:       #ffffff;
+    --ink:        #1b2027;
+    --muted:      #5c6670;
+    --faint:      #8b949e;
+    --rule:       #dadfe4;
+    --rule-soft:  #ebeef1;
+    --steel:      #2f5d7c;
+    --steel-soft: #eaf0f5;
+    --oxide:      #9c3b2e;
+    --oxide-soft: #fbf0ed;
+    --oxide-rule: #e8cdc6;
+    --ok:         #2f6b4f;
+    --ok-soft:    #edf5f0;
+    --band:       #f3f5f7;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper:      #14181d;
+      --card:       #1a1f25;
+      --ink:        #e4e8ec;
+      --muted:      #a3acb5;
+      --faint:      #78828c;
+      --rule:       #333c45;
+      --rule-soft:  #262d34;
+      --steel:      #8fb9d6;
+      --steel-soft: #1d2b36;
+      --oxide:      #e09485;
+      --oxide-soft: #2b1d1a;
+      --oxide-rule: #543029;
+      --ok:         #8cc5a8;
+      --ok-soft:    #18251f;
+      --band:       #1e242a;
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --paper:      #14181d;
+    --card:       #1a1f25;
+    --ink:        #e4e8ec;
+    --muted:      #a3acb5;
+    --faint:      #78828c;
+    --rule:       #333c45;
+    --rule-soft:  #262d34;
+    --steel:      #8fb9d6;
+    --steel-soft: #1d2b36;
+    --oxide:      #e09485;
+    --oxide-soft: #2b1d1a;
+    --oxide-rule: #543029;
+    --ok:         #8cc5a8;
+    --ok-soft:    #18251f;
+    --band:       #1e242a;
+  }
+
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Malgun Gothic", "맑은 고딕", "Apple SD Gothic Neo",
+                 system-ui, sans-serif;
+    font-size: 16px;
+    line-height: 1.78;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  .sheet {
+    max-width: 50rem;
+    margin: 0 auto;
+    padding: 3.5rem 1.5rem 6rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2.75rem;
+  }
+
+  /* ── 머리 ──────────────────────────── */
+
+  .head { display: flex; flex-direction: column; gap: .7rem; }
+
+  .docno {
+    font-size: .74rem;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: var(--faint);
+    font-variant-numeric: tabular-nums;
+  }
+
+  h1 {
+    font-family: Batang, "바탕", "Apple SD Gothic Neo", serif;
+    font-size: clamp(1.7rem, 4.4vw, 2.3rem);
+    font-weight: 600;
+    line-height: 1.3;
+    letter-spacing: -.01em;
+    text-wrap: balance;
+    margin: 0;
+  }
+
+  .sub { color: var(--muted); font-size: .95rem; }
+
+  .head hr {
+    border: 0;
+    border-top: 2px solid var(--ink);
+    margin: .5rem 0 0;
+  }
+
+  /* ── 절 ────────────────────────────── */
+
+  section { display: flex; flex-direction: column; gap: 1rem; }
+
+  h2 {
+    font-family: Batang, "바탕", serif;
+    font-size: 1.3rem;
+    font-weight: 600;
+    line-height: 1.4;
+    margin: 0;
+    padding-bottom: .5rem;
+    border-bottom: 1px solid var(--rule);
+    text-wrap: balance;
+  }
+
+  h2 .n {
+    color: var(--steel);
+    font-variant-numeric: tabular-nums;
+    margin-right: .55rem;
+    font-size: .95em;
+  }
+
+  h3 {
+    font-size: 1.02rem;
+    font-weight: 700;
+    margin: .9rem 0 0;
+    color: var(--ink);
+  }
+
+  h3 .n {
+    color: var(--faint);
+    font-variant-numeric: tabular-nums;
+    margin-right: .45rem;
+    font-weight: 600;
+  }
+
+  p { margin: 0; }
+  strong { font-weight: 700; }
+  .q { color: var(--muted); }
+
+  /* ── 인용 (절차서 원문) ─────────────── */
+
+  blockquote {
+    margin: .3rem 0;
+    padding: .9rem 1.15rem;
+    background: var(--band);
+    border-left: 3px solid var(--steel);
+    border-radius: 0 6px 6px 0;
+    color: var(--muted);
+    font-size: .93rem;
+    line-height: 1.72;
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+  }
+
+  blockquote .src {
+    font-size: .78rem;
+    letter-spacing: .04em;
+    color: var(--faint);
+    font-weight: 700;
+  }
+
+  blockquote.draft { border-left-color: var(--oxide); }
+
+  /* 넣을 문안 (안) */
+  .wording {
+    background: var(--card);
+    border: 1px solid var(--rule);
+    border-left: 3px solid var(--steel);
+    border-radius: 0 6px 6px 0;
+    padding: 1rem 1.2rem;
+    display: flex;
+    flex-direction: column;
+    gap: .65rem;
+    font-size: .93rem;
+  }
+
+  .wording .where {
+    font-size: .78rem;
+    letter-spacing: .05em;
+    font-weight: 700;
+    color: var(--steel);
+  }
+
+  .wording .en { color: var(--faint); font-size: .87rem; line-height: 1.65; }
+
+  /* ── 짚는 칸 ───────────────────────── */
+
+  .flag {
+    background: var(--oxide-soft);
+    border: 1px solid var(--oxide-rule);
+    border-radius: 8px;
+    padding: 1.05rem 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: .55rem;
+  }
+
+  .flag .label {
+    font-size: .76rem;
+    letter-spacing: .1em;
+    font-weight: 700;
+    color: var(--oxide);
+  }
+
+  .note {
+    background: var(--band);
+    border: 1px solid var(--rule-soft);
+    border-radius: 8px;
+    padding: .9rem 1.15rem;
+    font-size: .93rem;
+    color: var(--muted);
+  }
+
+  .note b { color: var(--ink); }
+
+  /* ── 표 ────────────────────────────── */
+
+  .scroll { overflow-x: auto; margin: 0 -.25rem; padding: 0 .25rem; }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: .92rem;
+    line-height: 1.6;
+  }
+
+  th, td {
+    text-align: left;
+    padding: .6rem .7rem;
+    border-bottom: 1px solid var(--rule-soft);
+    vertical-align: top;
+  }
+
+  thead th {
+    border-bottom: 1.5px solid var(--rule);
+    font-size: .78rem;
+    letter-spacing: .07em;
+    color: var(--faint);
+    text-transform: uppercase;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+
+  tbody tr:last-child td { border-bottom: 0; }
+
+  td.num, th.num {
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+
+  td.tag { white-space: nowrap; font-weight: 700; }
+
+  .yes { color: var(--ok); }
+  .no  { color: var(--oxide); }
+
+  .pill {
+    display: inline-block;
+    padding: .08rem .5rem;
+    border-radius: 999px;
+    font-size: .78rem;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+
+  .pill.yes { background: var(--ok-soft); color: var(--ok); }
+  .pill.no  { background: var(--oxide-soft); color: var(--oxide); }
+
+  /* ── 길 고르기 ─────────────────────── */
+
+  .ways { display: flex; flex-direction: column; gap: .7rem; }
+
+  .way {
+    border: 1px solid var(--rule);
+    border-radius: 8px;
+    padding: 1rem 1.2rem;
+    background: var(--card);
+    display: grid;
+    grid-template-columns: 2.1rem 1fr;
+    gap: .2rem .85rem;
+    align-items: baseline;
+  }
+
+  .way.pick { border-color: var(--steel); background: var(--steel-soft); }
+
+  .way .k {
+    font-family: Batang, "바탕", serif;
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--steel);
+    grid-row: span 2;
+  }
+
+  .way .t { font-weight: 700; }
+  .way .d { font-size: .91rem; color: var(--muted); }
+
+  .way .mark {
+    grid-column: 2;
+    font-size: .78rem;
+    font-weight: 700;
+    letter-spacing: .07em;
+    color: var(--steel);
+  }
+
+  /* ── 여쭐 것 ───────────────────────── */
+
+  .asks { display: flex; flex-direction: column; gap: .55rem; }
+
+  .ask {
+    display: grid;
+    grid-template-columns: 1.6rem 1fr;
+    gap: .2rem .8rem;
+    padding: .85rem 1.1rem;
+    border: 1px solid var(--rule);
+    border-radius: 8px;
+    background: var(--card);
+    align-items: baseline;
+  }
+
+  .ask.hot { border-color: var(--oxide-rule); background: var(--oxide-soft); }
+
+  .ask .k {
+    font-family: Batang, "바탕", serif;
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--steel);
+    grid-row: span 2;
+  }
+
+  .ask.hot .k { color: var(--oxide); }
+  .ask .t { font-weight: 600; }
+  .ask .why { grid-column: 2; font-size: .87rem; color: var(--muted); }
+
+  /* ── 코드 ──────────────────────────── */
+
+  pre {
+    margin: 0;
+    overflow-x: auto;
+    background: var(--band);
+    border: 1px solid var(--rule-soft);
+    border-radius: 8px;
+    padding: .9rem 1.1rem;
+    font-size: .82rem;
+    line-height: 1.85;
+  }
+
+  code {
+    font-family: Consolas, "D2Coding", ui-monospace, monospace;
+    color: var(--muted);
+  }
+
+  ul { margin: 0; padding-left: 1.15rem; display: flex; flex-direction: column; gap: .5rem; }
+  li { padding-left: .15rem; }
+  li::marker { color: var(--faint); }
+
+  footer {
+    border-top: 1px solid var(--rule);
+    padding-top: 1.2rem;
+    font-size: .85rem;
+    color: var(--faint);
+    display: flex;
+    flex-direction: column;
+    gap: .4rem;
+  }
+
+  @media (max-width: 36rem) {
+    body { font-size: 15px; }
+    .sheet { padding: 2.25rem 1.1rem 4rem; gap: 2.25rem; }
+    .way, .ask { grid-template-columns: 1.5rem 1fr; }
+  }
+</style>
+
+<div class="sheet">
+
+  <div class="head">
+    <div class="docno">품질팀 협의 자료 · 2026-12-01</div>
+    <h1>HIE-QP-E01 에 CBT 를 반영하는 방안</h1>
+    <div class="sub">비파괴시험요원 자격인정 절차서 Rev.8 (2023-12-29) 기준</div>
+    <hr>
+  </div>
+
+  <!-- 1.0 -->
+  <section>
+    <h2><span class="n">1.0</span>왜 지금 다루는가</h2>
+
+    <p>2026-12-01 부터 CBT 로 실제 자격시험을 치르고 있다. 그런데 자격인정의
+    뼈대 절차서인 <strong>HIE-QP-E01(Rev.8)</strong> 은 CBT 를 모른다.</p>
+
+    <p>E01 본문 37쪽을 훑어 확인한 사실은 다음 둘이다.</p>
+
+    <ul>
+      <li>「컴퓨터」라는 말이 나오는 자리는 <strong>7.3.2 2) a) 한 군데</strong>뿐이다.
+      그것도 시력검사에서 색맹표를 화면으로 볼 수 있다는 뜻이지 필기시험과
+      상관없다. 「CBT」·「전산」·「온라인」은 한 번도 나오지 않는다.</li>
+      <li>E01 은 <strong>HIE-QP-E02 · E03 · E04 를 한 번도 부르지 않는다.</strong>
+      하위 규칙이 있다는 사실 자체가 E01 에 적혀 있지 않다.</li>
+    </ul>
+
+    <p>즉 지금은 <strong>시행 중인 시험 방식이 뼈대 절차서에 근거를 두지 못한
+    상태</strong>다.</p>
+  </section>
+
+  <!-- 2.0 -->
+  <section>
+    <h2><span class="n">2.0</span>먼저 다루어야 할 것 — 문제은행이 인터넷에 열려 있다</h2>
+
+    <h3><span class="n">2.1</span>확인한 사실</h3>
+
+    <p>협의 전에 실제로 받아 보았다. <strong>아무 로그인 없이</strong> 다음이
+    모두 열린다.</p>
+
+    <div class="scroll">
+      <table>
+        <thead>
+          <tr><th>받아 본 것</th><th>결과</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>문제은행 24개</td>
+            <td><strong class="no">1,368문항 전부 열림</strong>
+                <span class="q">— Level Ⅱ 801 · Level Ⅲ 567</span></td>
+          </tr>
+          <tr>
+            <td>문항의 정답 <code>answer</code></td>
+            <td><strong class="no">그대로 들어 있음</strong></td>
+          </tr>
+          <tr><td>절차서 HIE-QP-E01</td><td>열림 <span class="q">163 KB</span></td></tr>
+          <tr><td>절차서 HIE-NDT-UT-P11</td><td>열림 <span class="q">139 KB</span></td></tr>
+          <tr><td>필기시험 시행 규칙 E02</td><td>열림 <span class="q">50 KB</span></td></tr>
+          <tr><td>소스 저장소 전체</td><td><strong class="no">공개 (public)</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>주소를 아는 사람은 누구나, 브라우저 주소창에 한 줄 치는 것으로 종목별
+    문제와 정답을 통째로 내려받을 수 있다.</p>
+
+    <h3><span class="n">2.2</span>어느 조항에 걸리는가</h3>
+
+    <blockquote>
+      <span class="src">E01 7.4.7</span>
+      <span>모든 NDE Level I, II, III 시험문제 및 작성된 시험지(사본포함)는 대표
+      NDE Level III가 관리해야 하며, <strong>시건 장치가 있는 보관함에 보관하여
+      다른 사람의 열람을 방지</strong>해야 한다.</span>
+    </blockquote>
+
+    <blockquote class="draft">
+      <span class="src">HIE-QP-E04 초안 5.4.1 · 5.4.3</span>
+      <span>5.4.1 시험문제, 정답, 개인별 답안은 <strong>공개하지 않으며
+      대외비</strong>로 관리한다.<br>
+      5.4.3 대표 NDE Level Ⅲ가 지정한 사람만 문제은행에 접근할 수 있다.</span>
+    </blockquote>
+
+    <div class="flag">
+      <span class="label">짚을 것</span>
+      <p>E04 는 아직 발행 전인 초안인데도 <strong>그 초안이 정한 것을 이미 못
+      지키고 있다.</strong> E04 를 그대로 발행하면 발행하는 날부터 부적합이 된다.</p>
+    </div>
+
+    <h3><span class="n">2.3</span>고를 수 있는 길</h3>
+
+    <div class="scroll">
+      <table>
+        <thead>
+          <tr><th class="num"></th><th>방법</th><th>드는 품</th><th>남는 구멍</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="tag">가</td>
+            <td>저장소를 비공개로 돌리고, 문항을 서버(Apps Script)에서 받아 오게 바꾼다</td>
+            <td>큼 <span class="q">— 출제 방식을 다시 짜야 한다</span></td>
+            <td><span class="pill yes">없음</span></td>
+          </tr>
+          <tr>
+            <td class="tag">나</td>
+            <td>저장소는 비공개, 문항은 암호를 걸어 묶어 올리고 시험 시작 때 푼다</td>
+            <td>중간</td>
+            <td>번들을 받아 뜯으면 열린다</td>
+          </tr>
+          <tr>
+            <td class="tag">다</td>
+            <td>저장소만 비공개로 돌린다</td>
+            <td>작음</td>
+            <td><span class="pill no">배포된 사이트는 그대로 열린다</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="note">
+      <b>「다」는 답이 되지 않는다.</b> 지금도 저장소가 아니라 <b>배포된
+      사이트</b>에서 그대로 받힌다. 저장소를 잠가도 사이트가 열려 있으면 같다.
+    </div>
+  </section>
+
+  <!-- 3.0 -->
+  <section>
+    <h2><span class="n">3.0</span>E01 과 CBT 가 지금 어떻게 맞물려 있나</h2>
+
+    <p>문제은행 건을 뺀 나머지는 대체로 맞는다. 확인한 것을 그대로 적는다.</p>
+
+    <div class="scroll">
+      <table>
+        <thead>
+          <tr><th class="num">E01</th><th>정한 것</th><th>CBT 가 하는 것</th><th></th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="num">7.3.3 1) a)</td>
+            <td>일반 시험 <strong>2시간 이내</strong></td>
+            <td>2시간 타이머, 남은 시간 표시</td>
+            <td><span class="pill yes">맞음</span></td>
+          </tr>
+          <tr>
+            <td class="num">7.4.3</td>
+            <td>closed book, 단 절차서·표·규격은 제공 가능</td>
+            <td>시험 중 절차서를 열어 볼 수 있다</td>
+            <td><span class="pill yes">맞음</span></td>
+          </tr>
+          <tr>
+            <td class="num">7.4.4 · 7.4.5</td>
+            <td>개별 <strong>70%</strong> 이상, 종합 <strong>80%</strong> 이상</td>
+            <td>개별 70% 로 합격·불합격을 낸다</td>
+            <td><span class="pill yes">맞음</span></td>
+          </tr>
+          <tr>
+            <td class="num">7.4.5</td>
+            <td>종합은 <strong>단순 평균</strong></td>
+            <td>결과지(E02-07)에 근거를 밝혀 적는다</td>
+            <td><span class="pill yes">맞음</span></td>
+          </tr>
+          <tr>
+            <td class="num">표 3</td>
+            <td>종목별 최소 문항 수</td>
+            <td>그 수만큼 무작위로 뽑는다</td>
+            <td><span class="pill yes">맞음</span></td>
+          </tr>
+          <tr>
+            <td class="num">7.3.5 · 7.3.7</td>
+            <td>ASNT · ISO 9712 소지자 면제</td>
+            <td>요원 명부의 <code>exempt</code> 칸으로 다룬다</td>
+            <td><span class="pill yes">맞음</span></td>
+          </tr>
+          <tr>
+            <td class="num">7.5</td>
+            <td>재시험은 <strong>30일 뒤</strong></td>
+            <td><strong class="no">CBT 가 막지 않는다</strong></td>
+            <td><span class="pill no">구멍</span></td>
+          </tr>
+          <tr>
+            <td class="num">7.4.1</td>
+            <td>모든 문제는 종목 NDE Level Ⅲ <strong>승인</strong></td>
+            <td><strong class="no">승인 미완</strong> <span class="q">— 5.0 참조</span></td>
+            <td><span class="pill no">구멍</span></td>
+          </tr>
+          <tr>
+            <td class="num">7.4.8</td>
+            <td>본인·부하직원이 시험을 관리하면 안 된다</td>
+            <td>감독 기록(E02-02)으로 다룬다</td>
+            <td><span class="pill yes">규칙으로는 됨</span></td>
+          </tr>
+          <tr>
+            <td class="num">7.4.7</td>
+            <td>시험지 보관 · 열람 방지</td>
+            <td><strong class="no">2.0 참조</strong></td>
+            <td><span class="pill no">구멍</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 4.0 -->
+  <section>
+    <h2><span class="n">4.0</span>반영 방안 — 두 갈래</h2>
+
+    <div class="ways">
+      <div class="way pick">
+        <div class="k">가</div>
+        <div class="t">E01 은 최소로 고치고 E04 를 하위 규칙으로 발행한다</div>
+        <div class="mark">권고</div>
+      </div>
+      <div class="way">
+        <div class="k">나</div>
+        <div class="t">E01 7.3 · 7.4 를 CBT 까지 담도록 전면 개정한다</div>
+        <div class="d">하위 규칙 없이 E01 하나로 다루고 싶을 때. 다만 7.3 · 7.4 가
+        크게 늘어나고, E01 은 고객사 · 인증기관이 보는 문서라 운영 방법이 바뀔
+        때마다 밖에 나간다.</div>
+      </div>
+    </div>
+
+    <h3><span class="n">4.1</span>권고하는 까닭</h3>
+
+    <p>E01 은 자격인정의 <strong>뼈대</strong>이고 ASME · SNT-TC-1A 를 그대로
+    받는 자리다. 시험을 종이로 치든 화면으로 치든 <strong>자격 요건 · 합격 기준 ·
+    보존 기간은 달라지지 않는다.</strong> 운영 방법만 달라진다. 그러니 운영은
+    E04 가 맡고, E01 에는 <strong>그런 하위 규칙이 있다는 것과 CBT 로 시행할 수
+    있다는 것</strong>만 적는다.</p>
+
+    <p>E04 초안 1.3 이 이미 이 구조로 쓰여 있다 — E01 이 정하는 것을 표로 적어
+    두고 다시 정하지 않는다고 밝혀 두었다. 그 짝을 E01 쪽에도 맞추면 된다.</p>
+
+    <h3><span class="n">4.2</span>E01 에 넣을 문안 (안)</h3>
+
+    <div class="wording">
+      <span class="where">2.0 REFERENCE 에 더함</span>
+      <span>2.x　HIE-QP-E02 필기시험 시행 규칙<br>
+            2.x　HIE-QP-E03 자격증 발행 및 관리 규칙<br>
+            2.x　HIE-QP-E04 CBT 필기시험 운영 규칙</span>
+    </div>
+
+    <div class="wording">
+      <span class="where">7.4.2 뒤에 7.4.2.1 을 새로 둠</span>
+      <span>7.4.2.1 필기시험은 종이 또는 회사가 운영하는 전산 시험
+      시스템(CBT)으로 시행할 수 있다. 어느 쪽으로 시행하든 7.3 및 7.4 가 정한
+      시험시간, 비공개(closed book) 조건, 합격 기준, 문제의 승인과 보관은 그대로
+      적용한다. CBT 로 시행할 때의 문제은행 관리, 출제, 시행, 감독, 채점, 기록은
+      HIE-QP-E04 에 따른다.</span>
+      <span class="en">7.4.2.1 Written examinations may be administered on paper
+      or by the computer based test (CBT) system operated by the company. In
+      either case, the examination time, closed-book condition, passing grades,
+      and the approval and safekeeping of questions required by para. 7.3 and
+      7.4 shall apply. Question bank control, examination setting, conduct,
+      proctoring, grading and records for CBT shall be in accordance with
+      HIE-QP-E04.</span>
+    </div>
+
+    <div class="wording">
+      <span class="where">7.4.7 에 한 문장 더함</span>
+      <span>전산으로 보관하는 시험문제와 답안도 같은 수준으로 관리하며, 접근
+      권한을 가진 사람과 접근 기록은 HIE-QP-E04 에 따른다.</span>
+      <span class="en">Examination questions and answer sheets kept in
+      electronic form shall be controlled to the same degree, and access
+      authorization and access records shall be in accordance with
+      HIE-QP-E04.</span>
+    </div>
+
+    <div class="note">
+      이 길의 장점 — E01 개정 범위가 <b>세 군데</b>로 작다. ASME · SNT-TC-1A 를
+      받는 본문에 손을 안 댄다. 뒤에 CBT 운영이 바뀌어도 E04 만 고치면 된다.
+    </div>
+  </section>
+
+  <!-- 5.0 -->
+  <section>
+    <h2><span class="n">5.0</span>문제 승인이 아직 안 끝났다</h2>
+
+    <blockquote>
+      <span class="src">E01 7.4.1</span>
+      <span>모든 자격시험 문제는 적용 종목에 대해 책임있는 NDE Level III에
+      의하여 승인되어야 한다.</span>
+    </blockquote>
+
+    <p>승인을 받아야 할 것은 정리되어 있다.
+    문서는 <code>docs/NDE-LevelⅢ-승인요청.docx</code>, 사람이 보기 좋게 만든
+    것은 <code>docs/approval-review.html</code> 이다.</p>
+
+    <div class="scroll">
+      <table>
+        <tbody>
+          <tr><td>새로 지어 넣은 문항</td><td class="num"><strong>254</strong></td></tr>
+          <tr><td>오답을 지어 넣은 문항</td><td class="num"><strong>108</strong></td></tr>
+          <tr><td>정답을 바꾼 문항</td><td class="num"><strong>23</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="flag">
+      <span class="label">짚을 것</span>
+      <p><strong>이것이 끝나기 전에 친 시험은 7.4.1 을 만족하지 못한다.</strong></p>
+    </div>
+  </section>
+
+  <!-- 6.0 -->
+  <section>
+    <h2><span class="n">6.0</span>품질팀에 여쭐 것</h2>
+
+    <div class="asks">
+      <div class="ask hot">
+        <div class="k">①</div>
+        <div class="t">공개된 문제은행을 2.3 의 <strong>가 · 나</strong> 중 어느
+        쪽으로 막을 것인가. 그때까지 CBT 를 쓸 것인가</div>
+        <div class="why">지금도 받힌다</div>
+      </div>
+
+      <div class="ask">
+        <div class="k">②</div>
+        <div class="t">재시험 30일(E01 7.5)을 CBT 가 막을 것인가, 감독자 확인으로
+        갈음할 것인가</div>
+        <div class="why">시행 전 정해야 한다. 막게 하려면 응시기록을 보고 30일이
+        안 지났으면 시작을 막으면 된다</div>
+      </div>
+
+      <div class="ask">
+        <div class="k">③</div>
+        <div class="t">E01 반영을 <strong>4.0 가</strong> 로 할 것인가
+        <strong>나</strong> 로 할 것인가</div>
+        <div class="why">개정 품이 다르다</div>
+      </div>
+
+      <div class="ask hot">
+        <div class="k">④</div>
+        <div class="t">문제 승인(E01 7.4.1) 서명을 언제 받을 것인가</div>
+        <div class="why">받기 전 시험은 근거가 없다</div>
+      </div>
+
+      <div class="ask">
+        <div class="k">⑤</div>
+        <div class="t">E04 를 E02 · E03 과 나란히 발행할 것인가, E02 에 합칠
+        것인가</div>
+        <div class="why">체계를 정해야 한다</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7.0 -->
+  <section>
+    <h2><span class="n">7.0</span>적어 둘 것</h2>
+
+    <ul>
+      <li>이 자료의 숫자는 <strong>2026-12-01 에 실제로 받아 보고 센 것</strong>이다.
+      문제은행 1,368문항은 파일을 세어 얻었고, 공개 여부는 운영 주소에 익명으로
+      붙어서 확인했다.</li>
+      <li>확인한 방법을 그대로 적어 둔다. 협의 자리에서 다시 보여 드릴 수 있다.</li>
+    </ul>
+
+    <pre><code>https://ys1277-sys.github.io/HIENDT-CBT/data/Level%20II/General/UT.json
+https://ys1277-sys.github.io/HIENDT-CBT/data/Level%20III/UT.json
+https://ys1277-sys.github.io/HIENDT-CBT/data/procedures/HIE-QP-E01.json</code></pre>
+
+    <ul>
+      <li>E01 은 <strong>Rev.8 (2023-12-29)</strong> 이 최신이다. 개정하면 Rev.9 가 된다.</li>
+    </ul>
+  </section>
+
+  <footer>
+    <div>HANKUK INDUSTRIAL ENGINEERING CO., LTD. · 품질팀 협의 자료</div>
+    <div>HIE-QP-E01 Rev.8 · HIE-QP-E02 · HIE-QP-E03 · HIE-QP-E04(초안) 대조</div>
+  </footer>
+
+</div>
