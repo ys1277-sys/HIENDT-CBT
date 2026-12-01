@@ -5,6 +5,7 @@ import PrintExpirySchedule from "./PrintExpirySchedule.jsx";
 import PrintCertLog from "./PrintCertLog.jsx";
 import { BlankForm } from "./blankForms.jsx";
 import History from "./History.jsx";
+import Sheets from "./Sheets.jsx";
 import { openPaper } from "./paperPreview.js";
 /* 발표자료 화면을 찍을 때만 쓰는 예시 기록 — 아래 SHOT_MODE 참고 */
 import { 예시기록 } from "./HistoryPreview.jsx";
@@ -462,6 +463,14 @@ function Admin({ onBack }) {
         />
       ) : null}
 
+      {/*
+        기록 시트 보기.
+        스프레드시트의 모든 탭을 여기서 본다 — 구글 시트를 따로 열지 않는다.
+      */}
+      {view === "sheets" ? (
+        <Sheets url={SHEET_URL} onBack={() => setView("results")} />
+      ) : null}
+
       {report && report.kind === "E02-07" ? (
         <PrintScoreReport
           session={report.data}
@@ -492,13 +501,17 @@ function Admin({ onBack }) {
         />
       ) : null}
 
-      <div className="admin-wrap" hidden={view === "history"}>
+      <div className="admin-wrap" hidden={view !== "results"}>
         {/* =================================================
             관리자 검색 / 필터
         ================================================= */}
         <div className="admin-controls">
           <button type="button" onClick={() => setView("history")}>
             자격 이력
+          </button>
+
+          <button type="button" onClick={() => setView("sheets")}>
+            기록 시트
           </button>
 
           <input
