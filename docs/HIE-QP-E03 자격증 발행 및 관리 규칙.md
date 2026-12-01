@@ -8,7 +8,7 @@
 |---|---|
 | Document No. | HIE-QP-E03 |
 | Revision No. | 0 |
-| Revision Date | |
+| Revision Date | 2027. 1. 4 |
 | Subject | 자격증 발행 및 관리 규칙 / Certification Management Procedure |
 | Issued Dep't. | QM Dep't |
 
@@ -18,7 +18,7 @@
 
 | | 작 성 자<br>Prepared by | 검 토 자<br>Reviewed by | 승 인 자<br>Approved by |
 |---|---|---|---|
-| 성명 | | | |
+| 성명 | 최윤석 | | 서영하 |
 | 직책 | NDE Level Ⅲ / QA | 품질부서장 | 대표 NDE Level Ⅲ |
 | 서명 | | | |
 
@@ -26,7 +26,7 @@
 
 | Rev. No. | Rev. Date | Rev. Description |
 |:-:|---|---|
-| 0 | | 최초 제정 (SNT-TC-1A 2020 Ed. & ASME 2023 Ed.) |
+| 0 | 2027. 1. 4 | 최초 제정 (SNT-TC-1A 2020 Ed. & ASME 2023 Ed.) |
 
 > **이 규칙에 대하여**
 >
