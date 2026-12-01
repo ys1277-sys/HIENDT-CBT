@@ -4,7 +4,7 @@
   "level": "Level III",
   "method": "PT",
   "category": "Method",
-  "topic": "ASME Sec.VIII",
+  "topic": "ASME Sec.Ⅷ",
   "question": "How far is the aerosol can or sprayer held from the surface to be examined when applying the developer?\n현상제 적용 시 시험체 표면으로부터 스프레이 또는 에어로솔은 어느 정도 떨어져야 하는가?",
   "options": [
    "5 inch",
@@ -15,14 +15,14 @@
   "answer": 1,
   "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-PT-P11(Rev.3) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME Code Section Ⅷ, 2023 Edition.\n다음 문제는 ASME 규격 Sec.Ⅷ(2023 Edition)에 따른 압력용기 제작의 침투탐상시험 절차서(HIE-NDT-PT-P11, Rev.3)에 관한 것이다.",
   "part": "a",
-  "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-PT-P11 Rev.3 에서 Rev.2 로 맞췄다. CBT 에 실린 HIE-NDT-PT-P11 가 Rev.2 인데 지문만 Rev.3 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1"
+  "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-PT-P11 Rev.3 에서 Rev.2 로 맞췄다. CBT 에 실린 HIE-NDT-PT-P11 가 Rev.2 인데 지문만 Rev.3 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1\n2026-12-01 : 그 뒤 2026-11-30 에 절차서를 새 판으로 갈았다. 지금 CBT 에 실린 HIE-NDT-PT-P11 는 Rev.3 이고, 묶음 지문도 Rev.3 으로 맞춰져 있다. 위의 Rev 번호는 그때의 기록이다."
  },
  {
   "id": 2,
   "level": "Level III",
   "method": "PT",
   "category": "Method",
-  "topic": "ASME Sec.VIII",
+  "topic": "ASME Sec.Ⅷ",
   "question": "How long is minimum penetrant time for temperature 5℃?\n온도 5℃에 대한 최소 침투시간은 어느 정도인가?",
   "options": [
    "2 Min",
@@ -33,14 +33,14 @@
   "answer": 3,
   "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-PT-P11(Rev.3) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME Code Section Ⅷ, 2023 Edition.\n다음 문제는 ASME 규격 Sec.Ⅷ(2023 Edition)에 따른 압력용기 제작의 침투탐상시험 절차서(HIE-NDT-PT-P11, Rev.3)에 관한 것이다.",
   "part": "a",
-  "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-PT-P11 Rev.3 에서 Rev.2 로 맞췄다. CBT 에 실린 HIE-NDT-PT-P11 가 Rev.2 인데 지문만 Rev.3 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1"
+  "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-PT-P11 Rev.3 에서 Rev.2 로 맞췄다. CBT 에 실린 HIE-NDT-PT-P11 가 Rev.2 인데 지문만 Rev.3 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1\n2026-12-01 : 그 뒤 2026-11-30 에 절차서를 새 판으로 갈았다. 지금 CBT 에 실린 HIE-NDT-PT-P11 는 Rev.3 이고, 묶음 지문도 Rev.3 으로 맞춰져 있다. 위의 Rev 번호는 그때의 기록이다."
  },
  {
   "id": 3,
   "level": "Level III",
   "method": "PT",
   "category": "Method",
-  "topic": "ASME Sec.VIII",
+  "topic": "ASME Sec.Ⅷ",
   "question": "Explain the meaning of linear and round indications.\n원형 지시와 선형 지시의 의미를 설명하시오.",
   "options": [
    "Linear: L≤3d / Round: L>3d\n선형: L≤3d / 원형: L>3d",
@@ -51,14 +51,14 @@
   "answer": 2,
   "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-PT-P11(Rev.3) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME Code Section Ⅷ, 2023 Edition.\n다음 문제는 ASME 규격 Sec.Ⅷ(2023 Edition)에 따른 압력용기 제작의 침투탐상시험 절차서(HIE-NDT-PT-P11, Rev.3)에 관한 것이다.",
   "part": "a",
-  "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-PT-P11 Rev.3 에서 Rev.2 로 맞췄다. CBT 에 실린 HIE-NDT-PT-P11 가 Rev.2 인데 지문만 Rev.3 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1"
+  "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-PT-P11 Rev.3 에서 Rev.2 로 맞췄다. CBT 에 실린 HIE-NDT-PT-P11 가 Rev.2 인데 지문만 Rev.3 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1\n2026-12-01 : 그 뒤 2026-11-30 에 절차서를 새 판으로 갈았다. 지금 CBT 에 실린 HIE-NDT-PT-P11 는 Rev.3 이고, 묶음 지문도 Rev.3 으로 맞춰져 있다. 위의 Rev 번호는 그때의 기록이다."
  },
  {
   "id": 4,
   "level": "Level III",
   "method": "PT",
   "category": "Method",
-  "topic": "ASME Sec.VIII",
+  "topic": "ASME Sec.Ⅷ",
   "question": "Describe the excess penetrant removal methods.\n과잉침투액 제거방법을 기술하시오.",
   "options": [
    "Removed by wiping with cloth or absorbent paper\n헝겊이나 흡수지로 닦아 제거",
@@ -69,14 +69,14 @@
   "answer": 0,
   "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-PT-P11(Rev.3) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME Code Section Ⅷ, 2023 Edition.\n다음 문제는 ASME 규격 Sec.Ⅷ(2023 Edition)에 따른 압력용기 제작의 침투탐상시험 절차서(HIE-NDT-PT-P11, Rev.3)에 관한 것이다.",
   "part": "a",
-  "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-PT-P11 Rev.3 에서 Rev.2 로 맞췄다. CBT 에 실린 HIE-NDT-PT-P11 가 Rev.2 인데 지문만 Rev.3 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1"
+  "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-PT-P11 Rev.3 에서 Rev.2 로 맞췄다. CBT 에 실린 HIE-NDT-PT-P11 가 Rev.2 인데 지문만 Rev.3 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1\n2026-12-01 : 그 뒤 2026-11-30 에 절차서를 새 판으로 갈았다. 지금 CBT 에 실린 HIE-NDT-PT-P11 는 Rev.3 이고, 묶음 지문도 Rev.3 으로 맞춰져 있다. 위의 Rev 번호는 그때의 기록이다."
  },
  {
   "id": 5,
   "level": "Level III",
   "method": "PT",
   "category": "Method",
-  "topic": "ASME Sec.VIII",
+  "topic": "ASME Sec.Ⅷ",
   "question": "Three rounded indications in a line separated by 1/16 inch was found on the surface of the part whose thickness is 10 inch. Is this acceptable?\n1/16인치로 분리된 선상의 3개 원형 지시가 10인치 두께 표면에서 발견되었다. 합격인가?",
   "options": [
    "Yes\n합격",
@@ -93,7 +93,7 @@
   "level": "Level III",
   "method": "PT",
   "category": "Method",
-  "topic": "ASME Sec.VIII",
+  "topic": "ASME Sec.Ⅷ",
   "question": "What kind of penetrant techniques shall be used in procedure HIE-NDT-PT-P11(Rev.3)?\n절차서 HIE-NDT-PT-P11(Rev.3) 에서 쓰는 침투탐상 기법은 무엇인가?",
   "options": [
    "Water washable fluorescent penetrant only\n수세성 형광 침투액만",
@@ -111,7 +111,7 @@
   "level": "Level III",
   "method": "PT",
   "category": "Method",
-  "topic": "ASME Sec.VIII",
+  "topic": "ASME Sec.Ⅷ",
   "question": "What is the size of relevant indication in case of dye penetration examination on welds and surface?\n용접부나 표면에 염색 침투 시험일 경우 관련된 지시의 크기는?",
   "options": [
    "1/32 in",
@@ -122,14 +122,14 @@
   "answer": 2,
   "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-PT-P11(Rev.3) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME Code Section Ⅷ, 2023 Edition.\n다음 문제는 ASME 규격 Sec.Ⅷ(2023 Edition)에 따른 압력용기 제작의 침투탐상시험 절차서(HIE-NDT-PT-P11, Rev.3)에 관한 것이다.",
   "part": "a",
-  "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-PT-P11 Rev.3 에서 Rev.2 로 맞췄다. CBT 에 실린 HIE-NDT-PT-P11 가 Rev.2 인데 지문만 Rev.3 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1"
+  "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-PT-P11 Rev.3 에서 Rev.2 로 맞췄다. CBT 에 실린 HIE-NDT-PT-P11 가 Rev.2 인데 지문만 Rev.3 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1\n2026-12-01 : 그 뒤 2026-11-30 에 절차서를 새 판으로 갈았다. 지금 CBT 에 실린 HIE-NDT-PT-P11 는 Rev.3 이고, 묶음 지문도 Rev.3 으로 맞춰져 있다. 위의 Rev 번호는 그때의 기록이다."
  },
  {
   "id": 8,
   "level": "Level III",
   "method": "PT",
   "category": "Method",
-  "topic": "ASME Sec.VIII",
+  "topic": "ASME Sec.Ⅷ",
   "question": "4.5 mm round indication was found on surface which thickness is 51mm. Is this indication acceptable?\n51mm 두께에 4.5mm 원형 지시를 찾았다. 이 경우 합격인가?",
   "options": [
    "Yes\n합격",
@@ -146,7 +146,7 @@
   "level": "Level III",
   "method": "PT",
   "category": "Method",
-  "topic": "ASME Sec.VIII",
+  "topic": "ASME Sec.Ⅷ",
   "question": "What are the maximum allowable temperatures for the part surface and the penetrant?\n제품표면과 침투액에 대한 허용 최대 온도는?",
   "options": [
    "10~52℃",
@@ -319,7 +319,7 @@
   "level": "Level III",
   "method": "PT",
   "category": "Method",
-  "question": "When conducting PT in accordance with ASME Code Sec.V, 2023 Edition PT indication shall be interpreted not later than ______ after the developer has been applied.\nASME Sec.V 2023 Edition에 따른 PT 지시는 현상제 적용 후 몇 분 이내 평가해야 하는가?",
+  "question": "When conducting PT in accordance with ASME Code Sec.Ⅴ, 2023 Edition PT indication shall be interpreted not later than ______ after the developer has been applied.\nASME Sec.Ⅴ 2023 Edition에 따른 PT 지시는 현상제 적용 후 몇 분 이내 평가해야 하는가?",
   "options": [
    "1 minute",
    "1~10 minutes",
@@ -463,7 +463,7 @@
   "level": "Level III",
   "method": "PT",
   "category": "Method",
-  "question": "According to ASME Code Section III Div.1 NB, What kind of examination method for category B welded joints in vessels?\nASME Section III Div.1 NB에 따라 용기의 B 범주 용접 이음부 검사 방법은?",
+  "question": "According to ASME Code Section Ⅲ Div.1 NB, What kind of examination method for category B welded joints in vessels?\nASME Section Ⅲ Div.1 NB에 따라 용기의 B 범주 용접 이음부 검사 방법은?",
   "options": [
    "Volumetric test\n체적검사",
    "Volumetric test and either RT or UT\n체적검사와 RT 또는 UT 중 하나",
@@ -486,7 +486,7 @@
    "It shall be ground out and re-examined without evaluation\n평가하지 않고 연마해 없앤 뒤 재검사한다"
   ],
   "answer": 0,
-  "groupNote": "* The following questions refer to ASME Code Sec.I\n다음 문제는 ASME Sec. I 에 관한 것이다.",
+  "groupNote": "* The following questions refer to ASME Code Sec.Ⅰ\n다음 문제는 ASME Sec.Ⅰ 에 관한 것이다.",
   "note": "원본 시험지에 보기가 2개(합격·불합격)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2",
   "part": "c"
  },
@@ -1222,9 +1222,9 @@
   "method": "PT",
   "category": "Method",
   "source": "PTM-III.HWP",
-  "question": "For liquid penetrant examination, procedural requirements on castings, ASME Section I refers to:\n침투탐상에서 주조품에 대한 절차 요구사항으로 ASME Section I이 참조하는 것은?",
+  "question": "For liquid penetrant examination, procedural requirements on castings, ASME Section Ⅰ refers to:\n침투탐상에서 주조품에 대한 절차 요구사항으로 ASME Section Ⅰ이 참조하는 것은?",
   "options": [
-   "Article 6 of ASME Section V.\nASME Section Ⅴ Article 6",
+   "Article 6 of ASME Section Ⅴ.\nASME Section Ⅴ Article 6",
    "ASTM E125.\nASTM E125",
    "ASTM E165.\nASTM E165",
    "Appendix Ⅷ.\n부록 Ⅷ"
@@ -1281,7 +1281,7 @@
    "18\n18개"
   ],
   "answer": 1,
-  "groupNote": "A weld that is ½ inch wide and 6 inches long has been liquid penetrant tested in accordance with ASME Section Ⅲ Div. 1, Subsection NB.\n폭 ½인치, 길이 6인치인 용접부를 ASME Section Ⅲ Div. 1, Subsection NB에 따라 침투탐상한 상황입니다.",
+  "groupNote": "A weld that is ½ inch wide and 6 inches long has been liquid penetrant tested in accordance with ASME Section Ⅲ Div.1, Subsection NB.\n폭 ½인치, 길이 6인치인 용접부를 ASME Section Ⅲ Div.1, Subsection NB에 따라 침투탐상한 상황입니다.",
   "part": "a"
  },
  {
@@ -1298,7 +1298,7 @@
    "1/4 in."
   ],
   "answer": 2,
-  "groupNote": "A weld that is ½ inch wide and 6 inches long has been liquid penetrant tested in accordance with ASME Section Ⅲ Div. 1, Subsection NB.\n폭 ½인치, 길이 6인치인 용접부를 ASME Section Ⅲ Div. 1, Subsection NB에 따라 침투탐상한 상황입니다.",
+  "groupNote": "A weld that is ½ inch wide and 6 inches long has been liquid penetrant tested in accordance with ASME Section Ⅲ Div.1, Subsection NB.\n폭 ½인치, 길이 6인치인 용접부를 ASME Section Ⅲ Div.1, Subsection NB에 따라 침투탐상한 상황입니다.",
   "part": "a"
  },
  {
@@ -1332,7 +1332,7 @@
    "1/4 in."
   ],
   "answer": 1,
-  "groupNote": "A disc shaped casting 2 feet in diameter and 1 inch thick is liquid penetrant tested in accordance with ASME Section Ⅲ Div. 1, Subsection ND.\n지름 2피트, 두께 1인치인 원판형 주조품을 ASME Section Ⅲ Div. 1, Subsection ND에 따라 침투탐상한 상황입니다.",
+  "groupNote": "A disc shaped casting 2 feet in diameter and 1 inch thick is liquid penetrant tested in accordance with ASME Section Ⅲ Div.1, Subsection ND.\n지름 2피트, 두께 1인치인 원판형 주조품을 ASME Section Ⅲ Div.1, Subsection ND에 따라 침투탐상한 상황입니다.",
   "part": "a"
  },
  {
@@ -1349,7 +1349,7 @@
    "1/4 in."
   ],
   "answer": 2,
-  "groupNote": "A disc shaped casting 2 feet in diameter and 1 inch thick is liquid penetrant tested in accordance with ASME Section Ⅲ Div. 1, Subsection ND.\n지름 2피트, 두께 1인치인 원판형 주조품을 ASME Section Ⅲ Div. 1, Subsection ND에 따라 침투탐상한 상황입니다.",
+  "groupNote": "A disc shaped casting 2 feet in diameter and 1 inch thick is liquid penetrant tested in accordance with ASME Section Ⅲ Div.1, Subsection ND.\n지름 2피트, 두께 1인치인 원판형 주조품을 ASME Section Ⅲ Div.1, Subsection ND에 따라 침투탐상한 상황입니다.",
   "part": "a"
  },
  {
@@ -1366,7 +1366,7 @@
    "The orientation of the indication must be known to judge it\n지시의 방향을 알아야 판정할 수 있다"
   ],
   "answer": 0,
-  "groupNote": "A disc shaped casting 2 feet in diameter and 1 inch thick is liquid penetrant tested in accordance with ASME Section Ⅲ Div. 1, Subsection ND.\n지름 2피트, 두께 1인치인 원판형 주조품을 ASME Section Ⅲ Div. 1, Subsection ND에 따라 침투탐상한 상황입니다.",
+  "groupNote": "A disc shaped casting 2 feet in diameter and 1 inch thick is liquid penetrant tested in accordance with ASME Section Ⅲ Div.1, Subsection ND.\n지름 2피트, 두께 1인치인 원판형 주조품을 ASME Section Ⅲ Div.1, Subsection ND에 따라 침투탐상한 상황입니다.",
   "note": "원본 시험지에 보기가 2개(합격·불합격)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2",
   "part": "c"
  },
@@ -1376,7 +1376,7 @@
   "method": "PT",
   "category": "Method",
   "source": "PTM-III.HWP",
-  "question": "According to ASME Section Ⅷ Div. 1, a 1/16\" long linear indication is:\nASME Section Ⅷ Div. 1에 따르면 길이 1/16인치인 선형 지시는 무엇인가?",
+  "question": "According to ASME Section Ⅷ Div.1, a 1/16\" long linear indication is:\nASME Section Ⅷ Div.1에 따르면 길이 1/16인치인 선형 지시는 무엇인가?",
   "options": [
    "nonrelevant.\n비관련",
    "nonlinear.\n비선형",
@@ -1401,7 +1401,7 @@
    "2 in."
   ],
   "answer": 2,
-  "groupNote": "The following questions apply to ASME Section Ⅲ Div. 1, Subsection NB.\n다음 문항은 ASME Section Ⅲ Div. 1, Subsection NB 기준입니다.",
+  "groupNote": "The following questions apply to ASME Section Ⅲ Div.1, Subsection NB.\n다음 문항은 ASME Section Ⅲ Div.1, Subsection NB 기준입니다.",
   "note": "정답 ③ 1 in. 유지. 용접 개선면의 지시 허용 한계 1인치는 규격에 있는 값이다. 다만 물음의 「crack(균열)」은 의심스럽다. 균열은 길이와 무관하게 불합격이므로 「최대 허용 길이」를 묻는 물음과 맞지 않는다. 원본이 laminar 계열 지시를 가리키면서 낱말을 잘못 쓴 것으로 본다. 답은 맞고 낱말이 틀린 쪽이라 답을 두었다.",
   "part": "a"
  },
@@ -1419,7 +1419,7 @@
    "1/4 in."
   ],
   "answer": 2,
-  "groupNote": "The following questions apply to ASME Section Ⅲ Div. 1, Subsection NB.\n다음 문항은 ASME Section Ⅲ Div. 1, Subsection NB 기준입니다.",
+  "groupNote": "The following questions apply to ASME Section Ⅲ Div.1, Subsection NB.\n다음 문항은 ASME Section Ⅲ Div.1, Subsection NB 기준입니다.",
   "part": "a"
  },
  {
@@ -1436,7 +1436,7 @@
    "1/2 in."
   ],
   "answer": 2,
-  "groupNote": "The following questions apply to ASME Section Ⅲ Div. 1, Subsection NB.\n다음 문항은 ASME Section Ⅲ Div. 1, Subsection NB 기준입니다.",
+  "groupNote": "The following questions apply to ASME Section Ⅲ Div.1, Subsection NB.\n다음 문항은 ASME Section Ⅲ Div.1, Subsection NB 기준입니다.",
   "part": "a"
  },
  {
@@ -1453,7 +1453,7 @@
    "a rejectable indication.\n불합격 지시"
   ],
   "answer": 0,
-  "groupNote": "The following questions apply to ASME Section Ⅲ Div. 1, Subsection NB.\n다음 문항은 ASME Section Ⅲ Div. 1, Subsection NB 기준입니다.",
+  "groupNote": "The following questions apply to ASME Section Ⅲ Div.1, Subsection NB.\n다음 문항은 ASME Section Ⅲ Div.1, Subsection NB 기준입니다.",
   "note": "보기를 넷으로 맞추면서 오답 「none of the above.」을 덜어냈다. 정답과 묻는 내용은 그대로다.",
   "part": "a"
  },
@@ -1471,7 +1471,7 @@
    "This criterion applies to castings only, so it cannot be judged\n이 기준은 주조품에만 적용되므로 판정할 수 없다"
   ],
   "answer": 0,
-  "groupNote": "The following questions apply to ASME Section Ⅲ Div. 1, Subsection NB.\n다음 문항은 ASME Section Ⅲ Div. 1, Subsection NB 기준입니다.",
+  "groupNote": "The following questions apply to ASME Section Ⅲ Div.1, Subsection NB.\n다음 문항은 ASME Section Ⅲ Div.1, Subsection NB 기준입니다.",
   "note": "원본 시험지에 보기가 2개(합격·불합격)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2",
   "part": "c"
  },
@@ -1489,7 +1489,7 @@
    "It shall be ground out and re-examined without evaluation\n평가하지 않고 연마해 없앤 뒤 재검사한다"
   ],
   "answer": 1,
-  "groupNote": "The following questions apply to ASME Section Ⅲ Div. 1, Subsection NB.\n다음 문항은 ASME Section Ⅲ Div. 1, Subsection NB 기준입니다.",
+  "groupNote": "The following questions apply to ASME Section Ⅲ Div.1, Subsection NB.\n다음 문항은 ASME Section Ⅲ Div.1, Subsection NB 기준입니다.",
   "note": "원본 시험지에 보기가 2개(합격·불합격)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2",
   "part": "c"
  },
@@ -1507,7 +1507,7 @@
    "Chills and chaplets\n칠(chill)과 채플릿"
   ],
   "answer": 0,
-  "groupNote": "The following questions apply to ASME Section Ⅷ Div. 1.\n다음 문항은 ASME Section Ⅷ Div. 1 기준입니다.",
+  "groupNote": "The following questions apply to ASME Section Ⅷ Div.1.\n다음 문항은 ASME Section Ⅷ Div.1 기준입니다.",
   "part": "a"
  },
  {
@@ -1524,7 +1524,7 @@
    "an Ishihara color plate\n이시하라 색각검사표"
   ],
   "answer": 1,
-  "groupNote": "The following questions apply to ASME Section Ⅷ Div. 1.\n다음 문항은 ASME Section Ⅷ Div. 1 기준입니다.",
+  "groupNote": "The following questions apply to ASME Section Ⅷ Div.1.\n다음 문항은 ASME Section Ⅷ Div.1 기준입니다.",
   "part": "c"
  },
  {
@@ -1541,7 +1541,7 @@
    "3/16 in. (5 mm)"
   ],
   "answer": 1,
-  "groupNote": "The following questions apply to ASME Section Ⅷ Div. 1.\n다음 문항은 ASME Section Ⅷ Div. 1 기준입니다.",
+  "groupNote": "The following questions apply to ASME Section Ⅷ Div.1.\n다음 문항은 ASME Section Ⅷ Div.1 기준입니다.",
   "part": "a"
  },
  {
@@ -1558,7 +1558,7 @@
    "1/4 in. (6 mm)"
   ],
   "answer": 2,
-  "groupNote": "The following questions apply to ASME Section Ⅷ Div. 1.\n다음 문항은 ASME Section Ⅷ Div. 1 기준입니다.",
+  "groupNote": "The following questions apply to ASME Section Ⅷ Div.1.\n다음 문항은 ASME Section Ⅷ Div.1 기준입니다.",
   "part": "a"
  },
  {
@@ -1575,7 +1575,7 @@
    "The edition of the referencing code must be known to judge it\n적용 규격의 판(edition)을 알아야 판정할 수 있다"
   ],
   "answer": 0,
-  "groupNote": "The following questions apply to ASME Section Ⅷ Div. 1.\n다음 문항은 ASME Section Ⅷ Div. 1 기준입니다.",
+  "groupNote": "The following questions apply to ASME Section Ⅷ Div.1.\n다음 문항은 ASME Section Ⅷ Div.1 기준입니다.",
   "note": "원본 시험지에 보기가 2개(합격·불합격)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2",
   "part": "c"
  },
@@ -1593,7 +1593,7 @@
    "ASTM E165 and E1417\nASTM E165와 E1417"
   ],
   "answer": 0,
-  "groupNote": "The following questions apply to ASME Section Ⅷ Div. 2.\n다음 문항은 ASME Section Ⅷ Div. 2 기준입니다.",
+  "groupNote": "The following questions apply to ASME Section Ⅷ Div.2.\n다음 문항은 ASME Section Ⅷ Div.2 기준입니다.",
   "part": "c"
  },
  {
@@ -1610,7 +1610,7 @@
    "Any inspector, regardless of certification\n자격 여부와 무관하게 모든 검사원"
   ],
   "answer": 2,
-  "groupNote": "The following questions apply to ASME Section Ⅷ Div. 2.\n다음 문항은 ASME Section Ⅷ Div. 2 기준입니다.",
+  "groupNote": "The following questions apply to ASME Section Ⅷ Div.2.\n다음 문항은 ASME Section Ⅷ Div.2 기준입니다.",
   "part": "a"
  },
  {
@@ -1627,7 +1627,7 @@
    "The orientation of the indication must be known to judge it\n지시의 방향을 알아야 판정할 수 있다"
   ],
   "answer": 0,
-  "groupNote": "The following questions apply to ASME Section Ⅷ Div. 2.\n다음 문항은 ASME Section Ⅷ Div. 2 기준입니다.",
+  "groupNote": "The following questions apply to ASME Section Ⅷ Div.2.\n다음 문항은 ASME Section Ⅷ Div.2 기준입니다.",
   "note": "원본 시험지에 보기가 2개(합격·불합격)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2",
   "part": "c"
  },
@@ -1644,7 +1644,7 @@
    "This criterion applies to castings only, so it cannot be judged\n이 기준은 주조품에만 적용되므로 판정할 수 없다"
   ],
   "answer": 1,
-  "groupNote": "A weld that is ½ inch wide and 6 inches long has been liquid penetrant tested in accordance with ASME Section Ⅲ Div. 1, Subsection NB.\n폭 ½인치, 길이 6인치인 용접부를 ASME Section Ⅲ Div. 1, Subsection NB에 따라 침투탐상한 상황입니다.",
+  "groupNote": "A weld that is ½ inch wide and 6 inches long has been liquid penetrant tested in accordance with ASME Section Ⅲ Div.1, Subsection NB.\n폭 ½인치, 길이 6인치인 용접부를 ASME Section Ⅲ Div.1, Subsection NB에 따라 침투탐상한 상황입니다.",
   "note": "원본 시험지에 보기가 2개(합격·불합격)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2",
   "part": "c"
  },
@@ -1661,7 +1661,7 @@
    "Cracks, hot tears, laminations, inclusions, burn-through, spatter, misalignment\n균열, 고온균열, 라미네이션, 개재물, 용락, 스패터, 어긋남"
   ],
   "answer": 0,
-  "groupNote": "The following questions apply to ASME Section Ⅷ Div. 1.\n다음 문항은 ASME Section Ⅷ Div. 1 기준입니다.",
+  "groupNote": "The following questions apply to ASME Section Ⅷ Div.1.\n다음 문항은 ASME Section Ⅷ Div.1 기준입니다.",
   "part": "a"
  },
  {
@@ -1677,7 +1677,7 @@
    "Relevant rounded indications greater than 5 mm are unacceptable.\n5mm를 넘는 관련 원형 지시는 불합격이다"
   ],
   "answer": 3,
-  "groupNote": "The following questions apply to ASME Section Ⅷ Div. 2.\n다음 문항은 ASME Section Ⅷ Div. 2 기준입니다.",
+  "groupNote": "The following questions apply to ASME Section Ⅷ Div.2.\n다음 문항은 ASME Section Ⅷ Div.2 기준입니다.",
   "part": "a"
  }
 ]

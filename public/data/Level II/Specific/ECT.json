@@ -133,7 +133,7 @@
   "method": "ECT",
   "category": "Specific",
   "source": "ECTS-II.hwp",
-  "question": "According to the ASME Sec. V, Art. 8, what kinds of items should be included for the installed nonferromagnetic heat exchanger tubing eddy current examination written procedure?\nASME Sec. V, Art. 8에 의거, 비자성체 열교환기 튜브 와전류 시험의 절차서에 기록되어야 하는 항목의 종류는?",
+  "question": "According to the ASME Sec.Ⅴ, Art.8, what kinds of items should be included for the installed nonferromagnetic heat exchanger tubing eddy current examination written procedure?\nASME Sec.Ⅴ, Art.8에 의거, 비자성체 열교환기 튜브 와전류 시험의 절차서에 기록되어야 하는 항목의 종류는?",
   "options": [
    "tube material, diameter and wall thickness\n튜브 재질, 직경, 두께",
    "size and type of probe\n탐촉자의 크기와 형태",
@@ -141,7 +141,7 @@
    "neither 1 nor 2\n위 1, 2 모두 아님"
   ],
   "answer": 2,
-  "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-ET-P11(Rev.3) for Eddy current examination of heat exchanger & condenser tube in accordance with ASME Sec. V Code, 2023 Edition.\n(다음 문제는 ASME Sec. V 규격 2023 Edition에 따른 열교환기 및 콘덴서 튜브의 와전류탐상 시험 절차서 HIE-NDT-ET-P11(Rev.3)에 관한 것이다.)"
+  "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-ET-P11(Rev.3) for Eddy current examination of heat exchanger & condenser tube in accordance with ASME Sec.Ⅴ Code, 2023 Edition.\n(다음 문제는 ASME Sec.Ⅴ 규격 2023 Edition에 따른 열교환기 및 콘덴서 튜브의 와전류탐상 시험 절차서 HIE-NDT-ET-P11(Rev.3)에 관한 것이다.)"
  },
  {
   "id": 10,
@@ -149,7 +149,7 @@
   "method": "ECT",
   "category": "Specific",
   "source": "ECTS-II.hwp",
-  "question": "In the ASME Sec. V, Art. 8, when the eddy current examination equipment should be checked and calibrated or verified by the use of the reference specimens at tubular products?\nASME Sec. V, Art. 8에서, 튜브제품 생산에서 대비 시편의 사용에 의해 와전류 탐상 장비가 점검되고 교정되는 시기는?",
+  "question": "In the ASME Sec.Ⅴ, Art.8, when the eddy current examination equipment should be checked and calibrated or verified by the use of the reference specimens at tubular products?\nASME Sec.Ⅴ, Art.8에서, 튜브제품 생산에서 대비 시편의 사용에 의해 와전류 탐상 장비가 점검되고 교정되는 시기는?",
   "options": [
    "at the beginning of each product run of a given diameter and thickness of a given material\n주어진 재질의 두께와 직경으로 각 생산 운영 시작 시",
    "at the end of each production run\n각 생산 운영 종료 시",
@@ -157,7 +157,7 @@
    "all of the above\n위의 것 모두"
   ],
   "answer": 3,
-  "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-ET-P11(Rev.3) for Eddy current examination of heat exchanger & condenser tube in accordance with ASME Sec. V Code, 2023 Edition.\n(다음 문제는 ASME Sec. V 규격 2023 Edition에 따른 열교환기 및 콘덴서 튜브의 와전류탐상 시험 절차서 HIE-NDT-ET-P11(Rev.3)에 관한 것이다.)"
+  "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-ET-P11(Rev.3) for Eddy current examination of heat exchanger & condenser tube in accordance with ASME Sec.Ⅴ Code, 2023 Edition.\n(다음 문제는 ASME Sec.Ⅴ 규격 2023 Edition에 따른 열교환기 및 콘덴서 튜브의 와전류탐상 시험 절차서 HIE-NDT-ET-P11(Rev.3)에 관한 것이다.)"
  },
  {
   "id": 11,
@@ -165,7 +165,7 @@
   "method": "ECT",
   "category": "Specific",
   "source": "ECTS-II.hwp",
-  "question": "In the ASME Sec. V, Art. 8, what kind of discontinuities in reference calibration tube?\nASME Sec. V, Art. 8에서, 대비 교정 튜브의 불연속 종류는?",
+  "question": "In the ASME Sec.Ⅴ, Art.8, what kind of discontinuities in reference calibration tube?\nASME Sec.Ⅴ, Art.8에서, 대비 교정 튜브의 불연속 종류는?",
   "options": [
    "100% through hole\n100% 관통 구멍",
    "four flat bottom holes, 20% the tube wall from the OD\n외경으로부터 튜브 두께의 20%에 해당하는 4개의 평저공",
@@ -173,7 +173,7 @@
    "all of the above\n위의 것 모두"
   ],
   "answer": 3,
-  "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-ET-P11(Rev.3) for Eddy current examination of heat exchanger & condenser tube in accordance with ASME Sec. V Code, 2023 Edition.\n(다음 문제는 ASME Sec. V 규격 2023 Edition에 따른 열교환기 및 콘덴서 튜브의 와전류탐상 시험 절차서 HIE-NDT-ET-P11(Rev.3)에 관한 것이다.)"
+  "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-ET-P11(Rev.3) for Eddy current examination of heat exchanger & condenser tube in accordance with ASME Sec.Ⅴ Code, 2023 Edition.\n(다음 문제는 ASME Sec.Ⅴ 규격 2023 Edition에 따른 열교환기 및 콘덴서 튜브의 와전류탐상 시험 절차서 HIE-NDT-ET-P11(Rev.3)에 관한 것이다.)"
  },
  {
   "id": 12,
@@ -181,7 +181,7 @@
   "method": "ECT",
   "category": "Specific",
   "source": "ECTS-II.hwp",
-  "question": "In the ASME Sec. V, Art. 8, if the tube OD is 1\", size of 100% through hole in reference calibration tube is :\nASME Sec. V, Art. 8에서, 튜브 외경이 1\"일 때 대비 교정 튜브의 100% 관통 구멍 크기는?",
+  "question": "In the ASME Sec.Ⅴ, Art.8, if the tube OD is 1\", size of 100% through hole in reference calibration tube is :\nASME Sec.Ⅴ, Art.8에서, 튜브 외경이 1\"일 때 대비 교정 튜브의 100% 관통 구멍 크기는?",
   "options": [
    "0.052\"",
    "0.067\"",
@@ -189,7 +189,7 @@
    "2.5mm"
   ],
   "answer": 1,
-  "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-ET-P11(Rev.3) for Eddy current examination of heat exchanger & condenser tube in accordance with ASME Sec. V Code, 2023 Edition.\n(다음 문제는 ASME Sec. V 규격 2023 Edition에 따른 열교환기 및 콘덴서 튜브의 와전류탐상 시험 절차서 HIE-NDT-ET-P11(Rev.3)에 관한 것이다.)"
+  "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-ET-P11(Rev.3) for Eddy current examination of heat exchanger & condenser tube in accordance with ASME Sec.Ⅴ Code, 2023 Edition.\n(다음 문제는 ASME Sec.Ⅴ 규격 2023 Edition에 따른 열교환기 및 콘덴서 튜브의 와전류탐상 시험 절차서 HIE-NDT-ET-P11(Rev.3)에 관한 것이다.)"
  },
  {
   "id": 13,
@@ -205,7 +205,7 @@
    "minimum 85% over\n최소 85% 이상"
   ],
   "answer": 2,
-  "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-ET-P11(Rev.3) for Eddy current examination of heat exchanger & condenser tube in accordance with ASME Sec. V Code, 2023 Edition.\n(다음 문제는 ASME Sec. V 규격 2023 Edition에 따른 열교환기 및 콘덴서 튜브의 와전류탐상 시험 절차서 HIE-NDT-ET-P11(Rev.3)에 관한 것이다.)",
+  "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-ET-P11(Rev.3) for Eddy current examination of heat exchanger & condenser tube in accordance with ASME Sec.Ⅴ Code, 2023 Edition.\n(다음 문제는 ASME Sec.Ⅴ 규격 2023 Edition에 따른 열교환기 및 콘덴서 튜브의 와전류탐상 시험 절차서 HIE-NDT-ET-P11(Rev.3)에 관한 것이다.)",
   "question_original": "The procedure HIE-NDT-ET-P11 specifies fill factor. Write this (include formula)"
  },
  {
@@ -219,10 +219,10 @@
    "HIE-QP-E01",
    "HIE-NDT-ET-P11",
    "SNT-TC-1A",
-   "ASME Sec. V, Art. 8"
+   "ASME Sec.Ⅴ, Art.8"
   ],
   "answer": 0,
-  "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-ET-P11(Rev.3) for Eddy current examination of heat exchanger & condenser tube in accordance with ASME Sec. V Code, 2023 Edition.\n(다음 문제는 ASME Sec. V 규격 2023 Edition에 따른 열교환기 및 콘덴서 튜브의 와전류탐상 시험 절차서 HIE-NDT-ET-P11(Rev.3)에 관한 것이다.)",
+  "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-ET-P11(Rev.3) for Eddy current examination of heat exchanger & condenser tube in accordance with ASME Sec.Ⅴ Code, 2023 Edition.\n(다음 문제는 ASME Sec.Ⅴ 규격 2023 Edition에 따른 열교환기 및 콘덴서 튜브의 와전류탐상 시험 절차서 HIE-NDT-ET-P11(Rev.3)에 관한 것이다.)",
   "question_original": "Describe NDE personnel requirements in accordance with the procedure HIE-NDT-ET-P11."
  },
  {
@@ -307,7 +307,7 @@
    "All defects are recorded regardless of depth\n깊이와 무관하게 모든 결함을 기록한다"
   ],
   "answer": 1,
-  "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-ET-P11(Rev.3) for Eddy current examination of heat exchanger & condenser tube in accordance with ASME Sec. V Code, 2023 Edition.\n(다음 문제는 ASME Sec. V 규격 2023 Edition에 따른 열교환기 및 콘덴서 튜브의 와전류탐상 시험 절차서 HIE-NDT-ET-P11(Rev.3)에 관한 것이다.)"
+  "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-ET-P11(Rev.3) for Eddy current examination of heat exchanger & condenser tube in accordance with ASME Sec.Ⅴ Code, 2023 Edition.\n(다음 문제는 ASME Sec.Ⅴ 규격 2023 Edition에 따른 열교환기 및 콘덴서 튜브의 와전류탐상 시험 절차서 HIE-NDT-ET-P11(Rev.3)에 관한 것이다.)"
  },
  {
   "id": 20,
@@ -315,7 +315,7 @@
   "method": "ECT",
   "category": "Specific",
   "source": "ECTS-II.hwp",
-  "question": "In the ASME Sec. V, Art. 8, what is the nominal probe speed during examination?\nASME Sec. V, Art. 8에서, 일반적으로 시험하는 동안 프로브 속도는?",
+  "question": "In the ASME Sec.Ⅴ, Art.8, what is the nominal probe speed during examination?\nASME Sec.Ⅴ, Art.8에서, 일반적으로 시험하는 동안 프로브 속도는?",
   "options": [
    "not exceed 10\"/sec (254mm/s)\n초당 10\"를 초과하면 안 됨",
    "not exceed 12\"/sec (305mm/s)\n초당 12\"를 초과하면 안 됨",
@@ -323,7 +323,7 @@
    "not exceed 16\"/sec (406mm/s)\n초당 16\"를 초과하면 안 됨"
   ],
   "answer": 2,
-  "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-ET-P11(Rev.3) for Eddy current examination of heat exchanger & condenser tube in accordance with ASME Sec. V Code, 2023 Edition.\n(다음 문제는 ASME Sec. V 규격 2023 Edition에 따른 열교환기 및 콘덴서 튜브의 와전류탐상 시험 절차서 HIE-NDT-ET-P11(Rev.3)에 관한 것이다.)"
+  "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-ET-P11(Rev.3) for Eddy current examination of heat exchanger & condenser tube in accordance with ASME Sec.Ⅴ Code, 2023 Edition.\n(다음 문제는 ASME Sec.Ⅴ 규격 2023 Edition에 따른 열교환기 및 콘덴서 튜브의 와전류탐상 시험 절차서 HIE-NDT-ET-P11(Rev.3)에 관한 것이다.)"
  },
  {
   "id": 21,

@@ -609,7 +609,7 @@
     "level": "Level II",
     "method": "PT",
     "category": "General",
-    "question": "The examination surface temperature during liquid penetrant examination shall be within : (Ref. : ASME Sec.V Art.6)\n침투탐상검사를 하는 동안 검사면의 온도는 어느 범위 안에 있어야 하는가? (ASME Sec.V Art.6 기준)",
+    "question": "The examination surface temperature during liquid penetrant examination shall be within : (Ref. : ASME Sec.Ⅴ Art.6)\n침투탐상검사를 하는 동안 검사면의 온도는 어느 범위 안에 있어야 하는가? (ASME Sec.Ⅴ Art.6 기준)",
     "options": [
       "40°F to 125°F (5°C to 52°C)\n40°F~125°F (5℃~52℃)",
       "32°F to 100°F (0°C to 38°C)\n32°F~100°F (0℃~38℃)",
@@ -624,7 +624,7 @@
     "level": "Level II",
     "method": "PT",
     "category": "General",
-    "question": "What is the minimum penetrant dwell time for a weld at room temperature? (Ref. : ASME Sec.V Art.6)\n상온에서 용접부에 침투액을 두어야 하는 최소 침투시간은? (ASME Sec.V Art.6 기준)",
+    "question": "What is the minimum penetrant dwell time for a weld at room temperature? (Ref. : ASME Sec.Ⅴ Art.6)\n상온에서 용접부에 침투액을 두어야 하는 최소 침투시간은? (ASME Sec.Ⅴ Art.6 기준)",
     "options": [
       "1 minute\n1분",
       "10 minutes\n10분",
@@ -639,7 +639,7 @@
     "level": "Level II",
     "method": "PT",
     "category": "General",
-    "question": "In the liquid penetrant method classification, Type I and Type II refer to : (Ref. : ASME Sec.V Art.6)\n침투탐상에서 Type I 과 Type II는 무엇을 가르는 말인가? (ASME Sec.V Art.6 기준)",
+    "question": "In the liquid penetrant method classification, Type I and Type II refer to : (Ref. : ASME Sec.Ⅴ Art.6)\n침투탐상에서 Type I 과 Type II는 무엇을 가르는 말인가? (ASME Sec.Ⅴ Art.6 기준)",
     "options": [
       "the removal method of the excess penetrant\n남은 침투액을 없애는 방법",
       "the type of developer used\n쓰는 현상제의 종류",
@@ -669,7 +669,7 @@
     "level": "Level II",
     "method": "PT",
     "category": "General",
-    "question": "When removing excess water-washable penetrant, the water pressure shall not exceed : (Ref. : ASME Sec.V Art.6)\n수세성 침투액을 씻어낼 때 물의 압력은 얼마를 넘지 않아야 하는가? (ASME Sec.V Art.6 기준)",
+    "question": "When removing excess water-washable penetrant, the water pressure shall not exceed : (Ref. : ASME Sec.Ⅴ Art.6)\n수세성 침투액을 씻어낼 때 물의 압력은 얼마를 넘지 않아야 하는가? (ASME Sec.Ⅴ Art.6 기준)",
     "options": [
       "50 psi (275 kPa)",
       "25 psi (170 kPa)",
@@ -684,7 +684,7 @@
     "level": "Level II",
     "method": "PT",
     "category": "General",
-    "question": "After applying the developer, the minimum developing time before interpretation is : (Ref. : ASME Sec.V Art.6)\n현상제를 도포한 뒤 판독까지 두어야 하는 최소 현상시간은? (ASME Sec.V Art.6 기준)",
+    "question": "After applying the developer, the minimum developing time before interpretation is : (Ref. : ASME Sec.Ⅴ Art.6)\n현상제를 도포한 뒤 판독까지 두어야 하는 최소 현상시간은? (ASME Sec.Ⅴ Art.6 기준)",
     "options": [
       "1 minute\n1분",
       "10 minutes\n10분",
@@ -744,7 +744,7 @@
     "level": "Level II",
     "method": "PT",
     "category": "General",
-    "question": "Post-examination cleaning after liquid penetrant examination is required because : (Ref. : ASME Sec.V Art.6)\n침투탐상검사 뒤에 부재를 세척해야 하는 까닭은? (ASME Sec.V Art.6 기준)",
+    "question": "Post-examination cleaning after liquid penetrant examination is required because : (Ref. : ASME Sec.Ⅴ Art.6)\n침투탐상검사 뒤에 부재를 세척해야 하는 까닭은? (ASME Sec.Ⅴ Art.6 기준)",
     "options": [
       "the penetrant will re-enter the discontinuities\n침투액이 결함 속으로 다시 들어가기 때문에",
       "residual materials could interfere with subsequent processing or service\n남은 침투액·현상제가 뒤 공정이나 사용에 지장을 줄 수 있기 때문에",
@@ -759,7 +759,7 @@
     "level": "Level II",
     "method": "PT",
     "category": "General",
-    "question": "A penetrant indication is evaluated as linear when its length is : (Ref. : ASME Sec.VIII)\n침투탐상 지시는 길이가 폭의 몇 배를 넘을 때 선형 지시로 보는가? (ASME Sec.VIII 기준)",
+    "question": "A penetrant indication is evaluated as linear when its length is : (Ref. : ASME Sec.Ⅷ)\n침투탐상 지시는 길이가 폭의 몇 배를 넘을 때 선형 지시로 보는가? (ASME Sec.Ⅷ 기준)",
     "options": [
       "greater than twice its width\n폭의 2배를 넘을 때",
       "greater than five times its width\n폭의 5배를 넘을 때",
@@ -774,7 +774,7 @@
     "level": "Level II",
     "method": "PT",
     "category": "General",
-    "question": "When removing excess solvent removable penetrant, the solvent shall be : (Ref. : ASME Sec.V Art.6)\n용제제거성 침투액을 없앨 때 용제는 어떻게 써야 하는가? (ASME Sec.V Art.6 기준)",
+    "question": "When removing excess solvent removable penetrant, the solvent shall be : (Ref. : ASME Sec.Ⅴ Art.6)\n용제제거성 침투액을 없앨 때 용제는 어떻게 써야 하는가? (ASME Sec.Ⅴ Art.6 기준)",
     "options": [
       "sprayed directly onto the examination surface\n검사면에 곧바로 뿌린다",
       "mixed with water before use\n물에 타서 쓴다",
@@ -804,7 +804,7 @@
     "level": "Level II",
     "method": "PT",
     "category": "General",
-    "question": "Before a fluorescent penetrant examination, the examiner shall be in the darkened area for at least : (Ref. : ASME Sec.V Art.6)\n형광 침투탐상검사 전에 검사자는 어두운 곳에 최소 얼마 동안 있어야 하는가? (ASME Sec.V Art.6 기준)",
+    "question": "Before a fluorescent penetrant examination, the examiner shall be in the darkened area for at least : (Ref. : ASME Sec.Ⅴ Art.6)\n형광 침투탐상검사 전에 검사자는 어두운 곳에 최소 얼마 동안 있어야 하는가? (ASME Sec.Ⅴ Art.6 기준)",
     "options": [
       "1 minute\n1분",
       "5 minutes\n5분",
@@ -819,7 +819,7 @@
     "level": "Level II",
     "method": "PT",
     "category": "General",
-    "question": "The minimum black light intensity at the examination surface for fluorescent penetrant examination is : (Ref. : ASME Sec.V Art.6)\n형광 침투탐상검사에서 검사면의 최소 자외선 세기는? (ASME Sec.V Art.6 기준)",
+    "question": "The minimum black light intensity at the examination surface for fluorescent penetrant examination is : (Ref. : ASME Sec.Ⅴ Art.6)\n형광 침투탐상검사에서 검사면의 최소 자외선 세기는? (ASME Sec.Ⅴ Art.6 기준)",
     "options": [
       "500 μW/cm²",
       "100 μW/cm²",
@@ -834,7 +834,7 @@
     "level": "Level II",
     "method": "PT",
     "category": "General",
-    "question": "If the examination surface temperature is below the qualified range, the correct action is to : (Ref. : ASME Sec.V Art.6)\n검사면 온도가 인증된 범위보다 낮으면 어떻게 해야 하는가? (ASME Sec.V Art.6 기준)",
+    "question": "If the examination surface temperature is below the qualified range, the correct action is to : (Ref. : ASME Sec.Ⅴ Art.6)\n검사면 온도가 인증된 범위보다 낮으면 어떻게 해야 하는가? (ASME Sec.Ⅴ Art.6 기준)",
     "options": [
       "double the penetrant dwell time and proceed\n침투시간을 두 배로 늘려 그대로 검사한다",
       "record the temperature and accept the result as is\n온도를 기록하고 결과를 그대로 받아들인다",
@@ -879,7 +879,7 @@
     "level": "Level II",
     "method": "PT",
     "category": "General",
-    "question": "For a visible (color contrast) penetrant examination, the minimum light intensity at the examination surface is : (Ref. : ASME Sec.V Art.6)\n가시(염색) 침투탐상검사에서 검사면의 최소 조도는? (ASME Sec.V Art.6 기준)",
+    "question": "For a visible (color contrast) penetrant examination, the minimum light intensity at the examination surface is : (Ref. : ASME Sec.Ⅴ Art.6)\n가시(염색) 침투탐상검사에서 검사면의 최소 조도는? (ASME Sec.Ⅴ Art.6 기준)",
     "options": [
       "50 fc (500 lx)",
       "10 fc (100 lx)",

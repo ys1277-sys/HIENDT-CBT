@@ -620,7 +620,7 @@
     "level": "Level II",
     "method": "UT",
     "category": "General",
-    "question": "A transfer correction is applied when : (Ref. : ASME Sec.V Art.4)\n전이 보정(transfer correction)은 언제 하는가? (ASME Sec.V Art.4 기준)",
+    "question": "A transfer correction is applied when : (Ref. : ASME Sec.Ⅴ Art.4)\n전이 보정(transfer correction)은 언제 하는가? (ASME Sec.Ⅴ Art.4 기준)",
     "options": [
       "the search unit frequency is changed during the examination\n검사 도중 탐촉자 주파수를 바꿀 때",
       "the surface condition of the test object differs from that of the calibration block\n시험체의 표면 상태가 교정 시험편과 다를 때",
@@ -710,7 +710,7 @@
     "level": "Level II",
     "method": "UT",
     "category": "General",
-    "question": "Before ultrasonic examination, the calibration shall be verified at least : (Ref. : ASME Sec.V Art.4)\n초음파탐상에서 교정은 최소 언제 다시 확인해야 하는가? (ASME Sec.V Art.4 기준)",
+    "question": "Before ultrasonic examination, the calibration shall be verified at least : (Ref. : ASME Sec.Ⅴ Art.4)\n초음파탐상에서 교정은 최소 언제 다시 확인해야 하는가? (ASME Sec.Ⅴ Art.4 기준)",
     "options": [
       "once a week\n일주일에 한 번",
       "once a month\n한 달에 한 번",
@@ -770,7 +770,7 @@
     "level": "Level II",
     "method": "UT",
     "category": "General",
-    "question": "The primary purpose of a basic calibration block is to : (Ref. : ASME Sec.V Art.4)\n기본 교정 시험편을 쓰는 가장 큰 까닭은? (ASME Sec.V Art.4 기준)",
+    "question": "The primary purpose of a basic calibration block is to : (Ref. : ASME Sec.Ⅴ Art.4)\n기본 교정 시험편을 쓰는 가장 큰 까닭은? (ASME Sec.Ⅴ Art.4 기준)",
     "options": [
       "determine the frequency of the search unit\n탐촉자의 주파수를 알아내려고",
       "measure the thickness of the couplant layer\n접촉매질 층의 두께를 재려고",
@@ -785,7 +785,7 @@
     "level": "Level II",
     "method": "UT",
     "category": "General",
-    "question": "The material of the basic calibration block shall be : (Ref. : ASME Sec.V Art.4)\n기본 교정 시험편의 재질은 어때야 하는가? (ASME Sec.V Art.4 기준)",
+    "question": "The material of the basic calibration block shall be : (Ref. : ASME Sec.Ⅴ Art.4)\n기본 교정 시험편의 재질은 어때야 하는가? (ASME Sec.Ⅴ Art.4 기준)",
     "options": [
       "always carbon steel regardless of the object\n시험체와 상관없이 늘 탄소강",
       "any material with a smooth surface\n표면이 매끄러운 재료면 무엇이든",
@@ -860,7 +860,7 @@
     "level": "Level II",
     "method": "UT",
     "category": "General",
-    "question": "The couplant used for the examination shall be : (Ref. : ASME Sec.V Art.4)\n검사에 쓰는 접촉매질은 어때야 하는가? (ASME Sec.V Art.4 기준)",
+    "question": "The couplant used for the examination shall be : (Ref. : ASME Sec.Ⅴ Art.4)\n검사에 쓰는 접촉매질은 어때야 하는가? (ASME Sec.Ⅴ Art.4 기준)",
     "options": [
       "the same as that used for calibration\n교정할 때 쓴 것과 같아야 한다",
       "always water regardless of the surface\n표면과 상관없이 늘 물이어야 한다",
@@ -890,7 +890,7 @@
     "level": "Level II",
     "method": "UT",
     "category": "General",
-    "question": "Ultrasonic examination records shall include : (Ref. : ASME Sec.V Art.4)\n초음파탐상 기록에 반드시 담아야 하는 것은? (ASME Sec.V Art.4 기준)",
+    "question": "Ultrasonic examination records shall include : (Ref. : ASME Sec.Ⅴ Art.4)\n초음파탐상 기록에 반드시 담아야 하는 것은? (ASME Sec.Ⅴ Art.4 기준)",
     "options": [
       "only the indications that were rejected\n불합격 처리한 지시만",
       "the purchase order number only\n발주 번호만",

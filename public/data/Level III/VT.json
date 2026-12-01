@@ -4,7 +4,7 @@
     "level": "Level III",
     "method": "VT",
     "category": "Method",
-    "topic": "BPVC Section V",
+    "topic": "BPVC Section Ⅴ",
     "question": "For direct visual examination, the eye should be placed within:\n직접 육안 검사 시 시험체와 눈 사이의 간격은 얼마 이내이어야 하는가?",
     "options": [
       "36 inches",
@@ -13,7 +13,7 @@
       "24 inches"
     ],
     "answer": 3,
-    "groupNote": "* Question pertain to requirement in BPVC. Sec V(Latest Edition).\n(다음 문제는 ASME BPVC Sec.Ⅴ 최신판의 요구사항에 따라 답하시오.)",
+    "groupNote": "* Question pertain to requirement in BPVC. Sec.Ⅴ(Latest Edition).\n(다음 문제는 ASME BPVC Sec.Ⅴ 최신판의 요구사항에 따라 답하시오.)",
     "part": "a"
   },
   {
@@ -21,7 +21,7 @@
     "level": "Level III",
     "method": "VT",
     "category": "Method",
-    "topic": "BPVC Section V",
+    "topic": "BPVC Section Ⅴ",
     "question": "For direct visual examination, the angle of vision from the surface being examined should not be less than:\n직접 육안 검사 시 표면에서부터의 관찰 각도는 몇 도 이상이어야 하는가?",
     "options": [
       "90 degrees",
@@ -30,7 +30,7 @@
       "30 degrees"
     ],
     "answer": 3,
-    "groupNote": "* Question pertain to requirement in BPVC. Sec V(Latest Edition).\n(다음 문제는 ASME BPVC Sec.Ⅴ 최신판의 요구사항에 따라 답하시오.)",
+    "groupNote": "* Question pertain to requirement in BPVC. Sec.Ⅴ(Latest Edition).\n(다음 문제는 ASME BPVC Sec.Ⅴ 최신판의 요구사항에 따라 답하시오.)",
     "part": "a"
   },
   {
@@ -38,7 +38,7 @@
     "level": "Level III",
     "method": "VT",
     "category": "Method",
-    "topic": "BPVC Section V",
+    "topic": "BPVC Section Ⅴ",
     "question": "Visual examinations may be conducted using a reference standard that is:\n육안검사 시 사용하는 대비 표준은 다음 중 어떠한 것이 사용되어야 하는가?",
     "options": [
       "equivalent to a 2T penetrameter\n2T 투과도계에 상당하는 것",
@@ -47,7 +47,7 @@
       "none of the above\n위의 어느 것도 아님"
     ],
     "answer": 2,
-    "groupNote": "* Question pertain to requirement in BPVC. Sec V(Latest Edition).\n(다음 문제는 ASME BPVC Sec.Ⅴ 최신판의 요구사항에 따라 답하시오.)",
+    "groupNote": "* Question pertain to requirement in BPVC. Sec.Ⅴ(Latest Edition).\n(다음 문제는 ASME BPVC Sec.Ⅴ 최신판의 요구사항에 따라 답하시오.)",
     "part": "c"
   },
   {
@@ -55,7 +55,7 @@
     "level": "Level III",
     "method": "VT",
     "category": "Method",
-    "topic": "BPVC Section V",
+    "topic": "BPVC Section Ⅴ",
     "question": "Remote visual examination methods shall, if utilized, have a resolution capability at least:\n원격 육안검사 시 분해능은 직접 육안검사보다 최소 얼마 이상이어야 하는가?",
     "options": [
       "2 times",
@@ -71,7 +71,7 @@
     "level": "Level III",
     "method": "VT",
     "category": "Method",
-    "topic": "BPVC Section V",
+    "topic": "BPVC Section Ⅴ",
     "question": "Which of the following should be noted on the examination report of a surface visual examination?\n육안검사의 시험보고서에 기록해야 하는 사항은?",
     "options": [
       "procedure used to perform examination\n검사에 사용한 절차서",
@@ -80,7 +80,7 @@
       "all of the above\n위의 모두"
     ],
     "answer": 3,
-    "groupNote": "* Question pertain to requirement in BPVC. Sec V(Latest Edition).\n(다음 문제는 ASME BPVC Sec.Ⅴ 최신판의 요구사항에 따라 답하시오.)",
+    "groupNote": "* Question pertain to requirement in BPVC. Sec.Ⅴ(Latest Edition).\n(다음 문제는 ASME BPVC Sec.Ⅴ 최신판의 요구사항에 따라 답하시오.)",
     "part": "b"
   },
   {
@@ -88,7 +88,7 @@
     "level": "Level III",
     "method": "VT",
     "category": "Method",
-    "topic": "BPVC Section V",
+    "topic": "BPVC Section Ⅴ",
     "question": "Standard Jaeger J-1 letters are used to:\n표준 Jaeger J-1 문자는 무엇을 확인하기 위해 사용하는가?",
     "options": [
       "verify direct visual examination\n직접 육안검사를 확인하기 위해",
@@ -97,7 +97,7 @@
       "demonstrate a visual examination procedure\n육안검사 절차서를 실증하기 위해"
     ],
     "answer": 1,
-    "groupNote": "* Question pertain to requirement in BPVC. Sec V(Latest Edition).\n(다음 문제는 ASME BPVC Sec.Ⅴ 최신판의 요구사항에 따라 답하시오.)",
+    "groupNote": "* Question pertain to requirement in BPVC. Sec.Ⅴ(Latest Edition).\n(다음 문제는 ASME BPVC Sec.Ⅴ 최신판의 요구사항에 따라 답하시오.)",
     "part": "c"
   },
   {
@@ -105,7 +105,7 @@
     "level": "Level III",
     "method": "VT",
     "category": "Method",
-    "topic": "ASME Section III",
+    "topic": "ASME Section Ⅲ",
     "question": "Which one of the Code Section has an acceptance standard for visual examination for weld surface integrity?\n용접부 표면 건전성에 대한 육안검사 합격기준은 어느 코드에 나와 있는가?",
     "options": [
       "NCA-4300",
@@ -114,7 +114,7 @@
       "NG-5300"
     ],
     "answer": 3,
-    "groupNote": "* Questions pertain to requirement in B & PV Code, Sec Ⅲ.(Latest Edition)\n(다음 문제는 ASME B & PV Code Sec.Ⅲ 최신판의 요구사항에 따라 답하시오.)",
+    "groupNote": "* Questions pertain to requirement in B & PV Code, Sec.Ⅲ.(Latest Edition)\n(다음 문제는 ASME B & PV Code Sec.Ⅲ 최신판의 요구사항에 따라 답하시오.)",
     "part": "c"
   },
   {
@@ -122,7 +122,7 @@
     "level": "Level III",
     "method": "VT",
     "category": "Method",
-    "topic": "ASME Section III",
+    "topic": "ASME Section Ⅲ",
     "question": "In judging acceptance of an undercut, which shall be taken into consideration?\n언더컷 합부 판정 시 고려해야 할 사항은?",
     "options": [
       "component thickness · undercut depth · undercut length\n부재 두께 · 언더컷 깊이 · 언더컷 길이",
@@ -139,7 +139,7 @@
     "level": "Level III",
     "method": "VT",
     "category": "Method",
-    "topic": "ASME Section III",
+    "topic": "ASME Section Ⅲ",
     "question": "The crack whose major surface dimension is ( ) or less is irrelevant for NF.\n주요 표면 치수가 얼마 이하인 크랙은 비관련 지시인가?",
     "options": [
       "1/32 inch\n1/32인치",
@@ -148,7 +148,7 @@
       "None of above\n위의 어느 것도 아님"
     ],
     "answer": 3,
-    "groupNote": "* Questions pertain to requirement in B & PV Code, Sec Ⅲ.(Latest Edition)\n(다음 문제는 ASME B & PV Code Sec.Ⅲ 최신판의 요구사항에 따라 답하시오.)",
+    "groupNote": "* Questions pertain to requirement in B & PV Code, Sec.Ⅲ.(Latest Edition)\n(다음 문제는 ASME B & PV Code Sec.Ⅲ 최신판의 요구사항에 따라 답하시오.)",
     "part": "a"
   },
   {
@@ -156,7 +156,7 @@
     "level": "Level III",
     "method": "VT",
     "category": "Method",
-    "topic": "ASME Section III",
+    "topic": "ASME Section Ⅲ",
     "question": "When visual examination is performed in accordance with NF-5200, slag whose major surface dimension is ( ) or less is irrelevant.\nNF-5200에 따라 육안검사를 시행할 경우 주요 표면 치수가 얼마 이하인 슬래그는 비관련인가?",
     "options": [
       "1/8 inch",
@@ -172,7 +172,7 @@
     "level": "Level III",
     "method": "VT",
     "category": "Method",
-    "topic": "ASME Section III",
+    "topic": "ASME Section Ⅲ",
     "question": "Which one of the following would not be rejectable for NG welds?\nNG 용접부에 불합격이 아닌 경우는?",
     "options": [
       "A crack of 1/16 inch long\n길이 1/16인치 균열",
@@ -181,7 +181,7 @@
       "Weld undercut 1/8 inch deep\n깊이 1/8인치 용접 언더컷"
     ],
     "answer": 1,
-    "groupNote": "* Questions pertain to requirement in B & PV Code, Sec Ⅲ.(Latest Edition)\n(다음 문제는 ASME B & PV Code Sec.Ⅲ 최신판의 요구사항에 따라 답하시오.)",
+    "groupNote": "* Questions pertain to requirement in B & PV Code, Sec.Ⅲ.(Latest Edition)\n(다음 문제는 ASME B & PV Code Sec.Ⅲ 최신판의 요구사항에 따라 답하시오.)",
     "part": "a"
   },
   {
@@ -323,13 +323,13 @@
     "level": "Level III",
     "method": "VT",
     "category": "Method",
-    "topic": "ASME Section XI",
+    "topic": "ASME Section Ⅺ",
     "question": "What regulations require that visual inspection VT-2 and VT-3 performers be qualified?\nVT-2 및 VT-3 수행자는 어떤 규정에 따라 자격을 갖추어야 하는가?",
     "options": [
       "SNT-TC-1A",
       "ANSI-N45.2.6",
-      "ASME Section XI",
-      "ASME Section V"
+      "ASME Section Ⅺ",
+      "ASME Section Ⅴ"
     ],
     "answer": 2,
     "part": "c"
@@ -471,7 +471,7 @@
     "level": "Level III",
     "method": "VT",
     "category": "Method",
-    "topic": "ASME Section VIII Div.2",
+    "topic": "ASME Section Ⅷ Div.2",
     "question": "For 2 inch thickness of welded joint, the maximum allowable offset in welded joint is:\n두께 2인치 용접부의 최대 허용 치우침은?",
     "options": [
       "1/16 inch",
@@ -487,7 +487,7 @@
     "level": "Level III",
     "method": "VT",
     "category": "Method",
-    "topic": "ASME Section VIII Div.2",
+    "topic": "ASME Section Ⅷ Div.2",
     "question": "For 1.5 inch thickness of welded circumferential joint in pipe, the maximum acceptable reinforcement is:\n두께 1.5인치 배관 원주 용접부의 최대 허용 덧살 두께는?",
     "options": [
       "1/8 inch",
@@ -583,7 +583,7 @@
     "level": "Level III",
     "method": "VT",
     "category": "Method",
-    "question": "Under ASME Sec.XI, a VT-2 visual examination is performed to detect :\nASME Sec.XI에서 VT-2 육안검사는 무엇을 찾으려고 하는가?",
+    "question": "Under ASME Sec.Ⅺ, a VT-2 visual examination is performed to detect :\nASME Sec.Ⅺ에서 VT-2 육안검사는 무엇을 찾으려고 하는가?",
     "options": [
       "evidence of leakage from pressure-retaining components\n압력경계 부품에서 새어 나온 흔적",
       "cracks in the weld surface\n용접부 표면의 균열",
@@ -939,7 +939,7 @@
     "options": [
       "API 1104 only\nAPI 1104 만",
       "AWS D1.1 only\nAWS D1.1 만",
-      "ASME Sec.VIII Div.2, ASME B31.1 and ASME Sec.I\nASME Sec.VIII Div.2, ASME B31.1, ASME Sec.I",
+      "ASME Sec.Ⅷ Div.2, ASME B31.1 and ASME Sec.Ⅰ\nASME Sec.Ⅷ Div.2, ASME B31.1, ASME Sec.Ⅰ",
       "ISO 5817 only\nISO 5817 만"
     ],
     "answer": 2,

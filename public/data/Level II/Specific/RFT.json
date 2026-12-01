@@ -133,7 +133,7 @@
   "method": "RFT",
   "category": "Specific",
   "source": "RFTS-II.hwp",
-  "question": "According to the ASME Sec. V, Art.17, what kinds of items should be included for the installed ferromagnetic heat exchanger tubing RFT written procedure?\nASME Sec. V, Art.17에 의거, 자성체 열교환기 튜브 원격장 시험의 절차서에 기록되어야 하는 항목의 종류는?",
+  "question": "According to the ASME Sec.Ⅴ, Art.17, what kinds of items should be included for the installed ferromagnetic heat exchanger tubing RFT written procedure?\nASME Sec.Ⅴ, Art.17에 의거, 자성체 열교환기 튜브 원격장 시험의 절차서에 기록되어야 하는 항목의 종류는?",
   "options": [
    "tube material, size and grade\n튜브 재질, 크기 및 등급",
    "probe type\n탐촉자 형태",
@@ -141,7 +141,7 @@
    "neither 1 nor 2\n위 1, 2 모두 아님"
   ],
   "answer": 2,
-  "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-RFT-P11(Rev.3) for Remote Field Test of heat exchanger tube in accordance with ASME Sec. V Code, 2023 Edition.\n(다음 문제는 ASME Sec. V 규격 2023 Edition에 따른 열교환기 튜브의 원격장 시험 절차서 HIE-NDT-RFT-P11(Rev.3)에 관한 것이다.)"
+  "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-RFT-P11(Rev.3) for Remote Field Test of heat exchanger tube in accordance with ASME Sec.Ⅴ Code, 2023 Edition.\n(다음 문제는 ASME Sec.Ⅴ 규격 2023 Edition에 따른 열교환기 튜브의 원격장 시험 절차서 HIE-NDT-RFT-P11(Rev.3)에 관한 것이다.)"
  },
  {
   "id": 10,
@@ -149,7 +149,7 @@
   "method": "RFT",
   "category": "Specific",
   "source": "RFTS-II.hwp",
-  "question": "In the ASME Sec. V, Art. 17, what is not a required capability in RFT equipment?\nASME Sec. V, Art.17에서, RFT 장비에 필요한 성능이 아닌 것은?",
+  "question": "In the ASME Sec.Ⅴ, Art.17, what is not a required capability in RFT equipment?\nASME Sec.Ⅴ, Art.17에서, RFT 장비에 필요한 성능이 아닌 것은?",
   "options": [
    "capable of operating in the absolute or differential mode\n절대 모드 또는 차동 모드에서 운용 능력",
    "a format suitable for evaluation and archival storage\n데이터 평가 및 저장에 적절한 형태로 기록하는 장치",
@@ -157,7 +157,7 @@
    "can be set to three or more multi-channel frequency\n3채널 이상의 다중 주파수 설정 가능"
   ],
   "answer": 3,
-  "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-RFT-P11(Rev.3) for Remote Field Test of heat exchanger tube in accordance with ASME Sec. V Code, 2023 Edition.\n(다음 문제는 ASME Sec. V 규격 2023 Edition에 따른 열교환기 튜브의 원격장 시험 절차서 HIE-NDT-RFT-P11(Rev.3)에 관한 것이다.)"
+  "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-RFT-P11(Rev.3) for Remote Field Test of heat exchanger tube in accordance with ASME Sec.Ⅴ Code, 2023 Edition.\n(다음 문제는 ASME Sec.Ⅴ 규격 2023 Edition에 따른 열교환기 튜브의 원격장 시험 절차서 HIE-NDT-RFT-P11(Rev.3)에 관한 것이다.)"
  },
  {
   "id": 11,
@@ -165,7 +165,7 @@
   "method": "RFT",
   "category": "Specific",
   "source": "RFTS-II.hwp",
-  "question": "In the ASME Sec. V, Art.17, what kind of discontinuities in pit reference tube?\nASME Sec. V, Art.17에서, 대비 시험편 튜브의 불연속 종류는?",
+  "question": "In the ASME Sec.Ⅴ, Art.17, what kind of discontinuities in pit reference tube?\nASME Sec.Ⅴ, Art.17에서, 대비 시험편 튜브의 불연속 종류는?",
   "options": [
    "100% through hole\n100% 관통 구멍",
    "50% flat bottom hole of tube wall from the OD\n외경으로부터 튜브 두께의 50%에 해당하는 평저공",
@@ -173,7 +173,7 @@
    "Both 1 & 2\n1과 2"
   ],
   "answer": 3,
-  "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-RFT-P11(Rev.3) for Remote Field Test of heat exchanger tube in accordance with ASME Sec. V Code, 2023 Edition.\n(다음 문제는 ASME Sec. V 규격 2023 Edition에 따른 열교환기 튜브의 원격장 시험 절차서 HIE-NDT-RFT-P11(Rev.3)에 관한 것이다.)",
+  "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-RFT-P11(Rev.3) for Remote Field Test of heat exchanger tube in accordance with ASME Sec.Ⅴ Code, 2023 Edition.\n(다음 문제는 ASME Sec.Ⅴ 규격 2023 Edition에 따른 열교환기 튜브의 원격장 시험 절차서 HIE-NDT-RFT-P11(Rev.3)에 관한 것이다.)",
   "note": "보기를 넷으로 맞추면서 「all of the above」을 덜어냈다. 정답 ④ 「Both 1 & 2」가 가리키는 ①·②가 그대로 남아 참조가 살아 있다. ⑤만 덜어냈다."
  },
  {
@@ -182,7 +182,7 @@
   "method": "RFT",
   "category": "Specific",
   "source": "RFTS-II.hwp",
-  "question": "In the ASME Sec. V, Art. 17, how much set the phase angle for through hole of reference tube on system setting and calibration?\n시스템 설정 및 교정 시 대비 시험편의 관통홀에 대한 위상각은 얼마로 설정하는가?",
+  "question": "In the ASME Sec.Ⅴ, Art.17, how much set the phase angle for through hole of reference tube on system setting and calibration?\n시스템 설정 및 교정 시 대비 시험편의 관통홀에 대한 위상각은 얼마로 설정하는가?",
   "options": [
    "40°",
    "90°",
@@ -190,7 +190,7 @@
    "0°"
   ],
   "answer": 1,
-  "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-RFT-P11(Rev.3) for Remote Field Test of heat exchanger tube in accordance with ASME Sec. V Code, 2023 Edition.\n(다음 문제는 ASME Sec. V 규격 2023 Edition에 따른 열교환기 튜브의 원격장 시험 절차서 HIE-NDT-RFT-P11(Rev.3)에 관한 것이다.)"
+  "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-RFT-P11(Rev.3) for Remote Field Test of heat exchanger tube in accordance with ASME Sec.Ⅴ Code, 2023 Edition.\n(다음 문제는 ASME Sec.Ⅴ 규격 2023 Edition에 따른 열교환기 튜브의 원격장 시험 절차서 HIE-NDT-RFT-P11(Rev.3)에 관한 것이다.)"
  },
  {
   "id": 13,
@@ -206,7 +206,7 @@
    "minimum 80%"
   ],
   "answer": 2,
-  "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-RFT-P11(Rev.3) for Remote Field Test of heat exchanger tube in accordance with ASME Sec. V Code, 2023 Edition.\n(다음 문제는 ASME Sec. V 규격 2023 Edition에 따른 열교환기 튜브의 원격장 시험 절차서 HIE-NDT-RFT-P11(Rev.3)에 관한 것이다.)",
+  "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-RFT-P11(Rev.3) for Remote Field Test of heat exchanger tube in accordance with ASME Sec.Ⅴ Code, 2023 Edition.\n(다음 문제는 ASME Sec.Ⅴ 규격 2023 Edition에 따른 열교환기 튜브의 원격장 시험 절차서 HIE-NDT-RFT-P11(Rev.3)에 관한 것이다.)",
   "note": "원본 시험지가 절차서 번호를 HIE-NDT-ET-P11(와전류탐상 절차서)로 잘못 적어 두었다. 이 문항은 원격장탐상 전문시험이고 정답도 HIE-NDT-RFT-P11(원격장탐상 절차서)의 값이라 번호를 바로잡았다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
  },
  {
@@ -220,10 +220,10 @@
    "HIE-QP-E01",
    "HIE-NDT-ET-P11",
    "SNT-TC-1A",
-   "ASME Sec. V, Art.17"
+   "ASME Sec.Ⅴ, Art.17"
   ],
   "answer": 0,
-  "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-RFT-P11(Rev.3) for Remote Field Test of heat exchanger tube in accordance with ASME Sec. V Code, 2023 Edition.\n(다음 문제는 ASME Sec. V 규격 2023 Edition에 따른 열교환기 튜브의 원격장 시험 절차서 HIE-NDT-RFT-P11(Rev.3)에 관한 것이다.)",
+  "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-RFT-P11(Rev.3) for Remote Field Test of heat exchanger tube in accordance with ASME Sec.Ⅴ Code, 2023 Edition.\n(다음 문제는 ASME Sec.Ⅴ 규격 2023 Edition에 따른 열교환기 튜브의 원격장 시험 절차서 HIE-NDT-RFT-P11(Rev.3)에 관한 것이다.)",
   "question_original": "Describe NDE personnel requirements in accordance with the procedure HIE-NDT-ET-P11.",
   "note": "원본 시험지가 절차서 번호를 HIE-NDT-ET-P11(와전류탐상 절차서)로 잘못 적어 두었다. 이 문항은 원격장탐상 전문시험이고 정답도 HIE-NDT-RFT-P11(원격장탐상 절차서)의 값이라 번호를 바로잡았다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
  },
@@ -241,7 +241,7 @@
    "300 ～ 1000 mm/sec"
   ],
   "answer": 1,
-  "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-RFT-P11(Rev.3) for Remote Field Test of heat exchanger tube in accordance with ASME Sec. V Code, 2023 Edition.\n(다음 문제는 ASME Sec. V 규격 2023 Edition에 따른 열교환기 튜브의 원격장 시험 절차서 HIE-NDT-RFT-P11(Rev.3)에 관한 것이다.)",
+  "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-RFT-P11(Rev.3) for Remote Field Test of heat exchanger tube in accordance with ASME Sec.Ⅴ Code, 2023 Edition.\n(다음 문제는 ASME Sec.Ⅴ 규격 2023 Edition에 따른 열교환기 튜브의 원격장 시험 절차서 HIE-NDT-RFT-P11(Rev.3)에 관한 것이다.)",
   "note": "원본 시험지가 절차서 번호를 HIE-NDT-ET-P11(와전류탐상 절차서)로 잘못 적어 두었다. 이 문항은 원격장탐상 전문시험이고 정답도 HIE-NDT-RFT-P11(원격장탐상 절차서)의 값이라 번호를 바로잡았다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
  },
  {
@@ -250,7 +250,7 @@
   "method": "RFT",
   "category": "Specific",
   "source": "RFTS-II.hwp",
-  "question": "In the ASME Sec. V, Art. 17, how much set the phase angle for support plate of reference tube on system setting and calibration?\n시스템 설정 및 교정 시 튜브 지지판에 대한 위상각은 얼마로 설정하는가?",
+  "question": "In the ASME Sec.Ⅴ, Art.17, how much set the phase angle for support plate of reference tube on system setting and calibration?\n시스템 설정 및 교정 시 튜브 지지판에 대한 위상각은 얼마로 설정하는가?",
   "options": [
    "40°",
    "90°",
@@ -258,7 +258,7 @@
    "0°"
   ],
   "answer": 3,
-  "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-RFT-P11(Rev.3) for Remote Field Test of heat exchanger tube in accordance with ASME Sec. V Code, 2023 Edition.\n(다음 문제는 ASME Sec. V 규격 2023 Edition에 따른 열교환기 튜브의 원격장 시험 절차서 HIE-NDT-RFT-P11(Rev.3)에 관한 것이다.)"
+  "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-RFT-P11(Rev.3) for Remote Field Test of heat exchanger tube in accordance with ASME Sec.Ⅴ Code, 2023 Edition.\n(다음 문제는 ASME Sec.Ⅴ 규격 2023 Edition에 따른 열교환기 튜브의 원격장 시험 절차서 HIE-NDT-RFT-P11(Rev.3)에 관한 것이다.)"
  },
  {
   "id": 17,
@@ -266,7 +266,7 @@
   "method": "RFT",
   "category": "Specific",
   "source": "RFTS-II.hwp",
-  "question": "In the ASME Sec. V, Art.17, what is not necessarily required to be included in the test report?\n검사 보고서에 반드시 포함되어야 할 사항이 아닌 것은?",
+  "question": "In the ASME Sec.Ⅴ, Art.17, what is not necessarily required to be included in the test report?\n검사 보고서에 반드시 포함되어야 할 사항이 아닌 것은?",
   "options": [
    "owner, location, type, serial number, and identification of component examined\n검사 대상 기기의 소유자, 위치, 형태, 일련번호 및 식별정보",
    "size, wall thickness, material type, and configuration of installed tubes\n튜브의 크기, 두께, 재료형태 및 구성",
@@ -274,7 +274,7 @@
    "certificate level and certificate issue date of inspector\n검사자의 자격 및 자격 취득일"
   ],
   "answer": 3,
-  "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-RFT-P11(Rev.3) for Remote Field Test of heat exchanger tube in accordance with ASME Sec. V Code, 2023 Edition.\n(다음 문제는 ASME Sec. V 규격 2023 Edition에 따른 열교환기 튜브의 원격장 시험 절차서 HIE-NDT-RFT-P11(Rev.3)에 관한 것이다.)"
+  "groupNote": "※ The following questions refer to HIE procedure, HIE-NDT-RFT-P11(Rev.3) for Remote Field Test of heat exchanger tube in accordance with ASME Sec.Ⅴ Code, 2023 Edition.\n(다음 문제는 ASME Sec.Ⅴ 규격 2023 Edition에 따른 열교환기 튜브의 원격장 시험 절차서 HIE-NDT-RFT-P11(Rev.3)에 관한 것이다.)"
  },
  {
   "id": 18,
@@ -282,7 +282,7 @@
   "method": "RFT",
   "category": "Specific",
   "source": "RFTS-II.hwp",
-  "question": "Separate each signal in the following voltage plane display (ASME Sec. V, Art.17, Fig. T-1763.1(b))\n다음 전압 평면 표시에서 각 신호를 구분하시오.",
+  "question": "Separate each signal in the following voltage plane display (ASME Sec.Ⅴ, Art.17, Fig. T-1763.1(b))\n다음 전압 평면 표시에서 각 신호를 구분하시오.",
   "options": [
    "① 20% groove  ② through hole  ③ TSP\n① 20% 홈 ② 관통 구멍 ③ 관지지판(TSP)",
    "① through hole  ② TSP  ③ 20% groove\n① 관통 구멍 ② 관지지판(TSP) ③ 20% 홈",

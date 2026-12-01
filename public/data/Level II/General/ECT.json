@@ -631,7 +631,7 @@
     "level": "Level II",
     "method": "ECT",
     "category": "General",
-    "question": "A reference standard for eddy current tube examination should be made from : (Ref. : ASME Sec.V Art.8)\n튜브 와전류탐상에 쓰는 대비 시험편은 무엇으로 만들어야 하는가? (ASME Sec.V Art.8 기준)",
+    "question": "A reference standard for eddy current tube examination should be made from : (Ref. : ASME Sec.Ⅴ Art.8)\n튜브 와전류탐상에 쓰는 대비 시험편은 무엇으로 만들어야 하는가? (ASME Sec.Ⅴ Art.8 기준)",
     "options": [
       "tubing of the same material specification and nominal size as the tubes to be examined\n검사할 튜브와 같은 재료 사양·공칭 크기의 튜브",
       "carbon steel in all cases\n언제나 탄소강",
@@ -841,7 +841,7 @@
     "level": "Level II",
     "method": "ECT",
     "category": "General",
-    "question": "Before and after each examination run, the eddy current system calibration shall be : (Ref. : ASME Sec.V Art.8)\n와전류탐상은 검사를 한 차례 마칠 때마다 교정을 어떻게 해야 하는가? (ASME Sec.V Art.8 기준)",
+    "question": "Before and after each examination run, the eddy current system calibration shall be : (Ref. : ASME Sec.Ⅴ Art.8)\n와전류탐상은 검사를 한 차례 마칠 때마다 교정을 어떻게 해야 하는가? (ASME Sec.Ⅴ Art.8 기준)",
     "options": [
       "recorded but not verified\n기록만 하고 확인하지는 않는다",
       "reset to the factory default\n장비 기본값으로 되돌린다",

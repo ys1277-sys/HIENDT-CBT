@@ -605,7 +605,7 @@
     "level": "Level II",
     "method": "RT",
     "category": "General",
-    "question": "Where shall the image quality indicator (IQI) normally be placed? (Ref. : ASME Sec.V Art.2)\n투과도계(IQI)는 원칙적으로 어디에 두는가? (ASME Sec.V Art.2 기준)",
+    "question": "Where shall the image quality indicator (IQI) normally be placed? (Ref. : ASME Sec.Ⅴ Art.2)\n투과도계(IQI)는 원칙적으로 어디에 두는가? (ASME Sec.Ⅴ Art.2 기준)",
     "options": [
       "on the source side of the object\n시험체의 선원 쪽",
       "on the film side of the object\n시험체의 필름 쪽",
@@ -620,7 +620,7 @@
     "level": "Level II",
     "method": "RT",
     "category": "General",
-    "question": "For a single-film viewing radiograph made with an X-ray source, the film density in the area of interest shall be : (Ref. : ASME Sec.V Art.2)\nX선으로 찍어 필름 한 장으로 볼 때, 관심 부위의 사진 농도는 얼마여야 하는가? (ASME Sec.V Art.2 기준)",
+    "question": "For a single-film viewing radiograph made with an X-ray source, the film density in the area of interest shall be : (Ref. : ASME Sec.Ⅴ Art.2)\nX선으로 찍어 필름 한 장으로 볼 때, 관심 부위의 사진 농도는 얼마여야 하는가? (ASME Sec.Ⅴ Art.2 기준)",
     "options": [
       "1.3 to 4.0\n1.3~4.0",
       "1.8 to 4.0\n1.8~4.0",
@@ -635,7 +635,7 @@
     "level": "Level II",
     "method": "RT",
     "category": "General",
-    "question": "The geometric unsharpness (Ug) of a radiograph is calculated as : (Ref. : ASME Sec.V Art.2)\n방사선투과사진의 기하학적 불선명도(Ug)를 구하는 식은? (ASME Sec.V Art.2 기준)",
+    "question": "The geometric unsharpness (Ug) of a radiograph is calculated as : (Ref. : ASME Sec.Ⅴ Art.2)\n방사선투과사진의 기하학적 불선명도(Ug)를 구하는 식은? (ASME Sec.Ⅴ Art.2 기준)",
     "options": [
       "Ug = F × d / t",
       "Ug = t × d / F",
@@ -665,7 +665,7 @@
     "level": "Level II",
     "method": "RT",
     "category": "General",
-    "question": "A light image of the letter B on a darker background of the radiograph indicates : (Ref. : ASME Sec.V Art.2)\n방사선투과사진의 어두운 바탕에 밝은 B 글자가 나타나면 무엇을 뜻하는가? (ASME Sec.V Art.2 기준)",
+    "question": "A light image of the letter B on a darker background of the radiograph indicates : (Ref. : ASME Sec.Ⅴ Art.2)\n방사선투과사진의 어두운 바탕에 밝은 B 글자가 나타나면 무엇을 뜻하는가? (ASME Sec.Ⅴ Art.2 기준)",
     "options": [
       "protection from back-scattered radiation is insufficient\n후방산란을 막는 것이 모자란다",
       "the developer temperature was too high\n현상액 온도가 너무 높았다",
@@ -710,7 +710,7 @@
     "level": "Level II",
     "method": "RT",
     "category": "General",
-    "question": "The double wall double image (elliptical) technique is normally used on pipe with an outside diameter of : (Ref. : ASME Sec.V Art.2)\n이중벽 이중상(타원) 촬영법은 보통 바깥지름이 얼마 이하인 배관에 쓰는가? (ASME Sec.V Art.2 기준)",
+    "question": "The double wall double image (elliptical) technique is normally used on pipe with an outside diameter of : (Ref. : ASME Sec.Ⅴ Art.2)\n이중벽 이중상(타원) 촬영법은 보통 바깥지름이 얼마 이하인 배관에 쓰는가? (ASME Sec.Ⅴ Art.2 기준)",
     "options": [
       "any diameter\n지름과 상관없이 어디에나",
       "12 in. (300 mm) or less\n12인치(300 mm) 이하",
@@ -725,7 +725,7 @@
     "level": "Level II",
     "method": "RT",
     "category": "General",
-    "question": "For complete coverage of a circumferential weld using the double wall double image technique, the minimum number of exposures is : (Ref. : ASME Sec.V Art.2)\n이중벽 이중상 촬영법으로 원주 용접부를 빠짐없이 찍으려면 최소 몇 회 촬영해야 하는가? (ASME Sec.V Art.2 기준)",
+    "question": "For complete coverage of a circumferential weld using the double wall double image technique, the minimum number of exposures is : (Ref. : ASME Sec.Ⅴ Art.2)\n이중벽 이중상 촬영법으로 원주 용접부를 빠짐없이 찍으려면 최소 몇 회 촬영해야 하는가? (ASME Sec.Ⅴ Art.2 기준)",
     "options": [
       "two exposures 90° apart\n90° 간격으로 2회",
       "one exposure\n1회",
@@ -740,7 +740,7 @@
     "level": "Level II",
     "method": "RT",
     "category": "General",
-    "question": "A densitometer used to measure radiographic film density shall be calibrated at least : (Ref. : ASME Sec.V Art.2)\n사진 농도를 재는 농도계는 최소 얼마마다 교정해야 하는가? (ASME Sec.V Art.2 기준)",
+    "question": "A densitometer used to measure radiographic film density shall be calibrated at least : (Ref. : ASME Sec.Ⅴ Art.2)\n사진 농도를 재는 농도계는 최소 얼마마다 교정해야 하는가? (ASME Sec.Ⅴ Art.2 기준)",
     "options": [
       "every 30 days\n30일마다",
       "every 90 days\n90일마다",
@@ -815,7 +815,7 @@
     "level": "Level II",
     "method": "RT",
     "category": "General",
-    "question": "The IQI to be used is selected on the basis of : (Ref. : ASME Sec.V Art.2)\n쓸 투과도계는 무엇을 기준으로 고르는가? (ASME Sec.V Art.2 기준)",
+    "question": "The IQI to be used is selected on the basis of : (Ref. : ASME Sec.Ⅴ Art.2)\n쓸 투과도계는 무엇을 기준으로 고르는가? (ASME Sec.Ⅴ Art.2 기준)",
     "options": [
       "the film class\n필름 등급",
       "the source-to-film distance\n선원-필름 거리",
@@ -830,7 +830,7 @@
     "level": "Level II",
     "method": "RT",
     "category": "General",
-    "question": "When two or more films are viewed superimposed (composite viewing), the density of each film shall be at least : (Ref. : ASME Sec.V Art.2)\n필름 두 장 이상을 겹쳐 볼 때 각 장의 농도는 최소 얼마여야 하는가? (ASME Sec.V Art.2 기준)",
+    "question": "When two or more films are viewed superimposed (composite viewing), the density of each film shall be at least : (Ref. : ASME Sec.Ⅴ Art.2)\n필름 두 장 이상을 겹쳐 볼 때 각 장의 농도는 최소 얼마여야 하는가? (ASME Sec.Ⅴ Art.2 기준)",
     "options": [
       "2.0",
       "0.5",
@@ -845,7 +845,7 @@
     "level": "Level II",
     "method": "RT",
     "category": "General",
-    "question": "A wire IQI is considered acceptable when : (Ref. : ASME Sec.V Art.2)\n선형 투과도계는 어떻게 되어야 합격인가? (ASME Sec.V Art.2 기준)",
+    "question": "A wire IQI is considered acceptable when : (Ref. : ASME Sec.Ⅴ Art.2)\n선형 투과도계는 어떻게 되어야 합격인가? (ASME Sec.Ⅴ Art.2 기준)",
     "options": [
       "the essential wire is visible over the required length\n필수 선이 요구되는 길이만큼 보이면",
       "the entire IQI outline is visible\n투과도계 테두리가 다 보이면",
@@ -860,7 +860,7 @@
     "level": "Level II",
     "method": "RT",
     "category": "General",
-    "question": "The primary purpose of a lead letter F on a radiograph is to indicate that : (Ref. : ASME Sec.V Art.2)\n방사선투과사진에 납 F 글자를 찍는 까닭은? (ASME Sec.V Art.2 기준)",
+    "question": "The primary purpose of a lead letter F on a radiograph is to indicate that : (Ref. : ASME Sec.Ⅴ Art.2)\n방사선투과사진에 납 F 글자를 찍는 까닭은? (ASME Sec.Ⅴ Art.2 기준)",
     "options": [
       "the film was fogged\n필름이 흐려졌다는 것",
       "the IQI was placed on the film side\n투과도계를 필름 쪽에 두었다는 것",

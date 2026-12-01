@@ -78,7 +78,7 @@
    "ASTM E165",
    "ASTM E709",
    "ASTM A609",
-   "ASME Section V Article 4"
+   "ASME Section Ⅴ Article 4"
   ],
   "answer": 2,
   "part": "c"
@@ -124,8 +124,8 @@
   "level": "Level III",
   "method": "UT",
   "category": "Method",
-  "topic": "ASME Section III NB-5000",
-  "question": "A 0.5in. thick weld with 2mm outside reinforcement is examined by ultrasonic method according to ASME Sec.III NB-5000. Which of the following is wrong?\n두께 0.5인치, 바깥쪽 덧살 2mm인 용접부를 ASME Sec.III NB-5000에 따라 UT 검사할 때 틀린 것은?",
+  "topic": "ASME Section Ⅲ NB-5000",
+  "question": "A 0.5in. thick weld with 2mm outside reinforcement is examined by ultrasonic method according to ASME Sec.Ⅲ NB-5000. Which of the following is wrong?\n두께 0.5인치, 바깥쪽 덧살 2mm인 용접부를 ASME Sec.Ⅲ NB-5000에 따라 UT 검사할 때 틀린 것은?",
   "options": [
    "All imperfections producing response greater than 50% of reference level shall be investigated.\n기준레벨의 50%를 넘는 응답을 내는 모든 결함을 조사해야 한다",
    "The indication exceeding reference level amplitude and length of 3/8in. is unacceptable.\n기준레벨 진폭을 넘고 길이가 3/8인치를 넘는 지시는 불합격이다",
@@ -140,7 +140,7 @@
   "level": "Level III",
   "method": "UT",
   "category": "Method",
-  "topic": "ASME Section III NF-5200",
+  "topic": "ASME Section Ⅲ NF-5200",
   "question": "When performing ultrasonic examination beneath the weld that imposes loads in the through thickness direction of primary members 1in. and greater in thickness, which requirement is wrong?\n두께 1인치 이상의 1차 부재 용접부 아래 모재 UT 검사 요구사항 중 잘못된 것은?",
   "options": [
    "Shall be examined over 100% of the reference area.\n기준 면적의 100%를 검사해야 한다",
@@ -184,7 +184,7 @@
   ],
   "answer": 1,
   "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-UT-P11 (Rev.3) for ultrasonic examination of pressure vessels fabricated in accordance with ASME Code Section Ⅷ, 2023 Edition.\n다음 문제는 ASME 규격 Sec.Ⅷ(2023 Edition)에 따른 압력용기 제작의 초음파탐상검사 절차서(HIE-NDT-UT-P11, Rev.3)에 관한 것이다.",
-  "note": "절차서로 확정했다. HIE-NDT-UT-P11 「(a) Distance Amplitude Technique - All indications greater than 20% of the reference level shall be investigated」. 원본 답지 b(20%)와 같다. 은행에 있던 40%는 바로 다음 줄 「(b) Non Distance Amplitude Technique - All indications longer than 40% of the rejectable flaw size」를 잘못 읽은 것이다. 40%는 대비수준이 아니라 불합격 결함 크기에 대한 값이다. 2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-UT-P11 Rev.3 에서 Rev.2 로 맞췄다. CBT 에 실린 HIE-NDT-UT-P11 가 Rev.2 인데 지문만 Rev.3 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1",
+  "note": "절차서로 확정했다. HIE-NDT-UT-P11 「(a) Distance Amplitude Technique - All indications greater than 20% of the reference level shall be investigated」. 원본 답지 b(20%)와 같다. 은행에 있던 40%는 바로 다음 줄 「(b) Non Distance Amplitude Technique - All indications longer than 40% of the rejectable flaw size」를 잘못 읽은 것이다. 40%는 대비수준이 아니라 불합격 결함 크기에 대한 값이다. 2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-UT-P11 Rev.3 에서 Rev.2 로 맞췄다. CBT 에 실린 HIE-NDT-UT-P11 가 Rev.2 인데 지문만 Rev.3 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1\n2026-12-01 : 그 뒤 2026-11-30 에 절차서를 새 판으로 갈았다. 지금 CBT 에 실린 HIE-NDT-UT-P11 는 Rev.3 이고, 묶음 지문도 Rev.3 으로 맞춰져 있다. 위의 Rev 번호는 그때의 기록이다.",
   "part": "b"
  },
  {
@@ -203,7 +203,7 @@
   "answer": 2,
   "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-UT-P11 (Rev.3) for ultrasonic examination of pressure vessels fabricated in accordance with ASME Code Section Ⅷ, 2023 Edition.\n다음 문제는 ASME 규격 Sec.Ⅷ(2023 Edition)에 따른 압력용기 제작의 초음파탐상검사 절차서(HIE-NDT-UT-P11, Rev.3)에 관한 것이다.",
   "part": "a",
-  "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-UT-P11 Rev.3 에서 Rev.2 로 맞췄다. CBT 에 실린 HIE-NDT-UT-P11 가 Rev.2 인데 지문만 Rev.3 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1"
+  "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-UT-P11 Rev.3 에서 Rev.2 로 맞췄다. CBT 에 실린 HIE-NDT-UT-P11 가 Rev.2 인데 지문만 Rev.3 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1\n2026-12-01 : 그 뒤 2026-11-30 에 절차서를 새 판으로 갈았다. 지금 CBT 에 실린 HIE-NDT-UT-P11 는 Rev.3 이고, 묶음 지문도 Rev.3 으로 맞춰져 있다. 위의 Rev 번호는 그때의 기록이다."
  },
  {
   "id": 13,
@@ -221,14 +221,14 @@
   "answer": 0,
   "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-UT-P11 (Rev.3) for ultrasonic examination of pressure vessels fabricated in accordance with ASME Code Section Ⅷ, 2023 Edition.\n다음 문제는 ASME 규격 Sec.Ⅷ(2023 Edition)에 따른 압력용기 제작의 초음파탐상검사 절차서(HIE-NDT-UT-P11, Rev.3)에 관한 것이다.",
   "part": "b",
-  "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-UT-P11 Rev.3 에서 Rev.2 로 맞췄다. CBT 에 실린 HIE-NDT-UT-P11 가 Rev.2 인데 지문만 Rev.3 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1"
+  "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-UT-P11 Rev.3 에서 Rev.2 로 맞췄다. CBT 에 실린 HIE-NDT-UT-P11 가 Rev.2 인데 지문만 Rev.3 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1\n2026-12-01 : 그 뒤 2026-11-30 에 절차서를 새 판으로 갈았다. 지금 CBT 에 실린 HIE-NDT-UT-P11 는 Rev.3 이고, 묶음 지문도 Rev.3 으로 맞춰져 있다. 위의 Rev 번호는 그때의 기록이다."
  },
  {
   "id": 14,
   "level": "Level III",
   "method": "UT",
   "category": "Method",
-  "topic": "ASME Section V SA-388",
+  "topic": "ASME Section Ⅴ SA-388",
   "question": "Perform the angle beam examination from the circumference of rings and hollow forgings that have an axial length greater than ____ inch and an outside to inside diameter ratio of less than 2.0 to 1.\n축 방향 길이가 ____인치를 초과하고 OD/ID 비율이 2.0:1 미만인 링 및 중공 단조품은 원주 방향에서 각도빔 검사를 수행한다.",
   "options": [
    "2 inch",
@@ -244,7 +244,7 @@
   "level": "Level III",
   "method": "UT",
   "category": "Method",
-  "topic": "ASME Section V SA-388",
+  "topic": "ASME Section Ⅴ SA-388",
   "question": "What kind of method shall not be used in straight beam examination?\n수직빔 검사에 사용하지 않는 방법은?",
   "options": [
    "Back Reflection technique\n저면반사법",
@@ -260,7 +260,7 @@
   "level": "Level III",
   "method": "UT",
   "category": "Method",
-  "topic": "ASME Section V SA-388",
+  "topic": "ASME Section Ⅴ SA-388",
   "question": "____ indications are defined as indications whose leading edge moves a distance equivalent to 1 inch or more of metal depth with movement of the search unit.\n탐촉자 이동 시 금속 깊이 1인치 이상 이동하는 지시는 무엇인가?",
   "options": [
    "Planar\n평면형",
@@ -276,7 +276,7 @@
   "level": "Level III",
   "method": "UT",
   "category": "Method",
-  "topic": "ASME Section V SA-388",
+  "topic": "ASME Section Ⅴ SA-388",
   "question": "Cut the notch to ____ % of the nominal thickness or 1/4 inch, whichever is smaller.\n노치 깊이는 공칭 두께의 몇 % 또는 1/4인치 중 작은 값으로 하는가?",
   "options": [
    "1%",
@@ -292,7 +292,7 @@
   "level": "Level III",
   "method": "UT",
   "category": "Method",
-  "topic": "ASME Section I",
+  "topic": "ASME Section Ⅰ",
   "question": "What is the maximum allowed length of indication in a 3in. thick weld? This indication is not interpreted to be a crack, lack of fusion and incomplete penetration.\n두께 3인치 맞대기 용접부에서 균열, 융합불량, 용입부족이 아닌 지시의 최대 허용 길이는?",
   "options": [
    "1/4 in.",
@@ -308,7 +308,7 @@
   "level": "Level III",
   "method": "UT",
   "category": "Method",
-  "topic": "ASME Section V SA-609",
+  "topic": "ASME Section Ⅴ SA-609",
   "question": "Reference blocks containing flat bottomed holes shall be used to establish test sensitivity. What diameter shall be used?\n평저공을 포함한 대비블록이 시험 감도 설정에 사용된다. 직경은 얼마인가?",
   "options": [
    "4/32",
@@ -324,7 +324,7 @@
   "level": "Level III",
   "method": "UT",
   "category": "Method",
-  "topic": "ASME Section V SA-609",
+  "topic": "ASME Section Ⅴ SA-609",
   "question": "The casting test surface will normally be rougher than that of the test blocks. What kind of method shall be used to compensate the amplitude?\n주조품 시험면이 시험 블록보다 거칠 경우 진폭 보상을 위해 사용하는 방법은?",
   "options": [
    "Transfer",
@@ -340,7 +340,7 @@
   "level": "Level III",
   "method": "UT",
   "category": "Method",
-  "topic": "ASME Section V SA-609",
+  "topic": "ASME Section Ⅴ SA-609",
   "question": "Which of the following is correct?\n다음 중 올바른 것은?",
   "options": [
    "Instrument shall be capable of generating frequencies of at least 1 MHz to 3 MHz\n장비는 최소 1~3MHz 주파수를 낼 수 있어야 한다",
@@ -485,8 +485,8 @@
   "level": "Level III",
   "method": "UT",
   "category": "Method",
-  "topic": "ASME Section VIII Div.2",
-  "question": "According to ASME Sec.VIII Div.2 para 7.5.5, what type of indication is shown?\nASME Sec.VIII Div.2 7.5.5항에 따른 지시 분류는?",
+  "topic": "ASME Section Ⅷ Div.2",
+  "question": "According to ASME Sec.Ⅷ Div.2 para 7.5.5, what type of indication is shown?\nASME Sec.Ⅷ Div.2 7.5.5항에 따른 지시 분류는?",
   "options": [
    "Surface indication\n표면 지시",
    "Subsurface indication categorized as surface flaw\n표면 결함으로 분류되는 표면하 지시",
@@ -535,8 +535,8 @@
   "level": "Level III",
   "method": "UT",
   "category": "Method",
-  "topic": "ASME Section V Article 4 PAUT",
-  "question": "What is the recommended minimum digitization rate for PAUT in Mandatory Appendix V of ASME Sec.V Art.4?\nASME Sec.V Art.4 Mandatory Appendix V에서 PAUT의 권장 최소 디지털화 속도는?",
+  "topic": "ASME Section Ⅴ Article 4 PAUT",
+  "question": "What is the recommended minimum digitization rate for PAUT in Mandatory Appendix Ⅴ of ASME Sec.Ⅴ Art.4?\nASME Sec.Ⅴ Art.4 Mandatory Appendix Ⅴ에서 PAUT의 권장 최소 디지털화 속도는?",
   "options": [
    "3 times the examination frequency\n검사 주파수의 3배",
    "4 times the examination frequency\n검사 주파수의 4배",
@@ -568,7 +568,7 @@
   "level": "Level III",
   "method": "UT",
   "category": "Method",
-  "topic": "ASME Section VIII Div.2",
+  "topic": "ASME Section Ⅷ Div.2",
   "question": "The indication length is 20mm and indication height is 10mm for inspection body thickness of 60mm. Choose the correct answer for 60% indicated sensitivity.\n검사체 두께 60mm, 지시 길이 20mm, 지시 높이 10mm일 때 60% 지시 감도 기준의 올바른 판정은?",
   "options": [
    "Accept\n합격",
@@ -1402,7 +1402,7 @@
   "method": "UT",
   "category": "Method",
   "source": "UTM-III.HWP",
-  "question": "ASME Section Ⅷ, Division I, requires that discontinuity indications in welds that exceed __________ be recorded.\nASME Section Ⅷ, Division I에서는 용접부의 불연속 지시가 무엇을 초과하면 기록하도록 요구하는가?",
+  "question": "ASME Section Ⅷ, Division 1, requires that discontinuity indications in welds that exceed __________ be recorded.\nASME Section Ⅷ, Division 1에서는 용접부의 불연속 지시가 무엇을 초과하면 기록하도록 요구하는가?",
   "options": [
    "20 percent of the reference level\n기준레벨의 20%",
    "50 percent of the reference level\n기준레벨의 50%",
@@ -1424,7 +1424,7 @@
    "ASME Section Ⅲ",
    "ASME Section Ⅴ",
    "ASME Section Ⅷ",
-   "ASME Section XI"
+   "ASME Section Ⅺ"
   ],
   "answer": 1,
   "part": "c"
@@ -1486,7 +1486,7 @@
   "method": "UT",
   "category": "Method",
   "source": "UTM-III.HWP",
-  "question": "An indication, whose response is 20 percent of the reference level, with a length of 1/2 inch was found in a one inch butt weld. In accordance with ASME SectionⅢ, Div. 1 Subsection NE, this indication is unacceptable. True : ___________________ False : ___________________\n1인치 맞대기 용접부에서 기준레벨의 20% 응답에 길이 1/2인치인 지시가 발견되었다. ASME Section Ⅲ, Div.1 Subsection NE에 따르면 이 지시는 불합격이다.",
+  "question": "An indication, whose response is 20 percent of the reference level, with a length of 1/2 inch was found in a one inch butt weld. In accordance with ASME Section Ⅲ, Div.1 Subsection NE, this indication is unacceptable. True : ___________________ False : ___________________\n1인치 맞대기 용접부에서 기준레벨의 20% 응답에 길이 1/2인치인 지시가 발견되었다. ASME Section Ⅲ, Div.1 Subsection NE에 따르면 이 지시는 불합격이다.",
   "options": [
    "True\n맞다",
    "False\n틀리다",
@@ -1552,7 +1552,7 @@
   "method": "UT",
   "category": "Method",
   "source": "UTM-III.HWP",
-  "question": "In accordance with ASME SectionⅠ, Ultrasonic examination is not required for electroslag welds in ferritic materials. True : ___________________ False : ___________________\nASME Section Ⅰ에 따르면 페라이트계 재료의 일렉트로슬래그 용접부에는 초음파 검사가 요구되지 않는다.",
+  "question": "In accordance with ASME Section Ⅰ, Ultrasonic examination is not required for electroslag welds in ferritic materials. True : ___________________ False : ___________________\nASME Section Ⅰ에 따르면 페라이트계 재료의 일렉트로슬래그 용접부에는 초음파 검사가 요구되지 않는다.",
   "options": [
    "True\n맞다",
    "False\n틀리다",
@@ -1624,7 +1624,7 @@
   "options": [
    "IIW block\nIIW 시험편",
    "basic calibration block\n기본 교정 시험편",
-   "SA - 609",
+   "SA-609\nSA-609",
    "none of the above\n위의 어느 것도 아님"
   ],
   "answer": 3,

@@ -277,7 +277,7 @@
     "method": "VT",
     "category": "Specific",
     "source": "VTS-II(2020)(A)",
-    "question": "Which of the following is wrong requirement of ASME Sec.III.NF-5210 class 1 support welds?\n다음 ASME Sec.III.NF-5210 class 1 support welds에 대한 요건 가운데 틀린 것은 어떤 것인가?",
+    "question": "Which of the following is wrong requirement of ASME Sec.Ⅲ.NF-5210 class 1 support welds?\n다음 ASME Sec.Ⅲ.NF-5210 class 1 support welds에 대한 요건 가운데 틀린 것은 어떤 것인가?",
     "options": [
       "All full penetration butt welded joints in primary members shall be examined by radiographic method.\n1차 부재의 완전 용입 맞대기 용접부는 방사선투과검사를 해야 한다.",
       "The exposed ends of welds shall be examined by penetrant method.\n용접부의 노출 끝단부는 침투 탐상 검사를 해야 한다.",
@@ -285,7 +285,7 @@
       "All weld joint other than full penetration butt welded joint in primary members shall be examined by liquid penetrant or magnetic particle method.\n1차 부재의 완전 용입 맞대기 용접부를 제외한 모든 용접부는 침투 탐상 또는 자분 탐상법으로 검사를 해야 한다."
     ],
     "answer": 1,
-    "groupNote": "* Questions pertain to requirement in B & PV Code, Sec Ⅲ 2023 Edition.\n(다음 문제는 ASME B & PV Code Sec.Ⅲ 2023 Edition 의 요구사항에 따라 답하시오.)"
+    "groupNote": "* Questions pertain to requirement in B & PV Code, Sec.Ⅲ 2023 Edition.\n(다음 문제는 ASME B & PV Code Sec.Ⅲ 2023 Edition 의 요구사항에 따라 답하시오.)"
   },
   {
     "id": 19,
@@ -293,7 +293,7 @@
     "method": "VT",
     "category": "Specific",
     "source": "VTS-II(2020)(A)",
-    "question": "Which of the following is wrong requirement for acceptability of undercuts in accordance with ASME Sec.III.NF-5000?\n다음 ASME Sec.III.NF-5000에 따른 합격 가능한 언더컷 가운데 틀린 것은 어떤 것인가?",
+    "question": "Which of the following is wrong requirement for acceptability of undercuts in accordance with ASME Sec.Ⅲ.NF-5000?\n다음 ASME Sec.Ⅲ.NF-5000에 따른 합격 가능한 언더컷 가운데 틀린 것은 어떤 것인가?",
     "options": [
       "For material 3/8in. and less nominal thickness, undercut depth of 1/32in. on one side of the member for the full length of the weld.\n호칭 두께가 3/8인치 이하인 재료에 대해서, 용접부 전 길이에 대해 한쪽에서 언더컷 깊이가 1/32인치인 경우.",
       "For material 3/8in. and less nominal thickness, undercut depth 1/32in. on one side for one-half the length of the weld, and 1/16in. for one-fourth the length of the weld on the same side of the member\n호칭 두께가 3/8인치 이하인 재료에 대해서, 용접부 길이의 1/2에 대해서는 1/32인치이고, 같은 쪽에 있는 언더컷은 용접부 길이의 1/4에 대해 1/16인치인 경우.",
@@ -301,7 +301,7 @@
       "For material greater than 3/8in. nominal thickness, undercut depth of 1/32in. for the full length of the weld and 1/16in. for one-fourth the length of the weld on both sides of the members.\n호칭 두께가 3/8인치보다 큰 재료에 대해서, 용접부의 전 길이에 대해 부재의 양쪽 면에 있는 언더컷의 깊이가 1/32인치. 또는 용접부 길이의 1/4에 대해 부재의 양쪽 면에 있는 언더컷의 깊이가 1/16인치인 경우."
     ],
     "answer": 2,
-    "groupNote": "* Questions pertain to requirement in B & PV Code, Sec Ⅲ 2023 Edition.\n(다음 문제는 ASME B & PV Code Sec.Ⅲ 2023 Edition 의 요구사항에 따라 답하시오.)"
+    "groupNote": "* Questions pertain to requirement in B & PV Code, Sec.Ⅲ 2023 Edition.\n(다음 문제는 ASME B & PV Code Sec.Ⅲ 2023 Edition 의 요구사항에 따라 답하시오.)"
   },
   {
     "id": 20,
@@ -309,7 +309,7 @@
     "method": "VT",
     "category": "Specific",
     "source": "VTS-II(2020)(A)",
-    "question": "Which of the following is wrong acceptance standards of visual examination for fillet and groove welds in accordance with ASME Sec.III.NF-5000?\n다음 중 ASME Sec.III.NF-5000에 따른 필렛 및 홈 용접부의 육안검사 합격기준으로 틀린 것은?",
+    "question": "Which of the following is wrong acceptance standards of visual examination for fillet and groove welds in accordance with ASME Sec.Ⅲ.NF-5000?\n다음 중 ASME Sec.Ⅲ.NF-5000에 따른 필렛 및 홈 용접부의 육안검사 합격기준으로 틀린 것은?",
     "options": [
       "Only surface porosity whose major surface dimension exceeds 1/16in. shall be considered relevant.\n주 표면치수가 1/16인치를 초과하는 표면 기공만 관련 지시로 간주한다.",
       "Ten or more rounded indications in any 6sq.in. of surface with the major dimension of this area not to exceed 6in. are unacceptable.\n길이가 6인치를 초과하지 않는 6제곱인치 영역에 10개 이상의 원형 지시는 불합격이다.",
@@ -317,7 +317,7 @@
       "Four or more pores are aligned and the pores are separated by 1/16in. or less, edge to edge are unacceptable.\n기포 4개 이상이 정렬되어 있고 각 가장자리 사이의 간격이 1/16인치 이하로 떨어져 있는 경우는 불합격이다."
     ],
     "answer": 1,
-    "groupNote": "* Questions pertain to requirement in B & PV Code, Sec Ⅲ 2023 Edition.\n(다음 문제는 ASME B & PV Code Sec.Ⅲ 2023 Edition 의 요구사항에 따라 답하시오.)"
+    "groupNote": "* Questions pertain to requirement in B & PV Code, Sec.Ⅲ 2023 Edition.\n(다음 문제는 ASME B & PV Code Sec.Ⅲ 2023 Edition 의 요구사항에 따라 답하시오.)"
   },
   {
     "id": 21,
@@ -333,7 +333,7 @@
       "1/4\""
     ],
     "answer": 1,
-    "groupNote": "* Questions pertain to requirement in B & PV Code, Sec Ⅲ 2023 Edition.\n(다음 문제는 ASME B & PV Code Sec.Ⅲ 2023 Edition 의 요구사항에 따라 답하시오.)"
+    "groupNote": "* Questions pertain to requirement in B & PV Code, Sec.Ⅲ 2023 Edition.\n(다음 문제는 ASME B & PV Code Sec.Ⅲ 2023 Edition 의 요구사항에 따라 답하시오.)"
   },
   {
     "id": 22,
@@ -349,7 +349,7 @@
       "weld undercut 1/8\" deep\n언더컷의 1/8\" 깊이"
     ],
     "answer": 1,
-    "groupNote": "* Questions pertain to requirement in B & PV Code, Sec Ⅲ 2023 Edition.\n(다음 문제는 ASME B & PV Code Sec.Ⅲ 2023 Edition 의 요구사항에 따라 답하시오.)"
+    "groupNote": "* Questions pertain to requirement in B & PV Code, Sec.Ⅲ 2023 Edition.\n(다음 문제는 ASME B & PV Code Sec.Ⅲ 2023 Edition 의 요구사항에 따라 답하시오.)"
   },
   {
     "id": 23,
@@ -404,10 +404,10 @@
     "source": "VTS-II(2020)(A)",
     "question": "In-service inspection of nuclear power plants is address in :\n원전의 가동중 검사가 지정된 규격은?",
     "options": [
-      "ASME Sec. I",
-      "ASME Sec. V",
-      "ASME Sec. Ⅸ",
-      "ASME Sec. Ⅺ"
+      "ASME Sec.Ⅰ",
+      "ASME Sec.Ⅴ",
+      "ASME Sec.Ⅸ",
+      "ASME Sec.Ⅺ"
     ],
     "answer": 3
   },

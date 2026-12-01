@@ -20,7 +20,7 @@
   "level": "Level III",
   "method": "MT",
   "category": "Method",
-  "topic": "ASME Section VIII / HIE-NDT-MT-P11",
+  "topic": "ASME Section Ⅷ / HIE-NDT-MT-P11",
   "question": "How much is the minimum visible light strength from the surface of the product to test?\n시험할 제품 표면에서 가시광선 강도 최소값은?",
   "options": [
    "500 lux",
@@ -53,7 +53,7 @@
   "level": "Level III",
   "method": "MT",
   "category": "Method",
-  "topic": "ASME Section VIII / HIE-NDT-MT-P11",
+  "topic": "ASME Section Ⅷ / HIE-NDT-MT-P11",
   "question": "How to prove the strength of the magnetic field, what is appropriate? (Select three.)\n자기장 세기의 적절성을 증명하는 방법은? (세 가지를 고르시오.)",
   "options": [
    "Pie-Shaped Magnetic Particle Field Indicator · Artificial Flaw Shims · Lifting power block\n파이형 자장 지시계 · 인공결함 심(shim) · 흡인력 시험편",
@@ -70,7 +70,7 @@
   "level": "Level III",
   "method": "MT",
   "category": "Method",
-  "topic": "ASME Section VIII / HIE-NDT-MT-P11",
+  "topic": "ASME Section Ⅷ / HIE-NDT-MT-P11",
   "question": "What is the size of relevant indication in case of magnetic particle examination on welds and surface?\n용접부 및 표면 자분탐상 시험에서 관련 지시의 크기는?",
   "options": [
    "1/32 in",
@@ -330,7 +330,7 @@
   "level": "Level III",
   "method": "MT",
   "category": "Method",
-  "topic": "ASME Section III / HIE-NDT-MT-N21",
+  "topic": "ASME Section Ⅲ / HIE-NDT-MT-N21",
   "question": "1.3 mm linear indication was found on weld edge surface by MT yoke method, is it acceptable?\nMT Yoke 방법으로 용접부 끝 표면에서 1.3mm 선형 지시가 발견되었다. 합격인가?",
   "options": [
    "Yes\n예",
@@ -347,7 +347,7 @@
   "level": "Level III",
   "method": "MT",
   "category": "Method",
-  "topic": "ASME Section III",
+  "topic": "ASME Section Ⅲ",
   "question": "When using the Yoke Method, what kind of electric current is used?\n요크법 적용 시 사용하는 전류는?",
   "options": [
    "Direct Current\n직류",
@@ -363,8 +363,8 @@
   "level": "Level III",
   "method": "MT",
   "category": "Method",
-  "topic": "ASME Section III Div.1 NB",
-  "question": "According to ASME Code Section III Div.1 NB, what examination method is used for category A welded joints in vessels?\nASME Section III Div.1 NB에 따른 용기의 Category A 용접 이음 검사 방법은?",
+  "topic": "ASME Section Ⅲ Div.1 NB",
+  "question": "According to ASME Code Section Ⅲ Div.1 NB, what examination method is used for category A welded joints in vessels?\nASME Section Ⅲ Div.1 NB에 따른 용기의 Category A 용접 이음 검사 방법은?",
   "options": [
    "Volumetric test\n체적검사",
    "Volumetric test and either RT or UT\n체적검사와 RT 또는 UT 중 하나",
@@ -379,7 +379,7 @@
   "level": "Level III",
   "method": "MT",
   "category": "Method",
-  "topic": "ASME Section III",
+  "topic": "ASME Section Ⅲ",
   "question": "2 mm round indication was found on weld edge preparation surface by MT yoke method, is it acceptable?\nMT Yoke 장비로 용접부 끝단 준비면에서 2mm 원형 지시가 발견되었다. 합격인가?",
   "options": [
    "Yes\n예",
@@ -413,7 +413,7 @@
   "level": "Level III",
   "method": "MT",
   "category": "Method",
-  "topic": "ASME Section I",
+  "topic": "ASME Section Ⅰ",
   "question": "A length 1/4 in (6mm) rounded indication is; This indication acceptable?\n길이 1/4인치(6mm) 원형 지시는 합격인가?",
   "options": [
    "Accept\n합격",
@@ -422,7 +422,7 @@
    "The edition of the referencing code must be known to judge it\n적용 규격의 판(edition)을 알아야 판정할 수 있다"
   ],
   "answer": 1,
-  "groupNote": "* The following questions refer to ASME Code Section I\n다음 문제는 ASME Sec. I 에 관한 것이다.",
+  "groupNote": "* The following questions refer to ASME Code Section Ⅰ\n다음 문제는 ASME Sec.Ⅰ 에 관한 것이다.",
   "note": "원본 시험지에 보기가 2개(합격·불합격)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2",
   "part": "c"
  },
@@ -1154,7 +1154,7 @@
   "method": "MT",
   "category": "Method",
   "source": "MTM-III.HWP",
-  "question": "Dry and wet particles and suspension vehicles should be in accordance with ____ (ASME Sec. V).\n건식·습식 자분과 현탁액 매질은 무엇에 따라야 하는가? (ASME Sec. V)",
+  "question": "Dry and wet particles and suspension vehicles should be in accordance with ____ (ASME Sec.Ⅴ).\n건식·습식 자분과 현탁액 매질은 무엇에 따라야 하는가? (ASME Sec.Ⅴ)",
   "options": [
    "SE-746",
    "SE-703",
@@ -1170,7 +1170,7 @@
   "method": "MT",
   "category": "Method",
   "source": "MTM-III.HWP",
-  "question": "Magnetic particle examination shall be performed in accordance with a written procedure, which shall as a minimum, contain the requirements of a magnetic particle examination. Which one of the following is not an Essential Variable?(ASME Sec. V)\n자분탐상검사는 최소한 자분탐상의 요구사항을 담은 절차서에 따라 수행해야 한다. 다음 중 필수변수(Essential Variable)가 아닌 것은? (ASME Sec. V)",
+  "question": "Magnetic particle examination shall be performed in accordance with a written procedure, which shall as a minimum, contain the requirements of a magnetic particle examination. Which one of the following is not an Essential Variable?(ASME Sec.Ⅴ)\n자분탐상검사는 최소한 자분탐상의 요구사항을 담은 절차서에 따라 수행해야 한다. 다음 중 필수변수(Essential Variable)가 아닌 것은? (ASME Sec.Ⅴ)",
   "options": [
    "Magnetizing technique\n자화 기법",
    "Surface preparation\n표면 전처리",
@@ -1186,7 +1186,7 @@
   "method": "MT",
   "category": "Method",
   "source": "MTM-III.HWP",
-  "question": "Magnetic particle examination shall be performed in accordance with a written procedure, which shall as a minimum, contain the requirements of a magnetic particle examination. Which one of the following is an Essential Variable?(ASME Sec. V)\n자분탐상검사는 최소한 자분탐상의 요구사항을 담은 절차서에 따라 수행해야 한다. 다음 중 필수변수(Essential Variable)인 것은? (ASME Sec. V)",
+  "question": "Magnetic particle examination shall be performed in accordance with a written procedure, which shall as a minimum, contain the requirements of a magnetic particle examination. Which one of the following is an Essential Variable?(ASME Sec.Ⅴ)\n자분탐상검사는 최소한 자분탐상의 요구사항을 담은 절차서에 따라 수행해야 한다. 다음 중 필수변수(Essential Variable)인 것은? (ASME Sec.Ⅴ)",
   "options": [
    "Shape or size of the examination object\n검사 대상물의 형상이나 크기",
    "Demagnetizing technique\n탈자 기법",
@@ -1202,7 +1202,7 @@
   "method": "MT",
   "category": "Method",
   "source": "MTM-III.HWP",
-  "question": "Prior to magnetic particle examination, the surface to be examined and all adjacent areas within at least ____ in. shall be dry and free of all dirt, grease, lint, scale, welding flux and spatter, oil, or other extraneous matter that could interfere with the examination.(ASME Sec. V)\n자분탐상 전에 검사면과 그 인접부 최소 몇 인치 이내는 건조하고, 검사를 방해할 수 있는 흙, 그리스, 보풀, 스케일, 용접 플룩스와 스패터, 기름 등 이물질이 없어야 하는가? (ASME Sec. V)",
+  "question": "Prior to magnetic particle examination, the surface to be examined and all adjacent areas within at least ____ in. shall be dry and free of all dirt, grease, lint, scale, welding flux and spatter, oil, or other extraneous matter that could interfere with the examination.(ASME Sec.Ⅴ)\n자분탐상 전에 검사면과 그 인접부 최소 몇 인치 이내는 건조하고, 검사를 방해할 수 있는 흙, 그리스, 보풀, 스케일, 용접 플룩스와 스패터, 기름 등 이물질이 없어야 하는가? (ASME Sec.Ⅴ)",
   "options": [
    "1 in.\n1인치",
    "1.5 in.\n1.5인치",
@@ -1218,7 +1218,7 @@
   "method": "MT",
   "category": "Method",
   "source": "MTM-III.HWP",
-  "question": "Prod spacing shall not exceed A in.. Shorter spacing may be used to accommodate the geometric limitations of the area being examined or to increase the sensitivity, but prod spacings of less than B in. are usually not practical due to banding of the particles around the prods.(ASME Sec. V)\n프로드 간격은 A인치를 넘어서는 안 된다. 검사부의 형상 제약에 맞추거나 감도를 높이기 위해 더 좁게 쓸 수 있으나, 프로드 주위에 자분이 띠를 이루기 때문에 B인치 미만은 보통 실용적이지 않다. A와 B는? (ASME Sec. V)",
+  "question": "Prod spacing shall not exceed A in.. Shorter spacing may be used to accommodate the geometric limitations of the area being examined or to increase the sensitivity, but prod spacings of less than B in. are usually not practical due to banding of the particles around the prods.(ASME Sec.Ⅴ)\n프로드 간격은 A인치를 넘어서는 안 된다. 검사부의 형상 제약에 맞추거나 감도를 높이기 위해 더 좁게 쓸 수 있으나, 프로드 주위에 자분이 띠를 이루기 때문에 B인치 미만은 보통 실용적이지 않다. A와 B는? (ASME Sec.Ⅴ)",
   "options": [
    "A: 8, B: 1",
    "A: 5, B: 3",
@@ -1234,7 +1234,7 @@
   "method": "MT",
   "category": "Method",
   "source": "MTM-III.HWP",
-  "question": "Accumulation of excess dry particles in examinations shall be removed with ____. (ASME Sec. V)\n검사 중 과잉으로 쌓인 건식 자분은 무엇으로 제거해야 하는가? (ASME Sec. V)",
+  "question": "Accumulation of excess dry particles in examinations shall be removed with ____. (ASME Sec.Ⅴ)\n검사 중 과잉으로 쌓인 건식 자분은 무엇으로 제거해야 하는가? (ASME Sec.Ⅴ)",
   "options": [
    "Water stream\n물줄기",
    "Light air stream\n약한 공기 분사",
@@ -1250,7 +1250,7 @@
   "method": "MT",
   "category": "Method",
   "source": "MTM-III.HWP",
-  "question": "With Visible (Color Contrast) Magnetic Particles are used, a minimum light intensity of ____ Lx is required on the surface to be examined to ensure adequate sensitivity during the examination and evaluation of indications.(ASME Sec. V)\n가시광(색대비) 자분을 사용할 때, 지시의 검사와 평가에서 충분한 감도를 확보하려면 검사면에 최소 몇 Lx의 조도가 필요한가? (ASME Sec. V)",
+  "question": "With Visible (Color Contrast) Magnetic Particles are used, a minimum light intensity of ____ Lx is required on the surface to be examined to ensure adequate sensitivity during the examination and evaluation of indications.(ASME Sec.Ⅴ)\n가시광(색대비) 자분을 사용할 때, 지시의 검사와 평가에서 충분한 감도를 확보하려면 검사면에 최소 몇 Lx의 조도가 필요한가? (ASME Sec.Ⅴ)",
   "options": [
    "500 Lx",
    "750 Lx",
@@ -1266,7 +1266,7 @@
   "method": "MT",
   "category": "Method",
   "source": "MTM-III.HWP",
-  "question": "With Fluorescent Magnetic Particles, Black lights shall achieve a minimum of ____ μW/cm2 on the surface of the part being examined throughout the examination. (ASME Sec. V)\n형광 자분을 사용할 때, 자외선등은 검사하는 동안 부품 표면에서 최소 몇 μW/cm²를 확보해야 하는가? (ASME Sec. V)",
+  "question": "With Fluorescent Magnetic Particles, Black lights shall achieve a minimum of ____ μW/cm2 on the surface of the part being examined throughout the examination. (ASME Sec.Ⅴ)\n형광 자분을 사용할 때, 자외선등은 검사하는 동안 부품 표면에서 최소 몇 μW/cm²를 확보해야 하는가? (ASME Sec.Ⅴ)",
   "options": [
    "500 μW/cm²",
    "1000 μW/cm²",
@@ -1282,7 +1282,7 @@
   "method": "MT",
   "category": "Method",
   "source": "MTM-III.HWP",
-  "question": "Yoke Technique shall only be applied to detect discontinuities that are ____. (ASME Sec. V)\n요크법은 어떤 불연속을 검출하는 데에만 적용해야 하는가? (ASME Sec. V)",
+  "question": "Yoke Technique shall only be applied to detect discontinuities that are ____. (ASME Sec.Ⅴ)\n요크법은 어떤 불연속을 검출하는 데에만 적용해야 하는가? (ASME Sec.Ⅴ)",
   "options": [
    "open to the surface of the part\n부품 표면으로 열려 있는",
    "close to the surface of the part\n부품 표면에 가까운",
@@ -1298,7 +1298,7 @@
   "method": "MT",
   "category": "Method",
   "source": "MTM-III.HWP",
-  "question": "Which of the following information shall be recorded for each examination? (ASME Sec. V)\n각 검사마다 기록해야 하는 정보는? (ASME Sec. V)",
+  "question": "Which of the following information shall be recorded for each examination? (ASME Sec.Ⅴ)\n각 검사마다 기록해야 하는 정보는? (ASME Sec.Ⅴ)",
   "options": [
    "magnetic particle equipment and type of current\n자분탐상 장비와 전류의 종류",
    "recoding criteria\n기록 기준",
@@ -1485,7 +1485,7 @@
    "24 in. (600 mm)"
   ],
   "answer": 1,
-  "groupNote": "The following questions apply to ASME Section Ⅷ Div. 1.\n다음 문항은 ASME Section Ⅷ Div. 1 기준입니다.",
+  "groupNote": "The following questions apply to ASME Section Ⅷ Div.1.\n다음 문항은 ASME Section Ⅷ Div.1 기준입니다.",
   "note": "원본 시험지의 철자 「Jeager」을 「Jaeger」로 바로잡음 (2026-08-27)",
   "part": "c"
  },
@@ -1503,7 +1503,7 @@
    "Doubtful indications shall be reexamined to determine whether or not they are relevant.\n의심스러운 지시는 관련 지시인지 판정하기 위해 재검사해야 한다"
   ],
   "answer": 3,
-  "groupNote": "The following questions apply to ASME Section Ⅷ Div. 1.\n다음 문항은 ASME Section Ⅷ Div. 1 기준입니다.",
+  "groupNote": "The following questions apply to ASME Section Ⅷ Div.1.\n다음 문항은 ASME Section Ⅷ Div.1 기준입니다.",
   "part": "c"
  },
  {
@@ -1520,7 +1520,7 @@
    "ASTM E 179"
   ],
   "answer": 1,
-  "groupNote": "The following questions apply to ASME Section Ⅷ Div. 1.\n다음 문항은 ASME Section Ⅷ Div. 1 기준입니다.",
+  "groupNote": "The following questions apply to ASME Section Ⅷ Div.1.\n다음 문항은 ASME Section Ⅷ Div.1 기준입니다.",
   "note": "은행이 맞다. 원본 답지 b = ASTM E 125 이고 은행도 ASTM E 125 다. 대조기가 다르다고 잡는 것은 원본 .hwp 에서 보기 a 와 b 가 「a. ASTM E 150b. ASTM E 125」로 한 줄에 붙어 읽히기 때문이다. 글자 문제지 답 문제가 아니다.",
   "part": "c"
  },
@@ -1538,7 +1538,7 @@
    "Hot tears 1\n고온균열 등급 1"
   ],
   "answer": 3,
-  "groupNote": "The following questions apply to ASME Section Ⅷ Div. 1.\n다음 문항은 ASME Section Ⅷ Div. 1 기준입니다.",
+  "groupNote": "The following questions apply to ASME Section Ⅷ Div.1.\n다음 문항은 ASME Section Ⅷ Div.1 기준입니다.",
   "part": "a"
  },
  {
@@ -1555,7 +1555,7 @@
    "3/16 in. (5 mm)"
   ],
   "answer": 1,
-  "groupNote": "The following questions apply to ASME Section Ⅷ Div. 1.\n다음 문항은 ASME Section Ⅷ Div. 1 기준입니다.",
+  "groupNote": "The following questions apply to ASME Section Ⅷ Div.1.\n다음 문항은 ASME Section Ⅷ Div.1 기준입니다.",
   "part": "a"
  },
  {
@@ -1572,7 +1572,7 @@
    "1/4 in. (6 mm)"
   ],
   "answer": 2,
-  "groupNote": "The following questions apply to ASME Section Ⅷ Div. 1.\n다음 문항은 ASME Section Ⅷ Div. 1 기준입니다.",
+  "groupNote": "The following questions apply to ASME Section Ⅷ Div.1.\n다음 문항은 ASME Section Ⅷ Div.1 기준입니다.",
   "part": "a"
  },
  {
@@ -1589,7 +1589,7 @@
    "MT Level Ⅲ only\nMT Level Ⅲ만"
   ],
   "answer": 2,
-  "groupNote": "The following questions apply to ASME Section Ⅷ Div. 2.\n다음 문항은 ASME Section Ⅷ Div. 2 기준입니다.",
+  "groupNote": "The following questions apply to ASME Section Ⅷ Div.2.\n다음 문항은 ASME Section Ⅷ Div.2 기준입니다.",
   "part": "a"
  },
  {
@@ -1606,7 +1606,7 @@
    "crack of 2 mm length\n길이 2mm 균열"
   ],
   "answer": 1,
-  "groupNote": "The following questions apply to ASME Section Ⅷ Div. 2.\n다음 문항은 ASME Section Ⅷ Div. 2 기준입니다.",
+  "groupNote": "The following questions apply to ASME Section Ⅷ Div.2.\n다음 문항은 ASME Section Ⅷ Div.2 기준입니다.",
   "part": "a"
  },
  {
@@ -1623,7 +1623,7 @@
    "Ultrasonic testing (UT)\n초음파탐상검사(UT)"
   ],
   "answer": 1,
-  "groupNote": "The following questions apply to ASME Section Ⅷ Div. 2.\n다음 문항은 ASME Section Ⅷ Div. 2 기준입니다.",
+  "groupNote": "The following questions apply to ASME Section Ⅷ Div.2.\n다음 문항은 ASME Section Ⅷ Div.2 기준입니다.",
   "part": "a"
  },
  {
@@ -1640,7 +1640,7 @@
    "E 125"
   ],
   "answer": 0,
-  "groupNote": "The following questions apply to ASME Section Ⅷ Div. 2.\n다음 문항은 ASME Section Ⅷ Div. 2 기준입니다.",
+  "groupNote": "The following questions apply to ASME Section Ⅷ Div.2.\n다음 문항은 ASME Section Ⅷ Div.2 기준입니다.",
   "part": "a"
  },
  {

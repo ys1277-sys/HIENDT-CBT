@@ -59,8 +59,8 @@
   "question": "When performing radiographic testing (RT) in accordance with ASME B16.34, what is the most common classification of specific castings?\nASME B16.34에 따라 방사선투과검사를 수행할 때 주강품(Castings)의 합격 기준은 어떤 규격을 따라야 하는가?",
   "options": [
    "AWS D1.1",
-   "ASME B16.34 Mandatory Appendix I",
-   "ASME Section VIII Div.1 UW-51",
+   "ASME B16.34 Mandatory Appendix Ⅰ",
+   "ASME Section Ⅷ Div.1 UW-51",
    "ASME B31.3"
   ],
   "answer": 1,
@@ -71,7 +71,7 @@
   "level": "Level III",
   "method": "RT",
   "category": "Method",
-  "topic": "ASME Section III / HIE-NDT-RT-N21",
+  "topic": "ASME Section Ⅲ / HIE-NDT-RT-N21",
   "question": "If the shape of component is spherical, concave side is toward the source and when the source to material distance is less than the inside radius of component, the location mark shall place ______ side only?\n제작모양이 구형이고 오목한 면은 선원 방향으로 하고 재료에서 선원의 거리는 제조물의 반경 이하면 위치 표시는 어느 면에 위치하는가?",
   "options": [
    "Source\n선원",
@@ -88,7 +88,7 @@
   "level": "Level III",
   "method": "RT",
   "category": "Method",
-  "topic": "ASME Section III / HIE-NDT-RT-N21",
+  "topic": "ASME Section Ⅲ / HIE-NDT-RT-N21",
   "question": "For double-wall viewing, at least ______ location marker shall be placed on the ______ side surface adjacent to the weld?\n이중벽 양면촬영에 대해 최소한 몇 개의 위치 표시를 하고 용접부에 근접한 어느 면에 두는가?",
   "options": [
    "2, film",
@@ -105,7 +105,7 @@
   "level": "Level III",
   "method": "RT",
   "category": "Method",
-  "topic": "ASME Section III / HIE-NDT-RT-N21",
+  "topic": "ASME Section Ⅲ / HIE-NDT-RT-N21",
   "question": "If the penetrameter image does not show on one radiograph in double film technique but does show in composite viewing, which interpretation technique shall be permitted?\n투과도계 상이 이중필름 기법에서 한 장의 필름에서는 보이지 않고 복수 필름을 겹쳤을 때 보인다면 어떤 판독 기술이 가능한가?",
   "options": [
    "Double\n2중",
@@ -122,7 +122,7 @@
   "level": "Level III",
   "method": "RT",
   "category": "Method",
-  "topic": "ASME Section III / HIE-NDT-RT-N21",
+  "topic": "ASME Section Ⅲ / HIE-NDT-RT-N21",
   "question": "For materials and for welds in pipe and tubes with a nominal outside diameter greater than 3-1/2 in, radiographic examination shall be performed for wall viewing only?\n공칭 바깥직경이 3-1/2인치보다 큰 파이프 및 튜브 용접부의 방사선투과검사는 어떤 벽 보기 촬영을 해야 하는가?",
   "options": [
    "3, double",
@@ -138,7 +138,7 @@
   "level": "Level III",
   "method": "RT",
   "category": "Method",
-  "topic": "ASME Section III / HIE-NDT-RT-N21",
+  "topic": "ASME Section Ⅲ / HIE-NDT-RT-N21",
   "question": "In case of double-wall technique, how many exposures are required, if the images of both walls are superimposed?\n이중벽 촬영인 경우, 만약 이중상 보기가 첨가된다면 얼마나 많은 노출이 요구되는가?",
   "options": [
    "Two exposure, apart 90°\n90° 간격 2회 촬영",
@@ -362,8 +362,8 @@
   "level": "Level III",
   "method": "RT",
   "category": "Method",
-  "topic": "ASME Section I PW-51",
-  "question": "Based on the acceptance standards given in ASME Sec. I PW-51, which of the following would cause the weldment to be rejected?\nASME Sec. I PW-51 판정기준에 따라 불합격인 용접부는?",
+  "topic": "ASME Section Ⅰ PW-51",
+  "question": "Based on the acceptance standards given in ASME Sec.Ⅰ PW-51, which of the following would cause the weldment to be rejected?\nASME Sec.Ⅰ PW-51 판정기준에 따라 불합격인 용접부는?",
   "options": [
    "Aligned indications aggregate length less than 1/2t in 12t length\n12t 길이 안에서 정렬된 지시의 합계 길이가 1/2t 미만",
    "A slag inclusion 1/5 inch in length in a weldment with thickness 1/2 inch\n두께 1/2인치 용접부의 길이 1/5인치 슬래그 개재물",
@@ -1126,7 +1126,7 @@
   "method": "RT",
   "category": "Method",
   "source": "RTM-III.HWP",
-  "question": "Specify weld in which indications are characterized as slag inclusion shall be unacceptable when material wall thickness is 0.250\" based on ASME Sec. I\nASME Sec. I 기준으로, 재료 두께가 0.250인치일 때 슬래그 개재물로 판정된 지시가 불합격이 되는 길이는?",
+  "question": "Specify weld in which indications are characterized as slag inclusion shall be unacceptable when material wall thickness is 0.250\" based on ASME Sec.Ⅰ\nASME Sec.Ⅰ 기준으로, 재료 두께가 0.250인치일 때 슬래그 개재물로 판정된 지시가 불합격이 되는 길이는?",
   "options": [
    "Over 1/8 in.",
    "Over 3/16 in.",
@@ -1142,7 +1142,7 @@
   "method": "RT",
   "category": "Method",
   "source": "RTM-III.HWP",
-  "question": "(ASME Sec.I) - There is a single rounded indication of porosity that is one-sixteenth (1/16) inch in diameter. The weld is acceptable.\n(ASME Sec. I) 지름 1/16인치인 원형 기공 지시가 하나 있다. 이 용접부는 합격이다.",
+  "question": "(ASME Sec.Ⅰ) - There is a single rounded indication of porosity that is one-sixteenth (1/16) inch in diameter. The weld is acceptable.\n(ASME Sec.Ⅰ) 지름 1/16인치인 원형 기공 지시가 하나 있다. 이 용접부는 합격이다.",
   "options": [
    "True\n맞다",
    "False\n틀리다",
@@ -1310,7 +1310,7 @@
   "method": "RT",
   "category": "Method",
   "source": "RTM-III.HWP",
-  "question": "(ASME Section V) - The use of fluorescent intensifying screens is prohibited.\n(ASME Section V) 형광 증감지의 사용은 금지되어 있다.",
+  "question": "(ASME Section Ⅴ) - The use of fluorescent intensifying screens is prohibited.\n(ASME Section Ⅴ) 형광 증감지의 사용은 금지되어 있다.",
   "options": [
    "True\n맞다",
    "False\n틀리다",
@@ -1327,7 +1327,7 @@
   "method": "RT",
   "category": "Method",
   "source": "RTM-III.HWP",
-  "question": "(ANSI B31.1) - When a girth weld performing radiography, it shall be done in accordance with Article 2 of Section V of ASME.\n(ANSI B31.1) 원주 용접부를 방사선투과검사할 때는 ASME Section V의 Article 2에 따라야 한다.",
+  "question": "(ANSI B31.1) - When a girth weld performing radiography, it shall be done in accordance with Article 2 of Section Ⅴ of ASME.\n(ANSI B31.1) 원주 용접부를 방사선투과검사할 때는 ASME Section Ⅴ의 Article 2에 따라야 한다.",
   "options": [
    "True\n맞다",
    "False\n틀리다",
@@ -1377,7 +1377,7 @@
   "method": "RT",
   "category": "Method",
   "source": "RTM-III.HWP",
-  "question": "(ASME Section V) - A steel weld one-half (1/2)inch thick is to be x-rayed. What is the maximum allowable KV (approximately)?\n(ASME Section V) 두께 ½인치 강 용접부를 X선 촬영하려 한다. 허용되는 최대 관전압(개략값)은?",
+  "question": "(ASME Section Ⅴ) - A steel weld one-half (1/2)inch thick is to be x-rayed. What is the maximum allowable KV (approximately)?\n(ASME Section Ⅴ) 두께 ½인치 강 용접부를 X선 촬영하려 한다. 허용되는 최대 관전압(개략값)은?",
   "options": [
    "150 kV",
    "250 kV",
@@ -1394,7 +1394,7 @@
   "method": "RT",
   "category": "Method",
   "source": "RTM-III.HWP",
-  "question": "(ASME Section V) - When shims are used under penetrameters, the shim material need not be exactly the same as the material being radiographed. It only needs to be radiographically similar.\n(ASME Section V) 투과도계 아래에 심(shim)을 쓸 때, 심 재료가 촬영 대상 재료와 정확히 같을 필요는 없고 방사선적으로 유사하기만 하면 된다.",
+  "question": "(ASME Section Ⅴ) - When shims are used under penetrameters, the shim material need not be exactly the same as the material being radiographed. It only needs to be radiographically similar.\n(ASME Section Ⅴ) 투과도계 아래에 심(shim)을 쓸 때, 심 재료가 촬영 대상 재료와 정확히 같을 필요는 없고 방사선적으로 유사하기만 하면 된다.",
   "options": [
    "True\n맞다",
    "False\n틀리다",
@@ -1428,7 +1428,7 @@
   "method": "RT",
   "category": "Method",
   "source": "RTM-III.HWP",
-  "question": "(ASME Section V) - Film identification, other than location markers, can be accomplished by using flashers or writing the numbers on with an indelible ink. Lead numbers need not be used during the exposure to accomplish identification.\n(ASME Section V) 위치 표시자를 제외한 필름 식별은 플래셔를 쓰거나 지워지지 않는 잉크로 번호를 적어 할 수 있다. 식별을 위해 촬영 중에 납 숫자를 쓸 필요는 없다.",
+  "question": "(ASME Section Ⅴ) - Film identification, other than location markers, can be accomplished by using flashers or writing the numbers on with an indelible ink. Lead numbers need not be used during the exposure to accomplish identification.\n(ASME Section Ⅴ) 위치 표시자를 제외한 필름 식별은 플래셔를 쓰거나 지워지지 않는 잉크로 번호를 적어 할 수 있다. 식별을 위해 촬영 중에 납 숫자를 쓸 필요는 없다.",
   "options": [
    "True\n맞다",
    "False\n틀리다",

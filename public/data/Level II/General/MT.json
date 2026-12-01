@@ -633,7 +633,7 @@
     "level": "Level II",
     "method": "MT",
     "category": "General",
-    "question": "A pie-shaped magnetic particle field indicator is used to : (Ref. : ASME Sec.V Art.7)\n파이형 자장지시계(pie gauge)는 무엇에 쓰는가? (ASME Sec.V Art.7 기준)",
+    "question": "A pie-shaped magnetic particle field indicator is used to : (Ref. : ASME Sec.Ⅴ Art.7)\n파이형 자장지시계(pie gauge)는 무엇에 쓰는가? (ASME Sec.Ⅴ Art.7 기준)",
     "options": [
       "measure the magnetizing current in amperes\n자화 전류를 암페어로 재는 데 쓴다",
       "show the direction of the magnetic field and whether its strength is adequate\n자장의 방향과 세기가 충분한지 보이기 위해 쓰인다",
@@ -648,7 +648,7 @@
     "level": "Level II",
     "method": "MT",
     "category": "General",
-    "question": "When performing a visible (nonfluorescent) magnetic particle examination, the minimum light intensity at the examination surface shall be : (Ref. : ASME Sec.V Art.7)\n비형광(가시광) 자분탐상검사에서 검사면의 최소 조도는 얼마인가? (ASME Sec.V Art.7 기준)",
+    "question": "When performing a visible (nonfluorescent) magnetic particle examination, the minimum light intensity at the examination surface shall be : (Ref. : ASME Sec.Ⅴ Art.7)\n비형광(가시광) 자분탐상검사에서 검사면의 최소 조도는 얼마인가? (ASME Sec.Ⅴ Art.7 기준)",
     "options": [
       "10 fc (100 lx)",
       "50 fc (500 lx)",
@@ -663,7 +663,7 @@
     "level": "Level II",
     "method": "MT",
     "category": "General",
-    "question": "The minimum black light intensity at the examination surface for fluorescent magnetic particle examination is : (Ref. : ASME Sec.V Art.7)\n형광 자분탐상검사에서 검사면의 최소 자외선 세기는 얼마인가? (ASME Sec.V Art.7 기준)",
+    "question": "The minimum black light intensity at the examination surface for fluorescent magnetic particle examination is : (Ref. : ASME Sec.Ⅴ Art.7)\n형광 자분탐상검사에서 검사면의 최소 자외선 세기는 얼마인가? (ASME Sec.Ⅴ Art.7 기준)",
     "options": [
       "2,000 μW/cm²",
       "100 μW/cm²",
@@ -678,7 +678,7 @@
     "level": "Level II",
     "method": "MT",
     "category": "General",
-    "question": "During fluorescent magnetic particle examination, the ambient white light at the examination surface shall not exceed : (Ref. : ASME Sec.V Art.7)\n형광 자분탐상검사를 하는 동안 검사면의 주변 백색광은 얼마를 넘지 않아야 하는가? (ASME Sec.V Art.7 기준)",
+    "question": "During fluorescent magnetic particle examination, the ambient white light at the examination surface shall not exceed : (Ref. : ASME Sec.Ⅴ Art.7)\n형광 자분탐상검사를 하는 동안 검사면의 주변 백색광은 얼마를 넘지 않아야 하는가? (ASME Sec.Ⅴ Art.7 기준)",
     "options": [
       "2 fc (21.5 lx)",
       "5 fc (54 lx)",
@@ -693,7 +693,7 @@
     "level": "Level II",
     "method": "MT",
     "category": "General",
-    "question": "Before use, a black light shall be allowed to warm up for a minimum of : (Ref. : ASME Sec.V Art.7)\n자외선등은 사용 전 최소 얼마 동안 예열해야 하는가? (ASME Sec.V Art.7 기준)",
+    "question": "Before use, a black light shall be allowed to warm up for a minimum of : (Ref. : ASME Sec.Ⅴ Art.7)\n자외선등은 사용 전 최소 얼마 동안 예열해야 하는가? (ASME Sec.Ⅴ Art.7 기준)",
     "options": [
       "1 minute\n1분",
       "5 minutes\n5분",
@@ -708,7 +708,7 @@
     "level": "Level II",
     "method": "MT",
     "category": "General",
-    "question": "The concentration of a nonfluorescent wet magnetic particle suspension shall be : (Ref. : ASME Sec.V Art.7)\n비형광 습식 자분 현탁액의 농도는 얼마여야 하는가? (ASME Sec.V Art.7 기준)",
+    "question": "The concentration of a nonfluorescent wet magnetic particle suspension shall be : (Ref. : ASME Sec.Ⅴ Art.7)\n비형광 습식 자분 현탁액의 농도는 얼마여야 하는가? (ASME Sec.Ⅴ Art.7 기준)",
     "options": [
       "0.1 to 0.4 mL per 100 mL of vehicle\n용매 100 mL 당 0.1~0.4 mL",
       "5 to 10 mL per 100 mL of vehicle\n용매 100 mL 당 5~10 mL",
@@ -723,7 +723,7 @@
     "level": "Level II",
     "method": "MT",
     "category": "General",
-    "question": "An alternating current electromagnetic yoke shall have a lifting power of at least ______ at the maximum pole spacing that will be used. (Ref. : ASME Sec.V Art.7)\n교류 전자 요크는 쓰려는 최대 극간 간격에서 최소 얼마의 리프팅 파워를 내야 하는가? (ASME Sec.V Art.7 기준)",
+    "question": "An alternating current electromagnetic yoke shall have a lifting power of at least ______ at the maximum pole spacing that will be used. (Ref. : ASME Sec.Ⅴ Art.7)\n교류 전자 요크는 쓰려는 최대 극간 간격에서 최소 얼마의 리프팅 파워를 내야 하는가? (ASME Sec.Ⅴ Art.7 기준)",
     "options": [
       "40 lb (18 kg)",
       "25 lb (11 kg)",
@@ -738,7 +738,7 @@
     "level": "Level II",
     "method": "MT",
     "category": "General",
-    "question": "When using the prod technique, the prod spacing shall not exceed : (Ref. : ASME Sec.V Art.7)\n프로드법으로 자화할 때 프로드 간격은 얼마를 넘지 않아야 하는가? (ASME Sec.V Art.7 기준)",
+    "question": "When using the prod technique, the prod spacing shall not exceed : (Ref. : ASME Sec.Ⅴ Art.7)\n프로드법으로 자화할 때 프로드 간격은 얼마를 넘지 않아야 하는가? (ASME Sec.Ⅴ Art.7 기준)",
     "options": [
       "8 in. (200 mm)\n8인치 (200 mm)",
       "4 in. (100 mm)\n4인치 (100 mm)",
@@ -768,7 +768,7 @@
     "level": "Level II",
     "method": "MT",
     "category": "General",
-    "question": "An indication is classified as linear when its length is : (Ref. : ASME Sec.VIII)\n지시는 길이가 폭의 몇 배를 넘을 때 선형 지시로 분류하는가? (ASME Sec.VIII 기준)",
+    "question": "An indication is classified as linear when its length is : (Ref. : ASME Sec.Ⅷ)\n지시는 길이가 폭의 몇 배를 넘을 때 선형 지시로 분류하는가? (ASME Sec.Ⅷ 기준)",
     "options": [
       "greater than twice its width\n폭의 2배를 넘을 때",
       "greater than five times its width\n폭의 5배를 넘을 때",
@@ -903,7 +903,7 @@
     "level": "Level II",
     "method": "MT",
     "category": "General",
-    "question": "Post-examination cleaning of a part is required when : (Ref. : ASME Sec.V Art.7)\n자분탐상 뒤 부재를 세척해야 하는 때는? (ASME Sec.V Art.7 기준)",
+    "question": "Post-examination cleaning of a part is required when : (Ref. : ASME Sec.Ⅴ Art.7)\n자분탐상 뒤 부재를 세척해야 하는 때는? (ASME Sec.Ⅴ Art.7 기준)",
     "options": [
       "the examination was performed with a yoke\n요크로 검사했을 때",
       "fluorescent particles were used, in every case\n형광 자분을 썼으면 언제나",

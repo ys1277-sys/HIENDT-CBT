@@ -112,7 +112,7 @@
    "It shall be re-examined by another method before judging\n판정하기 전에 다른 검사법으로 재검사해야 한다"
   ],
   "answer": 0,
-  "groupNote": "* The following questions refer to ASME Code Sec.I\n다음 문제는 ASME Sec. I 에 관한 것이다.",
+  "groupNote": "* The following questions refer to ASME Code Sec.Ⅰ\n다음 문제는 ASME Sec.Ⅰ 에 관한 것이다.",
   "note": "원본 시험지에 보기가 2개(합격·불합격)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2"
  },
  {
@@ -177,7 +177,7 @@
   ],
   "answer": 3,
   "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-PT-P11 (Rev.3) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME Code Section Ⅷ, 2021 Edition.\n다음 문제는 ASME 규격 Sec.Ⅷ(2021 Edition)에 따른 압력용기 제작의 침투탐상시험 절차서(HIE-NDT-PT-P11, Rev.3)에 관한 것이다.",
-  "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-PT-P11 Rev.1 에서 Rev.2 로 맞췄다. CBT 에 실린 HIE-NDT-PT-P11 가 Rev.2 인데 지문만 Rev.1 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1"
+  "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-PT-P11 Rev.1 에서 Rev.2 로 맞췄다. CBT 에 실린 HIE-NDT-PT-P11 가 Rev.2 인데 지문만 Rev.1 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1\n2026-12-01 : 그 뒤 2026-11-30 에 절차서를 새 판으로 갈았다. 지금 CBT 에 실린 HIE-NDT-PT-P11 는 Rev.3 이고, 묶음 지문도 Rev.3 으로 맞춰져 있다. 위의 Rev 번호는 그때의 기록이다."
  },
  {
   "id": 12,
@@ -194,7 +194,7 @@
   ],
   "answer": 2,
   "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-PT-P11 (Rev.3) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME Code Section Ⅷ, 2021 Edition.\n다음 문제는 ASME 규격 Sec.Ⅷ(2021 Edition)에 따른 압력용기 제작의 침투탐상시험 절차서(HIE-NDT-PT-P11, Rev.3)에 관한 것이다.",
-  "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-PT-P11 Rev.1 에서 Rev.2 로 맞췄다. CBT 에 실린 HIE-NDT-PT-P11 가 Rev.2 인데 지문만 Rev.1 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1"
+  "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-PT-P11 Rev.1 에서 Rev.2 로 맞췄다. CBT 에 실린 HIE-NDT-PT-P11 가 Rev.2 인데 지문만 Rev.1 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1\n2026-12-01 : 그 뒤 2026-11-30 에 절차서를 새 판으로 갈았다. 지금 CBT 에 실린 HIE-NDT-PT-P11 는 Rev.3 이고, 묶음 지문도 Rev.3 으로 맞춰져 있다. 위의 Rev 번호는 그때의 기록이다."
  },
  {
   "id": 13,
@@ -236,7 +236,7 @@
   "method": "PT",
   "category": "Specific",
   "source": "PTS-II(2020)(A)",
-  "question": "A 2in. thick. weld with 2mm outside reinforcement is to be examined by liquid penetrant method in accordance with ASME Sec. Ⅲ. NB-5000, which of the following is acceptable indication?\n두께가 2인치이고 2mm의 바깥쪽 용접덧살이 있는 용접부를 ASME Sec. Ⅲ NB-5000 에 따라 침투탐상검사법으로 검사할 때, 다음 중 합격 가능한 지시는 어떤 것인가?",
+  "question": "A 2in. thick. weld with 2mm outside reinforcement is to be examined by liquid penetrant method in accordance with ASME Sec.Ⅲ. NB-5000, which of the following is acceptable indication?\n두께가 2인치이고 2mm의 바깥쪽 용접덧살이 있는 용접부를 ASME Sec.Ⅲ NB-5000 에 따라 침투탐상검사법으로 검사할 때, 다음 중 합격 가능한 지시는 어떤 것인가?",
   "options": [
    "1/32in. long - crack.\n길이 1/32인치 — 균열",
    "1/4in. dimension - rounded indication.\n치수 1/4인치 — 원형 지시",
@@ -393,7 +393,7 @@
   "level": "Level II",
   "method": "PT",
   "category": "Specific",
-  "question": "A 5/16 in. rounded indication was found on a weld. Is this acceptable? (Ref.: ASME Sec. Ⅷ Div. 2)\n용접부에서 5/16인치 원형 지시가 발견되었다. 합격인가? (ASME Sec. Ⅷ Div. 2 기준)",
+  "question": "A 5/16 in. rounded indication was found on a weld. Is this acceptable? (Ref.: ASME Sec.Ⅷ Div.2)\n용접부에서 5/16인치 원형 지시가 발견되었다. 합격인가? (ASME Sec.Ⅷ Div.2 기준)",
   "options": [
    "Acceptable\n합격",
    "Unacceptable\n불합격",

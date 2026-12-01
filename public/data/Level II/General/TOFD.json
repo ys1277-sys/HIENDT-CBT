@@ -516,7 +516,7 @@
     "method": "TOFD",
     "category": "General",
     "source": "TOFD General - A 20200317",
-    "question": "Which is the maximum TOFD data sample spacing in accordance with ASME Sec.V. Art 4. for thickness under 2in.(50mm)?\nASME Sec.V Art.4에 따라 50mm 미만 두께에서 최대 TOFD 데이터 샘플 간격은?",
+    "question": "Which is the maximum TOFD data sample spacing in accordance with ASME Sec.Ⅴ Art.4. for thickness under 2in.(50mm)?\nASME Sec.Ⅴ Art.4에 따라 50mm 미만 두께에서 최대 TOFD 데이터 샘플 간격은?",
     "options": [
       "0.5mm",
       "1mm",
