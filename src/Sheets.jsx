@@ -147,6 +147,22 @@ function Sheets({ url, onBack }) {
     [tabs, 고른탭]
   );
 
+  /*
+   * 저장소가 고치기를 아는가.
+   *
+   * clasp push 는 편집기 코드만 바꾼다. 사람이 배포를 눌러야 운영에
+   * 반영된다. 그 사이에 고치기를 쓰면 옛 doPost 가 write·checkkey 를
+   * 응시 결과로 알아들어 응시기록에 쓰레기 줄을 붙이고, saveExam 이
+   * ok:true 를 내므로 아무 열쇠나 통과해 버린다.
+   *
+   * 옛 저장소는 탭 목록에 이름과 줄 수만 싣는다. 막힌칸이 실려 오는지로
+   * 가른다 — 모르면 단추를 아예 내지 않는다.
+   */
+  const 고칠수있는저장소 =
+    !!tabs &&
+    tabs.length > 0 &&
+    Object.prototype.hasOwnProperty.call(tabs[0], "막힌칸");
+
   const 잠김 = !!(이탭 && 이탭.잠김);
 
   const 막힌칸 = useMemo(
@@ -710,7 +726,7 @@ function Sheets({ url, onBack }) {
           엑셀로 내려받기
         </button>
 
-        {!잠김 && (
+        {!잠김 && 고칠수있는저장소 && (
           <button
             type="button"
             className={고치기 ? "켜짐" : ""}
@@ -793,6 +809,14 @@ function Sheets({ url, onBack }) {
         </div>
       )}
 
+      {tabs && !고칠수있는저장소 && (
+        <div className="sheets-말 알림">
+          이 기록 저장소는 아직 고치기를 모릅니다 — 보기만 됩니다. Apps
+          Script 편집기에서 「배포 → 배포 관리 → 연필 → 새 버전 → 배포」를
+          누르면 고칠 수 있습니다.
+        </div>
+      )}
+
       {잠김 && (
         <div className="sheets-말 알림">
           「{고른탭}」은 시험을 친 사실 그 자체라 손으로 고칠 수 없습니다
@@ -823,7 +847,7 @@ function Sheets({ url, onBack }) {
       {rows && rows.length === 0 && !새줄 && (
         <div className="sheets-msg">
           「{고른탭}」은 아직 빈 탭입니다.
-          {!잠김 && " 「고치기」를 켜면 줄을 붙일 수 있습니다."}
+          {!잠김 && 고칠수있는저장소 && " 「고치기」를 켜면 줄을 붙일 수 있습니다."}
         </div>
       )}
 
