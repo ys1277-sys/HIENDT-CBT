@@ -140,7 +140,7 @@
   "method": "PAUT",
   "category": "Specific",
   "source": "PAUTSpec-II-A-type(2014)",
-  "question": "Which is the maximum PAUT data sample spacing in accordance with ASME Sec.Ⅴ Art.4 for thickness greater than 3in.(75mm)? ASME Sec.Ⅴ.\nArt.4.에 따라 75mm 미만 두께에서 최대 PAUT 데이터 샘플 간격은?",
+  "question": "Which is the maximum PAUT data sample spacing in accordance with ASME Sec.Ⅴ Art.4 for thickness greater than 3in.(75mm)? ASME Sec.Ⅴ.\nArt.4.에 따라 75mm 를 넘는 두께에서 최대 PAUT 데이터 샘플 간격은?",
   "options": [
    "0.5mm",
    "1mm",
@@ -148,8 +148,8 @@
    "4mm"
   ],
   "answer": 2,
-  "groupNote": "Answer the following questions using the PAUT procedure HIE-NDT-PAUT-P11 Rev.2, which reflects ASME Sec.Ⅴ Art.4, ASME Sec.Ⅷ Div.1 & 2, and ASME Code Case 2235-10, 181, 179.\n다음 문제는 ASME Sec.Ⅴ Art.4, ASME Sec.Ⅷ Div.1 & 2, ASME Code Case 2235-10·181·179를 반영한 PAUT 절차서(HIE-NDT-PAUT-P11 Rev.2)에 관한 것이다.",
-  "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-PAUT-P11 Rev.2 에서 Rev.1 로 맞췄다. CBT 에 실린 HIE-NDT-PAUT-P11 가 Rev.1 인데 지문만 Rev.2 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1\n2026-12-01 : 그 뒤 2026-11-30 에 절차서를 새 판으로 갈았다. 지금 CBT 에 실린 HIE-NDT-PAUT-P11 는 Rev.2 이고, 묶음 지문도 Rev.2 으로 맞춰져 있다. 위의 Rev 번호는 그때의 기록이다."
+  "groupNote": "Answer the following questions using the PAUT procedure HIE-NDT-PAUT-P11 Rev.2, which references ASME Sec.Ⅴ, ASME Sec.Ⅷ Div.1 & 2, ASME B31.1, ASME B31.3 and SNT-TC-1A.\n다음 문항은 PAUT 절차서 HIE-NDT-PAUT-P11(Rev.2) 로 푼다. 이 절차서가 참조하는 것은 ASME Sec.Ⅴ, ASME Sec.Ⅷ Div.1 & 2, ASME B31.1, ASME B31.3, SNT-TC-1A 다.",
+  "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-PAUT-P11 Rev.2 에서 Rev.1 로 맞췄다. CBT 에 실린 HIE-NDT-PAUT-P11 가 Rev.1 인데 지문만 Rev.2 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1\n2026-12-01 : 그 뒤 2026-11-30 에 절차서를 새 판으로 갈았다. 지금 CBT 에 실린 HIE-NDT-PAUT-P11 는 Rev.2 이고, 묶음 지문도 Rev.2 으로 맞춰져 있다. 위의 Rev 번호는 그때의 기록이다.\n2026-12-01 : 우리말이 영문과 거꾸로였다. 영문은 「thickness greater than 3in.(75mm)」인데 우리말이 「75mm 미만 두께에서」였다. 「75mm 를 넘는 두께에서」로 바로잡았다. 답(2 mm)은 그대로다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
  },
  {
   "id": 11,
@@ -165,7 +165,7 @@
    "10times the examination frequency\n검사 주파수의 10배"
   ],
   "answer": 0,
-  "groupNote": "Answer the following questions using the PAUT procedure HIE-NDT-PAUT-P11 Rev.2, which reflects ASME Sec.Ⅴ Art.4, ASME Sec.Ⅷ Div.1 & 2, and ASME Code Case 2235-10, 181, 179.\n다음 문제는 ASME Sec.Ⅴ Art.4, ASME Sec.Ⅷ Div.1 & 2, ASME Code Case 2235-10·181·179를 반영한 PAUT 절차서(HIE-NDT-PAUT-P11 Rev.2)에 관한 것이다.",
+  "groupNote": "Answer the following questions using the PAUT procedure HIE-NDT-PAUT-P11 Rev.2, which references ASME Sec.Ⅴ, ASME Sec.Ⅷ Div.1 & 2, ASME B31.1, ASME B31.3 and SNT-TC-1A.\n다음 문항은 PAUT 절차서 HIE-NDT-PAUT-P11(Rev.2) 로 푼다. 이 절차서가 참조하는 것은 ASME Sec.Ⅴ, ASME Sec.Ⅷ Div.1 & 2, ASME B31.1, ASME B31.3, SNT-TC-1A 다.",
   "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-PAUT-P11 Rev.2 에서 Rev.1 로 맞췄다. CBT 에 실린 HIE-NDT-PAUT-P11 가 Rev.1 인데 지문만 Rev.2 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1\n2026-12-01 : 그 뒤 2026-11-30 에 절차서를 새 판으로 갈았다. 지금 CBT 에 실린 HIE-NDT-PAUT-P11 는 Rev.2 이고, 묶음 지문도 Rev.2 으로 맞춰져 있다. 위의 Rev 번호는 그때의 기록이다."
  },
  {
@@ -174,7 +174,7 @@
   "method": "PAUT",
   "category": "Specific",
   "source": "PAUTSpec-II-A-type(2014)",
-  "question": "What kind of defect is the unacceptable regardless of length in ASME B 31.1 Code Case 179 and HIE-NDT-PAUT-P11(Rev.2)\nASME B 31.1 Code Case 179 와 HIE-NDT-PAUT-P11(Rev.2)에서 어떤 결함이 길이에 상관없이 불합격인가?",
+  "question": "Under procedure HIE-NDT-PAUT-P11(Rev.2), what kind of discontinuity is unacceptable regardless of length?\n절차서 HIE-NDT-PAUT-P11(Rev.2) 에서 길이에 상관없이 불합격인 불연속은?",
   "options": [
    "crack\n균열",
    "lack of fusion\n융합불량",
@@ -182,8 +182,8 @@
    "all of a, b, c\n1, 2, 3번 모두"
   ],
   "answer": 3,
-  "groupNote": "Answer the following questions using the PAUT procedure HIE-NDT-PAUT-P11 Rev.2, which reflects ASME Sec.Ⅴ Art.4, ASME Sec.Ⅷ Div.1 & 2, and ASME Code Case 2235-10, 181, 179.\n다음 문제는 ASME Sec.Ⅴ Art.4, ASME Sec.Ⅷ Div.1 & 2, ASME Code Case 2235-10·181·179를 반영한 PAUT 절차서(HIE-NDT-PAUT-P11 Rev.2)에 관한 것이다.",
-  "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-PAUT-P11 Rev.2 에서 Rev.1 로 맞췄다. CBT 에 실린 HIE-NDT-PAUT-P11 가 Rev.1 인데 지문만 Rev.2 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1\n2026-12-01 : 그 뒤 2026-11-30 에 절차서를 새 판으로 갈았다. 지금 CBT 에 실린 HIE-NDT-PAUT-P11 는 Rev.2 이고, 묶음 지문도 Rev.2 으로 맞춰져 있다. 위의 Rev 번호는 그때의 기록이다."
+  "groupNote": "Answer the following questions using the PAUT procedure HIE-NDT-PAUT-P11 Rev.2, which references ASME Sec.Ⅴ, ASME Sec.Ⅷ Div.1 & 2, ASME B31.1, ASME B31.3 and SNT-TC-1A.\n다음 문항은 PAUT 절차서 HIE-NDT-PAUT-P11(Rev.2) 로 푼다. 이 절차서가 참조하는 것은 ASME Sec.Ⅴ, ASME Sec.Ⅷ Div.1 & 2, ASME B31.1, ASME B31.3, SNT-TC-1A 다.",
+  "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-PAUT-P11 Rev.2 에서 Rev.1 로 맞췄다. CBT 에 실린 HIE-NDT-PAUT-P11 가 Rev.1 인데 지문만 Rev.2 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1\n2026-12-01 : 그 뒤 2026-11-30 에 절차서를 새 판으로 갈았다. 지금 CBT 에 실린 HIE-NDT-PAUT-P11 는 Rev.2 이고, 묶음 지문도 Rev.2 으로 맞춰져 있다. 위의 Rev 번호는 그때의 기록이다.\n2026-12-01 : 물음이 「ASME B 31.1 Code Case 179 와 …에서」라고 적고 있었는데 절차서에 Code Case 179 가 한 번도 안 나온다. 그 대목을 뺐다. 답은 그대로다 — 9.0 합격기준 「균열, 융합불량 또는 용입부족으로 평가된 불연속은 길이에 상관없이 불합격이다」. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
  },
  {
   "id": 13,
@@ -199,7 +199,7 @@
    "For S-scan techniques, the angular sweep incremental change shall be a maximum of 2 deg. or sufficient to assure 50% beam overlap.\nS-scan 기법에서, 각도 스윕의 점진적 변화는 최대 2도 또는 빔 50%는 충분히 겹쳐야만 한다."
   ],
   "answer": 3,
-  "groupNote": "Answer the following questions using the PAUT procedure HIE-NDT-PAUT-P11 Rev.2, which reflects ASME Sec.Ⅴ Art.4, ASME Sec.Ⅷ Div.1 & 2, and ASME Code Case 2235-10, 181, 179.\n다음 문제는 ASME Sec.Ⅴ Art.4, ASME Sec.Ⅷ Div.1 & 2, ASME Code Case 2235-10·181·179를 반영한 PAUT 절차서(HIE-NDT-PAUT-P11 Rev.2)에 관한 것이다.",
+  "groupNote": "Answer the following questions using the PAUT procedure HIE-NDT-PAUT-P11 Rev.2, which references ASME Sec.Ⅴ, ASME Sec.Ⅷ Div.1 & 2, ASME B31.1, ASME B31.3 and SNT-TC-1A.\n다음 문항은 PAUT 절차서 HIE-NDT-PAUT-P11(Rev.2) 로 푼다. 이 절차서가 참조하는 것은 ASME Sec.Ⅴ, ASME Sec.Ⅷ Div.1 & 2, ASME B31.1, ASME B31.3, SNT-TC-1A 다.",
   "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-PAUT-P11 Rev.2 에서 Rev.1 로 맞췄다. CBT 에 실린 HIE-NDT-PAUT-P11 가 Rev.1 인데 지문만 Rev.2 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1\n2026-12-01 : 그 뒤 2026-11-30 에 절차서를 새 판으로 갈았다. 지금 CBT 에 실린 HIE-NDT-PAUT-P11 는 Rev.2 이고, 묶음 지문도 Rev.2 으로 맞춰져 있다. 위의 Rev 번호는 그때의 기록이다."
  },
  {
@@ -216,7 +216,7 @@
    "None of the above\n상기 모두 아니다."
   ],
   "answer": 2,
-  "groupNote": "Answer the following questions using the PAUT procedure HIE-NDT-PAUT-P11 Rev.2, which reflects ASME Sec.Ⅴ Art.4, ASME Sec.Ⅷ Div.1 & 2, and ASME Code Case 2235-10, 181, 179.\n다음 문제는 ASME Sec.Ⅴ Art.4, ASME Sec.Ⅷ Div.1 & 2, ASME Code Case 2235-10·181·179를 반영한 PAUT 절차서(HIE-NDT-PAUT-P11 Rev.2)에 관한 것이다.",
+  "groupNote": "Answer the following questions using the PAUT procedure HIE-NDT-PAUT-P11 Rev.2, which references ASME Sec.Ⅴ, ASME Sec.Ⅷ Div.1 & 2, ASME B31.1, ASME B31.3 and SNT-TC-1A.\n다음 문항은 PAUT 절차서 HIE-NDT-PAUT-P11(Rev.2) 로 푼다. 이 절차서가 참조하는 것은 ASME Sec.Ⅴ, ASME Sec.Ⅷ Div.1 & 2, ASME B31.1, ASME B31.3, SNT-TC-1A 다.",
   "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-PAUT-P11 Rev.2 에서 Rev.1 로 맞췄다. CBT 에 실린 HIE-NDT-PAUT-P11 가 Rev.1 인데 지문만 Rev.2 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1\n2026-12-01 : 그 뒤 2026-11-30 에 절차서를 새 판으로 갈았다. 지금 CBT 에 실린 HIE-NDT-PAUT-P11 는 Rev.2 이고, 묶음 지문도 Rev.2 으로 맞춰져 있다. 위의 Rev 번호는 그때의 기록이다."
  },
  {
@@ -225,16 +225,16 @@
   "method": "PAUT",
   "category": "Specific",
   "source": "PAUTSpec-II-A-type(2014)",
-  "question": "According to ASME Code Case 2235-10 when inspecting weld thicknesses in excess of 25.4 mm it is recommended to use :\nASME Code Case 2235-10에 따라 두께 25.4mm를 넘는 용접부를 검사할 때 쓰도록 권하는 것은?",
+  "question": "Under procedure HIE-NDT-PAUT-P11(Rev.2), what is the thickness range of carbon steel welds covered by this procedure?\n절차서 HIE-NDT-PAUT-P11(Rev.2) 이 다루는 탄소강 용접부의 두께 범위는?",
   "options": [
-   "Additional sectorial scans can be used.\n추가적인 섹토리얼 주사를 사용할 수 있다.",
-   "Additional linear scans and sectorial scans\n추가적인 선형주사와 섹토리얼 주사",
-   "Additional conventional UT scans are required.\n추가적인 기존의 UT 주사가 요구된다.",
-   "No additional scans are required.\n추가적인 주사가 필요하지 않다."
+   "6 mm to 300 mm\n6 mm ~ 300 mm",
+   "3 mm to 100 mm\n3 mm ~ 100 mm",
+   "10 mm to 355 mm\n10 mm ~ 355 mm",
+   "25 mm and over, no upper limit\n25 mm 이상, 상한 없음"
   ],
   "answer": 0,
-  "groupNote": "Answer the following questions using the PAUT procedure HIE-NDT-PAUT-P11 Rev.2, which reflects ASME Sec.Ⅴ Art.4, ASME Sec.Ⅷ Div.1 & 2, and ASME Code Case 2235-10, 181, 179.\n다음 문제는 ASME Sec.Ⅴ Art.4, ASME Sec.Ⅷ Div.1 & 2, ASME Code Case 2235-10·181·179를 반영한 PAUT 절차서(HIE-NDT-PAUT-P11 Rev.2)에 관한 것이다.",
-  "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-PAUT-P11 Rev.2 에서 Rev.1 로 맞췄다. CBT 에 실린 HIE-NDT-PAUT-P11 가 Rev.1 인데 지문만 Rev.2 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1\n2026-12-01 : 그 뒤 2026-11-30 에 절차서를 새 판으로 갈았다. 지금 CBT 에 실린 HIE-NDT-PAUT-P11 는 Rev.2 이고, 묶음 지문도 Rev.2 으로 맞춰져 있다. 위의 Rev 번호는 그때의 기록이다."
+  "groupNote": "Answer the following questions using the PAUT procedure HIE-NDT-PAUT-P11 Rev.2, which references ASME Sec.Ⅴ, ASME Sec.Ⅷ Div.1 & 2, ASME B31.1, ASME B31.3 and SNT-TC-1A.\n다음 문항은 PAUT 절차서 HIE-NDT-PAUT-P11(Rev.2) 로 푼다. 이 절차서가 참조하는 것은 ASME Sec.Ⅴ, ASME Sec.Ⅷ Div.1 & 2, ASME B31.1, ASME B31.3, SNT-TC-1A 다.",
+  "note": "2026-12-01 : 지문이 부르는 HIE-NDT-PAUT-P11(Rev.2) 2.0 적용규격에는 ASME Sec.Ⅴ·Sec.Ⅷ Div.1&2·B31.1·B31.3·SNT-TC-1A 만 있고 Code Case 2235·181·179 는 한 번도 안 나온다. 응시자가 절차서를 열어도 답을 댈 수 없었다. 절차서에 실제로 있는 조항으로 갈았다. 근거 : 1.1 표 1 — 「6 ~ 300mm 의 탄소강 용접부」. 오답 셋은 지어 넣었다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
  },
  {
   "id": 16,
@@ -250,7 +250,7 @@
    "10times the examination frequency\n검사 주파수의 10배"
   ],
   "answer": 2,
-  "groupNote": "Answer the following questions using the PAUT procedure HIE-NDT-PAUT-P11 Rev.2, which reflects ASME Sec.Ⅴ Art.4, ASME Sec.Ⅷ Div.1 & 2, and ASME Code Case 2235-10, 181, 179.\n다음 문제는 ASME Sec.Ⅴ Art.4, ASME Sec.Ⅷ Div.1 & 2, ASME Code Case 2235-10·181·179를 반영한 PAUT 절차서(HIE-NDT-PAUT-P11 Rev.2)에 관한 것이다.",
+  "groupNote": "Answer the following questions using the PAUT procedure HIE-NDT-PAUT-P11 Rev.2, which references ASME Sec.Ⅴ, ASME Sec.Ⅷ Div.1 & 2, ASME B31.1, ASME B31.3 and SNT-TC-1A.\n다음 문항은 PAUT 절차서 HIE-NDT-PAUT-P11(Rev.2) 로 푼다. 이 절차서가 참조하는 것은 ASME Sec.Ⅴ, ASME Sec.Ⅷ Div.1 & 2, ASME B31.1, ASME B31.3, SNT-TC-1A 다.",
   "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-PAUT-P11 Rev.2 에서 Rev.1 로 맞췄다. CBT 에 실린 HIE-NDT-PAUT-P11 가 Rev.1 인데 지문만 Rev.2 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1\n2026-12-01 : 그 뒤 2026-11-30 에 절차서를 새 판으로 갈았다. 지금 CBT 에 실린 HIE-NDT-PAUT-P11 는 Rev.2 이고, 묶음 지문도 Rev.2 으로 맞춰져 있다. 위의 Rev 번호는 그때의 기록이다."
  },
  {
@@ -259,16 +259,16 @@
   "method": "PAUT",
   "category": "Specific",
   "source": "PAUTSpec-II-A-type(2014)",
-  "question": "When inspecting according to ASME B 31.3 Code Case 181, on wall thickness 24mm, what is the maximum size of a surface notch that can be used for a qualification block?\nASME B 31.3 Code Case 181 또는 HIE-NDT-PAUT-P11(Rev.2)에 따라 검사할 때, 벽 두께 24mm에서 인정 시험편에 사용될 수 있는 표면 노치의 최대 크기는?",
+  "question": "Under procedure HIE-NDT-PAUT-P11(Rev.2), the dB gain or attenuation control of the instrument shall be stepped in increments of :\n절차서 HIE-NDT-PAUT-P11(Rev.2) 에서 장비의 dB 게인·감쇠기는 몇 단위로 조절할 수 있어야 하는가?",
   "options": [
-   "0.087mm high x 6.4mm long\n높이 0.087mm × 길이 6.4mm",
-   "1.04mm high x 6.4mm long\n높이 1.04mm × 길이 6.4mm",
-   "2.09mm high x 6.4mm long\n높이 2.09mm × 길이 6.4mm",
-   "4.18mm high x 6.4mm long\n높이 4.18mm × 길이 6.4mm"
+   "1 dB minimum\n최소 1 dB 단위",
+   "0.1 dB minimum\n최소 0.1 dB 단위",
+   "6 dB minimum\n최소 6 dB 단위",
+   "20 dB minimum\n최소 20 dB 단위"
   ],
-  "answer": 2,
-  "groupNote": "Answer the following questions using the PAUT procedure HIE-NDT-PAUT-P11 Rev.2, which reflects ASME Sec.Ⅴ Art.4, ASME Sec.Ⅷ Div.1 & 2, and ASME Code Case 2235-10, 181, 179.\n다음 문제는 ASME Sec.Ⅴ Art.4, ASME Sec.Ⅷ Div.1 & 2, ASME Code Case 2235-10·181·179를 반영한 PAUT 절차서(HIE-NDT-PAUT-P11 Rev.2)에 관한 것이다.",
-  "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-PAUT-P11 Rev.2 에서 Rev.1 로 맞췄다. CBT 에 실린 HIE-NDT-PAUT-P11 가 Rev.1 인데 지문만 Rev.2 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1\n2026-12-01 : 그 뒤 2026-11-30 에 절차서를 새 판으로 갈았다. 지금 CBT 에 실린 HIE-NDT-PAUT-P11 는 Rev.2 이고, 묶음 지문도 Rev.2 으로 맞춰져 있다. 위의 Rev 번호는 그때의 기록이다."
+  "answer": 0,
+  "groupNote": "Answer the following questions using the PAUT procedure HIE-NDT-PAUT-P11 Rev.2, which references ASME Sec.Ⅴ, ASME Sec.Ⅷ Div.1 & 2, ASME B31.1, ASME B31.3 and SNT-TC-1A.\n다음 문항은 PAUT 절차서 HIE-NDT-PAUT-P11(Rev.2) 로 푼다. 이 절차서가 참조하는 것은 ASME Sec.Ⅴ, ASME Sec.Ⅷ Div.1 & 2, ASME B31.1, ASME B31.3, SNT-TC-1A 다.",
+  "note": "2026-12-01 : 지문이 부르는 HIE-NDT-PAUT-P11(Rev.2) 2.0 적용규격에는 ASME Sec.Ⅴ·Sec.Ⅷ Div.1&2·B31.1·B31.3·SNT-TC-1A 만 있고 Code Case 2235·181·179 는 한 번도 안 나온다. 응시자가 절차서를 열어도 답을 댈 수 없었다. 절차서에 실제로 있는 조항으로 갈았다. 근거 : 5.1.1 — 「표준화된 dB 게인 또는 … 최소 1dB 증분으로 단계적 조절이 가능한 감쇠기를 갖추어야 한다」. 오답 셋은 지어 넣었다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
  },
  {
   "id": 18,
@@ -276,16 +276,16 @@
   "method": "PAUT",
   "category": "Specific",
   "source": "PAUTSpec-II-A-type(2014)",
-  "question": "When inspecting according to ASME B 31.3 Code Case 181, on wall thickness 24mm, what is the maximum size of a subsurface notch that can be used for a qualification block?\nASME B 31.3 Code Case 181에 따라 검사할 때, 벽 두께 24mm에서 인정 시험편에 사용될 수 있는 표면하 노치의 최대 크기는?",
+  "question": "Under procedure HIE-NDT-PAUT-P11(Rev.2), how many elements shall the phased array search unit have?\n절차서 HIE-NDT-PAUT-P11(Rev.2) 에서 PAUT 탐촉자는 진동자를 몇 개 이상 써야 하는가?",
   "options": [
-   "0.143mm high x 6.4mm long\n높이 0.143mm × 길이 6.4mm",
-   "1.72mm high x 6.4mm long\n높이 1.72mm × 길이 6.4mm",
-   "3.43mm high x 6.4mm long\n높이 3.43mm × 길이 6.4mm",
-   "6.86mm high x 6.4mm long\n높이 6.86mm × 길이 6.4mm"
+   "16 or more elements\n16개 이상",
+   "4 or more elements\n4개 이상",
+   "8 or more elements\n8개 이상",
+   "64 elements exactly\n정확히 64개"
   ],
-  "answer": 3,
-  "groupNote": "Answer the following questions using the PAUT procedure HIE-NDT-PAUT-P11 Rev.2, which reflects ASME Sec.Ⅴ Art.4, ASME Sec.Ⅷ Div.1 & 2, and ASME Code Case 2235-10, 181, 179.\n다음 문제는 ASME Sec.Ⅴ Art.4, ASME Sec.Ⅷ Div.1 & 2, ASME Code Case 2235-10·181·179를 반영한 PAUT 절차서(HIE-NDT-PAUT-P11 Rev.2)에 관한 것이다.",
-  "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-PAUT-P11 Rev.2 에서 Rev.1 로 맞췄다. CBT 에 실린 HIE-NDT-PAUT-P11 가 Rev.1 인데 지문만 Rev.2 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1\n2026-12-01 : 그 뒤 2026-11-30 에 절차서를 새 판으로 갈았다. 지금 CBT 에 실린 HIE-NDT-PAUT-P11 는 Rev.2 이고, 묶음 지문도 Rev.2 으로 맞춰져 있다. 위의 Rev 번호는 그때의 기록이다."
+  "answer": 0,
+  "groupNote": "Answer the following questions using the PAUT procedure HIE-NDT-PAUT-P11 Rev.2, which references ASME Sec.Ⅴ, ASME Sec.Ⅷ Div.1 & 2, ASME B31.1, ASME B31.3 and SNT-TC-1A.\n다음 문항은 PAUT 절차서 HIE-NDT-PAUT-P11(Rev.2) 로 푼다. 이 절차서가 참조하는 것은 ASME Sec.Ⅴ, ASME Sec.Ⅷ Div.1 & 2, ASME B31.1, ASME B31.3, SNT-TC-1A 다.",
+  "note": "2026-12-01 : 지문이 부르는 HIE-NDT-PAUT-P11(Rev.2) 2.0 적용규격에는 ASME Sec.Ⅴ·Sec.Ⅷ Div.1&2·B31.1·B31.3·SNT-TC-1A 만 있고 Code Case 2235·181·179 는 한 번도 안 나온다. 응시자가 절차서를 열어도 답을 댈 수 없었다. 절차서에 실제로 있는 조항으로 갈았다. 근거 : 5.2.1 — 「PAUT 탐촉자의 구성은 16개 이상의 요소를 사용해야 한다」. 오답 셋은 지어 넣었다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
  },
  {
   "id": 19,
@@ -301,7 +301,7 @@
    "600mm"
   ],
   "answer": 2,
-  "groupNote": "Answer the following questions using the PAUT procedure HIE-NDT-PAUT-P11 Rev.2, which reflects ASME Sec.Ⅴ Art.4, ASME Sec.Ⅷ Div.1 & 2, and ASME Code Case 2235-10, 181, 179.\n다음 문제는 ASME Sec.Ⅴ Art.4, ASME Sec.Ⅷ Div.1 & 2, ASME Code Case 2235-10·181·179를 반영한 PAUT 절차서(HIE-NDT-PAUT-P11 Rev.2)에 관한 것이다.",
+  "groupNote": "Answer the following questions using the PAUT procedure HIE-NDT-PAUT-P11 Rev.2, which references ASME Sec.Ⅴ, ASME Sec.Ⅷ Div.1 & 2, ASME B31.1, ASME B31.3 and SNT-TC-1A.\n다음 문항은 PAUT 절차서 HIE-NDT-PAUT-P11(Rev.2) 로 푼다. 이 절차서가 참조하는 것은 ASME Sec.Ⅴ, ASME Sec.Ⅷ Div.1 & 2, ASME B31.1, ASME B31.3, SNT-TC-1A 다.",
   "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-PAUT-P11 Rev.2 에서 Rev.1 로 맞췄다. CBT 에 실린 HIE-NDT-PAUT-P11 가 Rev.1 인데 지문만 Rev.2 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1\n2026-12-01 : 그 뒤 2026-11-30 에 절차서를 새 판으로 갈았다. 지금 CBT 에 실린 HIE-NDT-PAUT-P11 는 Rev.2 이고, 묶음 지문도 Rev.2 으로 맞춰져 있다. 위의 Rev 번호는 그때의 기록이다."
  },
  {
@@ -318,7 +318,7 @@
    "All of the above\n상기 모두"
   ],
   "answer": 1,
-  "groupNote": "Answer the following questions using the PAUT procedure HIE-NDT-PAUT-P11 Rev.2, which reflects ASME Sec.Ⅴ Art.4, ASME Sec.Ⅷ Div.1 & 2, and ASME Code Case 2235-10, 181, 179.\n다음 문제는 ASME Sec.Ⅴ Art.4, ASME Sec.Ⅷ Div.1 & 2, ASME Code Case 2235-10·181·179를 반영한 PAUT 절차서(HIE-NDT-PAUT-P11 Rev.2)에 관한 것이다.",
+  "groupNote": "Answer the following questions using the PAUT procedure HIE-NDT-PAUT-P11 Rev.2, which references ASME Sec.Ⅴ, ASME Sec.Ⅷ Div.1 & 2, ASME B31.1, ASME B31.3 and SNT-TC-1A.\n다음 문항은 PAUT 절차서 HIE-NDT-PAUT-P11(Rev.2) 로 푼다. 이 절차서가 참조하는 것은 ASME Sec.Ⅴ, ASME Sec.Ⅷ Div.1 & 2, ASME B31.1, ASME B31.3, SNT-TC-1A 다.",
   "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-PAUT-P11 Rev.2 에서 Rev.1 로 맞췄다. CBT 에 실린 HIE-NDT-PAUT-P11 가 Rev.1 인데 지문만 Rev.2 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1\n2026-12-01 : 그 뒤 2026-11-30 에 절차서를 새 판으로 갈았다. 지금 CBT 에 실린 HIE-NDT-PAUT-P11 는 Rev.2 이고, 묶음 지문도 Rev.2 으로 맞춰져 있다. 위의 Rev 번호는 그때의 기록이다."
  },
  {
@@ -327,7 +327,7 @@
   "method": "PAUT",
   "category": "Specific",
   "source": "PAUTSpec-II-A-type(2014)",
-  "question": "What reference is used for personnel qualification and certification in HIE-NDT-PAUT-P11(Rev.2) according to ASME Code?\nASME Code Case 2235-10에 따른 HIE-NDT-PAUT-P11(Rev.2)에서 인원 자격 및 인증에 사용되는 기준은 무엇인가?",
+  "question": "What reference is the personnel qualification of HIE-NDT-PAUT-P11(Rev.2) based on?\n절차서 HIE-NDT-PAUT-P11(Rev.2) 의 검사원 자격은 무엇에 근거하는가?",
   "options": [
    "EN 473",
    "ISO 9712",
@@ -335,8 +335,8 @@
    "SNT-TC-1A"
   ],
   "answer": 3,
-  "groupNote": "Answer the following questions using the PAUT procedure HIE-NDT-PAUT-P11 Rev.2, which reflects ASME Sec.Ⅴ Art.4, ASME Sec.Ⅷ Div.1 & 2, and ASME Code Case 2235-10, 181, 179.\n다음 문제는 ASME Sec.Ⅴ Art.4, ASME Sec.Ⅷ Div.1 & 2, ASME Code Case 2235-10·181·179를 반영한 PAUT 절차서(HIE-NDT-PAUT-P11 Rev.2)에 관한 것이다.",
-  "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-PAUT-P11 Rev.2 에서 Rev.1 로 맞췄다. CBT 에 실린 HIE-NDT-PAUT-P11 가 Rev.1 인데 지문만 Rev.2 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1\n2026-12-01 : 그 뒤 2026-11-30 에 절차서를 새 판으로 갈았다. 지금 CBT 에 실린 HIE-NDT-PAUT-P11 는 Rev.2 이고, 묶음 지문도 Rev.2 으로 맞춰져 있다. 위의 Rev 번호는 그때의 기록이다."
+  "groupNote": "Answer the following questions using the PAUT procedure HIE-NDT-PAUT-P11 Rev.2, which references ASME Sec.Ⅴ, ASME Sec.Ⅷ Div.1 & 2, ASME B31.1, ASME B31.3 and SNT-TC-1A.\n다음 문항은 PAUT 절차서 HIE-NDT-PAUT-P11(Rev.2) 로 푼다. 이 절차서가 참조하는 것은 ASME Sec.Ⅴ, ASME Sec.Ⅷ Div.1 & 2, ASME B31.1, ASME B31.3, SNT-TC-1A 다.",
+  "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-PAUT-P11 Rev.2 에서 Rev.1 로 맞췄다. CBT 에 실린 HIE-NDT-PAUT-P11 가 Rev.1 인데 지문만 Rev.2 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1\n2026-12-01 : 그 뒤 2026-11-30 에 절차서를 새 판으로 갈았다. 지금 CBT 에 실린 HIE-NDT-PAUT-P11 는 Rev.2 이고, 묶음 지문도 Rev.2 으로 맞춰져 있다. 위의 Rev 번호는 그때의 기록이다.\n2026-12-01 : 우리말 물음이 「ASME Code Case 2235-10에 따른」으로 시작했는데 절차서에 그 Code Case 가 없다. 영문에도 없던 말이라 뺐다. 답은 그대로다 — 2.5 적용규격이 SNT-TC-1A 이고 3.1 우리말도 「SNT-TC-1A 에 근거하여」다. ★ 다만 3.1 은 영문이 「complies with the requirements of ISO 9712」로 적혀 있어 한 조항 안에서 우리말과 영문이 서로 다르다. 원본 hwp 를 고쳐야 할 일이다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
  },
  {
   "id": 22,
@@ -344,16 +344,16 @@
   "method": "PAUT",
   "category": "Specific",
   "source": "PAUTSpec-II-A-type(2014)",
-  "question": "ASME Code Case 2235-10 and Sec.Ⅷ Div.1&2 describes that a qualification block must be used to qualify the PAUT written procedure for weld inspection as a minimum the block shall contain ______.\nASME Code Case 2235-10과 ASME Sec.Ⅷ Div.1&2에서 용접부 검사용 PAUT 절차서를 인정하려면 인정 시험편을 써야 한다고 규정한다. 시험편이 최소한 담아야 하는 것은?",
+  "question": "Under procedure HIE-NDT-PAUT-P11(Rev.2), what shall the examination volume consist of?\n절차서 HIE-NDT-PAUT-P11(Rev.2) 에서 검사 체적은 무엇으로 이루어지는가?",
   "options": [
-   "2 flaws on the OD or ID surface and 1 subsurface flaw if access to both sides of the block.\n시험편 양쪽에 접근하는 경우 OD 또는 ID 표면의 2개 결함과 1개의 표면하 결함",
-   "2 flaws on the OD surface and 1 flaw on the ID surface\nOD 표면의 2개 결함과 ID 표면의 1개 결함",
-   "No qualification block is needed as long as the equipment is correctly calibrated.\n인정 시험편은 장비의 정확한 교정이 필요하지 않다.",
-   "1 flaw on the OD surface, 1 flaw on the ID surface and 1 sub surface flaw\nOD 표면의 1개 결함, ID 표면의 1개 결함과 1개의 표면하 결함"
+   "The weld volume plus the heat-affected zones on both sides of the weld\n용접부 체적에 용접부 양쪽 열영향부를 더한 것",
+   "The weld volume only\n용접부 체적만",
+   "The heat-affected zones only\n열영향부만",
+   "The whole plate, regardless of the weld location\n용접부 위치와 무관하게 판재 전체"
   ],
-  "answer": 3,
-  "groupNote": "Answer the following questions using the PAUT procedure HIE-NDT-PAUT-P11 Rev.2, which reflects ASME Sec.Ⅴ Art.4, ASME Sec.Ⅷ Div.1 & 2, and ASME Code Case 2235-10, 181, 179.\n다음 문제는 ASME Sec.Ⅴ Art.4, ASME Sec.Ⅷ Div.1 & 2, ASME Code Case 2235-10·181·179를 반영한 PAUT 절차서(HIE-NDT-PAUT-P11 Rev.2)에 관한 것이다.",
-  "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-PAUT-P11 Rev.2 에서 Rev.1 로 맞췄다. CBT 에 실린 HIE-NDT-PAUT-P11 가 Rev.1 인데 지문만 Rev.2 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1\n2026-12-01 : 그 뒤 2026-11-30 에 절차서를 새 판으로 갈았다. 지금 CBT 에 실린 HIE-NDT-PAUT-P11 는 Rev.2 이고, 묶음 지문도 Rev.2 으로 맞춰져 있다. 위의 Rev 번호는 그때의 기록이다."
+  "answer": 0,
+  "groupNote": "Answer the following questions using the PAUT procedure HIE-NDT-PAUT-P11 Rev.2, which references ASME Sec.Ⅴ, ASME Sec.Ⅷ Div.1 & 2, ASME B31.1, ASME B31.3 and SNT-TC-1A.\n다음 문항은 PAUT 절차서 HIE-NDT-PAUT-P11(Rev.2) 로 푼다. 이 절차서가 참조하는 것은 ASME Sec.Ⅴ, ASME Sec.Ⅷ Div.1 & 2, ASME B31.1, ASME B31.3, SNT-TC-1A 다.",
+  "note": "2026-12-01 : 지문이 부르는 HIE-NDT-PAUT-P11(Rev.2) 2.0 적용규격에는 ASME Sec.Ⅴ·Sec.Ⅷ Div.1&2·B31.1·B31.3·SNT-TC-1A 만 있고 Code Case 2235·181·179 는 한 번도 안 나온다. 응시자가 절차서를 열어도 답을 댈 수 없었다. 절차서에 실제로 있는 조항으로 갈았다. 근거 : 1.2 — 「검사영역은 용접부의 체적을 포함해야 하고, 용접부 양쪽에 열 영향부위를 더한 용접부 면적(체적)이 검사영역이 된다」. 오답 셋은 지어 넣었다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
  },
  {
   "id": 25,
@@ -376,32 +376,32 @@
   "level": "Level II",
   "method": "PAUT",
   "category": "Specific",
-  "question": "According to ASME Code Case 2235-9, when inspecting weld thicknesses in excess of 25.4 mm it is recommended to use:\nASME Code Case 2235-9에 따라 두께 25.4mm를 초과하는 용접부를 검사할 때 권장되는 것은?",
+  "question": "Under procedure HIE-NDT-PAUT-P11(Rev.2), at what resolution shall the amplitude be digitized?\n절차서 HIE-NDT-PAUT-P11(Rev.2) 에서 진폭은 몇 비트 해상도로 디지털화해야 하는가?",
   "options": [
-   "Additional sectorial scans can be used\n추가적인 섹토리얼 주사를 사용할 수 있다",
-   "Additional linear scans and sectorial scans\n추가적인 선형주사와 섹토리얼 주사",
-   "Additional conventional UT scans are required\n추가적인 기존 UT 주사가 요구된다",
-   "No additional scans are required\n추가적인 주사가 필요하지 않다"
+   "At least 8-bit (256 levels)\n최소 8비트(256 수준)",
+   "At least 4-bit (16 levels)\n최소 4비트(16 수준)",
+   "At least 12-bit (4,096 levels)\n최소 12비트(4,096 수준)",
+   "At least 16-bit (65,536 levels)\n최소 16비트(65,536 수준)"
   ],
   "answer": 0,
-  "groupNote": "Answer the following questions using the PAUT procedure HIE-NDT-PAUT-P11 Rev.2, which reflects ASME Sec.Ⅴ Art.4, ASME Sec.Ⅷ Div.1 & 2, and ASME Code Case 2235-10, 181, 179.\n다음 문제는 ASME Sec.Ⅴ Art.4, ASME Sec.Ⅷ Div.1 & 2, ASME Code Case 2235-10·181·179를 반영한 PAUT 절차서(HIE-NDT-PAUT-P11 Rev.2)에 관한 것이다.",
-  "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-PAUT-P11 Rev.2 에서 Rev.1 로 맞췄다. CBT 에 실린 HIE-NDT-PAUT-P11 가 Rev.1 인데 지문만 Rev.2 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1\n2026-12-01 : 그 뒤 2026-11-30 에 절차서를 새 판으로 갈았다. 지금 CBT 에 실린 HIE-NDT-PAUT-P11 는 Rev.2 이고, 묶음 지문도 Rev.2 으로 맞춰져 있다. 위의 Rev 번호는 그때의 기록이다."
+  "groupNote": "Answer the following questions using the PAUT procedure HIE-NDT-PAUT-P11 Rev.2, which references ASME Sec.Ⅴ, ASME Sec.Ⅷ Div.1 & 2, ASME B31.1, ASME B31.3 and SNT-TC-1A.\n다음 문항은 PAUT 절차서 HIE-NDT-PAUT-P11(Rev.2) 로 푼다. 이 절차서가 참조하는 것은 ASME Sec.Ⅴ, ASME Sec.Ⅷ Div.1 & 2, ASME B31.1, ASME B31.3, SNT-TC-1A 다.",
+  "note": "2026-12-01 : 지문이 부르는 HIE-NDT-PAUT-P11(Rev.2) 2.0 적용규격에는 ASME Sec.Ⅴ·Sec.Ⅷ Div.1&2·B31.1·B31.3·SNT-TC-1A 만 있고 Code Case 2235·181·179 는 한 번도 안 나온다. 응시자가 절차서를 열어도 답을 댈 수 없었다. 절차서에 실제로 있는 조항으로 갈았다. 보기와 답이 전문/PAUT 15 와도 같아 한 회차에 같은 사실이 두 번 나갔다. 근거 : 5.1.3 — 「진폭은 최소 8비트(즉, 256수준)의 해상도로 디지털 변환되어야 한다」. 디지털화 속도(공칭주파수 5배)는 전문/PAUT 16 이 이미 묻고 있어 해상도만 묻는다. 오답 셋은 지어 넣었다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
  },
  {
   "id": 27,
   "level": "Level II",
   "method": "PAUT",
   "category": "Specific",
-  "question": "ASME Code Case 2235-9 and Sec.Ⅷ Div.1 & 2 describe that a qualification block must be used to qualify the PAUT written procedure for weld inspection. As a minimum, the block shall contain:\nASME Code Case 2235-9와 Sec.Ⅷ Div.1 & 2는 용접부 검사용 PAUT 절차서 인증에 인정시험편을 쓰도록 규정한다. 시험편이 최소한 포함해야 하는 것은?",
+  "question": "Under procedure HIE-NDT-PAUT-P11(Rev.2), the results of the PAUT examination shall be evaluated by :\n절차서 HIE-NDT-PAUT-P11(Rev.2) 에서 PAUT 검사 결과는 누가 평가하는가?",
   "options": [
-   "2 flaws on the OD or ID surface and 1 subsurface flaw if access to both sides of the block\n시험편 양쪽에서 접근 가능한 경우 OD 또는 ID 표면의 결함 2개와 표면하 결함 1개",
-   "2 flaws on the OD surface and 1 flaw on the ID surface\nOD 표면의 결함 2개와 ID 표면의 결함 1개",
-   "No qualification block is needed as long as the equipment is correctly calibrated\n장비가 정확히 교정되어 있으면 인정시험편은 필요 없다",
-   "1 flaw on the OD surface, 1 flaw on the ID surface and 1 subsurface flaw\nOD 표면의 결함 1개, ID 표면의 결함 1개, 표면하 결함 1개"
+   "Personnel certified to Level Ⅱ or Ⅲ\nLevel Ⅱ 또는 Ⅲ 자격자",
+   "Any examiner who performed the scan\n주사를 한 검사자면 누구든",
+   "The equipment manufacturer\n장비 제작사",
+   "The purchaser only\n발주자만"
   ],
-  "answer": 3,
-  "groupNote": "Answer the following questions using the PAUT procedure HIE-NDT-PAUT-P11 Rev.2, which reflects ASME Sec.Ⅴ Art.4, ASME Sec.Ⅷ Div.1 & 2, and ASME Code Case 2235-10, 181, 179.\n다음 문제는 ASME Sec.Ⅴ Art.4, ASME Sec.Ⅷ Div.1 & 2, ASME Code Case 2235-10·181·179를 반영한 PAUT 절차서(HIE-NDT-PAUT-P11 Rev.2)에 관한 것이다.",
-  "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-PAUT-P11 Rev.2 에서 Rev.1 로 맞췄다. CBT 에 실린 HIE-NDT-PAUT-P11 가 Rev.1 인데 지문만 Rev.2 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1\n2026-12-01 : 그 뒤 2026-11-30 에 절차서를 새 판으로 갈았다. 지금 CBT 에 실린 HIE-NDT-PAUT-P11 는 Rev.2 이고, 묶음 지문도 Rev.2 으로 맞춰져 있다. 위의 Rev 번호는 그때의 기록이다."
+  "answer": 0,
+  "groupNote": "Answer the following questions using the PAUT procedure HIE-NDT-PAUT-P11 Rev.2, which references ASME Sec.Ⅴ, ASME Sec.Ⅷ Div.1 & 2, ASME B31.1, ASME B31.3 and SNT-TC-1A.\n다음 문항은 PAUT 절차서 HIE-NDT-PAUT-P11(Rev.2) 로 푼다. 이 절차서가 참조하는 것은 ASME Sec.Ⅴ, ASME Sec.Ⅷ Div.1 & 2, ASME B31.1, ASME B31.3, SNT-TC-1A 다.",
+  "note": "2026-12-01 : 지문이 부르는 HIE-NDT-PAUT-P11(Rev.2) 2.0 적용규격에는 ASME Sec.Ⅴ·Sec.Ⅷ Div.1&2·B31.1·B31.3·SNT-TC-1A 만 있고 Code Case 2235·181·179 는 한 번도 안 나온다. 응시자가 절차서를 열어도 답을 댈 수 없었다. 절차서에 실제로 있는 조항으로 갈았다. 보기와 답이 전문/PAUT 22 와도 같아 한 회차에 같은 사실이 두 번 나갔다. 근거 : 3.3 — 「PAUT 결과는 Level II 또는 III에 의해 평가되어야 한다」. 오답 셋은 지어 넣었다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
  },
  {
   "id": 28,

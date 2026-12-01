@@ -693,10 +693,10 @@
    "The strength of the magnetic field at the surfaces will be the same for both bars\n두 봉의 표면 자장 세기는 같다",
    "The strength of the magnetic field at the surfaces of the 1 inch bar will be\napproximately twice that of the 2 inch bar\n1인치 봉 표면의 자장 세기가 2인치 봉의 약 2배가 된다",
    "The strength of the magnetic field at the surfaces of the 2 inch bar will be\napproximately four times that of the 1 inch bar\n2인치 봉 표면의 자장 세기가 1인치 봉의 약 4배가 된다",
-   "The strength of the magnetic field at the surfaces of the 1 inch bar will be\none-half that of the 1 inch bar\n1인치 봉 표면의 자장 세기가 1인치 봉의 절반이 된다"
+   "The strength of the magnetic field at the surfaces of the 2 inch bar will be one-half that of the 1 inch bar\n2인치 봉 표면의 자장 세기가 1인치 봉의 절반이 된다"
   ],
-  "answer": 2,
-  "note": "원본 시험지(MTM-III.HWP 17번)의 d 보기가 「the 1 inch bar will be one-half that of the 1 inch bar」로 되어 있다 — 1인치를 1인치와 견주는 말이 안 되는 문장이다. 2 inch bar 의 오기로 보이나 원본대로 두었다. 정답은 3번이라 채점에는 영향이 없다. 해당 종목 NDE Level Ⅲ 확인 필요.",
+  "answer": 1,
+  "note": "원본 시험지(MTM-III.HWP 17번)의 d 보기가 「the 1 inch bar will be one-half that of the 1 inch bar」로 되어 있다 — 1인치를 1인치와 견주는 말이 안 되는 문장이다. 2 inch bar 의 오기로 보이나 원본대로 두었다. 정답은 3번이라 채점에는 영향이 없다. 해당 종목 NDE Level Ⅲ 확인 필요.\n2026-12-01 : 답을 3번에서 2번으로 바로잡았다. 전류가 같을 때 도체 표면의 자장 세기는 H = I/(πD) 로 지름에 반비례한다. 지름이 1인치에서 2인치로 두 배가 되면 표면 자장은 절반이 된다. 그러므로 1인치 봉의 표면 자장이 2인치 봉의 약 두 배다(보기 2번). 3번은 「2인치 봉이 네 배 세다」로 방향도 배수도 모두 틀렸다. 같은 CBT 의 일반/MT 1 이 「전류가 일정할 때 지름을 두 배로 하면 표면 자장은 줄어든다」로 같은 조항을 묻고 있어 두 문항이 서로 어긋나 있었다. 원본 시험지(MTM-III.HWP 17번)의 d 보기가 「the 1 inch bar will be one-half that of the 1 inch bar」로 제 자신을 가리키는 오타였던 것도 함께 바로잡았다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1",
   "part": "a"
  },
  {

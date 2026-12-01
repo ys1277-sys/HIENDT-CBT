@@ -85,15 +85,16 @@
   "method": "ECT",
   "category": "Specific",
   "source": "ECTS-II.hwp",
-  "question": "Who shall be evaluation of \"continuing satisfactory performances record\"?\n\"연속적인 만족스러운 수행 기록\"의 평가는 누가 하는가?",
+  "question": "Under HIE-QP-E01(Rev.8), what is the maximum recertification interval?\n절차서 HIE-QP-E01(Rev.8) 에서 최대 재자격 인정주기는?",
   "options": [
-   "Level Ⅰ\nLevel Ⅰ 자격자",
-   "Level Ⅱ\nLevel Ⅱ 자격자",
-   "Level Ⅲ\nLevel Ⅲ 자격자",
-   "The customer\n발주처"
+   "3 years for Level Ⅰ and Ⅱ, 5 years for Level Ⅲ\nLevel Ⅰ·Ⅱ 는 3년, Level Ⅲ 는 5년",
+   "5 years for Level Ⅰ and Ⅱ, 3 years for Level Ⅲ\nLevel Ⅰ·Ⅱ 는 5년, Level Ⅲ 는 3년",
+   "3 years for every level\n모든 등급이 3년",
+   "There is no fixed interval; it is decided case by case\n정해진 주기가 없고 그때그때 정한다"
   ],
-  "answer": 2,
-  "groupNote": "* Answers to questions may use the supplement QM Procedure (HIE-QP-E01)\n(다음 문제는 품질경영 절차서 가운데 HIE-QP-E01에 관한 것이다.)"
+  "answer": 0,
+  "groupNote": "* Answers to questions may use the supplement QM Procedure (HIE-QP-E01)\n(다음 문제는 품질경영 절차서 가운데 HIE-QP-E01에 관한 것이다.)",
+  "note": "2026-12-01 : 묻는 말이 「연속적인 만족스러운 수행 기록(continuing satisfactory performance record)의 평가는 누가 하는가」였는데, 지문이 부르는 HIE-QP-E01(Rev.8) 에는 그런 말이 한 번도 안 나온다. E01 7.9 는 재자격을 오로지 시험으로만 정하고, 수행 기록으로 갱신하는 길을 두지 않았다(SNT-TC-1A 쪽 개념이다). 응시자가 절차서를 열어도 답을 댈 수 없었다. 절차서에 실제로 있는 조항으로 갈았다. 근거 : HIE-QP-E01(Rev.8) 7.9.2 — 「최대 재자격 인정주기는 Level I과 II는 3년, Level III는 5년이다」. 오답 셋은 지어 넣었다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
  },
  {
   "id": 7,
@@ -420,30 +421,30 @@
   "level": "Level II",
   "method": "ECT",
   "category": "Specific",
-  "question": "Under procedure HIE-NDT-ET-P11, the analogue output frequency response of the instrument shall be constant within :\n절차서 HIE-NDT-ET-P11에 따르면 장비의 아날로그 출력 주파수 응답은 입력값의 몇 % 이내로 일정해야 하는가?",
+  "question": "Under procedure HIE-NDT-ET-P11, what is required of the inside of the test object before examination?\n절차서 HIE-NDT-ET-P11 에 따르면 검사 전 피검물 내면은 어떠해야 하는가?",
   "options": [
-   "10%",
-   "5%",
-   "2%",
-   "20%"
+   "It shall be free of scale, dirt and the like, and shall be completely dry\n스케일·이물질 등이 없어야 하고 완전히 건조되어야 한다",
+   "It shall be coated with a thin film of oil to help the probe slide\n탐촉자가 잘 미끄러지도록 얇게 기름을 발라 둔다",
+   "It shall be wet so that the coupling is maintained\n접촉이 유지되도록 젖어 있어야 한다",
+   "No preparation is needed because eddy current does not touch the surface\n와전류는 표면에 닿지 않으므로 전처리가 필요 없다"
   ],
-  "answer": 2,
-  "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : HIE-NDT-ET-P11 5.1.1.2. dc 부터 Fmax 까지 2% 이내로 일정해야 한다. Fmax 는 탐촉자 최대 이동속도에 0.4 Hz-s/mm 를 곱한 값이다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
+  "answer": 0,
+  "note": "2026-12-01 : 전문/ECT 18 과 같은 조항(5.1.1.2 아날로그 출력 주파수 응답 2%)을 묻고 있었다. 전문/ECT 은 은행이 30문항이고 전문시험도 30문항이라 두 문항이 매 회차 함께 나가, 응시자가 같은 사실을 두 번 받았다. 2026-11-30 에 18번을 이 조항으로 옮기면서 겹친 것이다. 원본에서 온 18번을 두고 이쪽(2026-08-27 에 새로 지은 문항)을 아직 안 묻던 조항으로 갈았다. 근거 : HIE-NDT-ET-P11 4.1.1 전처리 — 「피검물의 내면에는 스케일, 이물질 등이 없어야 하고 완전히 건조되어야 한다」. 오답 셋은 지어 넣었다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
  },
  {
   "id": 28,
   "level": "Level II",
   "method": "ECT",
   "category": "Specific",
-  "question": "Under procedure HIE-NDT-ET-P11, the data acquisition rate shall digitize at least :\n절차서 HIE-NDT-ET-P11에 따른 신호 수집율은 최소 얼마인가?",
+  "question": "Under procedure HIE-NDT-ET-P11, when shall the system be re-calibrated?\n절차서 HIE-NDT-ET-P11 에 따르면 재교정은 언제 실시하는가?",
   "options": [
-   "10 signals per inch of tubing\n배관 1인치당 10개",
-   "20 signals per inch of tubing\n배관 1인치당 20개",
-   "60 signals per inch of tubing\n배관 1인치당 60개",
-   "30 signals per inch of tubing\n배관 1인치당 30개"
+   "When a change occurs in the testing coil, extension cable, instrument, recorder or other system hardware\n검사코일·연장케이블·ECT 장비·기록계 등 시스템 하드웨어에 변화가 생겼을 때",
+   "Only when the tube material changes\n튜브 재질이 바뀔 때만",
+   "Only at the start of the job; changes during the job do not matter\n작업 시작 때만 하면 되고 도중의 변화는 상관없다",
+   "Only when the examiner is replaced\n검사원이 바뀔 때만"
   ],
-  "answer": 3,
-  "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : HIE-NDT-ET-P11 5.1.1.1. 1인치당 최소 30개다. 표본이 성기면 짧은 결함이 표본 사이로 빠져나간다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
+  "answer": 0,
+  "note": "2026-12-01 : 전문/ECT 17 과 같은 조항(5.1.1.1 신호수집율 1인치당 30개)을 묻고 있었다. 2026-11-30 에 17번을 이 조항으로 옮기면서 겹친 것이다. 원본에서 온 17번을 두고 이쪽(2026-08-27 에 새로 지은 문항)을 아직 안 묻던 조항으로 갈았다. 근거 : HIE-NDT-ET-P11 6.6 — 「교정은 완전한 ECT 검사 시스템을 포함해야 한다. 검사코일, 연장케이블, ECT 장비, 기록계 또는 ECT 시스템 하드웨어 등에 변화가 발생한 경우에는 재교정을 실시하여야 한다」. 4시간마다 하는 점검(6.7)은 전문/ECT 21 이 이미 묻고 있어 피했다. 오답 셋은 지어 넣었다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
  },
  {
   "id": 29,
@@ -465,14 +466,14 @@
   "level": "Level II",
   "method": "ECT",
   "category": "Specific",
-  "question": "Under procedure HIE-NDT-ET-P11, the calibration standard tube shall have :\n절차서 HIE-NDT-ET-P11에 따른 대비 시험편의 요건은?",
+  "question": "Under procedure HIE-NDT-ET-P11, what is required of the length of the calibration standard tube?\n절차서 HIE-NDT-ET-P11 에 따르면 대비 시험편의 길이는 어떠해야 하는가?",
   "options": [
-   "any diameter as long as the material is the same\n재질만 같으면 지름은 무엇이든",
-   "the same nominal diameter, thickness and material as the tubes to be examined\n검사할 튜브와 같은 공칭직경·두께·재질",
-   "twice the wall thickness of the tubes to be examined\n검사할 튜브의 두 배 두께",
-   "carbon steel in every case\n언제나 탄소강"
+   "Long enough that an artificial flaw is not affected by the tube edge or by a neighbouring artificial flaw\n인공결함이 시험편 가장자리나 이웃한 인공결함의 영향을 받지 않을 만큼 충분히 길어야 한다",
+   "Exactly the same length as the tube to be examined\n검사할 튜브와 길이가 똑같아야 한다",
+   "At least 10 m in every case\n어떤 경우에도 최소 10 m 여야 한다",
+   "Length does not matter as long as the artificial flaws are present\n인공결함만 들어 있으면 길이는 상관없다"
   ],
-  "answer": 1,
-  "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : HIE-NDT-ET-P11 5.5. 지름·두께·재질(화학 성분)이 같아야 한다. 하나라도 다르면 같은 결함이 다른 신호로 나와 교정이 어긋난다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
+  "answer": 0,
+  "note": "2026-12-01 : 전문/ECT 15 와 같은 조항(5.5.1 대비 시험편은 검사 대상과 공칭직경·두께·재질이 같아야 한다)을 묻고 있었다. 2026-11-30 에 15번을 이 조항으로 옮기면서 겹친 것이다. 원본에서 온 15번을 두고 이쪽(2026-08-27 에 새로 지은 문항)을 같은 5.5 절 안의 아직 안 묻던 조항으로 갈았다. 근거 : HIE-NDT-ET-P11 5.5.4 — 「대비 시험편의 길이는 충분히 길어야 하고, 인공결함의 가장자리 또는 근접한 인공결함이 영향을 받지 않도록 충분한 간격을 유지해야 한다」. 오답 셋은 지어 넣었다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
  }
 ]

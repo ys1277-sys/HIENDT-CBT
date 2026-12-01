@@ -284,7 +284,7 @@
    "All of above are correct\n상기 모두 맞다."
   ],
   "answer": 3,
-  "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-TOFD-P11 Rev.2, which reflects ASME Sec.Ⅴ Art.4, ASME Sec.Ⅷ Div.1 & 2, and ASME Code Case 2235-9/10.\n다음 문제는 ASME Sec.Ⅴ Art.4, ASME Sec.Ⅷ Div.1 & 2, ASME Code Case 2235-9/10을 반영한 TOFD 절차서(HIE-NDT-TOFD-P11 Rev.2)에 관한 것이다."
+  "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-TOFD-P11 Rev.2, which references ASME Sec.Ⅴ, ASME Sec.Ⅷ Div.1 & 2, ASME B31.1, ASME B31.3 and SNT-TC-1A.\n다음 문항은 TOFD 절차서 HIE-NDT-TOFD-P11(Rev.2) 로 푼다. 이 절차서가 참조하는 것은 ASME Sec.Ⅴ, ASME Sec.Ⅷ Div.1 & 2, ASME B31.1, ASME B31.3, SNT-TC-1A 다."
  },
  {
   "id": 20,
@@ -292,7 +292,7 @@
   "method": "TOFD",
   "category": "Specific",
   "source": "TOFDSpec-II-A-type(2014)",
-  "question": "What reference is used for personnel qualification and certification in HIE-NDT-TOFD-P11 and ASME Code Case 2235-10?\nHIE-NDT-TOFD-P11와 ASME Code Case 2235-10에서 인원 자격 및 인증에 사용되는 기준은 무엇인가?",
+  "question": "What reference is the personnel qualification of HIE-NDT-TOFD-P11(Rev.2) based on?\n절차서 HIE-NDT-TOFD-P11(Rev.2) 의 검사원 자격은 무엇에 근거하는가?",
   "options": [
    "EN 473",
    "ISO 9712",
@@ -300,7 +300,8 @@
    "SNT-TC-1A"
   ],
   "answer": 3,
-  "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-TOFD-P11 Rev.2, which reflects ASME Sec.Ⅴ Art.4, ASME Sec.Ⅷ Div.1 & 2, and ASME Code Case 2235-9/10.\n다음 문제는 ASME Sec.Ⅴ Art.4, ASME Sec.Ⅷ Div.1 & 2, ASME Code Case 2235-9/10을 반영한 TOFD 절차서(HIE-NDT-TOFD-P11 Rev.2)에 관한 것이다."
+  "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-TOFD-P11 Rev.2, which references ASME Sec.Ⅴ, ASME Sec.Ⅷ Div.1 & 2, ASME B31.1, ASME B31.3 and SNT-TC-1A.\n다음 문항은 TOFD 절차서 HIE-NDT-TOFD-P11(Rev.2) 로 푼다. 이 절차서가 참조하는 것은 ASME Sec.Ⅴ, ASME Sec.Ⅷ Div.1 & 2, ASME B31.1, ASME B31.3, SNT-TC-1A 다.",
+  "note": "2026-12-01 : 물음이 「HIE-NDT-TOFD-P11 와 ASME Code Case 2235-10 에서」라고 적고 있었는데 절차서 2.0 참조에 Code Case 2235 가 없다. 그 대목을 뺐다. 답은 그대로다 — 3.1 「TOFD를 수행하는 모든 검사원은 SNT-TC-1A에 근거하여 작성된 HIE-QP-E01 에 따라 자격을 부여받아야 한다」이고 2.0 참조에도 SNT-TC-1A 가 있다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
  },
  {
   "id": 21,
@@ -316,7 +317,7 @@
    "All of the above.\n상기 모두"
   ],
   "answer": 1,
-  "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-TOFD-P11 Rev.2, which reflects ASME Sec.Ⅴ Art.4, ASME Sec.Ⅷ Div.1 & 2, and ASME Code Case 2235-9/10.\n다음 문제는 ASME Sec.Ⅴ Art.4, ASME Sec.Ⅷ Div.1 & 2, ASME Code Case 2235-9/10을 반영한 TOFD 절차서(HIE-NDT-TOFD-P11 Rev.2)에 관한 것이다."
+  "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-TOFD-P11 Rev.2, which references ASME Sec.Ⅴ, ASME Sec.Ⅷ Div.1 & 2, ASME B31.1, ASME B31.3 and SNT-TC-1A.\n다음 문항은 TOFD 절차서 HIE-NDT-TOFD-P11(Rev.2) 로 푼다. 이 절차서가 참조하는 것은 ASME Sec.Ⅴ, ASME Sec.Ⅷ Div.1 & 2, ASME B31.1, ASME B31.3, SNT-TC-1A 다."
  },
  {
   "id": 22,
@@ -327,12 +328,13 @@
   "question": "A scan parallel to the weld axis in which the beam intersection point is not on the weld center-line is?\n빔 교차점이 용접 중심선에 있지 않는, 용접축에 평행한 검사는 무엇인가?",
   "options": [
    "Not required in this procedure\n이 절차서에서는 요구되지 않는다",
-   "Only required in ASME Code Case 2235-10\n오직 ASME Code Case 2235-10에서만 요구된다",
+   "A non-parallel (longitudinal) scan\n비평행(길이 방향) 주사",
    "An off-set scan\n오프셋 주사",
    "A substitute for a parallel scan\n평행 주사를 대신하는 것"
   ],
   "answer": 2,
-  "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-TOFD-P11 Rev.2, which reflects ASME Sec.Ⅴ Art.4, ASME Sec.Ⅷ Div.1 & 2, and ASME Code Case 2235-9/10.\n다음 문제는 ASME Sec.Ⅴ Art.4, ASME Sec.Ⅷ Div.1 & 2, ASME Code Case 2235-9/10을 반영한 TOFD 절차서(HIE-NDT-TOFD-P11 Rev.2)에 관한 것이다."
+  "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-TOFD-P11 Rev.2, which references ASME Sec.Ⅴ, ASME Sec.Ⅷ Div.1 & 2, ASME B31.1, ASME B31.3 and SNT-TC-1A.\n다음 문항은 TOFD 절차서 HIE-NDT-TOFD-P11(Rev.2) 로 푼다. 이 절차서가 참조하는 것은 ASME Sec.Ⅴ, ASME Sec.Ⅷ Div.1 & 2, ASME B31.1, ASME B31.3, SNT-TC-1A 다.",
+  "note": "2026-12-01 : 오답 보기 2번이 「오직 ASME Code Case 2235-10에서만 요구된다」였는데 지문이 부르는 HIE-NDT-TOFD-P11(Rev.2) 에 그 Code Case 가 없다. 절차서에 없는 규격을 보기에 두면 응시자가 절차서에서 확인할 길이 없어, 절차서에 있는 말(비평행 주사)로 갈았다. 답(오프셋 주사)은 그대로다 — 근거 5.3.5. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
  },
  {
   "id": 23,
@@ -340,15 +342,16 @@
   "method": "TOFD",
   "category": "Specific",
   "source": "TOFDSpec-II-A-type(2014)",
-  "question": "When inspecting according to ASME Code Case 2235-10, on wall thickness 24mm, what is the maximum size of a subsurface notch that can be used for a qualification block?\nASME Code Case 2235-10에 따라 두께 24mm를 검사할 때, 인정시험편에서 사용될 수 있는 표면하 노치의 최대 크기는?",
+  "question": "Under procedure HIE-NDT-TOFD-P11(Rev.2), which nominal refracted-wedge angles are used?\n절차서 HIE-NDT-TOFD-P11(Rev.2) 에서 쓰는 공칭 굴절 쐐기각은?",
   "options": [
-   "0.143mm high x 6.4mm long\n높이 0.143mm × 길이 6.4mm",
-   "1.72mm high x 6.4mm long\n높이 1.72mm × 길이 6.4mm",
-   "3.43mm high x 6.4mm long\n높이 3.43mm × 길이 6.4mm",
-   "6.86mm high x 6.4mm long\n높이 6.86mm × 길이 6.4mm"
+   "45, 60 or 70 degrees\n45, 60 또는 70도",
+   "0 and 45 degrees only\n0도와 45도만",
+   "30 and 35 degrees only\n30도와 35도만",
+   "Any angle, since TOFD does not depend on the refracted angle\nTOFD 는 굴절각과 무관하므로 어떤 각이든 된다"
   ],
-  "answer": 3,
-  "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-TOFD-P11 Rev.2, which reflects ASME Sec.Ⅴ Art.4, ASME Sec.Ⅷ Div.1 & 2, and ASME Code Case 2235-9/10.\n다음 문제는 ASME Sec.Ⅴ Art.4, ASME Sec.Ⅷ Div.1 & 2, ASME Code Case 2235-9/10을 반영한 TOFD 절차서(HIE-NDT-TOFD-P11 Rev.2)에 관한 것이다."
+  "answer": 0,
+  "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-TOFD-P11 Rev.2, which references ASME Sec.Ⅴ, ASME Sec.Ⅷ Div.1 & 2, ASME B31.1, ASME B31.3 and SNT-TC-1A.\n다음 문항은 TOFD 절차서 HIE-NDT-TOFD-P11(Rev.2) 로 푼다. 이 절차서가 참조하는 것은 ASME Sec.Ⅴ, ASME Sec.Ⅷ Div.1 & 2, ASME B31.1, ASME B31.3, SNT-TC-1A 다.",
+  "note": "2026-12-01 : 묻는 말이 ASME Code Case 2235-10 의 표면하 노치 치수였는데, 지문이 부르는 HIE-NDT-TOFD-P11(Rev.2) 2.0 참조에는 Code Case 2235 가 한 번도 안 나온다(ASME Sec.Ⅴ·Sec.Ⅷ Div.1&2·B31.1·B31.3·SNT-TC-1A 뿐). 응시자가 절차서를 열어도 답을 댈 수 없었다. 절차서에 실제로 있는 조항으로 갈았다. 근거 : 4.3.3 — 「공칭 굴절 쐐기각은 용접부와 열영향부를 포함하도록 45, 60 또는 70도를 사용한다」. 오답 셋은 지어 넣었다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
  },
  {
   "id": 24,
@@ -364,7 +367,7 @@
    "4mm"
   ],
   "answer": 1,
-  "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-TOFD-P11 Rev.2, which reflects ASME Sec.Ⅴ Art.4, ASME Sec.Ⅷ Div.1 & 2, and ASME Code Case 2235-9/10.\n다음 문제는 ASME Sec.Ⅴ Art.4, ASME Sec.Ⅷ Div.1 & 2, ASME Code Case 2235-9/10을 반영한 TOFD 절차서(HIE-NDT-TOFD-P11 Rev.2)에 관한 것이다."
+  "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-TOFD-P11 Rev.2, which references ASME Sec.Ⅴ, ASME Sec.Ⅷ Div.1 & 2, ASME B31.1, ASME B31.3 and SNT-TC-1A.\n다음 문항은 TOFD 절차서 HIE-NDT-TOFD-P11(Rev.2) 로 푼다. 이 절차서가 참조하는 것은 ASME Sec.Ⅴ, ASME Sec.Ⅷ Div.1 & 2, ASME B31.1, ASME B31.3, SNT-TC-1A 다."
  },
  {
   "id": 25,
@@ -372,15 +375,16 @@
   "method": "TOFD",
   "category": "Specific",
   "source": "TOFDSpec-II-A-type(2014)",
-  "question": "When inspecting according to ASME B 31.3 Code Case 181, on wall thickness 24mm, what is the maximum size of a surface notch that can be used for a qualification block?\nASME B 31.3과 Code Case 181에 따라 두께 24mm를 검사할 때, 인정시험편에서 사용될 수 있는 표면 노치의 최대 크기는?",
+  "question": "Under procedure HIE-NDT-TOFD-P11(Rev.2), for contact examination, the temperature differential between the calibration block and the examination surface shall be within :\n절차서 HIE-NDT-TOFD-P11(Rev.2) 에서 직접접촉법일 때 교정시험편과 검사표면의 온도 차이는 얼마 이내여야 하는가?",
   "options": [
-   "0.087mm high x 6.4mm long\n높이 0.087mm × 길이 6.4mm",
-   "1.04mm high x 6.4mm long\n높이 1.04mm × 길이 6.4mm",
-   "2.09mm high x 6.4mm long\n높이 2.09mm × 길이 6.4mm",
-   "4.18mm high x 6.4mm long\n높이 4.18mm × 길이 6.4mm"
+   "25°F (14°C)\n25°F(14°C)",
+   "50°F (28°C)\n50°F(28°C)",
+   "10°F (6°C)\n10°F(6°C)",
+   "There is no temperature limit for contact examination\n직접접촉법에는 온도 제한이 없다"
   ],
-  "answer": 2,
-  "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-TOFD-P11 Rev.2, which reflects ASME Sec.Ⅴ Art.4, ASME Sec.Ⅷ Div.1 & 2, and ASME Code Case 2235-9/10.\n다음 문제는 ASME Sec.Ⅴ Art.4, ASME Sec.Ⅷ Div.1 & 2, ASME Code Case 2235-9/10을 반영한 TOFD 절차서(HIE-NDT-TOFD-P11 Rev.2)에 관한 것이다."
+  "answer": 0,
+  "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-TOFD-P11 Rev.2, which references ASME Sec.Ⅴ, ASME Sec.Ⅷ Div.1 & 2, ASME B31.1, ASME B31.3 and SNT-TC-1A.\n다음 문항은 TOFD 절차서 HIE-NDT-TOFD-P11(Rev.2) 로 푼다. 이 절차서가 참조하는 것은 ASME Sec.Ⅴ, ASME Sec.Ⅷ Div.1 & 2, ASME B31.1, ASME B31.3, SNT-TC-1A 다.",
+  "note": "2026-12-01 : 묻는 말이 ASME B31.3 Code Case 181 의 표면 노치 치수였는데, 지문이 부르는 HIE-NDT-TOFD-P11(Rev.2) 에는 Code Case 181 이 한 번도 안 나온다. 절차서에 실제로 있는 조항으로 갈았다. 근거 : 5.2.4 — 「직접접촉법의 경우 교정시험편과 검사표면사이의 온도 차이는 25°F(14°C) 이내이어야 한다」. 오답 셋은 지어 넣었다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
  },
  {
   "id": 26,
@@ -388,15 +392,16 @@
   "method": "TOFD",
   "category": "Specific",
   "source": "TOFDSpec-II-A-type(2014)",
-  "question": "ASME Code Case 2235-10 describes that a qualification block must be used to qualify the TOFD written procedure for weld inspection as a minimum the block shall contain ______.\nASME Code Case 2235-10에서 용접부 검사용 TOFD 절차서를 인정하려면 인정 시험편을 써야 한다고 규정한다. 시험편이 최소한 담아야 하는 것은?",
+  "question": "Under procedure HIE-NDT-TOFD-P11(Rev.2), how far shall the probes be offset for the two additional scans at the zone s weld edge?\n절차서 HIE-NDT-TOFD-P11(Rev.2) 에서 용접부 모서리에서 하는 두 번의 추가 오프셋 주사는 탐촉자를 얼마나 옮기는가?",
   "options": [
-   "2 flaws on the OD or ID surface and 1 subsurface flaw if access to both sides of the block.\n시험편 양쪽에 접근하는 경우 OD 또는 ID 표면의 2개 결함과 1개의 표면하 결함",
-   "2 flaws on the OD surface and 1 flaw on the ID surface\nOD 표면의 2개 결함과 ID 표면의 1개 결함",
-   "No qualification block is needed as long as the equipment is correctly calibrated.\n인정 시험편은 장비의 정확한 교정이 필요하지 않다.",
-   "1 flaw on the OD surface, 1 flaw on the ID surface and 1 sub surface flaw\nOD 표면의 1개 결함, ID 표면의 1개 결함과 1개의 표면하 결함"
+   "±1/2 in. (13 mm) to either side of the weld edge\n용접부 모서리 양쪽으로 ±1/2 in.(13 mm)",
+   "±2 in. (50 mm) to either side of the weld edge\n용접부 모서리 양쪽으로 ±2 in.(50 mm)",
+   "±1/8 in. (3 mm) to either side of the weld edge\n용접부 모서리 양쪽으로 ±1/8 in.(3 mm)",
+   "Offset scans are not required by this procedure\n이 절차서는 오프셋 주사를 요구하지 않는다"
   ],
-  "answer": 3,
-  "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-TOFD-P11 Rev.2, which reflects ASME Sec.Ⅴ Art.4, ASME Sec.Ⅷ Div.1 & 2, and ASME Code Case 2235-9/10.\n다음 문제는 ASME Sec.Ⅴ Art.4, ASME Sec.Ⅷ Div.1 & 2, ASME Code Case 2235-9/10을 반영한 TOFD 절차서(HIE-NDT-TOFD-P11 Rev.2)에 관한 것이다."
+  "answer": 0,
+  "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-TOFD-P11 Rev.2, which references ASME Sec.Ⅴ, ASME Sec.Ⅷ Div.1 & 2, ASME B31.1, ASME B31.3 and SNT-TC-1A.\n다음 문항은 TOFD 절차서 HIE-NDT-TOFD-P11(Rev.2) 로 푼다. 이 절차서가 참조하는 것은 ASME Sec.Ⅴ, ASME Sec.Ⅷ Div.1 & 2, ASME B31.1, ASME B31.3, SNT-TC-1A 다.",
+  "note": "2026-12-01 : 묻는 말이 ASME Code Case 2235-10 의 인정시험편 결함 구성이었는데, 지문이 부르는 HIE-NDT-TOFD-P11(Rev.2) 에는 Code Case 2235 가 없다. 절차서에 실제로 있는 조항으로 갈았다. 근거 : 5.3.5 — 「적용 가능한 영역의 용접부 모서리 ±1/2 in.(13 mm)의 양쪽에 대해 탐촉자를 옵셋하여 5.3.3에 따라 두 번의 추가 주사가 이루어져야 한다」. 오답 셋은 지어 넣었다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
  },
  {
   "id": 27,
@@ -412,37 +417,39 @@
    "600mm"
   ],
   "answer": 2,
-  "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-TOFD-P11 Rev.2, which reflects ASME Sec.Ⅴ Art.4, ASME Sec.Ⅷ Div.1 & 2, and ASME Code Case 2235-9/10.\n다음 문제는 ASME Sec.Ⅴ Art.4, ASME Sec.Ⅷ Div.1 & 2, ASME Code Case 2235-9/10을 반영한 TOFD 절차서(HIE-NDT-TOFD-P11 Rev.2)에 관한 것이다."
+  "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-TOFD-P11 Rev.2, which references ASME Sec.Ⅴ, ASME Sec.Ⅷ Div.1 & 2, ASME B31.1, ASME B31.3 and SNT-TC-1A.\n다음 문항은 TOFD 절차서 HIE-NDT-TOFD-P11(Rev.2) 로 푼다. 이 절차서가 참조하는 것은 ASME Sec.Ⅴ, ASME Sec.Ⅷ Div.1 & 2, ASME B31.1, ASME B31.3, SNT-TC-1A 다."
  },
  {
   "id": 31,
   "level": "Level II",
   "method": "TOFD",
   "category": "Specific",
-  "question": "ASME Code Case 2235-9 describes that a qualification block must be used to qualify the TOFD written procedure for weld inspection. As a minimum, the block shall contain:\nASME Code Case 2235-9는 용접부 검사용 TOFD 절차서 인증에 인정시험편을 쓰도록 규정한다. 시험편이 최소한 포함해야 하는 것은?",
+  "question": "Under procedure HIE-NDT-TOFD-P11(Rev.2), how shall the TOFD probes be arranged?\n절차서 HIE-NDT-TOFD-P11(Rev.2) 에서 TOFD 탐촉자는 어떻게 구성하는가?",
   "options": [
-   "2 flaws on the OD or ID surface and 1 subsurface flaw if access to both sides of the block\n시험편 양쪽에서 접근 가능한 경우 OD 또는 ID 표면의 결함 2개와 표면하 결함 1개",
-   "2 flaws on the OD surface and 1 flaw on the ID surface\nOD 표면의 결함 2개와 ID 표면의 결함 1개",
-   "No qualification block is needed as long as the equipment is correctly calibrated\n장비가 정확히 교정되어 있으면 인정시험편은 필요 없다",
-   "1 flaw on the OD surface, 1 flaw on the ID surface and 1 subsurface flaw\nOD 표면의 결함 1개, ID 표면의 결함 1개, 표면하 결함 1개"
+   "Two probes in a pitch-catch arrangement (TOFD pair), each probe of the same type\n두 개를 피치-캐치로 쓰며(TOFD 쌍), 두 탐촉자는 같은 타입이어야 한다",
+   "One probe in pulse-echo, the second used only as a spare\n하나는 펄스에코로 쓰고 나머지는 예비로만 둔다",
+   "Two probes of different types to widen the frequency band\n주파수 대역을 넓히려고 서로 다른 타입 두 개를 쓴다",
+   "Four probes arranged in a square around the weld\n용접부 둘레에 네 개를 네모로 배치한다"
   ],
-  "answer": 3,
-  "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-TOFD-P11 Rev.2, which reflects ASME Sec.Ⅴ Art.4, ASME Sec.Ⅷ Div.1 & 2, and ASME Code Case 2235-9/10.\n다음 문제는 ASME Sec.Ⅴ Art.4, ASME Sec.Ⅷ Div.1 & 2, ASME Code Case 2235-9/10을 반영한 TOFD 절차서(HIE-NDT-TOFD-P11 Rev.2)에 관한 것이다."
+  "answer": 0,
+  "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-TOFD-P11 Rev.2, which references ASME Sec.Ⅴ, ASME Sec.Ⅷ Div.1 & 2, ASME B31.1, ASME B31.3 and SNT-TC-1A.\n다음 문항은 TOFD 절차서 HIE-NDT-TOFD-P11(Rev.2) 로 푼다. 이 절차서가 참조하는 것은 ASME Sec.Ⅴ, ASME Sec.Ⅷ Div.1 & 2, ASME B31.1, ASME B31.3, SNT-TC-1A 다.",
+  "note": "2026-12-01 : 묻는 말이 ASME Code Case 2235-9 의 인정시험편 결함 구성이었는데, 지문이 부르는 HIE-NDT-TOFD-P11(Rev.2) 에는 Code Case 2235 가 없다. 보기와 답이 전문/TOFD 26 과도 같아 한 회차에 같은 사실이 두 번 나갔다. 절차서에 실제로 있는 조항으로 갈았다. 근거 : 4.3.1 — 「두 개의 탐촉자가 피치-캐치 형식으로 사용되어야 한다(TOFD 쌍). TOFD 쌍의 각 탐촉자는 같은 타입이여야 한다」. 오답 셋은 지어 넣었다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
  },
  {
   "id": 32,
   "level": "Level II",
   "method": "TOFD",
   "category": "Specific",
-  "question": "When inspecting according to ASME Code Case 2235-9 on a wall thickness of 24 mm, what is the maximum size of a subsurface notch that can be used for a qualification block?\nASME Code Case 2235-9에 따라 두께 24mm를 검사할 때, 인정시험편에 쓸 수 있는 표면하 노치의 최대 크기는?",
+  "question": "Under procedure HIE-NDT-TOFD-P11(Rev.2), at what interval shall the encoder-calibration check be performed?\n절차서 HIE-NDT-TOFD-P11(Rev.2) 에서 엔코더 교정 점검은 얼마마다 하는가?",
   "options": [
-   "0.143 mm high × 6.4 mm long\n높이 0.143mm × 길이 6.4mm",
-   "1.72 mm high × 6.4 mm long\n높이 1.72mm × 길이 6.4mm",
-   "3.43 mm high × 6.4 mm long\n높이 3.43mm × 길이 6.4mm",
-   "6.86 mm high × 6.4 mm long\n높이 6.86mm × 길이 6.4mm"
+   "At intervals not exceeding one month, or prior to first use thereafter\n1개월을 넘지 않는 주기로, 또는 그 뒤 최초 사용 전에",
+   "At intervals not exceeding one year\n1년을 넘지 않는 주기로",
+   "Every 4 hours of continuous scanning\n연속 주사 4시간마다",
+   "Only when the encoder is replaced\n엔코더를 바꿀 때만"
   ],
-  "answer": 3,
-  "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-TOFD-P11 Rev.2, which reflects ASME Sec.Ⅴ Art.4, ASME Sec.Ⅷ Div.1 & 2, and ASME Code Case 2235-9/10.\n다음 문제는 ASME Sec.Ⅴ Art.4, ASME Sec.Ⅷ Div.1 & 2, ASME Code Case 2235-9/10을 반영한 TOFD 절차서(HIE-NDT-TOFD-P11 Rev.2)에 관한 것이다."
+  "answer": 0,
+  "groupNote": "Answer the following questions using the TOFD procedure HIE-NDT-TOFD-P11 Rev.2, which references ASME Sec.Ⅴ, ASME Sec.Ⅷ Div.1 & 2, ASME B31.1, ASME B31.3 and SNT-TC-1A.\n다음 문항은 TOFD 절차서 HIE-NDT-TOFD-P11(Rev.2) 로 푼다. 이 절차서가 참조하는 것은 ASME Sec.Ⅴ, ASME Sec.Ⅷ Div.1 & 2, ASME B31.1, ASME B31.3, SNT-TC-1A 다.",
+  "note": "2026-12-01 : 묻는 말이 ASME Code Case 2235-9 의 표면하 노치 치수였는데, 지문이 부르는 HIE-NDT-TOFD-P11(Rev.2) 에는 Code Case 2235 가 없다. 보기와 답이 전문/TOFD 23 과도 같았다. 절차서에 실제로 있는 조항으로 갈았다. 근거 : 5.3.6 — 「엔코더교정은 1개월을 초과하지 않는 주기로 또는 그 뒤 최초 사용 전에 이루어져야 한다」. 이동거리 500 mm 와 ±1% 는 전문/TOFD 27·46 이 이미 묻고 있어 주기만 묻는다. 오답 셋은 지어 넣었다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
  },
  {
   "id": 33,
@@ -540,15 +547,15 @@
   "level": "Level II",
   "method": "TOFD",
   "category": "Specific",
-  "question": "Under procedure HIE-NDT-TOFD-P11, the reference sensitivity is set so that the lateral wave amplitude is :\n절차서 HIE-NDT-TOFD-P11에 따르면 기준 감도는 측면파가 전체 화면 높이의 얼마가 되도록 맞추는가?",
+  "question": "Under procedure HIE-NDT-TOFD-P11(Rev.2), what shall be used for calibration?\n절차서 HIE-NDT-TOFD-P11(Rev.2) 에서 교정에는 무엇을 써야 하는가?",
   "options": [
-   "20% to 40% FSH\nFSH의 20~40%",
-   "40% to 90% FSH\nFSH의 40~90%",
-   "80% to 100% FSH\nFSH의 80~100%",
-   "exactly 50% FSH\nFSH의 꼭 50%"
+   "The same couplant and the same contact wedges that will be used during the examination\n검사 중에 쓸 접촉매질·접촉웨지와 같은 것",
+   "Any couplant, provided the wedge is the same\n웨지만 같으면 접촉매질은 아무것이나 된다",
+   "Any contact wedge, provided the couplant is the same\n접촉매질만 같으면 웨지는 아무것이나 된다",
+   "Neither needs to match, because calibration corrects the difference\n교정이 차이를 보정하므로 둘 다 같을 필요가 없다"
   ],
-  "answer": 1,
-  "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : HIE-NDT-TOFD-P11 5.2. 측면파를 FSH 의 40~90% 로 맞추고, 잡음(풀) 수준은 FSH 의 5~10% 미만이 되게 한다. 이것이 기준 감도 설정이다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
+  "answer": 0,
+  "note": "2026-12-01 : 기준감도(측면파 FSH 40~90%)를 묻고 있었는데 같은 조항(5.3.2)을 전문/TOFD 19 가 이미 묻고 있어 한 회차에 같은 사실이 두 번 나갔다. 원본에서 온 19번을 두고 이쪽(2026-08-27 에 새로 지은 문항)을 아직 안 묻던 조항으로 갈았다. 근거 : 5.2.2·5.2.3 — 「검사 중에 사용할 접촉매질과 동일한 접촉매질을 교정에 사용하여야 한다」·「검사 중에 사용할 접촉웨지와 동일한 접촉웨지를 교정에 사용하여야 한다」. 오답 셋은 지어 넣었다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
  },
  {
   "id": 40,
@@ -630,15 +637,15 @@
   "level": "Level II",
   "method": "TOFD",
   "category": "Specific",
-  "question": "Under procedure HIE-NDT-TOFD-P11, the encoder shall be verified by moving it at least :\n절차서 HIE-NDT-TOFD-P11에 따르면 엔코더는 최소 얼마를 움직여 확인하는가?",
+  "question": "Under procedure HIE-NDT-TOFD-P11(Rev.2), who shall interpret and who shall approve the inspection report?\n절차서 HIE-NDT-TOFD-P11(Rev.2) 에서 검사 보고서의 판독자와 승인자는?",
   "options": [
-   "4 in. (100 mm)\n4 in.(100 mm)",
-   "12 in. (300 mm)\n12 in.(300 mm)",
-   "40 in. (1,000 mm)\n40 in.(1,000 mm)",
-   "20 in. (500 mm)\n20 in.(500 mm)"
+   "They must be two different people\n서로 다른 사람이 맡아야 한다",
+   "One person may do both to keep the record consistent\n기록을 일관되게 하려고 한 사람이 둘 다 맡는다",
+   "The equipment manufacturer approves the report\n장비 제작사가 승인한다",
+   "The purchaser interprets and the examiner approves\n발주자가 판독하고 검사원이 승인한다"
   ],
-  "answer": 3,
-  "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : HIE-NDT-TOFD-P11 5.6. 최소 20 in.(500 mm)를 움직여 표시 거리가 실제 움직인 거리의 ±1% 이내인지 확인한다. 확인 주기는 한 달을 넘기지 않는다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
+  "answer": 0,
+  "note": "2026-12-01 : 엔코더 확인 이동거리(500 mm)를 묻고 있었는데 같은 조항(5.3.6)을 전문/TOFD 27 이 이미 묻고 있어 한 회차에 같은 사실이 두 번 나갔다. 원본에서 온 27번을 두고 이쪽(2026-08-27 에 새로 지은 문항)을 아직 안 묻던 조항으로 갈았다. 근거 : 1.3 — 「검사 보고서상 판독자와 승인자는 다른 사람이 수행해야 한다」. 오답 셋은 지어 넣었다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
  },
  {
   "id": 46,
@@ -660,7 +667,7 @@
   "level": "Level II",
   "method": "TOFD",
   "category": "Specific",
-  "question": "Under procedure HIE-NDT-TOFD-P11, data acquisition shall be performed by :\n절차서 HIE-NDT-TOFD-P11에 따르면 신호 수집은 누가 하는가?",
+  "question": "Under procedure HIE-NDT-TOFD-P11(Rev.2), the results of the TOFD examination shall be evaluated by :\n절차서 HIE-NDT-TOFD-P11(Rev.2) 에서 TOFD 검사 결과는 누가 평가하는가?",
   "options": [
    "any examiner regardless of level\n등급에 상관없이 아무 검사원이나",
    "personnel certified to HIE NDT TOFD Level II or III\n(주)한국공업엔지니어링 TOFD Level Ⅱ 또는 Ⅲ 자격자",
@@ -668,7 +675,7 @@
    "a UT Level III examiner only\nUT Level Ⅲ 자격자만"
   ],
   "answer": 1,
-  "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 2026-11-30 : 절차서가 HIE-NDT-TOFD-P11(Rev.2, 2012) 에서 HIE-NDT-TOFD-P11(Rev.2, 2026.08.14) 로 바뀌어 옛 판에만 있던 조항이 사라졌다. 그래서 묻는 조항을 새 절차서에 있는 것으로 갈았다. 새 절차서 3.3 은 「TOFD Level Ⅱ 또는 Ⅲ」라고 적는다. 보기 글을 그 말에 맞췄다. 근거 : HIE-NDT-TOFD-P11 3.3 — TOFD 결과는 (주)한국공업엔지니어링의 TOFD Level Ⅱ 또는 Ⅲ 에 의해 평가되어야 한다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
+  "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 2026-11-30 : 절차서가 HIE-NDT-TOFD-P11(Rev.2, 2012) 에서 HIE-NDT-TOFD-P11(Rev.2, 2026.08.14) 로 바뀌어 옛 판에만 있던 조항이 사라졌다. 그래서 묻는 조항을 새 절차서에 있는 것으로 갈았다. 새 절차서 3.3 은 「TOFD Level Ⅱ 또는 Ⅲ」라고 적는다. 보기 글을 그 말에 맞췄다. 근거 : HIE-NDT-TOFD-P11 3.3 — TOFD 결과는 (주)한국공업엔지니어링의 TOFD Level Ⅱ 또는 Ⅲ 에 의해 평가되어야 한다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1\n2026-12-01 : 물음이 「신호 수집(data acquisition)은 누가 하는가」였는데 보기와 답은 3.3 의 평가 조항 글이었다. 3.2 는 주사를 「장비 사용에 훈련되고 자료를 제대로 취득할 수 있음이 검증된 인정 검사원」으로 정하지 등급을 못 박지 않는다. 등급을 못 박는 것은 3.3 「TOFD 결과는 TOFD Level Ⅱ 또는 Ⅲ에 의해 평가되어야 한다」이다. 물음을 조항에 맞췄다. 답은 그대로다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
  },
  {
   "id": 48,

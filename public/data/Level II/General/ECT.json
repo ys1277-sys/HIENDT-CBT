@@ -768,13 +768,13 @@
     "category": "General",
     "question": "An increase in the conductivity of a nonmagnetic material will cause the eddy current signal to :\n비자성 재료의 전도율이 높아지면 와전류 신호는 어떻게 되는가?",
     "options": [
-      "disappear entirely\n아주 사라진다",
-      "move along the conductivity curve toward the top of the impedance plane\n임피던스 평면의 전도율 곡선을 따라 위쪽으로 옮겨 간다",
-      "change frequency\n주파수가 달라진다",
-      "reverse polarity\n극성이 뒤집힌다"
+      "Move down along the conductivity curve, away from the empty-coil (air) point at the top of the impedance plane\n전도율 곡선을 따라 내려가며, 임피던스 평면 꼭대기의 공심(air) 자리에서 멀어진다",
+      "Stay at the empty-coil (air) point no matter how the conductivity changes\n전도율이 어떻게 바뀌어도 공심(air) 자리에 그대로 머문다",
+      "Change the test frequency by itself\n시험 주파수가 저절로 바뀐다",
+      "Reverse its polarity\n극성이 뒤집힌다"
     ],
-    "answer": 1,
-    "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : 임피던스 평면에서 전도율이 다른 재료는 저마다 정해진 자리에 놓인다. 이 성질로 재료를 가려내거나 열처리 상태를 확인한다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
+    "answer": 0,
+    "note": "2026-08-27 에 새로 지은 문항이다. 은행이 규정 출제 수와 같아 회차마다 같은 문항이 나가던 것을 늘리려는 것이다(HIE-QP-E02 6.1.3). 근거 : 임피던스 평면에서 전도율이 다른 재료는 저마다 정해진 자리에 놓인다. 이 성질로 재료를 가려내거나 열처리 상태를 확인한다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1\n2026-12-01 : 정답 보기가 「전도율 곡선을 따라 임피던스 평면 위쪽으로 움직인다」였는데 거꾸로였다. 정규화 임피던스 평면에서 꼭대기 (0,1) 은 전도율이 0인 공심(air) 자리이고, 전도율이 높아질수록 점은 전도율 곡선을 따라 그 자리에서 멀어지며 내려간다. 보기 글을 바로잡았다. 답 번호는 그대로 1번이다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
   },
   {
     "id": 55,

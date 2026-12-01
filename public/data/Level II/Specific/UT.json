@@ -158,16 +158,16 @@
   "method": "UT",
   "category": "Specific",
   "source": "UTS-II(2020)(A)",
-  "question": "Where the component material is clad, the calibration block shall be clad by ______.\n만약 제품이 크래드 되어 있으면 교정 블록은 어떻게 Clad 되어야 하는가?",
+  "question": "Under procedure HIE-NDT-UT-P11(Rev.3), if the internal surface of the nozzle is clad before the examination, what is required of the calibration block?\n절차서 HIE-NDT-UT-P11(Rev.3) 에서 노즐 내면이 검사 전에 크래드된 경우 교정시험편은 어떠해야 하는가?",
   "options": [
-   "the same welding procedure as the production part.\n제품 크래드 시 이용한 것과 동일한 방법",
-   "the different welding procedure as the production part.\n제품 크래드 시 이용한 것과 다른 방법",
-   "SMAW Procedure\nSMAW 방법",
-   "all of the above\n위 1, 2, 3 모두"
+   "The ID surface of the calibration block shall also be clad\n교정시험편의 내경(ID) 면도 크래드되어 있어야 한다",
+   "The calibration block shall be left unclad so the interface echo is not masked\n경계면 에코가 가려지지 않도록 교정시험편은 크래드하지 않는다",
+   "Only the OD surface of the calibration block shall be clad\n교정시험편의 외경(OD) 면만 크래드한다",
+   "Cladding of the calibration block is decided by the examiner\n교정시험편의 크래드 여부는 검사원이 정한다"
   ],
   "answer": 0,
   "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-UT-P11 (Rev.3) for ultrasonic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1(2021 Edition)에 따른 압력용기 제작의 초음파탐상검사 절차서(HIE-NDT-UT-P11, Rev.3)에 관한 것이다.",
-  "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-UT-P11 Rev.1 에서 Rev.2 로 맞췄다. CBT 에 실린 HIE-NDT-UT-P11 가 Rev.2 인데 지문만 Rev.1 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1\n2026-12-01 : 그 뒤 2026-11-30 에 절차서를 새 판으로 갈았다. 지금 CBT 에 실린 HIE-NDT-UT-P11 는 Rev.3 이고, 묶음 지문도 Rev.3 으로 맞춰져 있다. 위의 Rev 번호는 그때의 기록이다."
+  "note": "2026-12-01 : 묻는 말이 「제품이 크래드면 교정 블록은 어떤 용접 방법으로 크래드되어야 하는가」였는데, 지문이 부르는 HIE-NDT-UT-P11(Rev.3) 에는 용접절차를 같게 하라는 말이 없다. 절차서 문구는 「If the internal surface of the nozzle is clad before the examination, the ID surface of the calibration block shall be clad(노즐 내면이 검사 전에 크래드된 경우 교정시험편의 ID 면도 크래드해야 한다)」이다. 절차서가 실제로 적는 것만 묻도록 고쳤다. 오답 셋은 지어 넣었다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
  },
  {
   "id": 11,
@@ -175,16 +175,16 @@
   "method": "UT",
   "category": "Specific",
   "source": "UTS-II(2020)(A)",
-  "question": "What kind of hole in calibration block shall be used to verify the soundness of screen height linearity in instruments?\n장비의 화면 높이 직선성을 확인하는 데 쓰는 구멍은 어떤 것인가?",
+  "question": "Under procedure HIE-NDT-UT-P11(Rev.3), how much shall each pass of the search unit overlap the previous pass?\n절차서 HIE-NDT-UT-P11(Rev.3) 에서 탐촉자의 각 주사 경로는 얼마나 중첩시켜야 하는가?",
   "options": [
-   "1/2T, 3/4T, Side drilled hole\n1/2T, 3/4T, 측면 구멍",
-   "1/2T, 1/4T, Side drilled hole\n1/2T, 1/4T, 측면 구멍",
-   "1/4T, 3/4T, Side drilled hole\n1/4T, 3/4T, 측면 구멍",
-   "1/4T, 1/8T, Side drilled hole\n1/4T, 1/8T, 측면 구멍"
+   "At least 10% of the transducer dimension, parallel to the scan index direction\n주사지수 방향과 평행하게 진동자 치수의 최소 10% 이상",
+   "At least 50% of the transducer dimension\n진동자 치수의 최소 50% 이상",
+   "At least 25 mm regardless of the transducer dimension\n진동자 치수와 무관하게 최소 25 mm",
+   "Overlap is not required if the scanning speed is kept below 150 mm/s\n주사속도를 150 mm/s 아래로 하면 중첩은 필요 없다"
   ],
   "answer": 0,
   "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-UT-P11 (Rev.3) for ultrasonic examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1 2021 Edition.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1(2021 Edition)에 따른 압력용기 제작의 초음파탐상검사 절차서(HIE-NDT-UT-P11, Rev.3)에 관한 것이다.",
-  "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-UT-P11 Rev.1 에서 Rev.2 로 맞췄다. CBT 에 실린 HIE-NDT-UT-P11 가 Rev.2 인데 지문만 Rev.1 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1\n2026-12-01 : 그 뒤 2026-11-30 에 절차서를 새 판으로 갈았다. 지금 CBT 에 실린 HIE-NDT-UT-P11 는 Rev.3 이고, 묶음 지문도 Rev.3 으로 맞춰져 있다. 위의 Rev 번호는 그때의 기록이다."
+  "note": "2026-12-01 : 묻는 말이 「화면 높이 직선성을 확인하는 데 쓰는 구멍(1/2T·3/4T)」이었는데, 지문이 부르는 HIE-NDT-UT-P11(Rev.3) 5.2 는 「교정 스크린 높이의 20~80% 에서 전 스크린의 ±5% 이내」라는 요구만 적고 어느 구멍으로 어떻게 재는지 절차를 안 적는다. 1/2T·3/4T 는 ASME Sec.Ⅴ Art.5 의 것이지 우리 절차서에 있는 말이 아니다. 절차서에 실제로 있고 아직 안 묻던 조항으로 갈았다. 근거 : HIE-NDT-UT-P11(Rev.3) 6.7.6 중첩 — 「탐촉자의 각 주사 경로는 주사지수 방향과 평행하게 진동자(압전소자) 치수의 최소 10% 이상 중첩시켜야 한다」. 오답 셋은 지어 넣었다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
  },
  {
   "id": 12,

@@ -200,10 +200,10 @@
    "0.5 in.",
    "0.6 in."
   ],
-  "answer": 2,
+  "answer": 0,
   "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-UT-P11 (Rev.3) for ultrasonic examination of pressure vessels fabricated in accordance with ASME Code Section Ⅷ, 2023 Edition.\n다음 문제는 ASME 규격 Sec.Ⅷ(2023 Edition)에 따른 압력용기 제작의 초음파탐상검사 절차서(HIE-NDT-UT-P11, Rev.3)에 관한 것이다.",
   "part": "a",
-  "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-UT-P11 Rev.3 에서 Rev.2 로 맞췄다. CBT 에 실린 HIE-NDT-UT-P11 가 Rev.2 인데 지문만 Rev.3 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1\n2026-12-01 : 그 뒤 2026-11-30 에 절차서를 새 판으로 갈았다. 지금 CBT 에 실린 HIE-NDT-UT-P11 는 Rev.3 이고, 묶음 지문도 Rev.3 으로 맞춰져 있다. 위의 Rev 번호는 그때의 기록이다."
+  "note": "2026-12-01 : 답을 3번(0.5 in.)에서 1번(0.3 in.)으로 바로잡았다. 지문이 부르는 HIE-NDT-UT-P11(Rev.3) 7.1(b) 는 두께별로 허용 길이를 1) t가 ¾ in.(19 mm) 이하면 ¼ in.(6 mm), 2) t가 ¾ in. 초과 2¼ in.(57 mm) 이하면 ⅓t, 3) t가 2¼ in. 초과면 ¾ in.(19 mm) 로 정한다. t = 1 in. 은 2) 구간이라 허용 길이가 ⅓ × 1 in. = 0.333 in. 다. 보기 넷(0.3·0.4·0.5·0.6) 가운데 0.333 in. 이하인 것은 0.3 in. 하나뿐이고 0.4 in. 이상은 모두 ⅓t 를 넘어 불합격이다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
  },
  {
   "id": 13,
@@ -211,17 +211,17 @@
   "method": "UT",
   "category": "Method",
   "topic": "HIE-NDT-UT-P11",
-  "question": "Where the component material is clad, the calibration block shall be clad by ____.\n제품 재질이 클래드 되어 있는 경우 교정 블록은 어떻게 클래드 되어야 하는가?",
+  "question": "Under procedure HIE-NDT-UT-P11(Rev.3), the manufacturer shall keep a record of reflections from uncorrected areas whose response exceeds what level?\n절차서 HIE-NDT-UT-P11(Rev.3) 에서 제조자는 수정하지 않은 부위의 반사 가운데 응답이 얼마를 넘는 것을 기록해야 하는가?",
   "options": [
-   "The same welding procedure as the production part\n실제 제품과 같은 용접절차",
-   "The different welding procedure as the production part\n실제 제품과 다른 용접절차",
-   "SMAW procedure\n피복아크용접(SMAW) 절차",
-   "All of the above\n위의 모두"
+   "More than 50% of the reference level\n대비레벨의 50%를 초과하는 것",
+   "More than 20% of the reference level\n대비레벨의 20%를 초과하는 것",
+   "More than 100% of the reference level\n대비레벨의 100%를 초과하는 것",
+   "Every reflection, regardless of its response level\n응답 크기와 상관없이 모든 반사"
   ],
   "answer": 0,
   "groupNote": "* The following questions refer to HIE procedure, HIE-NDT-UT-P11 (Rev.3) for ultrasonic examination of pressure vessels fabricated in accordance with ASME Code Section Ⅷ, 2023 Edition.\n다음 문제는 ASME 규격 Sec.Ⅷ(2023 Edition)에 따른 압력용기 제작의 초음파탐상검사 절차서(HIE-NDT-UT-P11, Rev.3)에 관한 것이다.",
   "part": "b",
-  "note": "2026-09-09 : 묶음 지문의 절차서 판을 HIE-NDT-UT-P11 Rev.3 에서 Rev.2 로 맞췄다. CBT 에 실린 HIE-NDT-UT-P11 가 Rev.2 인데 지문만 Rev.3 이라, 지문에서 절차서를 열면 다른 판이 나왔다. 실린 판으로 이 묶음의 답을 확인했고 모두 그대로 맞아 답은 손대지 않았다. 어느 판으로 출제할지는 종목 NDE Level Ⅲ 승인 사항 — HIE-QP-E02 6.1.2, 6.3.1\n2026-12-01 : 그 뒤 2026-11-30 에 절차서를 새 판으로 갈았다. 지금 CBT 에 실린 HIE-NDT-UT-P11 는 Rev.3 이고, 묶음 지문도 Rev.3 으로 맞춰져 있다. 위의 Rev 번호는 그때의 기록이다."
+  "note": "2026-12-01 : 묻는 말이 「제품이 클래드면 교정시험편을 어떤 용접절차로 클래드하는가」였는데, 지문이 부르는 HIE-NDT-UT-P11(Rev.3) 은 「노즐 내면이 검사 전에 크래드된 경우 교정시험편의 ID 면도 크래드해야 한다」까지만 적고 「제품과 같은 용접절차로」라는 말이 없다. 보기 1·2·3 을 절차서로 가릴 수 없어 응시자가 절차서를 열어도 답이 안 나왔다. 그 조항은 전문/UT 10 이 절차서 문구 그대로 묻도록 바꿨고, 이 문항은 아직 안 묻던 조항으로 갈았다. 근거 : HIE-NDT-UT-P11(Rev.3) 7.1 — 「제조자는 수정되지 않은 부위에서 얻은 대비레벨의 50%를 초과하는 모든 응답 값을 기록하여야 한다」. 오답 셋은 지어 넣었다. 20%는 같은 조항의 조사 기준이라 LⅢ/UT 11 이 이미 묻고 있다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
  },
  {
   "id": 14,

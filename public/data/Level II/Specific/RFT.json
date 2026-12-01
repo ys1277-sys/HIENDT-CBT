@@ -85,15 +85,16 @@
   "method": "RFT",
   "category": "Specific",
   "source": "RFTS-II.hwp",
-  "question": "Who shall be evaluation of \"continuing satisfactory performances record\"?\n\"연속적인 만족스러운 수행 기록\"의 평가는 누가 하는가?",
+  "question": "Under HIE-QP-E01(Rev.8), what happens when the duration of interrupted service exceeds six months?\n절차서 HIE-QP-E01(Rev.8) 에서 검사업무 중단이 6개월을 넘으면 어떻게 되는가?",
   "options": [
-   "Level Ⅰ\nLevel Ⅰ 자격자",
-   "Level Ⅱ\nLevel Ⅱ 자격자",
-   "Level Ⅲ\nLevel Ⅲ 자격자",
-   "The customer\n발주처"
+   "The person shall be recertified by re-examination of the examinations for that NDE level\n해당 등급의 시험을 다시 치러 재자격인정을 받아야 한다",
+   "The certification continues unchanged until its expiry date\n만료일까지 자격이 그대로 이어진다",
+   "Only the vision test shall be repeated\n시력검사만 다시 받으면 된다",
+   "A written statement by the employer is enough\n고용주의 서면 진술만 있으면 된다"
   ],
-  "answer": 2,
-  "groupNote": "* Answers to questions may use the supplement QM Procedure (HIE-QP-E01)\n(다음 문제는 품질경영 절차서 가운데 HIE-QP-E01에 관한 것이다.)"
+  "answer": 0,
+  "groupNote": "* Answers to questions may use the supplement QM Procedure (HIE-QP-E01)\n(다음 문제는 품질경영 절차서 가운데 HIE-QP-E01에 관한 것이다.)",
+  "note": "2026-12-01 : 묻는 말이 「연속적인 만족스러운 수행 기록(continuing satisfactory performance record)의 평가는 누가 하는가」였는데, 지문이 부르는 HIE-QP-E01(Rev.8) 에는 그런 말이 한 번도 안 나온다. E01 7.9 는 재자격을 오로지 시험으로만 정하고, 수행 기록으로 갱신하는 길을 두지 않았다(SNT-TC-1A 쪽 개념이다). 응시자가 절차서를 열어도 답을 댈 수 없었다. 절차서에 실제로 있는 조항으로 갈았다. 근거 : HIE-QP-E01(Rev.8) 7.8.2 — 「모든 비파괴검사요원들은 검사업무의 중단 기간이 6개월을 초과한다면 재시험(7.3항에 기술된 해당 NDE Level의 시험)에 의하여 재자격인정 받아야 한다」. 같은 짝이던 전문/ECT 6 은 7.9.2 재자격 주기로 갈라 두 문항이 서로 다른 조항을 묻게 했다. 오답 셋은 지어 넣었다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1"
  },
  {
   "id": 7,

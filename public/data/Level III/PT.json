@@ -386,9 +386,9 @@
    "Adjacent indications shall be merged and re-measured first\n인접한 지시를 하나로 합쳐 다시 재야 한다",
    "The orientation of the indication must be known to judge it\n지시의 방향을 알아야 판정할 수 있다"
   ],
-  "answer": 0,
+  "answer": 1,
   "groupNote": "* The following questions refer to : HIE procedure, HIE-NDT-PT-P11(Rev.3) for liquid penetrant examination of pressure vessels fabricated in accordance with ASME B & PV Code Sec.Ⅷ Div.1.\n다음 문제는 ASME B & PV 규격 Sec.Ⅷ Div.1 에 따른 압력용기 제작의 액체침투탐상검사 절차서(HIE-NDT-PT-P11, Rev.3)에 관한 것이다.",
-  "note": "원본 시험지에 보기가 2개(합격·불합격)뿐이어서 4지선다로 맞추려고 오답 두 개를 지어 넣었다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2",
+  "note": "2026-12-01 : 답을 1번(합격)에서 2번(불합격)으로 바로잡았다. 지문이 부르는 HIE-NDT-PT-P11(Rev.3) 으로 따지면 불합격이다. 10.5 — 1/16 in.(1.5 mm) 를 넘는 지시만 관련지시이므로 3 mm 는 둘 다 관련지시다. 11.1(a)(1) — 검사면에 「선형 관련지시」가 있으면 불합격이다. 원형 3 mm 는 11.1(a)(2) 의 3/16 in.(5 mm) 이하라 그것만으로는 합격이지만, 선형 3 mm 가 있어 전체는 불합격이다. 원본 답지는 「Yes」였는데 원본 시험지는 다른 규격 (ASME Sec.Ⅲ / API 6A)을 기준으로 한 것으로 보인다. 보기 2개(합격·불합격)뿐이던 것을 4지선다로 맞추며 오답 두 개를 지어 넣은 것은 2026-08-27 이다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1",
   "part": "c"
  },
  {
