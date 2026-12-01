@@ -1,0 +1,76 @@
+name: Deploy Apps Script
+
+# 기록 저장소(apps-script/)만 올린다. CBT 화면은 deploy.yml 이 따로 맡는다.
+# 그래서 문항만 고친 푸시에는 이 작업이 돌지 않는다.
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "apps-script/**"
+      - ".clasp.json"
+      - ".github/workflows/apps-script.yml"
+  # 손으로도 돌린다. Actions 탭 → Deploy Apps Script → Run workflow
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# 배포가 겹치면 구글 쪽에서 막힌다. 한 번에 하나만.
+concurrency:
+  group: apps-script
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    env:
+      # 운영 중인 배포. src/Admin.jsx · src/Result.jsx 의 SHEET_URL 에 박힌
+      # 주소가 이 배포다. -i 로 이 배포를 갱신해야 주소가 유지된다.
+      # 빼먹으면 새 배포만 하나 더 생기고 운영 주소는 옛 버전에 머문다.
+      DEPLOYMENT_ID: AKfycbxos_9mG8dlc9a6ccSDZJr8O8vrxuAxITYa8VNX8jJmiNld8jJ-FYBtfUaPJU3EGlL1
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      # 저장소 코드가 가짜 스프레드시트 위에서 제대로 도는지 먼저 본다.
+      # 자물쇠(clear·migrate·tidy)가 새지 않는지도 여기서 걸린다.
+      - name: 기록 저장소 검사
+        run: node tools/store-test.mjs
+
+      - name: 구글 로그인 자격증명 놓기
+        env:
+          CLASPRC: ${{ secrets.CLASPRC_JSON }}
+        run: |
+          if [ -z "$CLASPRC" ]; then
+            echo "::error::저장소 Secret CLASPRC_JSON 이 비어 있습니다."
+            echo "내 컴퓨터에서 ~/.clasprc.json 내용을 그대로 넣어야 합니다."
+            exit 1
+          fi
+          printf '%s' "$CLASPRC" > "$HOME/.clasprc.json"
+          chmod 600 "$HOME/.clasprc.json"
+
+      - name: 코드 올리기
+        run: npx clasp push --force
+
+      # 올리기만 하면 편집기 내용만 바뀐다. 아래까지 해야 실제로 돈다.
+      - name: 기존 배포 갱신
+        run: |
+          npx clasp create-deployment \
+            -i "$DEPLOYMENT_ID" \
+            -d "${GITHUB_SHA::7} ${GITHUB_REF_NAME}"
+
+      - name: 자격증명 지우기
+        if: always()
+        run: rm -f "$HOME/.clasprc.json"
