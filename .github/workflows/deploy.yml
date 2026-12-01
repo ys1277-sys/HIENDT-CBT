@@ -4,11 +4,21 @@ on:
   push:
     branches:
       - main
+  # 손으로도 다시 돌릴 수 있게 한다.
+  # 2026-12-01 에 Build·Upload 는 성공했는데 Deploy 단계만 실패한 일이 있었다.
+  # 그때 다시 돌릴 길이 없어 빈 커밋을 밀어야 했다.
+  # Actions 탭 → Deploy to GitHub Pages → Run workflow 로 누른다.
+  workflow_dispatch:
 
 permissions:
   contents: read
   pages: write
   id-token: write
+
+# 배포가 겹치면 뒤엣것이 밀린다. 한 번에 하나만 돌린다.
+concurrency:
+  group: pages
+  cancel-in-progress: false
 
 jobs:
   build:
