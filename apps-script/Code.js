@@ -25,6 +25,8 @@
  * 주고받는 것
  *   POST {type:"exam", …}                응시 결과 한 건
  *   POST {type:"sync", certLog, expiry}  발급대장 후보와 만료 예정자 갱신
+ *   POST {type:"checkkey", key}          열쇠가 맞는지만 본다
+ *   POST {type:"write", key, …}          한 줄 고치거나 붙인다 (열쇠 필요)
  *   GET  ?sheet=people                   요원 명부
  *   GET  ?sheet=<시트이름>                그 시트를 통째로
  *   GET                                  응시기록 (예전과 같다)
@@ -238,12 +240,164 @@ function doPost(e) {
 
     if (body.type === "sync") return json(sync(body));
 
+    /*
+     * 관리자 화면에서 손으로 적는 것.
+     *
+     * 웹앱이 모든 사용자에게 열려 있으므로 열쇠 없이는 한 칸도 못 바꾼다.
+     * 열쇠는 주소에 남지 않게 본문으로 받는다.
+     */
+    if (body.type === "checkkey") {
+      var 틀림 = 열쇠맞나(body.key);
+      return json(틀림 ? 틀림 : { ok: true, message: "열쇠가 맞습니다." });
+    }
+
+    if (body.type === "write") {
+      var 막힘 = 열쇠맞나(body.key);
+      if (막힘) return json(막힘);
+      return json(writeRow(body));
+    }
+
     /* type 이 없으면 예전처럼 응시 결과로 본다 */
     return json(saveExam(body));
   }
   catch (err) {
     return json({ ok: false, error: String(err) });
   }
+}
+
+/* ─────────────────────────────────────────────
+   손으로 적기
+   ───────────────────────────────────────────── */
+
+/*
+ * 사람이 손으로 고칠 수 있는가.
+ *
+ *   "통째로"      이 시트는 손으로 못 고친다
+ *   [막힌 칸들]   이 칸들 말고는 고칠 수 있다
+ *
+ * 응시기록은 시험을 친 사실 그 자체라 손대지 못하게 한다 (E02 7.10).
+ * 채점결과·발급대장·만료예정은 CBT 가 계산해 넣는 칸(own)만 막고,
+ * 「사람이 채운다」고 적어 둔 칸은 연다.
+ * 요원 명부와 E02·E03 의 손 기록들은 통째로 연다.
+ */
+function 못고치는칸(name) {
+  if (name === SHEETS.exam.name) return "통째로";
+  for (var k in SHEETS) {
+    if (SHEETS[k].name === name) return SHEETS[k].own || [];
+  }
+  return [];
+}
+
+/*
+ * 화면에 보이던 모양 그대로 글자로 바꾼다.
+ * readSheet 가 날짜를 다루는 방식과 맞춰야 「그새 바뀌었나」를 바로 본다.
+ */
+function 보임값(v) {
+  if (v === null || v === undefined) return "";
+  if (v instanceof Date) {
+    var 시각 = v.getHours() || v.getMinutes() || v.getSeconds();
+    return 시각 ? v.toISOString() : Utilities.formatDate(v, tz(), "yyyy-MM-dd");
+  }
+  return String(v);
+}
+
+/*
+ * 한 줄 고치거나 붙이기.
+ *
+ *   { type:"write", key, sheet, op:"update", 행:5, values:{칸:값}, was:{칸:옛값} }
+ *   { type:"write", key, sheet, op:"append",        values:{칸:값} }
+ *
+ * 지우기는 없다. E02 7.10.4 — 폐기는 대표 NDE Level Ⅲ 승인을 받아
+ * 사람이 한다.
+ *
+ * was 는 화면이 들고 있던 옛 값이다. 지금 시트 값과 다르면 덮지 않고
+ * 돌려보낸다 — 둘이 같은 줄을 동시에 고칠 때 뒤엣사람이 앞엣사람 것을
+ * 소리 없이 지우는 것을 막는다.
+ */
+function writeRow(body) {
+  var name = String(body.sheet || "");
+  var 막음 = 못고치는칸(name);
+
+  if (막음 === "통째로") {
+    return {
+      ok: false,
+      message: "「" + name + "」은 CBT 가 남기는 기록이라 손으로 고칠 수 없습니다.",
+    };
+  }
+
+  var sheet = sheetOf(name, false);
+  if (!sheet) return { ok: false, message: "「" + name + "」 시트가 없습니다." };
+
+  var head = headerOf(sheet);
+  if (!head.length) return { ok: false, message: "「" + name + "」에 머리행이 없습니다." };
+
+  var values = body.values || {};
+  var 적을것 = [];
+
+  for (var 칸 in values) {
+    var 열 = head.indexOf(칸);
+    if (열 < 0) {
+      return { ok: false, message: "「" + 칸 + "」 칸이 「" + name + "」에 없습니다." };
+    }
+    if (막음.indexOf(칸) >= 0) {
+      return {
+        ok: false,
+        message: "「" + 칸 + "」은 CBT 가 채우는 칸이라 손으로 고칠 수 없습니다.",
+      };
+    }
+    적을것.push({ 칸: 칸, 열: 열 + 1, 값: values[칸] });
+  }
+
+  if (!적을것.length) return { ok: false, message: "적을 값이 없습니다." };
+
+  /*
+   * 아는 짓만 한다.
+   * 모르는 op 를 고치기로 보아 넘기면 op:"delete" 가 빈 값으로 덮어
+   * 지우는 길이 되어 버린다 — E02 7.10.4 가 막는 것이다.
+   */
+  if (body.op !== "append" && body.op !== "update") {
+    return {
+      ok: false,
+      message: "「" + String(body.op) + "」은 할 수 없습니다. 고치기(update) 와 " +
+               "줄 붙이기(append) 만 됩니다. 지우기는 사람이 승인을 받아 합니다.",
+    };
+  }
+
+  if (body.op === "append") {
+    var 새줄 = Math.max(sheet.getLastRow(), 1) + 1;
+    for (var i = 0; i < 적을것.length; i++) {
+      sheet.getRange(새줄, 적을것[i].열).setValue(적을것[i].값);
+    }
+    return { ok: true, 행: 새줄, message: "한 줄 붙였습니다." };
+  }
+
+  var 행 = Number(body["행"] || body.row || 0);
+  if (!(행 >= 2)) return { ok: false, message: "고칠 줄을 알 수 없습니다." };
+  if (행 > sheet.getLastRow()) {
+    return { ok: false, message: "그 줄이 없습니다. 새로 불러온 뒤 다시 해 주십시오." };
+  }
+
+  var 옛 = body.was || {};
+  for (var j = 0; j < 적을것.length; j++) {
+    var c = 적을것[j];
+    if (!(c.칸 in 옛)) continue;
+    var 지금 = 보임값(sheet.getRange(행, c.열).getValue());
+    var 알던것 = 옛[c.칸] === undefined || 옛[c.칸] === null ? "" : String(옛[c.칸]);
+    if (지금 !== 알던것) {
+      return {
+        ok: false,
+        message:
+          "「" + c.칸 + "」을 그새 다른 사람이 고쳤습니다 (지금 값 : " +
+          (지금 || "비었음") + "). 새로 불러온 뒤 다시 해 주십시오.",
+      };
+    }
+  }
+
+  for (var m = 0; m < 적을것.length; m++) {
+    sheet.getRange(행, 적을것[m].열).setValue(적을것[m].값);
+  }
+
+  return { ok: true, 행: 행, message: "고쳤습니다." };
 }
 
 /*
@@ -394,9 +548,27 @@ function keyGate(e) {
         "넣은 뒤 &key=<값> 을 붙여 다시 부르세요.",
     };
   }
-  var got = (e && e.parameter && e.parameter.key) || "";
+  return 열쇠맞나((e && e.parameter && e.parameter.key) || "");
+}
+
+/*
+ * 열쇠 맞춰 보기. 맞으면 null, 틀리면 막는 까닭을 돌려준다.
+ *
+ * GET 은 열쇠가 주소에 남아 기록에 찍힌다. 고치기(write)는 POST 로
+ * 받아 본문에 넣는다 — 그래서 이 함수를 따로 뗐다.
+ */
+function 열쇠맞나(got) {
+  var want = PropertiesService.getScriptProperties().getProperty("ADMIN_KEY");
+  if (!want) {
+    return {
+      ok: false,
+      message:
+        "스크립트 속성 ADMIN_KEY 가 비어 있어 잠가 두었습니다. Apps Script " +
+        "편집기 → 프로젝트 설정 → 스크립트 속성에 ADMIN_KEY 를 넣으세요.",
+    };
+  }
   /* 길이가 달라도 같은 시간이 걸리게 비교한다 */
-  var a = String(want), b = String(got), diff = a.length ^ b.length;
+  var a = String(want), b = String(got || ""), diff = a.length ^ b.length;
   for (var i = 0; i < a.length; i++) diff |= a.charCodeAt(i) ^ (b.charCodeAt(i) || 0);
   if (diff !== 0) return { ok: false, message: "열쇠가 맞지 않습니다." };
   return null;
@@ -433,9 +605,28 @@ function doGet(e) {
   return json(readSheet(SHEETS.exam.name, true));
 }
 
+/*
+ * 탭 목록. 관리자 화면의 고르는 칸이 이것으로 그려진다.
+ *
+ * 어느 칸을 손으로 못 고치는지도 같이 알려 준다. 규칙을 화면에 또
+ * 적어 두면 저장소와 어긋날 때 화면은 고쳐지는 척하다가 저장할 때만
+ * 막힌다. 규칙은 여기 한 군데에만 둔다.
+ */
 function sheetList() {
   return SpreadsheetApp.getActiveSpreadsheet().getSheets().map(function (s) {
-    return { name: s.getName(), rows: Math.max(0, s.getLastRow() - 1) };
+    var 막음 = 못고치는칸(s.getName());
+    return {
+      name: s.getName(),
+      rows: Math.max(0, s.getLastRow() - 1),
+      /*
+       * 머리행도 같이 준다.
+       * 빈 시트는 readSheet 가 빈 목록을 내므로 화면이 칸 이름을 알
+       * 길이 없다. 그러면 빈 서식에 첫 줄을 붙이지 못한다.
+       */
+      머리: headerOf(s).filter(function (h) { return h !== ""; }),
+      잠김: 막음 === "통째로",
+      막힌칸: 막음 === "통째로" ? [] : 막음,
+    };
   });
 }
 
@@ -859,8 +1050,15 @@ function readSheet(name, parseJson) {
   var body = sheet.getRange(2, 1, rows - 1, cols).getValues();
   var zone = tz();
 
-  return body.map(function (row) {
-    var out = {};
+  /*
+   * 줄 번호를 같이 낸다.
+   *
+   * 아래에서 빈 줄을 걸러내므로 결과의 차례와 시트의 줄 번호가 어긋난다.
+   * 고치기(write)는 시트의 줄 번호로 찾아야 엉뚱한 줄을 덮지 않는다.
+   * 밑줄로 시작하는 칸은 화면에서 숨긴다.
+   */
+  return body.map(function (row, 차례) {
+    var out = { _행: 차례 + 2 };
 
     head.forEach(function (key, i) {
       if (!key) return;
@@ -884,8 +1082,9 @@ function readSheet(name, parseJson) {
 
     return out;
   }).filter(function (r) {
-    /* 아주 빈 줄만 버린다 */
+    /* 아주 빈 줄만 버린다. _행 은 늘 차 있으니 빼고 센다 */
     return Object.keys(r).some(function (k) {
+      if (k.charAt(0) === "_") return false;
       return String(r[k] === undefined ? "" : r[k]).trim() !== "";
     });
   });

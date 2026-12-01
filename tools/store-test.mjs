@@ -43,6 +43,7 @@ class Sheet {
         const row = sh.rows[r - 1] || (sh.rows[r - 1] = []);
         row[c - 1] = v;
       },
+      getValue() { return (sh.rows[r - 1] || [])[c - 1] ?? ""; },
       setFontWeight() { return this; },
       setHorizontalAlignment() { return this; },
       setVerticalAlignment() { return this; },
@@ -338,3 +339,93 @@ console.log("  맞는 열쇠로는 " + (열렸나 ? "열림" : "★안 열림 �
 if (!열렸나) 샘++;
 
 console.log(샘 ? `\n  ★ 새는 곳 ${샘}군데` : "\n  자물쇠 샘 없음");
+
+
+/* ── 10. 손으로 적기 (write) ───────────────── */
+/*
+ * 관리자 화면에서 사람이 채우는 칸을 적는 길이다. 열쇠가 있어야 하고,
+ * CBT 가 계산해 넣는 칸은 열쇠가 있어도 못 건드려야 한다.
+ */
+console.log("\n[손으로 적기]");
+
+const 적기 = (o) => post(Object.assign({ type: "write", key: 검사열쇠 }, o));
+let 샘2 = 0;
+const 봄 = (말, 됐나, 바람, 까닭) => {
+  const 맞나 = 됐나 === 바람;
+  console.log(`  ${맞나 ? " " : "★"} ${말}${맞나 || !까닭 ? "" : "  → " + 까닭}`);
+  if (!맞나) 샘2++;
+};
+
+/* 열쇠 */
+봄("열쇠 없이는 못 적는다",
+   post({ type: "write", sheet: "E02-02 감독", op: "append", values: { 회차: "1" } }).ok,
+   false);
+봄("틀린 열쇠로도 못 적는다",
+   post({ type: "write", key: "엉뚱", sheet: "E02-02 감독", op: "append", values: { 회차: "1" } }).ok,
+   false);
+
+/* 응시기록은 통째로 막힌다 */
+봄("응시기록은 열쇠가 있어도 못 고친다",
+   적기({ sheet: "응시기록", op: "update", 행: 2, values: { score: 100 } }).ok,
+   false);
+
+/* 채점결과 — CBT 칸은 막히고 사람 칸은 열린다 */
+봄("채점결과의 CBT 칸(합격률)은 못 고친다",
+   적기({ sheet: "E02-07 채점결과", op: "update", 행: 2, values: { 합격률: "99%" } }).ok,
+   false);
+
+const 채점 = JSON.parse(gs.doGet({ parameter: { sheet: "E02-07 채점결과" } }));
+const 첫회차 = 채점[0];
+봄("readSheet 가 줄 번호(_행)를 같이 낸다", 첫회차 && 첫회차._행 >= 2, true);
+
+const 고침1 = 적기({ sheet: "E02-07 채점결과", op: "update", 행: 첫회차._행,
+                   values: { 채점장소: "본사 교육장" }, was: { 채점장소: "" } });
+봄("채점결과의 사람 칸(채점장소)은 고쳐진다", 고침1.ok, true, 고침1.message || 고침1.error);
+
+const 채점2 = JSON.parse(gs.doGet({ parameter: { sheet: "E02-07 채점결과" } }));
+봄("고친 값이 실제로 들어갔다",
+   채점2.find(r => r._행 === 첫회차._행).채점장소 === "본사 교육장", true);
+
+/* 먼저 고친 사람 막기 */
+봄("옛 값이 다르면 덮지 않는다",
+   적기({ sheet: "E02-07 채점결과", op: "update", 행: 첫회차._행,
+          values: { 채점장소: "울산" }, was: { 채점장소: "" } }).ok,
+   false);
+봄("옛 값이 맞으면 다시 고쳐진다",
+   적기({ sheet: "E02-07 채점결과", op: "update", 행: 첫회차._행,
+          values: { 채점장소: "울산" }, was: { 채점장소: "본사 교육장" } }).ok,
+   true);
+
+/* 없는 칸 */
+봄("없는 칸은 거절한다",
+   적기({ sheet: "E02-07 채점결과", op: "update", 행: 첫회차._행, values: { 없는칸: "x" } }).ok,
+   false);
+
+/* 줄 붙이기 — 사람이 채우는 시트 */
+const 감독전 = JSON.parse(gs.doGet({ parameter: { sheet: "E02-02 감독" } })).length;
+봄("감독 기록에 줄을 붙인다",
+   적기({ sheet: "E02-02 감독", op: "append",
+          values: { 시행일자: "2026-12-01", 회차: "2026-01", 시험장소: "본사",
+                    시험감독책임자: "서영하" } }).ok,
+   true);
+const 감독후 = JSON.parse(gs.doGet({ parameter: { sheet: "E02-02 감독" } }));
+봄("붙인 줄이 읽힌다",
+   감독후.length === 감독전 + 1 && 감독후[감독후.length - 1].시험감독책임자 === "서영하",
+   true);
+
+/* 요원 명부는 통째로 열린다 */
+const 요원들 = JSON.parse(gs.doGet({ parameter: { sheet: "요원" } }));
+if (요원들.length) {
+    const 고침2 = 적기({ sheet: "요원", op: "update", 행: 요원들[0]._행,
+                     values: { eyeExamDate: "2026-12-01" },
+                     was: { eyeExamDate: 요원들[0].eyeExamDate ?? "" } });
+  봄("요원 명부는 아무 칸이나 고쳐진다", 고침2.ok, true, 고침2.message || 고침2.error);
+}
+
+/* 지우는 길은 없어야 한다 (E02 7.10.4) */
+봄("지우는 짓(op:delete)은 없다",
+   적기({ sheet: "E02-02 감독", op: "delete", 행: 2, values: { 회차: "" } }).message
+     === "고쳤습니다.",
+   false);
+
+console.log(샘2 ? `\n  ★ 어긋난 곳 ${샘2}군데` : "\n  적기 어긋남 없음");
