@@ -19,7 +19,7 @@
 | | 작 성 자<br>Prepared by | 검 토 자<br>Reviewed by | 승 인 자<br>Approved by |
 |---|---|---|---|
 | 성명 | 최윤석 | 서영하 | 서영하 |
-| 직책 | NDE Level Ⅲ / QA | 품질부서장 | 대표 NDE Level Ⅲ |
+| 직책 | QA | 품질부서장 | 대표 NDE Level Ⅲ |
 | 서명 | | | |
 
 ## 개정 이력 / REVISION HISTORY
@@ -174,9 +174,12 @@ HIE-QP-E01이 정한 교육·훈련·경력 및 시력 요건을 갖추고 자�
 > 정하며, 값은 그쪽을 본다. NDE Level Ⅲ / QA가 응시 자격 확인 단계(7.2)에서
 > 갖추었는지 확인한다.
 
-5.1.4 HIE-QP-E01 표 3에는 CR·DR·FMC 기법도 실려 있으나 현재 회사는 이
-세 기법의 시험을 시행하지 않는다. 시행하게 되면 5.2.1의 문항 수를 그대로
-적용한다.
+5.1.4 HIE-QP-E01 표 3에는 CR·DR·FMC 기법과 LT(누설검사) 종목도 실려 있으나
+현재 회사는 이들의 시험을 시행하지 않는다. 시행하게 되면 5.2.1의 문항 수를
+그대로 적용한다.
+
+> LT는 문항 수가 다른 종목과 다르고, Mass Spectrometer Leak Testing의 Level Ⅱ
+> 전문시험만 40문항이다. 위 표의 값은 **HIE-QP-E01 표 3 원문 그대로**다.
 
 5.1.5 다음 자격을 **유효하게 보유한 응시자**는 해당 시험을 만족한 것으로
 보아 시행하지 아니한다.
@@ -215,6 +218,9 @@ HIE-QP-E01이 정한 교육·훈련·경력 및 시력 요건을 갖추고 자�
 | Visual (VT) | 40 | 20 | 40 | 20 |
 | Eddy Current (ECT) | 40 | 20 | 40 | 20 |
 | Remote Field (RFT) | 40 | 20 | 40 | 20 |
+| Bubble Leak Testing | 20 | 15 | 20 | 15 |
+| Pressure Change Leak Testing | 20 | 15 | 20 | 15 |
+| Mass Spectrometer Leak Testing | 20 | 20 | 20 | **40** |
 
 시험시간은 일반시험과 전문시험 모두 **2시간 이내**로 한다.
 (E01 7.3.3-1 a, 7.3.3-2 b)
