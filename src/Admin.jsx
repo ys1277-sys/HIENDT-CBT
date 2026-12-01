@@ -125,7 +125,7 @@ function Admin({ onBack }) {
    * 는 그때 올려 둬야 남는다 (E02 7.10 기록).
    *
    * 저장소는 사람이 적은 칸(발급일자·수령확인·통보일자)을 건드리지 않는다.
-   * (docs/Code.gs 의 upsert)
+   * (apps-script/Code.js 의 upsert)
    */
   const [syncState, setSyncState] = useState("");
 

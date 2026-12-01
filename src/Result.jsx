@@ -132,7 +132,7 @@ function Result({
 
       /*
        * 저장소가 이 값으로 무엇을 하는 요청인지 가른다.
-       * (docs/Code.gs 의 doPost)
+       * (apps-script/Code.js 의 doPost)
        */
       type: "exam",
 

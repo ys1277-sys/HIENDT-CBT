@@ -1,0 +1,361 @@
+<title>문제은행 수정 승인 요청 — 종목 NDE Level Ⅲ</title>
+<style>
+:root{
+  --bg:#EDF0F4; --surface:#FFFFFF; --surface-2:#F6F8FA;
+  --ink:#16222E; --muted:#5B6C7D; --line:#D4DCE5;
+  --accent:#1D4E7A; --accent-soft:#E3ECF4;
+  --flag:#B42318; --flag-soft:#FBEDEB;
+  --ok:#2E6F52;
+  --shadow:0 1px 2px rgba(22,34,46,.06),0 8px 24px -16px rgba(22,34,46,.3);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0E1620; --surface:#15202C; --surface-2:#1B2836;
+    --ink:#E6ECF2; --muted:#93A6B8; --line:#2A3A4A;
+    --accent:#7FB3DC; --accent-soft:#1C2E3F;
+    --flag:#F2887C; --flag-soft:#2E1B19;
+    --ok:#7DC4A1;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px -16px rgba(0,0,0,.8);
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0E1620; --surface:#15202C; --surface-2:#1B2836;
+  --ink:#E6ECF2; --muted:#93A6B8; --line:#2A3A4A;
+  --accent:#7FB3DC; --accent-soft:#1C2E3F;
+  --flag:#F2887C; --flag-soft:#2E1B19;
+  --ok:#7DC4A1;
+  --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px -16px rgba(0,0,0,.8);
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:"Malgun Gothic","맑은 고딕","Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif;
+  font-size:15px; line-height:1.72; -webkit-font-smoothing:antialiased;
+}
+code{font-family:Consolas,"D2Coding",ui-monospace,monospace;font-size:.92em;background:var(--surface-2);padding:.08em .34em;border-radius:3px}
+b{font-weight:700}
+
+.page{max-width:1180px;margin:0 auto;padding:0 20px 80px;display:grid;grid-template-columns:238px minmax(0,1fr);gap:40px;align-items:start}
+@media (max-width:900px){.page{grid-template-columns:1fr;gap:24px}}
+
+/* 머리 */
+.top{grid-column:1/-1;padding:44px 0 26px;border-bottom:2px solid var(--ink)}
+.eyebrow{font-size:12px;letter-spacing:.14em;color:var(--muted);margin:0 0 10px;text-transform:none}
+h1{
+  font-family:"Batang","바탕","Nanum Myeongjo",serif;
+  font-size:clamp(25px,3.6vw,38px); line-height:1.3; font-weight:700;
+  margin:0 0 14px; text-wrap:balance; letter-spacing:-.01em;
+}
+.meta{margin:0;color:var(--muted);font-size:13.5px}
+.basis{margin:16px 0 0;max-width:62ch;color:var(--ink)}
+.count{display:flex;gap:26px;flex-wrap:wrap;margin-top:22px}
+.count div{display:flex;flex-direction:column;gap:2px}
+.count b{font-family:Consolas,ui-monospace,monospace;font-size:27px;font-weight:700;line-height:1;font-variant-numeric:tabular-nums}
+.count span{font-size:12px;color:var(--muted)}
+
+/* 왼쪽 차례 */
+.rail{position:sticky;top:18px;display:flex;flex-direction:column;gap:14px}
+@media (max-width:900px){.rail{position:static}}
+.find{width:100%;padding:9px 12px;border:1px solid var(--line);border-radius:7px;background:var(--surface);color:var(--ink);font:inherit;font-size:14px}
+.find:focus-visible{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
+.nav{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:9px;overflow:hidden;background:var(--surface)}
+.nav-item{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:8px 12px;text-decoration:none;color:var(--ink);border-bottom:1px solid var(--line);font-size:13px}
+.nav-item:last-child{border-bottom:0}
+.nav-item:hover{background:var(--accent-soft)}
+.nav-item:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.nav-name{line-height:1.4}
+.nav-n{font-family:Consolas,ui-monospace,monospace;font-variant-numeric:tabular-nums;color:var(--muted);font-size:12px}
+.note{font-size:12.5px;color:var(--muted);line-height:1.6;margin:0}
+
+/* 마당 */
+.sec{margin:0 0 46px;scroll-margin-top:18px}
+.sec h2{
+  font-family:"Batang","바탕",serif;font-size:21px;font-weight:700;margin:0 0 10px;
+  padding-bottom:8px;border-bottom:1px solid var(--line);display:flex;align-items:baseline;gap:10px;text-wrap:balance;
+}
+.sec-n{font-family:Consolas,ui-monospace,monospace;font-size:13px;color:var(--muted);font-weight:400;font-variant-numeric:tabular-nums}
+.sec-key h2{border-bottom-color:var(--flag)}
+.lede{margin:0 0 14px;color:var(--muted);max-width:66ch}
+.tail{margin:12px 0 0;color:var(--muted);font-size:13px;max-width:66ch}
+
+/* 문항 칸 */
+.qs{display:flex;flex-direction:column;gap:14px}
+.q{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 18px;box-shadow:var(--shadow)}
+.q-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:9px}
+.chip{font-family:Consolas,ui-monospace,monospace;font-size:12.5px;font-weight:700;color:var(--accent);background:var(--accent-soft);padding:2px 8px;border-radius:5px}
+.q-ans{font-family:Consolas,ui-monospace,monospace;font-size:12.5px;font-weight:700;color:var(--flag);background:var(--flag-soft);padding:2px 8px;border-radius:5px;white-space:nowrap}
+.q-ask{margin:0 0 11px;font-size:15.5px;line-height:1.6;max-width:68ch}
+.opts{list-style:none;margin:0 0 12px;padding:0;display:flex;flex-direction:column;gap:3px}
+.opt{display:flex;gap:9px;align-items:flex-start;padding:4px 8px;border-radius:5px;font-size:14px;color:var(--muted)}
+.opt-no{font-family:Consolas,ui-monospace,monospace;font-size:12.5px;min-width:1.1em;text-align:right;padding-top:.12em}
+.is-answer{background:var(--flag-soft);color:var(--ink);font-weight:700}
+.is-answer .opt-no{color:var(--flag)}
+.q-why{margin:0;padding-top:11px;border-top:1px dashed var(--line);font-size:13.5px;line-height:1.72;color:var(--ink);max-width:72ch}
+.why-tag{display:inline-block;font-size:11px;letter-spacing:.08em;color:var(--flag);border:1px solid var(--flag);border-radius:4px;padding:0 5px;margin-right:8px;vertical-align:1px}
+
+/* 표 */
+.t-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:9px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{text-align:left;padding:8px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--surface-2);font-weight:700;white-space:nowrap}
+tbody tr:last-child td{border-bottom:0}
+td:nth-child(2){font-family:Consolas,ui-monospace,monospace;font-variant-numeric:tabular-nums}
+
+/* 승인란 */
+.sign{grid-column:1/-1;margin-top:10px;padding:24px;border:2px solid var(--ink);border-radius:10px;background:var(--surface)}
+.sign h2{font-family:"Batang","바탕",serif;font-size:18px;margin:0 0 6px}
+.sign p{margin:0 0 14px;color:var(--muted);font-size:13px}
+.sign td{height:44px}
+
+.empty{display:none;padding:28px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:9px}
+.is-hidden{display:none !important}
+
+@media print{
+  body{background:#fff}
+  .rail,.find{display:none}
+  .page{display:block;max-width:none;padding:0}
+  .q,.t-wrap,.sign{box-shadow:none;break-inside:avoid}
+  .sec{break-inside:auto}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none !important;transition:none !important}}
+</style>
+
+<div class="page">
+  <header class="top">
+    <p class="eyebrow">(주)한국공업엔지니어링 · 기술부</p>
+    <h1>문제은행 수정 승인 요청 — 종목 NDE Level Ⅲ</h1>
+    <p class="meta">작성 기술부 · 일자 2026-12-01</p>
+    <p class="basis">HIE-QP-E02 6.1.2 · 6.3.1 에 따라 문항의 등록·수정은 해당 종목 NDE Level Ⅲ 의</p><p class="basis">승인 사항입니다. 아래는 승인을 요청드리는 항목입니다.</p>
+    <div class="count">
+      <div><b>561</b><span>승인 요청 문항</span></div>
+      <div><b>23</b><span>답이 바뀐 문항</span></div>
+      <div><b>12</b><span>갈래</span></div>
+    </div>
+  </header>
+
+  <nav class="rail" aria-label="갈래">
+    <input class="find" id="find" type="search" placeholder="문항·은행·낱말 찾기" aria-label="찾기">
+    <div class="nav"><a class="nav-item" href="#meb8bb5ec9d84"><span class="nav-name">답을 고친 문항</span><span class="nav-n">23</span></a><a class="nav-item" href="#meca088ecb0a8"><span class="nav-name">절차서 판(Rev.)을 맞춘 문항</span><span class="nav-n">25</span></a><a class="nav-item" href="#meca088ecb0a8"><span class="nav-name">절차서가 새 판으로 바뀌어 묻는 조항을 갈아낸 문항</span><span class="nav-n">18</span></a><a class="nav-item" href="#m43425420ec97"><span class="nav-name">CBT 에 없는 절차서를 부르던 것을 우리 절차서로 옮긴 문항</span><span class="nav-n">18</span></a><a class="nav-item" href="#mebb3b5ec8898"><span class="nav-name">복수정답을 조합형 단일정답으로 바꾼 문항</span><span class="nav-n">17</span></a><a class="nav-item" href="#mec9b90ebb3b8"><span class="nav-name">원본에서 빠졌거나 깨졌던 보기를 되살린 문항</span><span class="nav-n">25</span></a><a class="nav-item" href="#mebb3b4eab8b0"><span class="nav-name">보기를 더하거나 덜어낸 문항</span><span class="nav-n">146</span></a><a class="nav-item" href="#mec8388eba19c"><span class="nav-name">새로 지은 문항</span><span class="nav-n">254</span></a><a class="nav-item" href="#mec9b90ebb3b8"><span class="nav-name">원본 영문 오타를 바로잡은 문항</span><span class="nav-n">16</span></a><a class="nav-item" href="#mec9b90ebb3b8"><span class="nav-name">원본 시험지가 잘못 적어 둔 것을 바로잡은 문항</span><span class="nav-n">2</span></a><a class="nav-item" href="#meb8bb5ec9d84"><span class="nav-name">답을 그대로 두고 근거만 확인한 문항</span><span class="nav-n">6</span></a><a class="nav-item" href="#meab7b820ebb0"><span class="nav-name">그 밖에 손댄 문항</span><span class="nav-n">11</span></a></div>
+    <p class="note">서명은 이 페이지로 못 합니다. 결재는 같은 내용의 <b>.docx</b> 를 한글로 열어 올리십시오.</p>
+  </nav>
+
+  <main>
+    <section class="sec sec-key" id="meb8bb5ec9d84">
+  <h2>답을 고친 문항 <span class="sec-n">23문항</span></h2>
+  <p class="lede">답이 바뀌는 수정이므로 문항마다 근거를 함께 적었습니다.</p>
+  <div class="qs"><article class="q" data-find="lⅲ/mt 6번 자기장 세기의 적절성을 증명하는 방법은? (세 가지를 고르시오.) 원본 물음이 「(tree method)」— three methods 의 오타 — 로 세 가지를 묻고 답지도 a,b,c 다. 은행이 하나만 정답으로 두고 있었다. 복수정답으로 바로잡고 세 가지임을 물음에 밝혔다(e02 6.2.3). 넷 가운데 3개가 정답인 복수정답 문항이라 찍어도 맞을 확률이 높았다. 항목을 묶어 조합형 단일정답으로 바꿨다. 정답 조합은 원본 정답 그대로다. ★ 오답 조합은 해당 종목 nde level ⅲ 의 확인이 필요하다 (hie-qp-e02 6.1.2, 6.3.1).">
+  <header class="q-head"><span class="chip">LⅢ/MT 6번</span><span class="q-ans">답 3번</span></header>
+  <p class="q-ask">자기장 세기의 적절성을 증명하는 방법은? (세 가지를 고르시오.)</p>
+  <ol class="opts"><li class="opt"><span class="opt-no">1</span><span>파이형 자장 지시계 · 인공결함 심(shim) · 흡인력 시험편</span></li><li class="opt"><span class="opt-no">2</span><span>파이형 자장 지시계 · 홀효과 접선자장 탐촉자 · 흡인력 시험편</span></li><li class="opt is-answer"><span class="opt-no">3</span><span>파이형 자장 지시계 · 인공결함 심(shim) · 홀효과 접선자장 탐촉자</span></li><li class="opt"><span class="opt-no">4</span><span>인공결함 심(shim) · 홀효과 접선자장 탐촉자 · 흡인력 시험편</span></li></ol>
+  <p class="q-why"><span class="why-tag">근거</span>원본 물음이 「(tree method)」— three methods 의 오타 — 로 세 가지를 묻고 답지도 a,b,c 다. 은행이 하나만 정답으로 두고 있었다. 복수정답으로 바로잡고 세 가지임을 물음에 밝혔다(E02 6.2.3). 넷 가운데 3개가 정답인 복수정답 문항이라 찍어도 맞을 확률이 높았다. 항목을 묶어 조합형 단일정답으로 바꿨다. 정답 조합은 원본 정답 그대로다. ★ 오답 조합은 해당 종목 NDE Level Ⅲ 의 확인이 필요하다 (HIE-QP-E02 6.1.2, 6.3.1).</p>
+</article><article class="q" data-find="lⅲ/mt 47번 길이가 같은 지름 1인치 봉과 2인치 봉에 같은 전류를 흘렸을 때, 봉 표면의 자장에 대해 가장 적절한 설명은? 원본 시험지(mtm-iii.hwp 17번)의 d 보기가 「the 1 inch bar will be one-half that of the 1 inch bar」로 되어 있다 — 1인치를 1인치와 견주는 말이 안 되는 문장이다. 2 inch bar 의 오기로 보이나 원본대로 두었다. 정답은 3번이라 채점에는 영향이 없다. 해당 종목 nde level ⅲ 확인 필요. 답을 3번에서 2번으로 바로잡았다. 전류가 같을 때 도체 표면의 자장 세기는 h = i/(πd) 로 지름에 반비례한다. 지름이 1인치에서 2인치로 두 배가 되면 표면 자장은 절반이 된다. 그러므로 1인치 봉의 표면 자장이 2인치 봉의 약 두 배다(보기 2번). 3번은 「2인치 봉이 네 배 세다」로 방향도 배수도 모두 틀렸다. 같은 cbt 의 일반/mt 1 이 「전류가 일정할 때 지름을 두 배로 하면 표면 자장은 줄어든다」로 같은 조항을 묻고 있어 두 문항이 서로 어긋나 있었다. 원본 시험지(mtm-iii.hwp 17번)의 d 보기가 「the 1 inch bar will be one-half that of the 1 inch bar」로 제 자신을 가리키는 오타였던 것도 함께 바로잡았다. 종목 nde level ⅲ 승인 필요 — hie-qp-e02 6.1.2, 6.3.1">
+  <header class="q-head"><span class="chip">LⅢ/MT 47번</span><span class="q-ans">답 2번</span></header>
+  <p class="q-ask">길이가 같은 지름 1인치 봉과 2인치 봉에 같은 전류를 흘렸을 때, 봉 표면의 자장에 대해 가장 적절한 설명은?</p>
+  <ol class="opts"><li class="opt"><span class="opt-no">1</span><span>두 봉의 표면 자장 세기는 같다</span></li><li class="opt is-answer"><span class="opt-no">2</span><span>1인치 봉 표면의 자장 세기가 2인치 봉의 약 2배가 된다</span></li><li class="opt"><span class="opt-no">3</span><span>2인치 봉 표면의 자장 세기가 1인치 봉의 약 4배가 된다</span></li><li class="opt"><span class="opt-no">4</span><span>2인치 봉 표면의 자장 세기가 1인치 봉의 절반이 된다</span></li></ol>
+  <p class="q-why"><span class="why-tag">근거</span>원본 시험지(MTM-III.HWP 17번)의 d 보기가 「the 1 inch bar will be one-half that of the 1 inch bar」로 되어 있다 — 1인치를 1인치와 견주는 말이 안 되는 문장이다. 2 inch bar 의 오기로 보이나 원본대로 두었다. 정답은 3번이라 채점에는 영향이 없다. 해당 종목 NDE Level Ⅲ 확인 필요. 답을 3번에서 2번으로 바로잡았다. 전류가 같을 때 도체 표면의 자장 세기는 H = I/(πD) 로 지름에 반비례한다. 지름이 1인치에서 2인치로 두 배가 되면 표면 자장은 절반이 된다. 그러므로 1인치 봉의 표면 자장이 2인치 봉의 약 두 배다(보기 2번). 3번은 「2인치 봉이 네 배 세다」로 방향도 배수도 모두 틀렸다. 같은 CBT 의 일반/MT 1 이 「전류가 일정할 때 지름을 두 배로 하면 표면 자장은 줄어든다」로 같은 조항을 묻고 있어 두 문항이 서로 어긋나 있었다. 원본 시험지(MTM-III.HWP 17번)의 d 보기가 「the 1 inch bar will be one-half that of the 1 inch bar」로 제 자신을 가리키는 오타였던 것도 함께 바로잡았다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1</p>
+</article><article class="q" data-find="lⅲ/pt 24번 50mm 두께 단조품에서 3mm 원형 지시와 3mm 선형 지시가 발견되었다. 합격인가? 답을 1번(합격)에서 2번(불합격)으로 바로잡았다. 지문이 부르는 hie-ndt-pt-p11(rev.3) 으로 따지면 불합격이다. 10.5 — 1/16 in.(1.5 mm) 를 넘는 지시만 관련지시이므로 3 mm 는 둘 다 관련지시다. 11.1(a)(1) — 검사면에 「선형 관련지시」가 있으면 불합격이다. 원형 3 mm 는 11.1(a)(2) 의 3/16 in.(5 mm) 이하라 그것만으로는 합격이지만, 선형 3 mm 가 있어 전체는 불합격이다. 원본 답지는 「yes」였는데 원본 시험지는 다른 규격 (asme sec.ⅲ / api 6a)을 기준으로 한 것으로 보인다. 보기 2개(합격·불합격)뿐이던 것을 4지선다로 맞추며 오답 두 개를 지어 넣은 것은 2026-08-27 이다. 종목 nde level ⅲ 승인 필요 — hie-qp-e02 6.1.2, 6.3.1">
+  <header class="q-head"><span class="chip">LⅢ/PT 24번</span><span class="q-ans">답 2번</span></header>
+  <p class="q-ask">50mm 두께 단조품에서 3mm 원형 지시와 3mm 선형 지시가 발견되었다. 합격인가?</p>
+  <ol class="opts"><li class="opt"><span class="opt-no">1</span><span>합격</span></li><li class="opt is-answer"><span class="opt-no">2</span><span>불합격</span></li><li class="opt"><span class="opt-no">3</span><span>인접한 지시를 하나로 합쳐 다시 재야 한다</span></li><li class="opt"><span class="opt-no">4</span><span>지시의 방향을 알아야 판정할 수 있다</span></li></ol>
+  <p class="q-why"><span class="why-tag">근거</span>답을 1번(합격)에서 2번(불합격)으로 바로잡았다. 지문이 부르는 HIE-NDT-PT-P11(Rev.3) 으로 따지면 불합격이다. 10.5 — 1/16 in.(1.5 mm) 를 넘는 지시만 관련지시이므로 3 mm 는 둘 다 관련지시다. 11.1(a)(1) — 검사면에 「선형 관련지시」가 있으면 불합격이다. 원형 3 mm 는 11.1(a)(2) 의 3/16 in.(5 mm) 이하라 그것만으로는 합격이지만, 선형 3 mm 가 있어 전체는 불합격이다. 원본 답지는 「Yes」였는데 원본 시험지는 다른 규격 (ASME Sec.Ⅲ / API 6A)을 기준으로 한 것으로 보인다. 보기 2개(합격·불합격)뿐이던 것을 4지선다로 맞추며 오답 두 개를 지어 넣은 것은 2026-08-27 이다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1</p>
+</article><article class="q" data-find="lⅲ/rt 45번 방사선사진에서 서로 다른 농도 사이의 경계가 얼마나 뚜렷한가를 무엇이라 하는가? 답을 1번(대비)에서 2번(명료도)으로 바로잡았다. 농도가 다른 영역 사이 경계가 얼마나 뚜렷한가는 명료도(definition)다. 대비는 농도 차이의 크기를 뜻한다. 원본 rtm-iii 16번의 보기 차례도 a 대비 · b 명료도 · c 분해능 · d 관용도로 같다.">
+  <header class="q-head"><span class="chip">LⅢ/RT 45번</span><span class="q-ans">답 2번</span></header>
+  <p class="q-ask">방사선사진에서 서로 다른 농도 사이의 경계가 얼마나 뚜렷한가를 무엇이라 하는가?</p>
+  <ol class="opts"><li class="opt"><span class="opt-no">1</span><span>방사선사진 대비</span></li><li class="opt is-answer"><span class="opt-no">2</span><span>방사선사진 명료도</span></li><li class="opt"><span class="opt-no">3</span><span>방사선사진 분해능</span></li><li class="opt"><span class="opt-no">4</span><span>관용도</span></li></ol>
+  <p class="q-why"><span class="why-tag">근거</span>답을 1번(대비)에서 2번(명료도)으로 바로잡았다. 농도가 다른 영역 사이 경계가 얼마나 뚜렷한가는 명료도(definition)다. 대비는 농도 차이의 크기를 뜻한다. 원본 RTM-III 16번의 보기 차례도 a 대비 · b 명료도 · c 분해능 · d 관용도로 같다.</p>
+</article><article class="q" data-find="lⅲ/rt 97번 (asme section ⅷ-div.1) uw-11에 따라 용기를 방사선투과검사했으나 용기의 일부만 uw-11(a)의 요구사항을 만족한다면 어떤 표시를 해야 하는가? 원본 답지 c(rt 3)로 바로잡았다. asme sec.ⅷ div.1 uw-11 에서 「전 용기가 spot radiography 요구를 만족」하면 표시는 rt 3 이다. rt 4 는 용기의 일부만 촬영한 경우다. 은행이 rt 4 로 되어 있었다.">
+  <header class="q-head"><span class="chip">LⅢ/RT 97번</span><span class="q-ans">답 3번</span></header>
+  <p class="q-ask">(ASME Section Ⅷ-Div.1) UW-11에 따라 용기를 방사선투과검사했으나 용기의 일부만 UW-11(a)의 요구사항을 만족한다면 어떤 표시를 해야 하는가?</p>
+  <ol class="opts"><li class="opt"><span class="opt-no">1</span><span>RT 1</span></li><li class="opt"><span class="opt-no">2</span><span>RT 2</span></li><li class="opt is-answer"><span class="opt-no">3</span><span>RT 3</span></li><li class="opt"><span class="opt-no">4</span><span>RT 4</span></li></ol>
+  <p class="q-why"><span class="why-tag">근거</span>원본 답지 c(RT 3)로 바로잡았다. ASME Sec.Ⅷ Div.1 UW-11 에서 「전 용기가 spot radiography 요구를 만족」하면 표시는 RT 3 이다. RT 4 는 용기의 일부만 촬영한 경우다. 은행이 RT 4 로 되어 있었다.</p>
+</article><article class="q" data-find="lⅲ/ut 12번 대비기준선을 초과하는 지시가 1인치 두께 용접부에서 허용될 수 있는 선형 불연속 길이는? 답을 3번(0.5 in.)에서 1번(0.3 in.)으로 바로잡았다. 지문이 부르는 hie-ndt-ut-p11(rev.3) 7.1(b) 는 두께별로 허용 길이를 1) t가 ¾ in.(19 mm) 이하면 ¼ in.(6 mm), 2) t가 ¾ in. 초과 2¼ in.(57 mm) 이하면 ⅓t, 3) t가 2¼ in. 초과면 ¾ in.(19 mm) 로 정한다. t = 1 in. 은 2) 구간이라 허용 길이가 ⅓ × 1 in. = 0.333 in. 다. 보기 넷(0.3·0.4·0.5·0.6) 가운데 0.333 in. 이하인 것은 0.3 in. 하나뿐이고 0.4 in. 이상은 모두 ⅓t 를 넘어 불합격이다. 종목 nde level ⅲ 승인 필요 — hie-qp-e02 6.1.2, 6.3.1">
+  <header class="q-head"><span class="chip">LⅢ/UT 12번</span><span class="q-ans">답 1번</span></header>
+  <p class="q-ask">대비기준선을 초과하는 지시가 1인치 두께 용접부에서 허용될 수 있는 선형 불연속 길이는?</p>
+  <ol class="opts"><li class="opt is-answer"><span class="opt-no">1</span><span>0.3 in.</span></li><li class="opt"><span class="opt-no">2</span><span>0.4 in.</span></li><li class="opt"><span class="opt-no">3</span><span>0.5 in.</span></li><li class="opt"><span class="opt-no">4</span><span>0.6 in.</span></li></ol>
+  <p class="q-why"><span class="why-tag">근거</span>답을 3번(0.5 in.)에서 1번(0.3 in.)으로 바로잡았다. 지문이 부르는 HIE-NDT-UT-P11(Rev.3) 7.1(b) 는 두께별로 허용 길이를 1) t가 ¾ in.(19 mm) 이하면 ¼ in.(6 mm), 2) t가 ¾ in. 초과 2¼ in.(57 mm) 이하면 ⅓t, 3) t가 2¼ in. 초과면 ¾ in.(19 mm) 로 정한다. t = 1 in. 은 2) 구간이라 허용 길이가 ⅓ × 1 in. = 0.333 in. 다. 보기 넷(0.3·0.4·0.5·0.6) 가운데 0.333 in. 이하인 것은 0.3 in. 하나뿐이고 0.4 in. 이상은 모두 ⅓t 를 넘어 불합격이다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1</p>
+</article><article class="q" data-find="lⅲ/vt 19번 피로파괴와 가장 밀접한 관련이 있는 것은? 은행이 맞고 원본 답지가 틀렸다. 원본 답지는 c(creep)인데 피로파괴의 직접 원인은 반복 하중이다. 크리프는 고온에서 일정 하중이 오래 걸릴 때 일어나는 다른 현상이다. 은행의 ②(repeated loading)를 유지한다.">
+  <header class="q-head"><span class="chip">LⅢ/VT 19번</span><span class="q-ans">답 2번</span></header>
+  <p class="q-ask">피로파괴와 가장 밀접한 관련이 있는 것은?</p>
+  <ol class="opts"><li class="opt"><span class="opt-no">1</span><span>금속 취화</span></li><li class="opt is-answer"><span class="opt-no">2</span><span>반복 하중</span></li><li class="opt"><span class="opt-no">3</span><span>크리프</span></li><li class="opt"><span class="opt-no">4</span><span>과열</span></li></ol>
+  <p class="q-why"><span class="why-tag">근거</span>은행이 맞고 원본 답지가 틀렸다. 원본 답지는 c(Creep)인데 피로파괴의 직접 원인은 반복 하중이다. 크리프는 고온에서 일정 하중이 오래 걸릴 때 일어나는 다른 현상이다. 은행의 ②(Repeated loading)를 유지한다.</p>
+</article><article class="q" data-find="일반/mt 4번 코일 내의 자장의 강도는 무엇에 따라 결정되는가? 답을 2번(코일의 감은 수)에서 4번(위의 모두)으로 바로잡았다. 코일 안의 자장은 암페어턴(ni)이라 전류와 감은 수가 함께 정하고, 코일 직경도 부재에 걸리는 자장에 영향을 준다. 종목 nde level ⅲ 확인을 받았다.">
+  <header class="q-head"><span class="chip">일반/MT 4번</span><span class="q-ans">답 4번</span></header>
+  <p class="q-ask">코일 내의 자장의 강도는 무엇에 따라 결정되는가?</p>
+  <ol class="opts"><li class="opt"><span class="opt-no">1</span><span>코일 내의 전류</span></li><li class="opt"><span class="opt-no">2</span><span>코일의 감은 수</span></li><li class="opt"><span class="opt-no">3</span><span>코일의 직경</span></li><li class="opt is-answer"><span class="opt-no">4</span><span>위의 모두</span></li></ol>
+  <p class="q-why"><span class="why-tag">근거</span>답을 2번(코일의 감은 수)에서 4번(위의 모두)으로 바로잡았다. 코일 안의 자장은 암페어턴(NI)이라 전류와 감은 수가 함께 정하고, 코일 직경도 부재에 걸리는 자장에 영향을 준다. 종목 NDE Level Ⅲ 확인을 받았다.</p>
+</article><article class="q" data-find="일반/mt 8번 습식 연속법에서 호스에서 현탁액 공급을 언제 중단해야 하는가? 답을 3번(전류가 흐르는 동안)에서 2번(전류를 통하기 바로 직전)으로 바로잡았다. 습식 연속법은 현탁액을 뿌리다가 전류를 넣기 직전에 흐름을 끊는다. 전류가 흐르는 동안 계속 뿌리면 자분이 씻겨 나간다. 종목 nde level ⅲ 확인을 받았다.">
+  <header class="q-head"><span class="chip">일반/MT 8번</span><span class="q-ans">답 2번</span></header>
+  <p class="q-ask">습식 연속법에서 호스에서 현탁액 공급을 언제 중단해야 하는가?</p>
+  <ol class="opts"><li class="opt"><span class="opt-no">1</span><span>전류를 통한 후 즉시</span></li><li class="opt is-answer"><span class="opt-no">2</span><span>전류를 통하기 바로 직전</span></li><li class="opt"><span class="opt-no">3</span><span>전류가 흐르고 있는 동안</span></li><li class="opt"><span class="opt-no">4</span><span>전류를 통하기 30초 전</span></li></ol>
+  <p class="q-why"><span class="why-tag">근거</span>답을 3번(전류가 흐르는 동안)에서 2번(전류를 통하기 바로 직전)으로 바로잡았다. 습식 연속법은 현탁액을 뿌리다가 전류를 넣기 직전에 흐름을 끊는다. 전류가 흐르는 동안 계속 뿌리면 자분이 씻겨 나간다. 종목 NDE Level Ⅲ 확인을 받았다.</p>
+</article><article class="q" data-find="일반/mt 9번 제품은 자분탐상 시험 ______에 탈자되어야 한다. 원본 시험지(mtg-ii(a) 10번 · (b) 20번)에는 보기가 before / before and after / after 셋뿐이었다. 4지선다로 맞추려고 오답 「during (시험 중)」을 더했다 (2026-08-27). 종목 nde level ⅲ 승인 필요 — hie-qp-e02 6.1.2 정답을 3번(after)에서 2번(before and after)으로 고쳤다 (2026-08-27). 원본 시험지(mtg-ii(a) 10번 · (b) 20번)에 답 표시가 없어 문제를 풀어 정했다. 앞선 가공·자화에서 남은 잔류 자기는 자분을 엉뚱하게 붙여 거짓지시를 만들므로 검사 전에 탈자하고, 검사 뒤에도 후속 기계가공에서 칩이 붙거나 용접 시 아크 블로우가 생기므로 탈자한다. 둘 다이므로 「before and after」다.">
+  <header class="q-head"><span class="chip">일반/MT 9번</span><span class="q-ans">답 2번</span></header>
+  <p class="q-ask">제품은 자분탐상 시험 ______에 탈자되어야 한다.</p>
+  <ol class="opts"><li class="opt"><span class="opt-no">1</span><span>전</span></li><li class="opt is-answer"><span class="opt-no">2</span><span>전후</span></li><li class="opt"><span class="opt-no">3</span><span>후</span></li><li class="opt"><span class="opt-no">4</span><span>시험 중</span></li></ol>
+  <p class="q-why"><span class="why-tag">근거</span>원본 시험지(MTG-II(A) 10번 · (B) 20번)에는 보기가 before / before and after / after 셋뿐이었다. 4지선다로 맞추려고 오답 「during (시험 중)」을 더했다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2 정답을 3번(after)에서 2번(before and after)으로 고쳤다 (2026-08-27). 원본 시험지(MTG-II(A) 10번 · (B) 20번)에 답 표시가 없어 문제를 풀어 정했다. 앞선 가공·자화에서 남은 잔류 자기는 자분을 엉뚱하게 붙여 거짓지시를 만들므로 검사 전에 탈자하고, 검사 뒤에도 후속 기계가공에서 칩이 붙거나 용접 시 아크 블로우가 생기므로 탈자한다. 둘 다이므로 「before and after」다.</p>
+</article><article class="q" data-find="일반/mt 31번 탈자 후 제품은 왜 세척을 실시해야 하는가? 답을 3번(현탁액의 고형분을 아끼려고)에서 1번(자분이 남지 않도록)으로 바로잡았다. 검사 뒤 세척은 시험체에 붙은 자분과 현탁액 자국을 없애려고 하는 것이다. 「현탁액의 고형분을 아낀다」는 탱크 쪽 이야기지 시험체를 씻는 까닭이 아니다. asme sec.ⅴ art.7 t-7 후처리도 「검사 매체를 제거한다」고 적는다. 종목 nde level ⅲ 승인 필요 — hie-qp-e02 6.1.2, 6.3.1">
+  <header class="q-head"><span class="chip">일반/MT 31번</span><span class="q-ans">답 1번</span></header>
+  <p class="q-ask">탈자 후 제품은 왜 세척을 실시해야 하는가?</p>
+  <ol class="opts"><li class="opt is-answer"><span class="opt-no">1</span><span>자분을 제거하기 위해</span></li><li class="opt"><span class="opt-no">2</span><span>부식 작용을 방지하기 위해</span></li><li class="opt"><span class="opt-no">3</span><span>현탁액의 고형화를 방지하기 위해</span></li><li class="opt"><span class="opt-no">4</span><span>열처리 시 균열이 생기는 것을 방지하기 위해</span></li></ol>
+  <p class="q-why"><span class="why-tag">근거</span>답을 3번(현탁액의 고형분을 아끼려고)에서 1번(자분이 남지 않도록)으로 바로잡았다. 검사 뒤 세척은 시험체에 붙은 자분과 현탁액 자국을 없애려고 하는 것이다. 「현탁액의 고형분을 아낀다」는 탱크 쪽 이야기지 시험체를 씻는 까닭이 아니다. ASME Sec.Ⅴ Art.7 T-7 후처리도 「검사 매체를 제거한다」고 적는다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1</p>
+</article><article class="q" data-find="일반/mt 32번 프로드 방법으로 탈자할 때 탈자에 사용되는 최초의 자화력은? 답을 4번(상관없다)에서 1번(자화할 때보다 높게)으로 바로잡았다. 탈자는 방향이 번갈아 바뀌면서 세기가 점점 줄어드는 자장을 거는 것이고, 그 처음 세기는 원래 자화에 쓴 자장보다 커야 보자력을 넘어 자구를 되돌릴 수 있다. 「상관없다」는 어떤 기준으로도 맞지 않는다. 보기 3번이 「자화할 때와 같게」여서 1번과 함께 맞는 말이 될 수 있었다 — 「꼭 절반」으로 바꿔 답이 하나만 남게 했다. 종목 nde level ⅲ 승인 필요 — hie-qp-e02 6.1.2, 6.3.1">
+  <header class="q-head"><span class="chip">일반/MT 32번</span><span class="q-ans">답 1번</span></header>
+  <p class="q-ask">프로드 방법으로 탈자할 때 탈자에 사용되는 최초의 자화력은?</p>
+  <ol class="opts"><li class="opt is-answer"><span class="opt-no">1</span><span>제품을 자화시키는 데 사용된 것보다 높아야 한다.</span></li><li class="opt"><span class="opt-no">2</span><span>제품을 자화시키는 데 사용된 것보다 낮아야 한다.</span></li><li class="opt"><span class="opt-no">3</span><span>자화할 때 쓴 것의 꼭 절반</span></li><li class="opt"><span class="opt-no">4</span><span>문제 될 것 없다</span></li></ol>
+  <p class="q-why"><span class="why-tag">근거</span>답을 4번(상관없다)에서 1번(자화할 때보다 높게)으로 바로잡았다. 탈자는 방향이 번갈아 바뀌면서 세기가 점점 줄어드는 자장을 거는 것이고, 그 처음 세기는 원래 자화에 쓴 자장보다 커야 보자력을 넘어 자구를 되돌릴 수 있다. 「상관없다」는 어떤 기준으로도 맞지 않는다. 보기 3번이 「자화할 때와 같게」여서 1번과 함께 맞는 말이 될 수 있었다 — 「꼭 절반」으로 바꿔 답이 하나만 남게 했다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1</p>
+</article><article class="q" data-find="일반/mt 34번 6인치 간격의 프로드를 사용할 때 제품 두께가 3/4인치일 때 몇 암페어가 좋은가? 답을 2번(300~400 a)에서 4번(600~800 a)으로 바로잡았다. asme sec.ⅴ art.7 t-752.2 는 프로드 간격 1인치당 전류를 「두께 3/4 in.(19 mm) 이상이면 100~125 a/in., 3/4 in. 미만이면 90~110 a/in.」로 정한다. 두께가 3/4 in. 「이상」이므로 100~125 a/in. 구간이고, 간격 6 in. 이면 600~750 a 다. 보기 넷(200~300·300~400·400~600·600~800) 가운데 그 범위를 담는 것은 600~800 하나뿐이다. 같은 규칙을 전문/mt 31 이 보기로 그대로 싣고 있어 은행 안에서도 앞뒤가 맞지 않았다. 종목 nde level ⅲ 승인 필요 — hie-qp-e02 6.1.2, 6.3.1">
+  <header class="q-head"><span class="chip">일반/MT 34번</span><span class="q-ans">답 4번</span></header>
+  <p class="q-ask">6인치 간격의 프로드를 사용할 때 제품 두께가 3/4인치일 때 몇 암페어가 좋은가?</p>
+  <ol class="opts"><li class="opt"><span class="opt-no">1</span><span>200 to 300 amps</span></li><li class="opt"><span class="opt-no">2</span><span>300 to 400 amps</span></li><li class="opt"><span class="opt-no">3</span><span>400 to 600 amps</span></li><li class="opt is-answer"><span class="opt-no">4</span><span>600 to 800 amps</span></li></ol>
+  <p class="q-why"><span class="why-tag">근거</span>답을 2번(300~400 A)에서 4번(600~800 A)으로 바로잡았다. ASME Sec.Ⅴ Art.7 T-752.2 는 프로드 간격 1인치당 전류를 「두께 3/4 in.(19 mm) 이상이면 100~125 A/in., 3/4 in. 미만이면 90~110 A/in.」로 정한다. 두께가 3/4 in. 「이상」이므로 100~125 A/in. 구간이고, 간격 6 in. 이면 600~750 A 다. 보기 넷(200~300·300~400·400~600·600~800) 가운데 그 범위를 담는 것은 600~800 하나뿐이다. 같은 규칙을 전문/MT 31 이 보기로 그대로 싣고 있어 은행 안에서도 앞뒤가 맞지 않았다. 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2, 6.3.1</p>
+</article><article class="q" data-find="일반/paut 37번 평면 보기에 문턱값(대개 화면 높이 5%)을 넘는 지시를 찍고, 20%의 깊이 증가를 나타내는 다른 색상으로 표시된 경우, 결함의 색코드 깊이 분포를 가질 수 있다. 이러한 디스플레이에 주어진 이름은 무엇인가? 답을 2번(c-scan)에서 3번(depth-encoded c-scan)으로 바로잡았다. 물음이 「깊이를 20%씩 나눠 색을 입힌 평면 보기」를 그대로 풀어 쓴 것이라, 그 이름을 단 보기 3번이 답이다. 그냥 c-scan 은 깊이 정보를 담지 않는다.">
+  <header class="q-head"><span class="chip">일반/PAUT 37번</span><span class="q-ans">답 3번</span></header>
+  <p class="q-ask">평면 보기에 문턱값(대개 화면 높이 5%)을 넘는 지시를 찍고, 20%의 깊이 증가를 나타내는 다른 색상으로 표시된 경우, 결함의 색코드 깊이 분포를 가질 수 있다. 이러한 디스플레이에 주어진 이름은 무엇인가?</p>
+  <ol class="opts"><li class="opt"><span class="opt-no">1</span><span>B-스캔</span></li><li class="opt"><span class="opt-no">2</span><span>C-스캔</span></li><li class="opt is-answer"><span class="opt-no">3</span><span>깊이 정보를 담은 C-스캔</span></li><li class="opt"><span class="opt-no">4</span><span>P-스캔</span></li></ol>
+  <p class="q-why"><span class="why-tag">근거</span>답을 2번(C-scan)에서 3번(Depth-encoded C-scan)으로 바로잡았다. 물음이 「깊이를 20%씩 나눠 색을 입힌 평면 보기」를 그대로 풀어 쓴 것이라, 그 이름을 단 보기 3번이 답이다. 그냥 C-scan 은 깊이 정보를 담지 않는다.</p>
+</article><article class="q" data-find="일반/pt 13번 다음의 표면의 조건 중 침투 탐상 시험을 방해하는 것은? 답을 1번(젖은 표면)에서 4번(위의 모두)으로 바로잡았다. 젖은 표면·거친 용접부·기름 묻은 표면 셋 다 침투탐상을 방해한다.">
+  <header class="q-head"><span class="chip">일반/PT 13번</span><span class="q-ans">답 4번</span></header>
+  <p class="q-ask">다음의 표면의 조건 중 침투 탐상 시험을 방해하는 것은?</p>
+  <ol class="opts"><li class="opt"><span class="opt-no">1</span><span>젖은 표면</span></li><li class="opt"><span class="opt-no">2</span><span>거친 용접부</span></li><li class="opt"><span class="opt-no">3</span><span>기름이 붙은 표면</span></li><li class="opt is-answer"><span class="opt-no">4</span><span>위의 모두</span></li></ol>
+  <p class="q-why"><span class="why-tag">근거</span>답을 1번(젖은 표면)에서 4번(위의 모두)으로 바로잡았다. 젖은 표면·거친 용접부·기름 묻은 표면 셋 다 침투탐상을 방해한다.</p>
+</article><article class="q" data-find="일반/pt 16번 형광 침투 시험에 사용되는 흑광은 다음의 어느 부위에 영구적인 손상을 주는가? 답을 1번(인체 조직)에서 2번(눈)으로 바로잡았다. 전문/pt 17번과 같은 답이다. 종목 nde level ⅲ 확인을 받았다.">
+  <header class="q-head"><span class="chip">일반/PT 16번</span><span class="q-ans">답 2번</span></header>
+  <p class="q-ask">형광 침투 시험에 사용되는 흑광은 다음의 어느 부위에 영구적인 손상을 주는가?</p>
+  <ol class="opts"><li class="opt"><span class="opt-no">1</span><span>인체 조직</span></li><li class="opt is-answer"><span class="opt-no">2</span><span>눈</span></li><li class="opt"><span class="opt-no">3</span><span>혈액</span></li><li class="opt"><span class="opt-no">4</span><span>해당 없음</span></li></ol>
+  <p class="q-why"><span class="why-tag">근거</span>답을 1번(인체 조직)에서 2번(눈)으로 바로잡았다. 전문/PT 17번과 같은 답이다. 종목 NDE Level Ⅲ 확인을 받았다.</p>
+</article><article class="q" data-find="일반/pt 17번 다음 재질 중 침투 탐상 시험을 할 수 없는 것은? 답을 3번(유리)에서 1번(고무)으로 바로잡았다. 침투탐상은 구멍 없는 재료면 되므로 유리는 검사할 수 있고, 다공성인 고무가 검사할 수 없는 재료다. 종목 nde level ⅲ 확인을 받았다.">
+  <header class="q-head"><span class="chip">일반/PT 17번</span><span class="q-ans">답 1번</span></header>
+  <p class="q-ask">다음 재질 중 침투 탐상 시험을 할 수 없는 것은?</p>
+  <ol class="opts"><li class="opt is-answer"><span class="opt-no">1</span><span>고무</span></li><li class="opt"><span class="opt-no">2</span><span>알루미늄</span></li><li class="opt"><span class="opt-no">3</span><span>유리</span></li><li class="opt"><span class="opt-no">4</span><span>구리</span></li></ol>
+  <p class="q-why"><span class="why-tag">근거</span>답을 3번(유리)에서 1번(고무)으로 바로잡았다. 침투탐상은 구멍 없는 재료면 되므로 유리는 검사할 수 있고, 다공성인 고무가 검사할 수 없는 재료다. 종목 NDE Level Ⅲ 확인을 받았다.</p>
+</article><article class="q" data-find="일반/rt 23번 저 전압 엑스선 발생 장치의 창으로서 적합한 재질은? 답을 2번(유리)에서 3번(베릴륨)으로 바로잡았다. 저전압(연질) 엑스선관은 방사선이 잘 빠져나가야 하므로 원자번호가 낮고 흡수가 적은 베릴륨 창을 쓴다.">
+  <header class="q-head"><span class="chip">일반/RT 23번</span><span class="q-ans">답 3번</span></header>
+  <p class="q-ask">저 전압 엑스선 발생 장치의 창으로서 적합한 재질은?</p>
+  <ol class="opts"><li class="opt"><span class="opt-no">1</span><span>플라스틱</span></li><li class="opt"><span class="opt-no">2</span><span>유리</span></li><li class="opt is-answer"><span class="opt-no">3</span><span>베릴륨</span></li><li class="opt"><span class="opt-no">4</span><span>납</span></li></ol>
+  <p class="q-why"><span class="why-tag">근거</span>답을 2번(유리)에서 3번(베릴륨)으로 바로잡았다. 저전압(연질) 엑스선관은 방사선이 잘 빠져나가야 하므로 원자번호가 낮고 흡수가 적은 베릴륨 창을 쓴다.</p>
+</article><article class="q" data-find="일반/tofd 32번 빔 교차점이 용접 중심선에 있지 않는, 용접축에 평행한 검사는 무엇인가? 답을 4번(평행 주사를 대신하는 것)에서 3번(오프셋 주사)으로 바로잡았다. 물음이 오프셋 주사의 정의를 그대로 풀어 쓴 것이다. 전문/tofd 22번이 같은 문항인데 답이 3번이라 서로 엇갈려 있었다.">
+  <header class="q-head"><span class="chip">일반/TOFD 32번</span><span class="q-ans">답 3번</span></header>
+  <p class="q-ask">빔 교차점이 용접 중심선에 있지 않는, 용접축에 평행한 검사는 무엇인가?</p>
+  <ol class="opts"><li class="opt"><span class="opt-no">1</span><span>이 절차서에서는 요구되지 않는다</span></li><li class="opt"><span class="opt-no">2</span><span>오직 CC2235-9에서만 요구된다</span></li><li class="opt is-answer"><span class="opt-no">3</span><span>오프셋 주사</span></li><li class="opt"><span class="opt-no">4</span><span>평행 주사를 대신하는 것</span></li></ol>
+  <p class="q-why"><span class="why-tag">근거</span>답을 4번(평행 주사를 대신하는 것)에서 3번(오프셋 주사)으로 바로잡았다. 물음이 오프셋 주사의 정의를 그대로 풀어 쓴 것이다. 전문/TOFD 22번이 같은 문항인데 답이 3번이라 서로 엇갈려 있었다.</p>
+</article><article class="q" data-find="일반/vt 34번 불연속을 없애는 데 가장 효과적인 검사는? 원본 시험지에 보기가 3개뿐이어서 4지선다로 맞추려고 오답 「inspection of the base metal before fit-up」 을 더했다 (2026-08-27). 종목 nde level ⅲ 승인 필요 — hie-qp-e02 6.1.2 정답을 2번(용접 완료 후 검사)에서 1번(공정 중 검사)으로 고쳤다 (2026-08-27). 원본 시험지(vtg-lla 36번)에 답 표시가 없어 문제를 풀어 정했다. 발문이 묻는 것은 결함을 「없애는(elimination)」 데 가장 효과적인 검사다. 완료 후 검사는 이미 생긴 결함을 찾아낼 뿐이고, 결함이 생기는 것을 막아 줄이는 것은 공정 중 검사다.">
+  <header class="q-head"><span class="chip">일반/VT 34번</span><span class="q-ans">답 1번</span></header>
+  <p class="q-ask">불연속을 없애는 데 가장 효과적인 검사는?</p>
+  <ol class="opts"><li class="opt is-answer"><span class="opt-no">1</span><span>용접 완료 전 공정 중 검사</span></li><li class="opt"><span class="opt-no">2</span><span>용접 완료 후 검사</span></li><li class="opt"><span class="opt-no">3</span><span>보수 공정에 대한 검사</span></li><li class="opt"><span class="opt-no">4</span><span>조립 전 모재 검사</span></li></ol>
+  <p class="q-why"><span class="why-tag">근거</span>원본 시험지에 보기가 3개뿐이어서 4지선다로 맞추려고 오답 「Inspection of the base metal before fit-up」 을 더했다 (2026-08-27). 종목 NDE Level Ⅲ 승인 필요 — HIE-QP-E02 6.1.2 정답을 2번(용접 완료 후 검사)에서 1번(공정 중 검사)으로 고쳤다 (2026-08-27). 원본 시험지(VTG-llA 36번)에 답 표시가 없어 문제를 풀어 정했다. 발문이 묻는 것은 결함을 「없애는(elimination)」 데 가장 효과적인 검사다. 완료 후 검사는 이미 생긴 결함을 찾아낼 뿐이고, 결함이 생기는 것을 막아 줄이는 것은 공정 중 검사다.</p>
+</article><article class="q" data-find="전문/tofd 11번 원통형 용기의 롱심 부분을 id 표면의 용접부 양 쪽에 프로브를 배치하여 tofd 검사를 수행할 때, 결함이 검출된다면, 깊이에 대한 어떤 보정이 요구되나? 답을 2번(증가)에서 1번(감소)으로 바로잡았다. id(오목) 면에 탐촉자를 놓으면 두 탐촉자를 잇는 선이 용접부 가운데 표면보다 안쪽에 놓인다. tofd 가 그 선을 기준으로 재므로 실제 표면에서의 깊이는 그보다 얕다. 일반/tofd 24번이 같은 문항인데 답이 1번이라 서로 엇갈려 있었다. 같은 은행 23번(od 면)의 답이 「증가」인 것과도 짝이 맞는다.">
+  <header class="q-head"><span class="chip">전문/TOFD 11번</span><span class="q-ans">답 1번</span></header>
+  <p class="q-ask">원통형 용기의 롱심 부분을 ID 표면의 용접부 양 쪽에 프로브를 배치하여 TOFD 검사를 수행할 때, 결함이 검출된다면, 깊이에 대한 어떤 보정이 요구되나?</p>
+  <ol class="opts"><li class="opt is-answer"><span class="opt-no">1</span><span>프로브 높이에 의해 용기 표면에서 결함은 상대적으로 감소되어야 한다.</span></li><li class="opt"><span class="opt-no">2</span><span>프로브 높이에 의해 용기 표면에서 결함은 상대적으로 증가되어야 한다.</span></li><li class="opt"><span class="opt-no">3</span><span>계산된 결함 깊이는 형상에 영향을 받지 않는다.</span></li><li class="opt"><span class="opt-no">4</span><span>형상의 영향에 대한 보정은 가능하지 않다.</span></li></ol>
+  <p class="q-why"><span class="why-tag">근거</span>답을 2번(증가)에서 1번(감소)으로 바로잡았다. ID(오목) 면에 탐촉자를 놓으면 두 탐촉자를 잇는 선이 용접부 가운데 표면보다 안쪽에 놓인다. TOFD 가 그 선을 기준으로 재므로 실제 표면에서의 깊이는 그보다 얕다. 일반/TOFD 24번이 같은 문항인데 답이 1번이라 서로 엇갈려 있었다. 같은 은행 23번(OD 면)의 답이 「증가」인 것과도 짝이 맞는다.</p>
+</article><article class="q" data-find="전문/vt 10번 상용 필렛 용접 게이지로 확인할 수 없는 것은? 답을 3번(볼록함)에서 4번(필렛 용접부 폭)으로 바로잡았다. 상용 필렛 게이지는 각장·볼록함·오목함을 재지만 용접부 폭은 재지 않는다. lⅲ/vt 12번이 같은 문항인데 답이 4번이라 서로 엇갈려 있었다.">
+  <header class="q-head"><span class="chip">전문/VT 10번</span><span class="q-ans">답 4번</span></header>
+  <p class="q-ask">상용 필렛 용접 게이지로 확인할 수 없는 것은?</p>
+  <ol class="opts"><li class="opt"><span class="opt-no">1</span><span>오목함</span></li><li class="opt"><span class="opt-no">2</span><span>각장(leg size)</span></li><li class="opt"><span class="opt-no">3</span><span>볼록함</span></li><li class="opt is-answer"><span class="opt-no">4</span><span>필렛 용접부 폭</span></li></ol>
+  <p class="q-why"><span class="why-tag">근거</span>답을 3번(볼록함)에서 4번(필렛 용접부 폭)으로 바로잡았다. 상용 필렛 게이지는 각장·볼록함·오목함을 재지만 용접부 폭은 재지 않는다. LⅢ/VT 12번이 같은 문항인데 답이 4번이라 서로 엇갈려 있었다.</p>
+</article><article class="q" data-find="전문/vt 12번 ndt 개인훈련, 시험, 인증서의 관리와 체계는 답을 4번(asme 아닌 asnt 에 제출)에서 1번(snt-tc-1a 지침 반영)으로 바로잡았다. snt-tc-1a 는 권장지침이라 어디에 제출해 승인받는 것이 아니다. lⅲ/vt 15번이 같은 문항인데 답이 1번이라 서로 엇갈려 있었다.">
+  <header class="q-head"><span class="chip">전문/VT 12번</span><span class="q-ans">답 1번</span></header>
+  <p class="q-ask">NDT 개인훈련, 시험, 인증서의 관리와 체계는</p>
+  <ol class="opts"><li class="opt is-answer"><span class="opt-no">1</span><span>SNT-TC-1A 제1항 적용범위의 지침을 반영해야 한다</span></li><li class="opt"><span class="opt-no">2</span><span>품질관리 부서가 작성해야 한다</span></li><li class="opt"><span class="opt-no">3</span><span>SNT-TC-1A 를 그대로 옮겨 적어야 한다</span></li><li class="opt"><span class="opt-no">4</span><span>승인을 받기 위해 ASNT에 제출해야 한다</span></li></ol>
+  <p class="q-why"><span class="why-tag">근거</span>답을 4번(ASME 아닌 ASNT 에 제출)에서 1번(SNT-TC-1A 지침 반영)으로 바로잡았다. SNT-TC-1A 는 권장지침이라 어디에 제출해 승인받는 것이 아니다. LⅢ/VT 15번이 같은 문항인데 답이 1번이라 서로 엇갈려 있었다.</p>
+</article></div>
+  
+  
+</section><section class="sec" id="meca088ecb0a8">
+  <h2>절차서 판(Rev.)을 맞춘 문항 <span class="sec-n">25문항</span></h2>
+  <p class="lede">지문에 적힌 절차서 판과 CBT 에 실린 절차서의 판이 달라, 지문에서 절차서를</p><p class="lede">열면 다른 판이 나왔습니다. 실린 판으로 답을 확인했고 모두 그대로 맞아</p><p class="lede"><b>답은 손대지 않았습니다.</b> 판 번호만 실린 것에 맞췄습니다.</p>
+  
+  <div class="t-wrap"><table><thead><tr><th>은행</th><th>문항</th><th>절차서</th><th>지문</th><th>→ 실린 판</th></tr></thead><tbody><tr data-find="lⅲ/pt 1, 2, 3, 4, 7 hie-ndt-pt-p11 rev.3 **rev.2**"><td>LⅢ/PT</td><td>1, 2, 3, 4, 7</td><td>HIE-NDT-PT-P11</td><td>Rev.3</td><td><b>Rev.2</b></td></tr><tr data-find="lⅲ/ut 11 hie-ndt-ut-p11 rev.3 **rev.2**"><td>LⅢ/UT</td><td>11</td><td>HIE-NDT-UT-P11</td><td>Rev.3</td><td><b>Rev.2</b></td></tr><tr data-find="전문/paut 10, 11, 12, 13, 14, 16, 19, 20, 21 hie-ndt-paut-p11 rev.2 **rev.1**"><td>전문/PAUT</td><td>10, 11, 12, 13, 14, 16, 19, 20, 21</td><td>HIE-NDT-PAUT-P11</td><td>Rev.2</td><td><b>Rev.1</b></td></tr><tr data-find="전문/pt 11, 12 hie-ndt-pt-p11 rev.1 **rev.2**"><td>전문/PT</td><td>11, 12</td><td>HIE-NDT-PT-P11</td><td>Rev.1</td><td><b>Rev.2</b></td></tr><tr data-find="전문/rt 1, 2, 3, 4, 35 hie-ndt-rt-p11 rev.1 **rev.2**"><td>전문/RT</td><td>1, 2, 3, 4, 35</td><td>HIE-NDT-RT-P11</td><td>Rev.1</td><td><b>Rev.2</b></td></tr><tr data-find="전문/ut 6, 8, 9 hie-ndt-ut-p11 rev.1 **rev.2**"><td>전문/UT</td><td>6, 8, 9</td><td>HIE-NDT-UT-P11</td><td>Rev.1</td><td><b>Rev.2</b></td></tr></tbody></table></div>
+  
+</section><section class="sec" id="meca088ecb0a8">
+  <h2>절차서가 새 판으로 바뀌어 묻는 조항을 갈아낸 문항 <span class="sec-n">18문항</span></h2>
+  
+  
+  <div class="t-wrap"><table><thead><tr><th>은행</th><th>문항 수</th><th>문항 번호</th></tr></thead><tbody><tr data-find="lⅲ/pt 1 6"><td>LⅢ/PT</td><td>1</td><td>6</td></tr><tr data-find="lⅲ/ut 1 10"><td>LⅢ/UT</td><td>1</td><td>10</td></tr><tr data-find="전문/ect 4 15, 16, 17, 18"><td>전문/ECT</td><td>4</td><td>15, 16, 17, 18</td></tr><tr data-find="전문/mt 3 9, 10, 29"><td>전문/MT</td><td>3</td><td>9, 10, 29</td></tr><tr data-find="전문/pt 1 24"><td>전문/PT</td><td>1</td><td>24</td></tr><tr data-find="전문/rt 1 5"><td>전문/RT</td><td>1</td><td>5</td></tr><tr data-find="전문/tofd 6 34, 35, 38, 44, 47, 48"><td>전문/TOFD</td><td>6</td><td>34, 35, 38, 44, 47, 48</td></tr><tr data-find="전문/ut 1 7"><td>전문/UT</td><td>1</td><td>7</td></tr></tbody></table></div>
+  <p class="tail">각 문항의 수정 까닭은 문제은행 JSON 의 <code>note</code> 에 적어 두었습니다.</p><p class="tail"><code>node tools/문항보기.mjs &quot;&lt;은행&gt;#&lt;번호&gt;&quot;</code> 로 볼 수 있습니다.</p>
+</section><section class="sec" id="m43425420ec97">
+  <h2>CBT 에 없는 절차서를 부르던 것을 우리 절차서로 옮긴 문항 <span class="sec-n">18문항</span></h2>
+  
+  
+  <div class="t-wrap"><table><thead><tr><th>은행</th><th>문항 수</th><th>문항 번호</th></tr></thead><tbody><tr data-find="lⅲ/mt 1 9"><td>LⅢ/MT</td><td>1</td><td>9</td></tr><tr data-find="lⅲ/pt 2 27, 28"><td>LⅢ/PT</td><td>2</td><td>27, 28</td></tr><tr data-find="전문/mt 3 5, 17, 22"><td>전문/MT</td><td>3</td><td>5, 17, 22</td></tr><tr data-find="전문/pt 4 1, 2, 18, 19"><td>전문/PT</td><td>4</td><td>1, 2, 18, 19</td></tr><tr data-find="전문/rt 4 10, 13, 14, 15"><td>전문/RT</td><td>4</td><td>10, 13, 14, 15</td></tr><tr data-find="전문/ut 4 1, 2, 3, 4"><td>전문/UT</td><td>4</td><td>1, 2, 3, 4</td></tr></tbody></table></div>
+  <p class="tail">각 문항의 수정 까닭은 문제은행 JSON 의 <code>note</code> 에 적어 두었습니다.</p><p class="tail"><code>node tools/문항보기.mjs &quot;&lt;은행&gt;#&lt;번호&gt;&quot;</code> 로 볼 수 있습니다.</p>
+</section><section class="sec" id="mebb3b5ec8898">
+  <h2>복수정답을 조합형 단일정답으로 바꾼 문항 <span class="sec-n">17문항</span></h2>
+  
+  
+  <div class="t-wrap"><table><thead><tr><th>은행</th><th>문항 수</th><th>문항 번호</th></tr></thead><tbody><tr data-find="lⅲ/basic 1 38"><td>LⅢ/Basic</td><td>1</td><td>38</td></tr><tr data-find="lⅲ/mt 1 6"><td>LⅢ/MT</td><td>1</td><td>6</td></tr><tr data-find="lⅲ/pt 2 42, 78"><td>LⅢ/PT</td><td>2</td><td>42, 78</td></tr><tr data-find="lⅲ/rt 7 33, 34, 37, 42, 55, 57, 60"><td>LⅢ/RT</td><td>7</td><td>33, 34, 37, 42, 55, 57, 60</td></tr><tr data-find="lⅲ/vt 1 8"><td>LⅢ/VT</td><td>1</td><td>8</td></tr><tr data-find="일반/mt 4 7, 12, 14, 30"><td>일반/MT</td><td>4</td><td>7, 12, 14, 30</td></tr><tr data-find="일반/vt 1 28"><td>일반/VT</td><td>1</td><td>28</td></tr></tbody></table></div>
+  <p class="tail">각 문항의 수정 까닭은 문제은행 JSON 의 <code>note</code> 에 적어 두었습니다.</p><p class="tail"><code>node tools/문항보기.mjs &quot;&lt;은행&gt;#&lt;번호&gt;&quot;</code> 로 볼 수 있습니다.</p>
+</section><section class="sec" id="mec9b90ebb3b8">
+  <h2>원본에서 빠졌거나 깨졌던 보기를 되살린 문항 <span class="sec-n">25문항</span></h2>
+  
+  
+  <div class="t-wrap"><table><thead><tr><th>은행</th><th>문항 수</th><th>문항 번호</th></tr></thead><tbody><tr data-find="lⅲ/mt 5 1, 4, 106, 107, 108"><td>LⅢ/MT</td><td>5</td><td>1, 4, 106, 107, 108</td></tr><tr data-find="lⅲ/rt 9 3, 19, 26, 105, 106, 107, 108, 109, 110"><td>LⅢ/RT</td><td>9</td><td>3, 19, 26, 105, 106, 107, 108, 109, 110</td></tr><tr data-find="일반/paut 2 8, 40"><td>일반/PAUT</td><td>2</td><td>8, 40</td></tr><tr data-find="전문/paut 8 28, 29, 30, 31, 32, 33, 34, 35"><td>전문/PAUT</td><td>8</td><td>28, 29, 30, 31, 32, 33, 34, 35</td></tr><tr data-find="전문/tofd 1 33"><td>전문/TOFD</td><td>1</td><td>33</td></tr></tbody></table></div>
+  <p class="tail">각 문항의 수정 까닭은 문제은행 JSON 의 <code>note</code> 에 적어 두었습니다.</p><p class="tail"><code>node tools/문항보기.mjs &quot;&lt;은행&gt;#&lt;번호&gt;&quot;</code> 로 볼 수 있습니다.</p>
+</section><section class="sec" id="mebb3b4eab8b0">
+  <h2>보기를 더하거나 덜어낸 문항 <span class="sec-n">146문항</span></h2>
+  
+  
+  <div class="t-wrap"><table><thead><tr><th>은행</th><th>문항 수</th><th>문항 번호</th></tr></thead><tbody><tr data-find="lⅲ/mt 11 1, 4, 24, 28, 30, 93, 94, 95, 106, 107, 108"><td>LⅢ/MT</td><td>11</td><td>1, 4, 24, 28, 30, 93, 94, 95, 106, 107, 108</td></tr><tr data-find="lⅲ/pt 24 5, 8, 10, 11, 12, 24, 25, 30, 35, 39, 64, 74, 75, 76, 77, 81, 84, 85, 89, 90, 91, 96, 99, 100"><td>LⅢ/PT</td><td>24</td><td>5, 8, 10, 11, 12, 24, 25, 30, 35, 39, 64, 74, 75, 76, 77, 81, 84, 85, 89, 90, 91, 96, 99, 100</td></tr><tr data-find="lⅲ/rt 32 3, 8, 19, 26, 32, 43, 77, 78, 79, 82, 83, 84, 85, 86, 87, 88, 89, 92, 93, 94, 95, 99, 100, 101, 102, 103, 105, 106, 107, 108, 109, 110"><td>LⅢ/RT</td><td>32</td><td>3, 8, 19, 26, 32, 43, 77, 78, 79, 82, 83, 84, 85, 86, 87, 88, 89, 92, 93, 94, 95, 99, 100, 101, 102, 103, 105, 106, 107, 108, 109, 110</td></tr><tr data-find="lⅲ/ut 8 6, 7, 13, 92, 95, 96, 97, 105"><td>LⅢ/UT</td><td>8</td><td>6, 7, 13, 92, 95, 96, 97, 105</td></tr><tr data-find="일반/ect 2 39, 40"><td>일반/ECT</td><td>2</td><td>39, 40</td></tr><tr data-find="일반/mt 1 37"><td>일반/MT</td><td>1</td><td>37</td></tr><tr data-find="일반/vt 19 14, 15, 17, 18, 19, 22, 23, 25, 26, 27, 31, 32, 34, 36, 37, 42, 44, 46, 48"><td>일반/VT</td><td>19</td><td>14, 15, 17, 18, 19, 22, 23, 25, 26, 27, 31, 32, 34, 36, 37, 42, 44, 46, 48</td></tr><tr data-find="전문/ect 4 6, 27, 28, 30"><td>전문/ECT</td><td>4</td><td>6, 27, 28, 30</td></tr><tr data-find="전문/mt 7 11, 12, 14, 17, 25, 26, 34"><td>전문/MT</td><td>7</td><td>11, 12, 14, 17, 25, 26, 34</td></tr><tr data-find="전문/paut 7 15, 17, 18, 22, 25, 26, 27"><td>전문/PAUT</td><td>7</td><td>15, 17, 18, 22, 25, 26, 27</td></tr><tr data-find="전문/pt 9 6, 7, 8, 13, 14, 21, 22, 23, 26"><td>전문/PT</td><td>9</td><td>6, 7, 8, 13, 14, 21, 22, 23, 26</td></tr><tr data-find="전문/rft 2 6, 11"><td>전문/RFT</td><td>2</td><td>6, 11</td></tr><tr data-find="전문/rt 5 1, 17, 30, 37, 38"><td>전문/RT</td><td>5</td><td>1, 17, 30, 37, 38</td></tr><tr data-find="전문/tofd 7 23, 25, 26, 31, 32, 39, 45"><td>전문/TOFD</td><td>7</td><td>23, 25, 26, 31, 32, 39, 45</td></tr><tr data-find="전문/ut 8 10, 11, 14, 15, 17, 19, 25, 30"><td>전문/UT</td><td>8</td><td>10, 11, 14, 15, 17, 19, 25, 30</td></tr></tbody></table></div>
+  <p class="tail">각 문항의 수정 까닭은 문제은행 JSON 의 <code>note</code> 에 적어 두었습니다.</p><p class="tail"><code>node tools/문항보기.mjs &quot;&lt;은행&gt;#&lt;번호&gt;&quot;</code> 로 볼 수 있습니다.</p>
+</section><section class="sec" id="mec8388eba19c">
+  <h2>새로 지은 문항 <span class="sec-n">254문항</span></h2>
+  
+  
+  <div class="t-wrap"><table><thead><tr><th>은행</th><th>문항 수</th><th>문항 번호</th></tr></thead><tbody><tr data-find="lⅲ/basic 30 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85"><td>LⅢ/Basic</td><td>30</td><td>56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85</td></tr><tr data-find="lⅲ/vt 34 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65"><td>LⅢ/VT</td><td>34</td><td>32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65</td></tr><tr data-find="일반/ect 20 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60"><td>일반/ECT</td><td>20</td><td>41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60</td></tr><tr data-find="일반/mt 20 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61"><td>일반/MT</td><td>20</td><td>42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61</td></tr><tr data-find="일반/paut 20 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60"><td>일반/PAUT</td><td>20</td><td>41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60</td></tr><tr data-find="일반/pt 20 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60"><td>일반/PT</td><td>20</td><td>41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60</td></tr><tr data-find="일반/rft 20 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60"><td>일반/RFT</td><td>20</td><td>41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60</td></tr><tr data-find="일반/rt 20 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60"><td>일반/RT</td><td>20</td><td>41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60</td></tr><tr data-find="일반/tofd 20 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60"><td>일반/TOFD</td><td>20</td><td>41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60</td></tr><tr data-find="일반/ut 20 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60"><td>일반/UT</td><td>20</td><td>41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60</td></tr><tr data-find="전문/ect 7 21, 22, 23, 24, 25, 26, 29"><td>전문/ECT</td><td>7</td><td>21, 22, 23, 24, 25, 26, 29</td></tr><tr data-find="전문/rft 10 21, 22, 23, 24, 25, 26, 27, 28, 29, 30"><td>전문/RFT</td><td>10</td><td>21, 22, 23, 24, 25, 26, 27, 28, 29, 30</td></tr><tr data-find="전문/tofd 13 34, 35, 36, 37, 38, 40, 41, 42, 43, 44, 46, 47, 48"><td>전문/TOFD</td><td>13</td><td>34, 35, 36, 37, 38, 40, 41, 42, 43, 44, 46, 47, 48</td></tr></tbody></table></div>
+  <p class="tail">각 문항의 수정 까닭은 문제은행 JSON 의 <code>note</code> 에 적어 두었습니다.</p><p class="tail"><code>node tools/문항보기.mjs &quot;&lt;은행&gt;#&lt;번호&gt;&quot;</code> 로 볼 수 있습니다.</p>
+</section><section class="sec" id="mec9b90ebb3b8">
+  <h2>원본 영문 오타를 바로잡은 문항 <span class="sec-n">16문항</span></h2>
+  
+  
+  <div class="t-wrap"><table><thead><tr><th>은행</th><th>문항 수</th><th>문항 번호</th></tr></thead><tbody><tr data-find="lⅲ/mt 4 6, 47, 69, 96"><td>LⅢ/MT</td><td>4</td><td>6, 47, 69, 96</td></tr><tr data-find="lⅲ/rt 2 32, 99"><td>LⅢ/RT</td><td>2</td><td>32, 99</td></tr><tr data-find="lⅲ/ut 1 105"><td>LⅢ/UT</td><td>1</td><td>105</td></tr><tr data-find="일반/mt 2 20, 22"><td>일반/MT</td><td>2</td><td>20, 22</td></tr><tr data-find="일반/pt 2 3, 18"><td>일반/PT</td><td>2</td><td>3, 18</td></tr><tr data-find="일반/rt 1 33"><td>일반/RT</td><td>1</td><td>33</td></tr><tr data-find="일반/vt 3 6, 37, 40"><td>일반/VT</td><td>3</td><td>6, 37, 40</td></tr><tr data-find="전문/mt 1 16"><td>전문/MT</td><td>1</td><td>16</td></tr></tbody></table></div>
+  <p class="tail">각 문항의 수정 까닭은 문제은행 JSON 의 <code>note</code> 에 적어 두었습니다.</p><p class="tail"><code>node tools/문항보기.mjs &quot;&lt;은행&gt;#&lt;번호&gt;&quot;</code> 로 볼 수 있습니다.</p>
+</section><section class="sec" id="mec9b90ebb3b8">
+  <h2>원본 시험지가 잘못 적어 둔 것을 바로잡은 문항 <span class="sec-n">2문항</span></h2>
+  
+  
+  <div class="t-wrap"><table><thead><tr><th>은행</th><th>문항 수</th><th>문항 번호</th></tr></thead><tbody><tr data-find="lⅲ/vt 1 19"><td>LⅢ/VT</td><td>1</td><td>19</td></tr><tr data-find="일반/vt 1 5"><td>일반/VT</td><td>1</td><td>5</td></tr></tbody></table></div>
+  <p class="tail">각 문항의 수정 까닭은 문제은행 JSON 의 <code>note</code> 에 적어 두었습니다.</p><p class="tail"><code>node tools/문항보기.mjs &quot;&lt;은행&gt;#&lt;번호&gt;&quot;</code> 로 볼 수 있습니다.</p>
+</section><section class="sec" id="meb8bb5ec9d84">
+  <h2>답을 그대로 두고 근거만 확인한 문항 <span class="sec-n">6문항</span></h2>
+  
+  
+  <div class="t-wrap"><table><thead><tr><th>은행</th><th>문항 수</th><th>문항 번호</th></tr></thead><tbody><tr data-find="lⅲ/mt 1 98"><td>LⅢ/MT</td><td>1</td><td>98</td></tr><tr data-find="lⅲ/pt 1 86"><td>LⅢ/PT</td><td>1</td><td>86</td></tr><tr data-find="lⅲ/rt 1 91"><td>LⅢ/RT</td><td>1</td><td>91</td></tr><tr data-find="lⅲ/ut 3 11, 32, 87"><td>LⅢ/UT</td><td>3</td><td>11, 32, 87</td></tr></tbody></table></div>
+  <p class="tail">각 문항의 수정 까닭은 문제은행 JSON 의 <code>note</code> 에 적어 두었습니다.</p><p class="tail"><code>node tools/문항보기.mjs &quot;&lt;은행&gt;#&lt;번호&gt;&quot;</code> 로 볼 수 있습니다.</p>
+</section><section class="sec" id="meab7b820ebb0">
+  <h2>그 밖에 손댄 문항 <span class="sec-n">11문항</span></h2>
+  
+  
+  <div class="t-wrap"><table><thead><tr><th>은행</th><th>문항 수</th><th>문항 번호</th></tr></thead><tbody><tr data-find="lⅲ/rt 2 12, 29"><td>LⅢ/RT</td><td>2</td><td>12, 29</td></tr><tr data-find="lⅲ/ut 1 21"><td>LⅢ/UT</td><td>1</td><td>21</td></tr><tr data-find="일반/rft 1 40"><td>일반/RFT</td><td>1</td><td>40</td></tr><tr data-find="일반/vt 1 1"><td>일반/VT</td><td>1</td><td>1</td></tr><tr data-find="전문/mt 1 2"><td>전문/MT</td><td>1</td><td>2</td></tr><tr data-find="전문/rft 3 13, 14, 15"><td>전문/RFT</td><td>3</td><td>13, 14, 15</td></tr><tr data-find="전문/tofd 2 20, 22"><td>전문/TOFD</td><td>2</td><td>20, 22</td></tr></tbody></table></div>
+  <p class="tail">각 문항의 수정 까닭은 문제은행 JSON 의 <code>note</code> 에 적어 두었습니다.</p><p class="tail"><code>node tools/문항보기.mjs &quot;&lt;은행&gt;#&lt;번호&gt;&quot;</code> 로 볼 수 있습니다.</p>
+</section>
+    <div class="empty" id="empty">찾는 말이 든 문항이 없습니다.</div>
+  </main>
+
+  <section class="sign">
+    <h2>승인란</h2>
+    <p>아래는 결재용 서식입니다. 실제 서명은 <b>.docx</b> 또는 <b>.hwp</b> 로 받습니다.</p>
+    <div class="t-wrap"><table><thead><tr><th></th><th>성명</th><th>자격번호</th><th>서명</th><th>일자</th></tr></thead><tbody><tr data-find="작성    "><td>작성</td><td></td><td></td><td></td><td></td></tr><tr data-find="검토    "><td>검토</td><td></td><td></td><td></td><td></td></tr><tr data-find="승인 (종목 nde level ⅲ)    "><td>승인 (종목 NDE Level Ⅲ)</td><td></td><td></td><td></td><td></td></tr></tbody></table></div>
+  </section>
+</div>
+
+<script>
+(function(){
+  var find=document.getElementById('find'), empty=document.getElementById('empty');
+  var qs=[].slice.call(document.querySelectorAll('.q'));
+  var rows=[].slice.call(document.querySelectorAll('tbody tr[data-find]'));
+  var secs=[].slice.call(document.querySelectorAll('.sec'));
+  find.addEventListener('input',function(){
+    var k=find.value.trim().toLowerCase();
+    qs.forEach(function(el){ el.classList.toggle('is-hidden', !!k && el.dataset.find.indexOf(k)<0); });
+    rows.forEach(function(el){ el.classList.toggle('is-hidden', !!k && el.dataset.find.indexOf(k)<0); });
+    var any=false;
+    secs.forEach(function(s){
+      var live=s.querySelectorAll('.q:not(.is-hidden), tbody tr[data-find]:not(.is-hidden)').length;
+      var hide=!!k && live===0;
+      s.classList.toggle('is-hidden',hide);
+      if(!hide) any=true;
+    });
+    empty.style.display=(k && !any)?'block':'none';
+  });
+})();
+</script>

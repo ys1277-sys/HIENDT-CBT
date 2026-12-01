@@ -1,9 +1,9 @@
 /*
- * 기록 저장소 검사 — docs/Code.gs
+ * 기록 저장소 검사 — apps-script/Code.js
  *
  *   node tools/store-test.mjs
  *
- * docs/Code.gs 를 가짜 스프레드시트 위에서 돌려 본다.
+ * apps-script/Code.js 를 가짜 스프레드시트 위에서 돌려 본다.
  *
  * Apps Script 는 구글 서버에서만 도는 것이라 여기서 붙여 보기 전에는
  * 확인할 방법이 없다. 시트를 흉내 내는 최소한의 껍데기를 만들어
@@ -76,11 +76,31 @@ globalThis.ContentService = {
 };
 globalThis.Logger = { log: () => {} };
 
+/*
+ * 스크립트 속성.
+ *
+ * 기록을 바꾸는 주소(clear·migrate·tidy)는 keyGate 가 여기서 ADMIN_KEY 를
+ * 읽어 막는다. 실제 운영에서는 Apps Script 편집기의 「프로젝트 설정 →
+ * 스크립트 속성」에 사람이 넣어 둔 값이다. 검사에서는 아래 열쇠를 쓴다.
+ */
+const 검사열쇠 = "TEST_ADMIN_KEY";
+const 속성 = new Map([["ADMIN_KEY", 검사열쇠]]);
+globalThis.PropertiesService = {
+  getScriptProperties: () => ({
+    getProperty: (k) => (속성.has(k) ? 속성.get(k) : null),
+    setProperty: (k, v) => 속성.set(k, v),
+    deleteProperty: (k) => 속성.delete(k),
+  }),
+};
+
 
 /* ── 스크립트 싣기 ─────────────────────────── */
-const src = fs.readFileSync(new URL("../docs/Code.gs", import.meta.url), "utf8");
+const src = fs.readFileSync(new URL("../apps-script/Code.js", import.meta.url), "utf8");
 new Function(src + "\nglobalThis.__gs = {setup, doPost, doGet, sheetList, clearExams};")();
 const gs = globalThis.__gs;
+
+/* 열쇠를 붙여 부르는 꼴. 안 붙이면 keyGate 가 막는다 */
+const 열쇠붙여 = (p) => Object.assign({ key: 검사열쇠 }, p);
 
 const post = o => JSON.parse(gs.doPost({ postData: { contents: JSON.stringify(o) } }));
 const get = q => JSON.parse(gs.doGet({ parameter: q || {} }));
@@ -179,7 +199,7 @@ sheets.set("시트1", old);
 ].forEach(r => old.appendRow(r));
 
 /* 이미 응시기록에 줄이 있으면 멈춰야 한다 */
-console.log("  줄이 있는 채로 : " + JSON.parse(gs.doGet({ parameter: { do: "migrate" } })).error);
+console.log("  줄이 있는 채로 : " + JSON.parse(gs.doGet({ parameter: 열쇠붙여({ do: "migrate" }) })).error);
 
 /* 비우고 다시 */
 const dest = sheets.get("응시기록");
@@ -187,7 +207,7 @@ const keepHead = dest.rows[0];
 dest.rows = [keepHead];
 sheets.get("E02-07 채점결과").rows = [sheets.get("E02-07 채점결과").rows[0]];
 
-const res = JSON.parse(gs.doGet({ parameter: { do: "migrate" } }));
+const res = JSON.parse(gs.doGet({ parameter: 열쇠붙여({ do: "migrate" }) }));
 console.log("  " + res.message);
 
 const moved = get();
@@ -211,7 +231,7 @@ sheets.get("요원").appendRow(["홍길동", "검사1팀"]);
 /* ── 7. 시험 삼아 친 기록 비우기 ─────────────── */
 console.log("\n[비우기 — 뜻을 밝히기 전에는 세어만 준다]");
 
-const dry = JSON.parse(gs.doGet({ parameter: { do: "clear" } }));
+const dry = JSON.parse(gs.doGet({ parameter: 열쇠붙여({ do: "clear" }) }));
 console.log("  " + dry.message);
 console.log("  결과 : " + (dry.ok ? "★ 지워 버렸다" : "안 지웠다 (맞음)"));
 
@@ -219,7 +239,7 @@ const wasThere = gs.sheetList().filter(s => s.rows).map(s => `${s.name} ${s.rows
 console.log("\n  비우기 전 : " + wasThere);
 
 console.log("\n[정말 비우기 — confirm=yes]");
-const done = JSON.parse(gs.doGet({ parameter: { do: "clear", confirm: "yes" } }));
+const done = JSON.parse(gs.doGet({ parameter: 열쇠붙여({ do: "clear", confirm: "yes" }) }));
 console.log("  " + done.message);
 
 const after = gs.sheetList().filter(s => s.rows).map(s => `${s.name} ${s.rows}`).join(", ");
@@ -238,7 +258,7 @@ console.log("[다듬기]");
 /* 값이 있어야 본문 서식도 확인된다 */
 post(exam("홍길동", "UT", "General", 88, "2026-05-20"));
 
-const tidied = JSON.parse(gs.doGet({ parameter: { do: "tidy" } }));
+const tidied = JSON.parse(gs.doGet({ parameter: 열쇠붙여({ do: "tidy" }) }));
 console.log("  " + tidied.message);
 
 const ex = sheets.get("응시기록");
@@ -262,3 +282,59 @@ console.log("  300px 넘는 칸 : " + (wide.length ? wide.map(([h, w]) => h + " 
 
 const 요원 = sheets.get("요원");
 console.log("  요원 첫 칸 고정 : " + (요원.frozenCols === 1 ? "예 — 옆으로 밀어도 이름이 따라온다" : "아니오"));
+
+
+/* ── 9. 기록을 바꾸는 주소에 걸린 자물쇠 ───────── */
+/*
+ * clear·migrate·tidy 는 쌓인 기록을 지우거나 옮긴다. 주소만 알면 누구나
+ * 부를 수 있어서는 안 된다 (E02 7.10.1 보존 · 7.10.4 폐기는 승인 사항).
+ * 열쇠는 스크립트 속성 ADMIN_KEY 에 둔다.
+ *
+ * ★ 속성이 비어 있으면 잠근 채로 막아야 한다. 빈 열쇠로 열리면
+ *   자물쇠가 없는 것과 같다.
+ */
+console.log("\n[기록을 바꾸는 주소에 걸린 자물쇠]");
+
+/*
+ * keyGate 가 막았을 때만 참.
+ *
+ * 「지울 줄 : 없습니다 … ?do=clear&confirm=yes&key=<ADMIN_KEY> 로 다시
+ * 부르세요」 같은 안내문에도 ADMIN_KEY 라는 글자가 들어 있다. 그래서
+ * 아무 데나 걸리는 식으로 보면 막힌 것으로 잘못 센다. 자물쇠가 내는
+ * 두 가지 말만 본다.
+ */
+const 막혔나 = (p) => {
+  const r = JSON.parse(gs.doGet({ parameter: p }));
+  if (r.ok !== false) return false;
+  const m = r.message || "";
+  return m.indexOf("열쇠가 맞지 않습니다") === 0 ||
+         m.indexOf("스크립트 속성 ADMIN_KEY 가 비어 있어") === 0;
+};
+
+let 샘 = 0;
+for (const 짓 of ["clear", "migrate", "tidy"]) {
+  const 없이 = 막혔나({ do: 짓 });
+  const 틀린 = 막혔나({ do: 짓, key: "아무거나" });
+  const 지움 = 막혔나({ do: 짓, confirm: "yes" });
+  console.log(`  ${짓.padEnd(8)} 열쇠 없이 ${없이 ? "막힘" : "★뚫림"} · ` +
+              `틀린 열쇠 ${틀린 ? "막힘" : "★뚫림"} · ` +
+              `confirm=yes 만 ${지움 ? "막힘" : "★뚫림"}`);
+  if (!없이 || !틀린 || !지움) 샘++;
+}
+
+/* 속성이 비어 있을 때 — 잠근 채로 막아야 한다 */
+속성.delete("ADMIN_KEY");
+const 빈채로 = 막혔나({ do: "clear", confirm: "yes" });
+const 빈열쇠로 = 막혔나({ do: "clear", confirm: "yes", key: "" });
+속성.set("ADMIN_KEY", 검사열쇠);
+console.log(`  ADMIN_KEY 가 비었을 때 ${빈채로 ? "막힘" : "★뚫림"} · ` +
+            `빈 열쇠로 불러도 ${빈열쇠로 ? "막힘" : "★뚫림"}`);
+if (!빈채로 || !빈열쇠로) 샘++;
+
+/* 맞는 열쇠로는 열려야 한다 */
+const 열림 = JSON.parse(gs.doGet({ parameter: 열쇠붙여({ do: "clear" }) }));
+const 열렸나 = (열림.message || "").indexOf("열쇠가 맞지 않습니다") !== 0;
+console.log("  맞는 열쇠로는 " + (열렸나 ? "열림" : "★안 열림 — 지우지도 못한다"));
+if (!열렸나) 샘++;
+
+console.log(샘 ? `\n  ★ 새는 곳 ${샘}군데` : "\n  자물쇠 샘 없음");
