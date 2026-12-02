@@ -31,6 +31,32 @@ onAdmin
 const [questions,setQuestions] = useState(null);
 
 
+/*
+ * 이 회차가 잠겨 있나 — 시험 코드가 정해져 있나.
+ *
+ * 평소에는 안 잠겨 있고, 그때는 코드 칸을 아예 안 보인다.
+ * 저장소에 물어서 정한다. 못 물어보면 안 잠긴 것으로 본다 —
+ * 저장소가 잠시 느린 것 때문에 응시자가 멈춰 서면 안 된다.
+ * 어차피 코드가 틀리면 시험지 받을 때 막힌다.
+ */
+const [잠겼나,set잠겼나] = useState(false);
+
+React.useEffect(()=>{
+
+  let 살아있나 = true;
+
+  fetch(STORE_URL + "?do=시험코드&n=" + Date.now())
+    .then(r=>r.json())
+    .then(r=>{
+      if(살아있나 && r && r.ok) set잠겼나(!!r["정해짐"]);
+    })
+    .catch(()=>{});
+
+  return ()=>{ 살아있나 = false; };
+
+},[]);
+
+
 
 const methodList =
 
@@ -298,24 +324,28 @@ return (
         {/*
           시험 코드.
 
-          문제은행은 이제 사이트에 없다. 저장소가 이 코드를 받아야
-          시험지를 내준다 (E01 7.4.7 — 시험문제의 열람 방지).
-          회차마다 시험감독책임자가 정해 응시자에게 알린다
+          이 회차를 잠가 둔 때에만 나온다. 평소에는 안 보이고 바로
+          시작한다. 잠그려면 관리자 → 시험 코드 에서 정한다
           (HIE-QP-E02-01 시행계획).
+
+          저장소에 물어 정해져 있을 때만 그린다 — 쓰지도 않는 칸을
+          늘 띄워 두면 응시자가 무엇을 넣어야 하나 망설인다.
         */}
-        <input
+        {잠겼나 && (
+          <input
 
-          type="text"
+            type="text"
 
-          placeholder="시험 코드 (감독자가 알려 줍니다)"
+            placeholder="시험 코드 (감독자가 알려 줍니다)"
 
-          value={code}
+            value={code}
 
-          onChange={
-            e=>setCode(e.target.value)
-          }
+            onChange={
+              e=>setCode(e.target.value)
+            }
 
-        />
+          />
+        )}
 
 
 

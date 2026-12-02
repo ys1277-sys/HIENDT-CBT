@@ -482,10 +482,14 @@ const 첫문항 = (받음.questions || [])[0] || {};
 /* 없는 은행 */
 봄3("없는 은행은 거절한다", 시험지("Level II/Specific/없음", 시험코드).ok, false);
 
-/* 속성이 비면 잠근 채로 막는다 */
+/*
+ * 코드를 안 정해 두면 잠그지 않는다 (2026-12-02 사용자 지시).
+ * 평소에는 없던 대로 쓰고, 잠그고 싶은 회차에만 정한다.
+ */
 속성.delete("EXAM_CODE");
-봄3("EXAM_CODE 가 비면 아무도 못 받는다", 시험지("Level II/Specific/VT", "").ok, false);
+봄3("코드를 안 정해 두면 그냥 받는다", 시험지("Level II/Specific/VT", "").ok, true);
 속성.set("EXAM_CODE", 시험코드);
+봄3("정해 두면 그때부터 코드가 있어야 한다", 시험지("Level II/Specific/VT", "").ok, false);
 
 /* ── 채점 ── */
 const 은행원본 = JSON.parse(
@@ -572,9 +576,9 @@ const 상태 = 코드상태();
    JSON.stringify(상태).indexOf("2612-01") < 0, true, JSON.stringify(상태));
 
 봄4("빈 값을 주면 지운다", 코드정하기("", 검사열쇠)["정해짐"], false);
-봄4("지운 뒤에는 아무도 못 받는다",
-   JSON.parse(gs.doGet({ parameter: { bank: "Level II/Specific/VT", code: "2612-01" } })).ok,
-   false);
+봄4("지운 뒤에는 코드 없이도 받는다",
+   JSON.parse(gs.doGet({ parameter: { bank: "Level II/Specific/VT" } })).ok,
+   true);
 
 /* 뒤 검사를 위해 되돌린다 */
 코드정하기("TEST_EXAM_CODE", 검사열쇠);

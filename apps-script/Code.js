@@ -313,14 +313,19 @@ function doPost(e) {
  */
 function 시험코드맞나(got) {
   var want = PropertiesService.getScriptProperties().getProperty("EXAM_CODE");
-  if (!want) {
-    return {
-      ok: false,
-      message:
-        "시험 코드가 정해져 있지 않아 시험지를 내줄 수 없습니다. Apps Script " +
-        "편집기 → 프로젝트 설정 → 스크립트 속성에 EXAM_CODE 를 넣으세요.",
-    };
-  }
+
+  /*
+   * 코드를 안 정해 두면 잠그지 않는다.
+   *
+   * 2026-12-02 : 처음에는 코드가 없으면 아무도 못 받게 했다(fail closed).
+   * 사용자가 「시험코드는 왜 들어가 빼버려 원래 없었잖아」라고 해 바꿨다.
+   * 평소에는 없던 대로 쓰고, 잠그고 싶은 회차에만 관리자 화면에서 정한다.
+   *
+   * 값으로 치르는 것 — 코드를 안 정해 두면 이 주소를 아는 사람이 문항을
+   * 미리 볼 수 있다. 정답은 여기에만 있으므로 새지 않는다. 잠그려면
+   * 관리자 → 시험 코드.
+   */
+  if (!want) return null;
   var a = String(want), b = String(got || ""), diff = a.length ^ b.length;
   for (var i = 0; i < a.length; i++) diff |= a.charCodeAt(i) ^ (b.charCodeAt(i) || 0);
   if (diff !== 0) {
