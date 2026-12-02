@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from "react";
+import { STORE_URL } from "./store.js";
 import PrintAdminExam from "./PrintAdminExam.jsx";
 import PrintScoreReport from "./PrintScoreReport.jsx";
 import PrintExpirySchedule from "./PrintExpirySchedule.jsx";
@@ -21,8 +22,7 @@ import { 예시기록 } from "./HistoryPreview.jsx";
  * 바뀌었다 — 예전 주소(AKfycbxs_…)는 예전 코드가 도는 배포라 쓰면 안 된다.
  * 만드는 법은 docs/기록-저장소.md 에 있다.
  */
-const SHEET_URL =
-  "https://script.google.com/macros/s/AKfycbxos_9mG8dlc9a6ccSDZJr8O8vrxuAxITYa8VNX8jJmiNld8jJ-FYBtfUaPJU3EGlL1/exec";
+const SHEET_URL = STORE_URL;
 
 /*
  * 발표자료 화면을 찍는 중인가 (tools/shots.cjs 가 ?shot=admin 으로 연다).

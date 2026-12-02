@@ -176,7 +176,12 @@ export function PaperPreview() {
 
   React.useEffect(() => {
     document.body.classList.add("paper-preview");
-    fetch(import.meta.env.BASE_URL + "data/Level II/General/MT.json")
+    /*
+     * 발표자료 미리보기다. 문제은행은 이제 사이트에 없고 저장소가
+     * 시험 코드를 받아야 내준다. 미리보기에 코드를 박아 둘 수는 없으니
+     * 부르지 않는다 — 아래 catch 가 빈 것으로 넘긴다.
+     */
+    Promise.reject(new Error("문제은행은 저장소에만 있다"))
       .then(r => r.json())
       .then(list => setQs(list.slice(0, 6)))
       .catch(() => setQs([]));

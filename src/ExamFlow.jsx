@@ -26,6 +26,15 @@ const shot = shotMode();
 
 const [name,setName] = useState(shot ? "홍길동" : "");
 
+/*
+ * 시험 코드.
+ *
+ * 문제은행을 사이트에서 뺐다. 저장소가 이 코드를 받아야 시험지를
+ * 내준다 (E01 7.4.7 — 시험문제의 열람 방지). 회차마다 시험감독책임자가
+ * 정해 응시자에게 알린다 (HIE-QP-E02-01 시행계획).
+ */
+const [code,setCode] = useState("");
+
 const [level,setLevel] = useState(shot ? "Level II" : "");
 
 const [method,setMethod] = useState(shot ? "MT" : "");
@@ -66,6 +75,8 @@ return (
 
     name={name}
 
+    code={code}
+
     level={level}
 
     method={method}
@@ -90,6 +101,10 @@ return (
   name={name}
 
   setName={setName}
+
+  code={code}
+
+  setCode={setCode}
 
 
 

@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { STORE_URL } from "./store.js";
 import PrintExam from "./PrintExam.jsx";
 import { openPaper } from "./paperPreview.js";
 import ExamData from "./ExamData.jsx";
@@ -8,6 +9,10 @@ function Home({
 
 name,
 setName,
+
+/* 시험 코드 — 저장소가 이것을 받아야 시험지를 내준다 */
+code,
+setCode,
 
 level,
 setLevel,
@@ -114,13 +119,23 @@ try{
 
 
 
-  /* 문항 JSON 은 파일명이 고정이라 빌드 값을 붙여야 캐시가 안 남는다 */
+  /*
+   * 문제은행도 저장소에서 받는다. 사이트에는 더 이상 없다 (E01 7.4.7).
+   * 시험 코드가 있어야 받을 수 있다 — 응시자가 미리 은행을 뽑아 보는
+   * 것을 막는 것이 이 길의 뜻이다.
+   */
+  const 은행키 = file
+    .replace(/^\//,"")
+    .replace(/^data\//,"")
+    .replace(/\.json$/,"");
+
   const res =
     await fetch(
 
-      import.meta.env.BASE_URL +
-      file.replace(/^\//,"") +
-      "?v=" + __BUILD_ID__
+      STORE_URL +
+      "?bank=" + encodeURIComponent(은행키) +
+      "&code=" + encodeURIComponent(code || "") +
+      "&v=" + __BUILD_ID__
 
     );
 
@@ -275,6 +290,29 @@ return (
 
           onChange={
             e=>setName(e.target.value)
+          }
+
+        />
+
+
+        {/*
+          시험 코드.
+
+          문제은행은 이제 사이트에 없다. 저장소가 이 코드를 받아야
+          시험지를 내준다 (E01 7.4.7 — 시험문제의 열람 방지).
+          회차마다 시험감독책임자가 정해 응시자에게 알린다
+          (HIE-QP-E02-01 시행계획).
+        */}
+        <input
+
+          type="text"
+
+          placeholder="시험 코드 (감독자가 알려 줍니다)"
+
+          value={code}
+
+          onChange={
+            e=>setCode(e.target.value)
           }
 
         />

@@ -96,7 +96,14 @@ globalThis.PropertiesService = {
 
 
 /* ── 스크립트 싣기 ─────────────────────────── */
-const src = fs.readFileSync(new URL("../apps-script/Code.js", import.meta.url), "utf8");
+/*
+ * 문제은행도 같이 읽는다. Code.js 의 시험지내기·채점하기 가 BANKS 를 쓴다.
+ * Banks.js 는 기계가 만든 것이라 손으로 고치지 않는다 (tools/은행-저장소로.mjs).
+ */
+const banks = fs.readFileSync(new URL("../apps-script/Banks.js", import.meta.url), "utf8");
+const src =
+  banks + "\n" +
+  fs.readFileSync(new URL("../apps-script/Code.js", import.meta.url), "utf8");
 new Function(src + "\nglobalThis.__gs = {setup, doPost, doGet, sheetList, clearExams};")();
 const gs = globalThis.__gs;
 
@@ -429,3 +436,100 @@ if (요원들.length) {
    false);
 
 console.log(샘2 ? `\n  ★ 어긋난 곳 ${샘2}군데` : "\n  적기 어긋남 없음");
+
+
+/* ── 11. 시험지 내주기 · 채점 ────────────── */
+/*
+ * 예전에는 은행 24벌이 GitHub Pages 에 그대로 올라가 있어 주소만 알면
+ * 1,378문항이 정답째 받혔다 (E01 7.4.7). 이제 저장소가 시험 코드를 받고
+ * 정답을 뗀 시험지를 내준다. 채점도 저장소가 한다.
+ */
+console.log("\n[시험지 내주기 · 채점]");
+
+const 시험코드 = "TEST_EXAM_CODE";
+속성.set("EXAM_CODE", 시험코드);
+
+let 샘3 = 0;
+const 봄3 = (말, 됐나, 바람, 까닭) => {
+  const 맞나 = 됐나 === 바람;
+  console.log(`  ${맞나 ? " " : "★"} ${말}${맞나 || !까닭 ? "" : "  → " + 까닭}`);
+  if (!맞나) 샘3++;
+};
+
+const 시험지 = (키, 코드) =>
+  JSON.parse(gs.doGet({ parameter: { bank: 키, code: 코드 } }));
+
+/* 코드 */
+봄3("코드 없이는 시험지를 안 준다", 시험지("Level II/Specific/VT", "").ok, false);
+봄3("틀린 코드로도 안 준다", 시험지("Level II/Specific/VT", "엉뚱").ok, false);
+
+const 받음 = 시험지("Level II/Specific/VT", 시험코드);
+봄3("맞는 코드로는 준다", 받음.ok, true, 받음.message);
+봄3("전문/VT 39문항이 온다", 받음.questions && 받음.questions.length === 39, true,
+   받음.questions ? 받음.questions.length + "문항" : "없음");
+
+/* ★ 정답이 실려 오면 안 된다 */
+const 답실림 = (받음.questions || []).filter((q) => "answer" in q).length;
+봄3("시험지에 정답이 없다", 답실림, 0, 답실림 + "문항에 answer 가 있다");
+
+/* 물음·보기·묶음은 그대로 와야 한다 */
+const 첫문항 = (받음.questions || [])[0] || {};
+봄3("물음과 보기는 그대로 온다",
+   !!(첫문항.question && 첫문항.options && 첫문항.options.length >= 2), true);
+봄3("묶음 지문도 온다",
+   (받음.questions || []).some((q) => q.groupNote), true);
+
+/* 없는 은행 */
+봄3("없는 은행은 거절한다", 시험지("Level II/Specific/없음", 시험코드).ok, false);
+
+/* 속성이 비면 잠근 채로 막는다 */
+속성.delete("EXAM_CODE");
+봄3("EXAM_CODE 가 비면 아무도 못 받는다", 시험지("Level II/Specific/VT", "").ok, false);
+속성.set("EXAM_CODE", 시험코드);
+
+/* ── 채점 ── */
+const 은행원본 = JSON.parse(
+  fs.readFileSync(new URL("../public/data/Level II/Specific/VT.json", import.meta.url), "utf8")
+);
+const 스무개 = 은행원본.slice(0, 20);
+
+/* 전부 맞게 */
+const 다맞음 = post({
+  type: "채점", bank: "Level II/Specific/VT",
+  picks: 스무개.map((q) => ({ id: q.id, ["고른"]: q.answer })),
+});
+봄3("다 맞으면 100점", 다맞음.score, 100, JSON.stringify(다맞음).slice(0, 80));
+봄3("다 맞으면 합격", 다맞음.result, "합격");
+
+/* 전부 틀리게 — 정답이 아닌 자리를 고른다 */
+const 다틀림 = post({
+  type: "채점", bank: "Level II/Specific/VT",
+  picks: 스무개.map((q) => ({ id: q.id, ["고른"]: (q.answer + 1) % q.options.length })),
+});
+봄3("다 틀리면 0점", 다틀림.score, 0);
+봄3("다 틀리면 불합격", 다틀림.result, "불합격");
+
+/* 과락 — 14/20 = 70% 는 합격, 13/20 = 65% 는 불합격 (E01 7.4.5) */
+const 몇개만 = (맞출수) =>
+  post({
+    type: "채점", bank: "Level II/Specific/VT",
+    picks: 스무개.map((q, i) => ({
+      id: q.id,
+      ["고른"]: i < 맞출수 ? q.answer : (q.answer + 1) % q.options.length,
+    })),
+  });
+봄3("14/20 은 70점 합격", 몇개만(14).score + "/" + 몇개만(14).result, "70/합격");
+봄3("13/20 은 65점 불합격", 몇개만(13).score + "/" + 몇개만(13).result, "65/불합격");
+
+/* 안 고른 것은 틀린 것으로 센다 */
+const 안품 = post({
+  type: "채점", bank: "Level II/Specific/VT",
+  picks: 스무개.map((q, i) => ({ id: q.id, ["고른"]: i < 10 ? q.answer : null })),
+});
+봄3("안 고른 문항은 틀린 것으로 센다", 안품.correct, 10);
+
+/* 채점 뒤에는 정답을 돌려준다 — 결과지에 쓴다 */
+봄3("채점 결과에 정답이 들어 있다",
+   다맞음["정답"] && Object.keys(다맞음["정답"]).length === 20, true);
+
+console.log(샘3 ? `\n  ★ 어긋난 곳 ${샘3}군데` : "\n  시험지·채점 어긋남 없음");

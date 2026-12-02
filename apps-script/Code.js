@@ -27,6 +27,8 @@
  *   POST {type:"sync", certLog, expiry}  발급대장 후보와 만료 예정자 갱신
  *   POST {type:"checkkey", key}          열쇠가 맞는지만 본다
  *   POST {type:"write", key, …}          한 줄 고치거나 붙인다 (열쇠 필요)
+ *   GET  ?bank=<등급/구분/종목>&code=<시험코드>   시험지 (정답 없음)
+ *   POST {type:"채점", bank, picks}      채점해서 점수를 돌려준다
  *   GET  ?sheet=people                   요원 명부
  *   GET  ?sheet=<시트이름>                그 시트를 통째로
  *   GET                                  응시기록 (예전과 같다)
@@ -246,6 +248,12 @@ function doPost(e) {
      * 웹앱이 모든 사용자에게 열려 있으므로 열쇠 없이는 한 칸도 못 바꾼다.
      * 열쇠는 주소에 남지 않게 본문으로 받는다.
      */
+    /*
+     * 채점. 화면이 보기를 섞었으므로 「원래 몇 번이었나」로 되돌려 보낸다.
+     * 정답은 저장소에만 있다.
+     */
+    if (body.type === "채점") return json(채점하기(body));
+
     if (body.type === "checkkey") {
       var 틀림 = 열쇠맞나(body.key);
       return json(틀림 ? 틀림 : { ok: true, message: "열쇠가 맞습니다." });
@@ -263,6 +271,145 @@ function doPost(e) {
   catch (err) {
     return json({ ok: false, error: String(err) });
   }
+}
+
+/* ─────────────────────────────────────────────
+   시험지 내주기 · 채점
+   ───────────────────────────────────────────── */
+
+/*
+ * 왜 저장소가 시험지를 내주나.
+ *
+ * 예전에는 은행 24벌이 GitHub Pages 에 그대로 올라가 있었다. 주소만 알면
+ * 로그인 없이 1,378문항이 정답째 받혔다. E01 7.4.7 이 「시건 장치가 있는
+ * 보관함에 보관하여 다른 사람의 열람을 방지」하라고 한 바로 그 대상이다.
+ *
+ * 이제 은행은 Banks.js 에만 있다. 화면은 시험 코드를 내밀어야 시험지를
+ * 받고, 그 시험지에는 정답이 없다. 채점은 여기서 한다.
+ *
+ *   GET  ?bank=Level II/Specific/VT&code=<시험코드>
+ *        → { ok, questions:[ … answer 없음 … ] }
+ *
+ *   POST {type:"채점", bank, picks:[{id, 고른}], …}
+ *        → { ok, total, correct, score, result, 정답:{id:답} }
+ *
+ * 시험 코드는 스크립트 속성 EXAM_CODE 다. 회차마다 시험감독책임자가
+ * 바꾸고 응시자에게 알린다 (HIE-QP-E02-01 시행계획).
+ *
+ * ★ 속성이 비어 있으면 잠근 채로 막는다. 열쇠가 없는 것과 같아진다.
+ */
+function 시험코드맞나(got) {
+  var want = PropertiesService.getScriptProperties().getProperty("EXAM_CODE");
+  if (!want) {
+    return {
+      ok: false,
+      message:
+        "시험 코드가 정해져 있지 않아 시험지를 내줄 수 없습니다. Apps Script " +
+        "편집기 → 프로젝트 설정 → 스크립트 속성에 EXAM_CODE 를 넣으세요.",
+    };
+  }
+  var a = String(want), b = String(got || ""), diff = a.length ^ b.length;
+  for (var i = 0; i < a.length; i++) diff |= a.charCodeAt(i) ^ (b.charCodeAt(i) || 0);
+  if (diff !== 0) {
+    return { ok: false, message: "시험 코드가 맞지 않습니다. 감독자에게 확인하십시오." };
+  }
+  return null;
+}
+
+/*
+ * 시험지 한 벌.
+ *
+ * 은행을 통째로 주되 정답만 떼어 낸다. 뽑기와 보기 섞기는 화면이 한다 —
+ * E01 표 3 의 문항 수, Level Ⅲ 의 갈래별 수(7.3.4), 묶음 문항이 흩어지지
+ * 않게 하는 것까지 이미 tools/draw-test · shuffle-test 로 검사해 둔 코드다.
+ * 그것을 여기로 옮겨 적으면 두 벌이 되어 언젠가 어긋난다.
+ *
+ * 정답이 없으므로 화면은 제출하기 전까지 답을 알 수 없다.
+ */
+function 시험지내기(키, 코드) {
+  var 막힘 = 시험코드맞나(코드);
+  if (막힘) return 막힘;
+
+  var 은행 = BANKS[키];
+  if (!은행) {
+    return { ok: false, message: "「" + 키 + "」 문제은행이 없습니다." };
+  }
+
+  var 낼것 = [];
+  for (var i = 0; i < 은행.length; i++) {
+    var q = 은행[i];
+    var 벗 = {};
+    for (var k in q) {
+      if (k === "answer") continue;   /* ★ 정답은 싣지 않는다 */
+      벗[k] = q[k];
+    }
+    낼것.push(벗);
+  }
+
+  return { ok: true, bank: 키, questions: 낼것 };
+}
+
+/*
+ * 채점.
+ *
+ * 화면이 보기를 섞었으므로, 고른 보기가 「원래 몇 번이었나」로 되돌려
+ * 보낸다 (src/optionShuffle.js 의 from). 저장소는 id 로 정답을 찾는다.
+ *
+ *   picks : [ { id: 7, 고른: 2 }, { id: 13, 고른: null }, … ]
+ *
+ * 복수정답(answer 가 배열)도 다룬다 — 고른 것이 배열이면 집합이 같아야 맞다.
+ */
+function 채점하기(몸) {
+  var 키 = String(몸.bank || "");
+  var 은행 = BANKS[키];
+  if (!은행) return { ok: false, message: "「" + 키 + "」 문제은행이 없습니다." };
+
+  var 답찾기 = {};
+  for (var i = 0; i < 은행.length; i++) 답찾기[은행[i].id] = 은행[i].answer;
+
+  var picks = 몸.picks || [];
+  var 맞은수 = 0;
+  var 정답 = {};
+
+  for (var j = 0; j < picks.length; j++) {
+    var p = picks[j];
+    var 답 = 답찾기[p.id];
+    정답[p.id] = 답;
+    if (답 === undefined) continue;
+
+    var 고른 = p["고른"];
+    if (고른 === null || 고른 === undefined) continue;
+
+    if (Object.prototype.toString.call(답) === "[object Array]") {
+      if (Object.prototype.toString.call(고른) !== "[object Array]") continue;
+      if (고른.length !== 답.length) continue;
+      var 같다 = true;
+      for (var m = 0; m < 답.length; m++) {
+        if (고른.indexOf(답[m]) < 0) { 같다 = false; break; }
+      }
+      if (같다) 맞은수++;
+    } else if (Number(고른) === Number(답)) {
+      맞은수++;
+    }
+  }
+
+  var 전체 = picks.length;
+  var 점수 = 전체 ? Math.round((맞은수 / 전체) * 100) : 0;
+
+  /*
+   * 과락은 70% 다 (E01 7.4.5 — 각 개별 시험의 합격 점수는 70% 이상).
+   * 자격부여에 필요한 종합 80% 는 회차 전체를 평균해 따로 본다.
+   */
+  var 결과 = 점수 >= 70 ? "합격" : "불합격";
+
+  return {
+    ok: true,
+    total: 전체,
+    correct: 맞은수,
+    score: 점수,
+    result: 결과,
+    "정답": 정답,
+  };
 }
 
 /* ─────────────────────────────────────────────
@@ -591,6 +738,15 @@ function doGet(e) {
   }
 
   ensureAll(false);
+
+  /*
+   * 시험지. 시험 코드를 내밀어야 받는다.
+   * 정답은 실리지 않는다 — 채점은 POST {type:"채점"} 이 한다.
+   */
+  var 은행키 = (e && e.parameter && e.parameter.bank) || "";
+  if (은행키) {
+    return json(시험지내기(은행키, (e.parameter && e.parameter.code) || ""));
+  }
 
   var which = (e && e.parameter && e.parameter.sheet) || "";
 

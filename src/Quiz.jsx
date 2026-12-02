@@ -1,4 +1,5 @@
 import React, { useEffect, useMemo, useState } from "react";
+import { STORE_URL } from "./store.js";
 import Result from "./Result.jsx";
 import ExamData, { questionCount } from "./ExamData.jsx";
 import Calculator from "./Calculator.jsx";
@@ -201,6 +202,7 @@ function drawQuestions(bank, count, parts) {
 
 function Quiz({
   name,
+  code,
   level,
   method,
   subject,
@@ -220,6 +222,14 @@ function Quiz({
    */
   const [loading, setLoading] = useState(true);
   const [loadError, setLoadError] = useState("");
+
+  /*
+   * 어느 은행에서 받은 시험지인가.
+   *
+   * 채점은 저장소가 한다 — 시험지에 정답이 없기 때문이다. 제출할 때
+   * 이 열쇠를 같이 보내야 저장소가 정답을 찾는다 (Result.jsx).
+   */
+  const [은행키, set은행키] = useState("");
 
   /*
    * 시험 시작·종료 시각. 결과지 표지의 Start / Finish 에 찍는다.
@@ -350,40 +360,53 @@ function Quiz({
         }
 
         /*
-         * 주소 뒤에 빌드 값을 붙인다.
+         * 시험지는 기록 저장소에서 받는다.
          *
-         * 문항 JSON 은 파일명이 고정이라, 브라우저가 예전 것을 들고 있으면
-         * 문제를 고쳐 배포해도 응시자에게는 옛 문제가 그대로 나온다.
-         * 배포할 때마다 이 값이 바뀌어 새로 받아간다.
+         * 예전에는 은행 24벌이 사이트에 그대로 올라가 있어, 주소만 알면
+         * 로그인 없이 1,378문항이 정답째 받혔다. E01 7.4.7 이 「시건 장치가
+         * 있는 보관함에 보관하여 다른 사람의 열람을 방지」하라고 한 바로
+         * 그 대상이다.
+         *
+         * 이제 저장소가 시험 코드를 받아야 시험지를 내주고, 그 시험지에는
+         * 정답이 없다. 채점은 제출할 때 저장소가 한다 (Result.jsx).
          */
-        const url =
-          import.meta.env.BASE_URL +
-          exam.file.replace(/^\//, "") +
-          "?v=" + __BUILD_ID__;
+        const 은행키 = exam.file
+          .replace(/^\//, "")
+          .replace(/^data\//, "")
+          .replace(/\.json$/, "");
 
-        console.log(
-          "JSON URL:",
-          url
-        );
+        set은행키(은행키);
+
+        const url =
+          STORE_URL +
+          "?bank=" + encodeURIComponent(은행키) +
+          "&code=" + encodeURIComponent(code || "") +
+          "&v=" + __BUILD_ID__;
 
         const res =
           await fetch(url);
 
         /*
          * fetch 는 404 에 예외를 던지지 않는다.
-         * GitHub Pages 는 없는 파일에 404 HTML 을 주기 때문에
-         * 이 검사가 없으면 res.json() 이 깨지면서 원인을 알 수 없게 된다.
+         * 저장소가 막혔을 때 res.json() 이 깨지면서 원인을 알 수 없게 된다.
          */
         if (!res.ok) {
 
           throw new Error(
-            `문제 파일을 불러오지 못했습니다. (HTTP ${res.status})\n${exam.file}`
+            `시험지를 받지 못했습니다. (HTTP ${res.status})\n${은행키}`
           );
 
         }
 
         const data =
           await res.json();
+
+        /* 시험 코드가 틀렸거나 저장소가 거절한 경우 */
+        if (data && data.ok === false) {
+
+          throw new Error(data.message || "시험지를 받지 못했습니다.");
+
+        }
 
         let list = [];
 
@@ -665,6 +688,8 @@ function Quiz({
         questions={questions}
 
         answers={answers}
+
+        bank={은행키}
 
         startedAt={startedAt}
 

@@ -126,5 +126,12 @@ export function shuffleOptions(q) {
     answer = to[answer];
   }
 
-  return { ...q, options, answer };
+  /*
+   * 섞기 전 자리를 들고 간다 — _자리[새자리] = 옛자리.
+   *
+   * 정답은 이제 저장소에만 있다. 응시자가 고른 보기를 「원래 몇 번이었나」로
+   * 되돌려 보내야 저장소가 채점할 수 있고, 채점 뒤에 받은 정답(옛 자리)을
+   * 화면의 자리로 옮겨 놓아야 결과지가 맞는 보기를 짚는다.
+   */
+  return { ...q, options, answer, _자리: from };
 }
