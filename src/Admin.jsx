@@ -7,6 +7,7 @@ import PrintCertLog from "./PrintCertLog.jsx";
 import { BlankForm } from "./blankForms.jsx";
 import History from "./History.jsx";
 import Sheets from "./Sheets.jsx";
+import ExamCode from "./ExamCode.jsx";
 import { openPaper } from "./paperPreview.js";
 /* 발표자료 화면을 찍을 때만 쓰는 예시 기록 — 아래 SHOT_MODE 참고 */
 import { 예시기록 } from "./HistoryPreview.jsx";
@@ -471,6 +472,14 @@ function Admin({ onBack }) {
         <Sheets url={SHEET_URL} onBack={() => setView("results")} />
       ) : null}
 
+      {/*
+        이번 회차의 시험 코드. 문제은행이 사이트에 없으므로 응시자는
+        이 코드가 있어야 시험지를 받는다 (E01 7.4.7).
+      */}
+      {view === "code" ? (
+        <ExamCode onBack={() => setView("results")} />
+      ) : null}
+
       {report && report.kind === "E02-07" ? (
         <PrintScoreReport
           session={report.data}
@@ -512,6 +521,10 @@ function Admin({ onBack }) {
 
           <button type="button" onClick={() => setView("sheets")}>
             기록 시트
+          </button>
+
+          <button type="button" onClick={() => setView("code")}>
+            시험 코드
           </button>
 
           <input

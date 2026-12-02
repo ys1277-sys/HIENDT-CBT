@@ -533,3 +533,50 @@ const 안품 = post({
    다맞음["정답"] && Object.keys(다맞음["정답"]).length === 20, true);
 
 console.log(샘3 ? `\n  ★ 어긋난 곳 ${샘3}군데` : "\n  시험지·채점 어긋남 없음");
+
+
+/* ── 12. 시험 코드 정하기 ────────────────── */
+/*
+ * 회차마다 시험감독책임자가 바꾼다. Apps Script 편집기를 열지 않고
+ * 관리자 화면에서 한다. 관리 열쇠가 있어야 한다.
+ */
+console.log("\n[시험 코드 정하기]");
+
+let 샘4 = 0;
+const 봄4 = (말, 됐나, 바람, 까닭) => {
+  const 맞나 = 됐나 === 바람;
+  console.log(`  ${맞나 ? " " : "★"} ${말}${맞나 || !까닭 ? "" : "  → " + 까닭}`);
+  if (!맞나) 샘4++;
+};
+
+const 코드정하기 = (코드, 열쇠) =>
+  post({ type: "시험코드", key: 열쇠, ["코드"]: 코드 });
+const 코드상태 = () => JSON.parse(gs.doGet({ parameter: { do: "시험코드" } }));
+
+봄4("열쇠 없이는 못 정한다", post({ type: "시험코드", ["코드"]: "9999" }).ok, false);
+봄4("틀린 열쇠로도 못 정한다", 코드정하기("9999", "엉뚱").ok, false);
+봄4("네 글자보다 짧으면 거절한다", 코드정하기("12", 검사열쇠).ok, false);
+
+const 정함 = 코드정하기("2612-01", 검사열쇠);
+봄4("맞는 열쇠로는 정해진다", 정함.ok, true, 정함.message);
+봄4("정한 코드로 시험지가 나온다",
+   JSON.parse(gs.doGet({ parameter: { bank: "Level II/Specific/VT", code: "2612-01" } })).ok,
+   true);
+봄4("옛 코드로는 안 나온다",
+   JSON.parse(gs.doGet({ parameter: { bank: "Level II/Specific/VT", code: "TEST_EXAM_CODE" } })).ok,
+   false);
+
+const 상태 = 코드상태();
+봄4("정해졌는지 물을 수 있다", 상태["정해짐"], true);
+봄4("코드 자체는 알려 주지 않는다",
+   JSON.stringify(상태).indexOf("2612-01") < 0, true, JSON.stringify(상태));
+
+봄4("빈 값을 주면 지운다", 코드정하기("", 검사열쇠)["정해짐"], false);
+봄4("지운 뒤에는 아무도 못 받는다",
+   JSON.parse(gs.doGet({ parameter: { bank: "Level II/Specific/VT", code: "2612-01" } })).ok,
+   false);
+
+/* 뒤 검사를 위해 되돌린다 */
+코드정하기("TEST_EXAM_CODE", 검사열쇠);
+
+console.log(샘4 ? `\n  ★ 어긋난 곳 ${샘4}군데` : "\n  시험 코드 어긋남 없음");

@@ -259,6 +259,19 @@ function doPost(e) {
       return json(틀림 ? 틀림 : { ok: true, message: "열쇠가 맞습니다." });
     }
 
+    /*
+     * 이번 회차의 시험 코드를 정한다.
+     *
+     * Apps Script 편집기를 열지 않고 관리자 화면에서 바꾼다.
+     * 관리 열쇠(ADMIN_KEY)가 있어야 한다 — 이 코드를 아무나 바꾸면
+     * 잠금이 뜻을 잃는다.
+     */
+    if (body.type === "시험코드") {
+      var 못함 = 열쇠맞나(body.key);
+      if (못함) return json(못함);
+      return json(시험코드정하기(body["코드"]));
+    }
+
     if (body.type === "write") {
       var 막힘 = 열쇠맞나(body.key);
       if (막힘) return json(막힘);
@@ -314,6 +327,40 @@ function 시험코드맞나(got) {
     return { ok: false, message: "시험 코드가 맞지 않습니다. 감독자에게 확인하십시오." };
   }
   return null;
+}
+
+/*
+ * 이번 회차의 시험 코드를 정하거나 지운다.
+ *
+ * 빈 값을 주면 지운다 — 그러면 아무도 시험지를 받지 못한다.
+ * 시험이 끝난 뒤 잠가 두는 쓰임이다.
+ *
+ * 코드 자체는 돌려주지 않는다. 화면에 띄워 두면 지나가던 사람이 본다.
+ * 정해져 있는지와 몇 글자인지만 알린다.
+ */
+function 시험코드정하기(코드) {
+  var 속성 = PropertiesService.getScriptProperties();
+  var 값 = String(코드 === undefined || 코드 === null ? "" : 코드).trim();
+
+  if (!값) {
+    속성.deleteProperty("EXAM_CODE");
+    return { ok: true, 정해짐: false, message: "시험 코드를 지웠습니다. 이제 아무도 시험지를 받지 못합니다." };
+  }
+
+  if (값.length < 4) {
+    return { ok: false, message: "시험 코드는 네 글자 이상으로 정하십시오." };
+  }
+
+  속성.setProperty("EXAM_CODE", 값);
+  return { ok: true, 정해짐: true, 글자수: 값.length, message: "시험 코드를 정했습니다. 응시자에게 알리십시오." };
+}
+
+/*
+ * 지금 시험 코드가 정해져 있는가. 코드 자체는 알려 주지 않는다.
+ */
+function 시험코드있나() {
+  var 값 = PropertiesService.getScriptProperties().getProperty("EXAM_CODE");
+  return { ok: true, 정해짐: !!값, 글자수: 값 ? String(값).length : 0 };
 }
 
 /*
@@ -743,6 +790,9 @@ function doGet(e) {
    * 시험지. 시험 코드를 내밀어야 받는다.
    * 정답은 실리지 않는다 — 채점은 POST {type:"채점"} 이 한다.
    */
+  /* 시험 코드가 정해져 있는지만 묻는다 (관리자 화면이 쓴다) */
+  if (todo === "시험코드") return json(시험코드있나());
+
   var 은행키 = (e && e.parameter && e.parameter.bank) || "";
   if (은행키) {
     return json(시험지내기(은행키, (e.parameter && e.parameter.code) || ""));
